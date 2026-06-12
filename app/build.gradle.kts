@@ -101,7 +101,7 @@ android {
     compileSdk = libs.versions.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "com.lagradost.cloudstream3"
+        applicationId = "com.seoulentertainment.app"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         versionCode = libs.versions.versionCode.get().toInt()
@@ -174,14 +174,6 @@ android {
         targetCompatibility = JavaVersion.toVersion(javaTarget.target)
     }
 
-    java {
-        // Use Java 17 toolchain even if a higher JDK runs the build.
-        // We still use Java 8 for now which higher JDKs have deprecated.
-        toolchain {
-            languageVersion.set(JavaLanguageVersion.of(libs.versions.jdkToolchain.get()))
-        }
-    }
-
     lint {
         checkReleaseBuilds = false
     }
@@ -199,7 +191,7 @@ android {
         }
     }
 
-    namespace = "com.lagradost.cloudstream3"
+    namespace = "com.seoulentertainment.app"
 }
 
 dependencies {
@@ -315,8 +307,8 @@ tasks.withType<KotlinJvmCompile> {
         jvmDefault.set(JvmDefaultMode.ENABLE)
         freeCompilerArgs.add("-Xannotation-default-target=param-property")
         optIn.addAll(
-            "com.lagradost.cloudstream3.InternalAPI",
-            "com.lagradost.cloudstream3.Prerelease",
+            "com.seoulentertainment.app.InternalAPI",
+            "com.seoulentertainment.app.Prerelease",
             "kotlin.uuid.ExperimentalUuidApi",
         )
     }
@@ -336,7 +328,7 @@ dokka {
 
             sourceLink {
                 localDirectory = file("..")
-                remoteUrl("https://github.com/recloudstream/cloudstream/tree/master")
+                remoteUrl("https://github.com/reseoulentertainment/seoulentertainment/tree/master")
                 remoteLineSuffix = "#L"
             }
         }

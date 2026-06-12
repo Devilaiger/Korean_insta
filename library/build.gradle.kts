@@ -21,7 +21,7 @@ kotlin {
     version = "1.0.1"
 
     android {
-        // If this is the same com.lagradost.cloudstream3.R stops working
+        // If this is the same com.seoulentertainment.app.R stops working
         namespace = "com.lagradost.api"
 
         compileSdk = libs.versions.compileSdk.get().toInt()
@@ -48,8 +48,8 @@ kotlin {
     sourceSets {
         all {
             languageSettings {
-                optIn("com.lagradost.cloudstream3.InternalAPI")
-                optIn("com.lagradost.cloudstream3.Prerelease")
+                optIn("com.seoulentertainment.app.InternalAPI")
+                optIn("com.seoulentertainment.app.Prerelease")
             }
         }
 
@@ -114,7 +114,7 @@ buildkonfig {
 publishing {
     publications {
         withType<MavenPublication> {
-            groupId = "com.lagradost.api"
+            groupId = "com.seoulentertainment"
         }
     }
 }
@@ -131,7 +131,7 @@ dokka {
 
             sourceLink {
                 localDirectory = file("..")
-                remoteUrl("https://github.com/recloudstream/cloudstream/tree/master")
+                remoteUrl("https://github.com/reseoulentertainment/seoulentertainment/tree/master")
                 remoteLineSuffix = "#L"
             }
         }

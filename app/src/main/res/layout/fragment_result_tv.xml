@@ -27,7 +27,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
         android:visibility="visible">
 
 
-        <com.lagradost.cloudstream3.utils.PercentageCropImageView
+        <com.seoulentertainment.app.utils.PercentageCropImageView
             android:id="@+id/background_poster"
             android:layout_width="match_parent"
             android:layout_height="275dp"
@@ -514,6 +514,33 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                 </LinearLayout>
 
                 <LinearLayout
+                    android:id="@+id/result_provider_select_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/result_provider_select_button"
+                        style="@style/ResultSmallButtonTV"
+                        android:focusable="true"
+                        android:nextFocusUp="@id/result_provider_select_button"
+                        android:nextFocusDown="@id/result_description"
+                        android:tag="@string/tv_no_focus_tag"
+                        app:icon="@drawable/ic_baseline_autorenew_24"
+                        app:iconPadding="0dp" />
+
+                    <TextView
+                        android:id="@+id/result_provider_select_text"
+                        style="@style/ResultMarqueeButtonText"
+                        android:text="Server" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
                     android:id="@+id/result_episodes_show"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -560,7 +587,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                     app:layout_constraintTop_toTopOf="parent"
                     tools:ignore="UselessParent">
 
-                    <com.lagradost.cloudstream3.widget.FlowLayout
+                    <com.seoulentertainment.app.widget.FlowLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="5dp"
@@ -603,7 +630,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                             android:id="@+id/result_meta_duration"
                             style="@style/ResultInfoText"
                             tools:text="121min" />
-                    </com.lagradost.cloudstream3.widget.FlowLayout>
+                    </com.seoulentertainment.app.widget.FlowLayout>
 
 
                     <TextView
@@ -694,7 +721,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                     android:textSize="17sp" />
             </LinearLayout>
 
-            <com.lagradost.cloudstream3.ui.AutofitRecyclerView
+            <com.seoulentertainment.app.ui.AutofitRecyclerView
                 android:id="@+id/result_recommendations_list"
                 android:layout_width="match_parent"
 
@@ -774,7 +801,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
             tools:ignore="RtlHardcoded"
             tools:visibility="visible">
 
-            <com.lagradost.cloudstream3.ui.MaxRecyclerView
+            <com.seoulentertainment.app.ui.MaxRecyclerView
                 android:id="@+id/result_dub_selection"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -788,7 +815,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                 tools:listitem="@layout/result_selection"
                 tools:visibility="gone" />
 
-            <com.lagradost.cloudstream3.ui.MaxRecyclerView
+            <com.seoulentertainment.app.ui.MaxRecyclerView
                 android:id="@+id/result_season_selection"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -802,7 +829,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                 tools:listitem="@layout/result_selection"
                 tools:visibility="gone" />
 
-            <com.lagradost.cloudstream3.ui.MaxRecyclerView
+            <com.seoulentertainment.app.ui.MaxRecyclerView
                 android:id="@+id/result_range_selection"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -930,7 +957,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                             android:layout_height="wrap_content"
                             android:orientation="vertical">
 
-                            <com.lagradost.cloudstream3.widget.FlowLayout
+                            <com.seoulentertainment.app.widget.FlowLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 app:itemSpacing="10dp">
@@ -965,7 +992,7 @@ https://developer.android.com/design/ui/tv/samples/jet-fit
                                     android:id="@+id/result_meta_duration"
                                     style="@style/ResultInfoText"
                                     tools:text="121min" />
-                            </com.lagradost.cloudstream3.widget.FlowLayout>
+                            </com.seoulentertainment.app.widget.FlowLayout>
 
                             <TextView
                                 android:id="@+id/result_description"

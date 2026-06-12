@@ -1,40 +1,30 @@
 package com.lagradost.cloudstream3.plugins
 
 import android.content.Context
-import android.content.res.Resources
-import android.util.Log
-import com.lagradost.cloudstream3.actions.VideoClickAction
-import com.lagradost.cloudstream3.actions.VideoClickActionHolder
-import kotlin.Throws
+import com.lagradost.cloudstream3.MainAPI
+import com.lagradost.cloudstream3.utils.ExtractorApi
 
-abstract class Plugin : BasePlugin() {
-    /**
-     * Called when your Plugin is loaded
-     * @param context Context
-     */
-    @Throws(Throwable::class)
-    open fun load(context: Context) {
-        // If not overridden by an extension then try the cross-platform load()
-        load()
+abstract class Plugin : com.seoulentertainment.app.plugins.Plugin() {
+    fun registerMainAPI(element: MainAPI) {
+        super.registerMainAPI(element)
     }
 
-    /**
-     * Used to register VideoClickAction instances
-     * @param element VideoClickAction you want to register
-     */
-    fun registerVideoClickAction(element: VideoClickAction) {
-        Log.i(PLUGIN_TAG, "Adding ${element.name} VideoClickAction")
-        element.sourcePlugin = this.filename
-        VideoClickActionHolder.allVideoClickActions.add(element)
+    fun registerExtractorAPI(element: ExtractorApi) {
+        super.registerExtractorAPI(element)
     }
-
-    /**
-     * This will contain your resources if you specified requiresResources in gradle
-     */
-    var resources: Resources? = null
-
-    /**
-     * This will add a button in the settings allowing you to add custom settings
-     */
-    var openSettings: ((context: Context) -> Unit)? = null
 }
+
+abstract class BasePlugin : com.seoulentertainment.app.plugins.BasePlugin() {
+    fun registerMainAPI(element: MainAPI) {
+        super.registerMainAPI(element)
+    }
+
+    fun registerExtractorAPI(element: ExtractorApi) {
+        super.registerExtractorAPI(element)
+    }
+}
+
+@Suppress("unused")
+@Target(AnnotationTarget.CLASS)
+annotation class CloudstreamPlugin
+

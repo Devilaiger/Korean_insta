@@ -17,5 +17,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CloudStream"
+rootProject.name = "Seoul Entertainment"
 include(":app", ":library", ":docs")
+

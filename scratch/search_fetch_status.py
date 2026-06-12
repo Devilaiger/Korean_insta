@@ -1,0 +1,10 @@
+def main():
+    path = r"C:\Users\Anurag\.gemini\antigravity-ide\brain\f2fc5ec2-acc8-4c45-835d-8ecdf925bd30\.system_generated\logs\transcript.jsonl"
+    with open(path, "r", encoding="utf-8", errors="replace") as f:
+        for line in f:
+            if "FETCH_" in line or "master.m3u8" in line:
+                if len(line) < 1000:
+                    print(line.strip())
+
+if __name__ == "__main__":
+    main()

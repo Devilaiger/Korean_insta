@@ -1,0 +1,509 @@
+--------- beginning of system
+06-10 17:08:55.754 23177 23177 E ActivityThread: Failed to find provider info for android.media.tv
+06-10 17:08:55.758 23177 23177 E ActivityThread: Failed to find provider info for android.media.tv
+--------- beginning of main
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-438210275, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-438210275, valueType=class java.lang.Integer, json=null
+06-10 17:09:55.685 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:09:55.940 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://artworks.thetvdb.com/banners/v4/series/404667/backgrounds/649aaf9c8d43e.jpg
+06-10 17:09:58.969 23177 23182 I rerelease.debug: Method exceeds compiler instruction limit: 17416 in java.lang.Object com.fourKHDHub.FourKHDHub.load(java.lang.String, kotlin.coroutines.Continuation)
+06-10 17:09:59.267 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:09:59.267 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:09:59.267 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:09:59.268 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-438210275, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:09:59.268 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-438210275, valueType=class java.lang.Integer, json=null
+06-10 17:09:59.268 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:00.937 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:00.937 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:00.937 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:00.938 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/68164778, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:00.938 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/68164778, valueType=class java.lang.Integer, json=null
+06-10 17:10:00.938 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:00.998 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://live.metahub.space/logo/medium/tt41090249/img
+06-10 17:10:01.068 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original/sWgf0zfmjKiwXl5ND2b9apkChkV.jpg
+06-10 17:10:02.404 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:02.405 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:02.405 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:02.405 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/68164778, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:02.405 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/68164778, valueType=class java.lang.Integer, json=null
+06-10 17:10:02.405 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:04.489 23177 23249 D libMEOW : meow delete tls: 0xb40000752fcafdc0
+06-10 17:10:04.547 23177 23279 D libMEOW : meow delete tls: 0xb4000075514a5cc0
+06-10 17:10:04.548 23177 23234 D libMEOW : meow delete tls: 0xb40000755157fdc0
+06-10 17:10:04.556 23177 23286 D libMEOW : meow delete tls: 0xb40000752fc8e340
+06-10 17:10:06.193 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:06.193 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:06.194 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:06.194 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-113681990, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:06.194 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-113681990, valueType=class java.lang.Integer, json=null
+06-10 17:10:06.194 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:06.248 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/a63a2a89-26d8-466e-9824-02132796f026.jpg
+06-10 17:10:06.264 23177 23253 D libMEOW : meow delete tls: 0xb400007530813940
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-113681990, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-113681990, valueType=class java.lang.Integer, json=null
+06-10 17:10:10.235 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/2139401118, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/2139401118, valueType=class java.lang.Integer, json=null
+06-10 17:10:11.444 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:11.806 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://artworks.thetvdb.com/banners/v4/series/445966/backgrounds/675b07d292bbe.jpg
+06-10 17:10:15.100 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-10 17:10:15.102 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-10 17:10:15.104 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-10 17:10:15.274 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-10 17:10:15.276 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-10 17:10:15.278 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-10 17:10:15.556 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:15.601 23177 23310 D libMEOW : meow new tls: 0xb40000752fd9a840
+06-10 17:10:15.601 23177 23310 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:15.601 23177 23310 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:15.602 23177 23310 D libMEOW : rebuild call chain: 0xb40000752fda9740
+06-10 17:10:15.608 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-10 17:10:15.609 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-10 17:10:15.694 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:15.695 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:15.757 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:15.978 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+06-10 17:10:15.980 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/e1025f05-07f9-48f6-8148-281ebaa15d3f.jpg
+06-10 17:10:15.990 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-10 17:10:15.992 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:15.993 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:16.014 23177 23752 D libMEOW : meow new tls: 0xb40000752ffedb00
+06-10 17:10:16.014 23177 23752 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:16.014 23177 23752 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:16.014 23177 23752 D libMEOW : rebuild call chain: 0xb4000075301943c0
+06-10 17:10:16.095 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-10 17:10:16.096 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-10 17:10:16.098 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-10 17:10:16.155 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:16.156 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-10 17:10:16.158 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-10 17:10:16.253 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image-v1.pages.dev/db2352fc-bfbd-4193-86de-5e0126e825d2.jpg
+06-10 17:10:16.255 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-10 17:10:16.257 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-10 17:10:16.262 23177 23177 I RealImageLoader: 🏗 Cancelled - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:16.263 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://m.media-amazon.com/images/M/MV5BNWU4ZDg1NDAtMTkyMC00NGRmLWI5YzItYWI1OWU5MzU2ZTUzXkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:16.264 23177 23177 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+06-10 17:10:16.269 23177 23750 D libMEOW : meow new tls: 0xb40000753005f640
+06-10 17:10:16.271 23177 23750 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:16.271 23177 23750 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:16.271 23177 23750 D libMEOW : rebuild call chain: 0xb40000753006eb40
+06-10 17:10:16.272 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-10 17:10:16.276 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-10 17:10:16.278 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-10 17:10:16.278 23177 23291 D libMEOW : meow new tls: 0xb400007530296d00
+06-10 17:10:16.279 23177 23291 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:16.279 23177 23291 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:16.279 23177 23291 D libMEOW : rebuild call chain: 0xb4000075302a5480
+06-10 17:10:16.343 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+06-10 17:10:16.345 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/e1025f05-07f9-48f6-8148-281ebaa15d3f.jpg
+06-10 17:10:16.347 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/db2352fc-bfbd-4193-86de-5e0126e825d2.jpg
+06-10 17:10:16.403 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:16.405 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-10 17:10:16.407 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-10 17:10:16.483 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w500/rfooTavEjaWh6krAcPpHp1CPj7E.jpg
+06-10 17:10:16.484 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w400/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+06-10 17:10:16.484 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w780/kru9Y5uRXdZFcUyeRlcv4bP4hOr.jpg
+06-10 17:10:16.485 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w780/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:16.486 23177 23177 I RealImageLoader: 🏗 Cancelled - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:16.486 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/original/eNIfjYji9m29Xyj4KVDiUy2UmMa.jpg
+06-10 17:10:16.487 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w780/xsjfOWNmgQX7JjQfZ88KDa80A9u.jpg
+06-10 17:10:16.487 23177 23177 I RealImageLoader: 🏗 Cancelled - https://m.media-amazon.com/images/M/MV5BYjg0MmM5ODYtNjFjYS00YTYxLTk0NDktNTAxOWViOTMzMzU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-10 17:10:16.488 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-10 17:10:16.489 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-10 17:10:16.489 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-10 17:10:16.489 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-10 17:10:16.490 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/06/07/8fa7ef45bd50786a979ff5ef9e14aa90.jpg
+06-10 17:10:16.491 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/04/we-are-all-trying-here-season-1-dual-audio-korean-english-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:16.491 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:16.492 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/16/3b2a5c9633081e373612b3d3eaaf3e89.jpeg
+06-10 17:10:16.492 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/06/reborn-rookie-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:16.495 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:16.497 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:16.498 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/eNIfjYji9m29Xyj4KVDiUy2UmMa.jpg
+06-10 17:10:16.500 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/rfooTavEjaWh6krAcPpHp1CPj7E.jpg
+06-10 17:10:16.502 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/kru9Y5uRXdZFcUyeRlcv4bP4hOr.jpg
+06-10 17:10:16.573 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/03/cabbage-your-life-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:16.575 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/04/perfect-crown-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:16.576 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/26/4885da989a034dceba3e23b10748bfeb.jpg
+06-10 17:10:16.578 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/02/28/7a7fa8fb5ea4d2ff37555bfb498c231f.jpg
+06-10 17:10:16.580 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/26/77f9dac23be81616db5ac270768da864.jpg
+06-10 17:10:16.581 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-10 17:10:16.583 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/w500/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:16.583 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg
+06-10 17:10:16.584 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/w200/5pKlA16OaTLm57alV4EWuxIfO2O.jpg
+06-10 17:10:16.584 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/w200/riDCDdOG8Hf7P1PP987dQrmzxrO.jpg
+06-10 17:10:16.585 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/w200/6CDHhHZ8lYkpSE3UkFKrqYeeSzz.jpg
+06-10 17:10:16.585 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2024/04/15/c6e7089548cacda13874046ca4c77680.jpg
+06-10 17:10:16.586 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/w200/FlFubz4jCZwbxaCh2isbhOr5Qq.jpg
+06-10 17:10:16.595 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg
+06-10 17:10:16.597 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original//uSQzD7TXsL96J5ggDrJFdUs8uXU.jpg
+06-10 17:10:16.600 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2024/03/18/5a1a2c9c16e935a692e053b3f7708d05.jpg
+06-10 17:10:16.600 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+06-10 17:10:16.605 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/fOcfOZn9jFQqUdBznfMDPkgXEik.jpg
+06-10 17:10:16.645 23177 23576 D DnsFallback: Request failed for pbcdn.aoneroom.com: Canceled. Retrying with Cloudflare DoH...
+06-10 17:10:16.688 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original//dbqNBeLvAWFqpAvdBc0cecaqytT.jpg
+06-10 17:10:16.723 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image.tmdb.org/t/p/original//1QdXdRYfktUSONkl1oD5gc6Be0s.jpg
+06-10 17:10:16.926 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/zRQylnX3LydtVfBYS8r5qD1bEhz.jpg
+06-10 17:10:16.936 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/6CDHhHZ8lYkpSE3UkFKrqYeeSzz.jpg
+06-10 17:10:16.952 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w200/pCnQ4j2DZSd2ZI4NPAshdjiwQDs.jpg
+06-10 17:10:16.962 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/riDCDdOG8Hf7P1PP987dQrmzxrO.jpg
+06-10 17:10:17.308 23177 23576 D DnsFallback: DoH retry succeeded for pbcdn.aoneroom.com. Marked for subsequent requests.
+06-10 17:10:17.861 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/04/25/a7a0f0eb9ae6c07864637d9c1fef12fb.jpeg
+06-10 17:10:17.905 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/07/8fa7ef45bd50786a979ff5ef9e14aa90.jpg
+06-10 17:10:17.907 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/4885da989a034dceba3e23b10748bfeb.jpg
+06-10 17:10:17.909 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-10 17:10:17.917 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/77f9dac23be81616db5ac270768da864.jpg
+06-10 17:10:17.940 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/03/18/5a1a2c9c16e935a692e053b3f7708d05.jpg
+06-10 17:10:17.987 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/b340e1d7299ef0922a8fccdf1334209e.jpg
+06-10 17:10:18.414 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-10 17:10:18.416 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-10 17:10:18.418 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-10 17:10:18.420 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-10 17:10:18.422 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/16/3b2a5c9633081e373612b3d3eaaf3e89.jpeg
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/2139401118, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/2139401118, valueType=class java.lang.Integer, json=null
+06-10 17:10:18.686 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:19.027 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/we-are-all-trying-here-season-1-dual-audio-korean-english-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:19.029 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/perfect-crown-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:19.031 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:19.032 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/reborn-rookie-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:19.034 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/03/cabbage-your-life-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:20.610 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w400/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+06-10 17:10:20.612 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BNWU4ZDg1NDAtMTkyMC00NGRmLWI5YzItYWI1OWU5MzU2ZTUzXkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:20.614 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:20.616 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/xsjfOWNmgQX7JjQfZ88KDa80A9u.jpg
+06-10 17:10:20.618 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BYjg0MmM5ODYtNjFjYS00YTYxLTk0NDktNTAxOWViOTMzMzU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-10 17:10:20.624 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w400/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+06-10 17:10:20.629 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BNWU4ZDg1NDAtMTkyMC00NGRmLWI5YzItYWI1OWU5MzU2ZTUzXkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:20.634 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:20.639 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/xsjfOWNmgQX7JjQfZ88KDa80A9u.jpg
+06-10 17:10:20.643 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BYjg0MmM5ODYtNjFjYS00YTYxLTk0NDktNTAxOWViOTMzMzU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-10 17:10:21.671 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg
+06-10 17:10:21.673 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+06-10 17:10:21.675 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//uSQzD7TXsL96J5ggDrJFdUs8uXU.jpg
+06-10 17:10:21.677 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//1QdXdRYfktUSONkl1oD5gc6Be0s.jpg
+06-10 17:10:21.679 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//dbqNBeLvAWFqpAvdBc0cecaqytT.jpg
+06-10 17:10:21.684 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:21.690 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:21.695 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/eNIfjYji9m29Xyj4KVDiUy2UmMa.jpg
+06-10 17:10:21.699 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/rfooTavEjaWh6krAcPpHp1CPj7E.jpg
+06-10 17:10:21.704 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/kru9Y5uRXdZFcUyeRlcv4bP4hOr.jpg
+06-10 17:10:22.574 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w200/pCnQ4j2DZSd2ZI4NPAshdjiwQDs.jpg
+06-10 17:10:22.576 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w200/5pKlA16OaTLm57alV4EWuxIfO2O.jpg
+06-10 17:10:22.577 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w200/riDCDdOG8Hf7P1PP987dQrmzxrO.jpg
+06-10 17:10:22.579 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w200/6CDHhHZ8lYkpSE3UkFKrqYeeSzz.jpg
+06-10 17:10:22.580 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w200/FlFubz4jCZwbxaCh2isbhOr5Qq.jpg
+06-10 17:10:22.586 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.592 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg: Memory cached image's size (428, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.597 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.618 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-10 17:10:22.627 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-10 17:10:22.629 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:22.939 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:22.941 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/fOcfOZn9jFQqUdBznfMDPkgXEik.jpg
+06-10 17:10:22.942 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/zRQylnX3LydtVfBYS8r5qD1bEhz.jpg
+06-10 17:10:22.944 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/riDCDdOG8Hf7P1PP987dQrmzxrO.jpg
+06-10 17:10:22.946 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/6CDHhHZ8lYkpSE3UkFKrqYeeSzz.jpg
+06-10 17:10:22.952 23177 23177 D MemoryCacheService: https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.957 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/e1025f05-07f9-48f6-8148-281ebaa15d3f.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.963 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/db2352fc-bfbd-4193-86de-5e0126e825d2.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:22.990 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+06-10 17:10:23.015 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/04/25/a7a0f0eb9ae6c07864637d9c1fef12fb.jpeg
+06-10 17:10:23.017 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg
+06-10 17:10:23.018 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/28/7a7fa8fb5ea4d2ff37555bfb498c231f.jpg
+06-10 17:10:23.021 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/c6e7089548cacda13874046ca4c77680.jpg
+06-10 17:10:23.022 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/b340e1d7299ef0922a8fccdf1334209e.jpg
+06-10 17:10:23.028 23177 23177 D MemoryCacheService: https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.035 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.042 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.049 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/db2352fc-bfbd-4193-86de-5e0126e825d2.jpg
+06-10 17:10:23.050 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/e1025f05-07f9-48f6-8148-281ebaa15d3f.jpg
+06-10 17:10:23.061 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:23.072 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/07/8fa7ef45bd50786a979ff5ef9e14aa90.jpg
+06-10 17:10:23.073 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/4885da989a034dceba3e23b10748bfeb.jpg
+06-10 17:10:23.075 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-10 17:10:23.077 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/03/18/5a1a2c9c16e935a692e053b3f7708d05.jpg
+06-10 17:10:23.079 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/77f9dac23be81616db5ac270768da864.jpg
+06-10 17:10:23.085 23177 23177 D MemoryCacheService: https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.090 23177 23177 D MemoryCacheService: https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.096 23177 23177 D MemoryCacheService: https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.102 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-10 17:10:23.104 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-10 17:10:23.116 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-10 17:10:23.117 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-10 17:10:23.152 23177 23177 D MemoryCacheService: https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.158 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.163 23177 23177 D MemoryCacheService: https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-10 17:10:23.168 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-10 17:10:23.177 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-10 17:10:23.224 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-10 17:10:23.225 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-10 17:10:23.230 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-10 17:10:23.232 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-10 17:10:23.233 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/16/3b2a5c9633081e373612b3d3eaaf3e89.jpeg
+06-10 17:10:23.240 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-10 17:10:23.245 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:23.250 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:23.257 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-10 17:10:23.257 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-10 17:10:23.319 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://artworks.thetvdb.com/banners/v4/series/445966/backgrounds/675b07d292bbe.jpg
+06-10 17:10:23.320 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:23.322 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-10 17:10:23.324 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://wsrv.nl/?url=https://images.metahub.space/poster/small/tt34809853/img
+06-10 17:10:23.326 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://jghnmm.b-cdn.net/upload/photos/2026/06/Teach.You.a.Lesson.(2026).S01.jpg
+06-10 17:10:23.328 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p.jpg
+06-10 17:10:23.330 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/2139401118, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/2139401118, valueType=class java.lang.Integer, json=null
+06-10 17:10:23.332 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-593565088, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-593565088, valueType=class java.lang.Integer, json=null
+06-10 17:10:28.335 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:28.536 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://artworks.thetvdb.com/banners/v4/series/446385/backgrounds/6604437539c61.jpg
+06-10 17:10:30.844 23177 23177 D DataStoreDebug: Application.getKeyClass: path=home_tab_cache_1, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:30.847 23177 23177 D DataStoreDebug: getKey: path=home_tab_cache_1, valueType=class java.lang.String, json="{\"data\":{\"Chinese Drama\":{\"list\":{\"name\":\"Chinese Drama\",\"list\":[{\"name\":\"Fireworks of My Heart \",\"url\":\"https://api3.aoneroom.com/416476006351098432\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.0},{\"name\":\"My Boss \",\"url\":\"https://api3.aoneroom.com/4860192588340543520\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":7.4},{\"name\":\"The Daily Life of the Immortal King \",\"url\":\"https://api3.aoneroom.com/4334779176449361640\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":7.1},{\"name\":\"Speed and Love\",\"url\":\"https://api3.aoneroom.com/2672082398011179152\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.100000000000001},{\"name\":\"When I Fly Towards You \",\"url\":\"https://api3.aoneroom.com/758366460505902088\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.5},{\"name\":\"Everyone Loves Me \",\"url\":\"https://api3.aoneroom.com/121668574980230160\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2025/11/03/9ecb9a4cd1c5a0c0624aaf73d2493088.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":7.199999999999999},{\"name\":\"Hidden Love \",\"url\":\"https://api3.aoneroom.com/5950672012099159704\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2024/04/15/f0952503874d1e8e4560748423ab41a2.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.6},{\"name\":\"Go Ahead \",\"url\":\"https://api3.aoneroom.com/3866497944589419616\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2024/08/20/d25d885532c5d6be3f626b6c2360bc50.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.5},{\"name\":\"Gen Z \",\"url\":\"https://api3.aoneroom.com/5117060156056109552\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2023/08/12/1d74ee6da2efab8deb6f7345641b14a0.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":7.3},{\"name\":\"My Girlfriend Is an Alien \",\"url\":\"https://api3.aoneroom.com/7883921518848525448\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2023/08/10/11c5ed188d129b700b4f532089524058.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.2},{\"name\":\"Our Secret \",\"url\":\"https://api3.aoneroom.com/793534458568786232\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2023/08/12/e2078238a0e41319ad7986048532c153.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.100000000000001},{\"name\":\"Love is Sweet \",\"url\":\"https://api3.aoneroom.com/8048598386112692496\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2023/08/10/bf524eecc37380623479be27a9095740.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":8.100000000000001},{\"name\":\"Smile Code \",\"url\":\"https://api3.aoneroom.com/4189680547700133456\",\"apiName\":\"MovieBox\",\"typeName\":\"TvSeries\",\"posterUrl\":\"https://pbcdn.aoneroom.com/image/2025/11/03/a32e2d74ba3e5527bf744bd535967286.jpg\",\"id\":null,\"qualityName\":null,\"scoreValue\":7.4},{\"name\":\"Forever and Ever \",\"url\":\"https://api
+06-10 17:10:30.892 23177 23177 D DataStoreDebug: Application.getKeyClass: result={"data":{"Chinese Drama":{"list":{"name":"Chinese Drama","list":[{"name":"Fireworks of My Heart ","url":"https://api3.aoneroom.com/416476006351098432","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg","id":null,"qualityName":null,"scoreValue":8.0},{"name":"My Boss ","url":"https://api3.aoneroom.com/4860192588340543520","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg","id":null,"qualityName":null,"scoreValue":7.4},{"name":"The Daily Life of the Immortal King ","url":"https://api3.aoneroom.com/4334779176449361640","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg","id":null,"qualityName":null,"scoreValue":7.1},{"name":"Speed and Love","url":"https://api3.aoneroom.com/2672082398011179152","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg","id":null,"qualityName":null,"scoreValue":8.100000000000001},{"name":"When I Fly Towards You ","url":"https://api3.aoneroom.com/758366460505902088","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg","id":null,"qualityName":null,"scoreValue":8.5},{"name":"Everyone Loves Me ","url":"https://api3.aoneroom.com/121668574980230160","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2025/11/03/9ecb9a4cd1c5a0c0624aaf73d2493088.jpg","id":null,"qualityName":null,"scoreValue":7.199999999999999},{"name":"Hidden Love ","url":"https://api3.aoneroom.com/5950672012099159704","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2024/04/15/f0952503874d1e8e4560748423ab41a2.jpg","id":null,"qualityName":null,"scoreValue":8.6},{"name":"Go Ahead ","url":"https://api3.aoneroom.com/3866497944589419616","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2024/08/20/d25d885532c5d6be3f626b6c2360bc50.jpg","id":null,"qualityName":null,"scoreValue":8.5},{"name":"Gen Z ","url":"https://api3.aoneroom.com/5117060156056109552","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/08/12/1d74ee6da2efab8deb6f7345641b14a0.jpg","id":null,"qualityName":null,"scoreValue":7.3},{"name":"My Girlfriend Is an Alien ","url":"https://api3.aoneroom.com/7883921518848525448","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/08/10/11c5ed188d129b700b4f532089524058.jpg","id":null,"qualityName":null,"scoreValue":8.2},{"name":"Our Secret ","url":"https://api3.aoneroom.com/793534458568786232","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/08/12/e2078238a0e41319ad7986048532c153.jpg","id":null,"qualityName":null,"scoreValue":8.100000000000001},{"name":"Love is Sweet ","url":"https://api3.aoneroom.com/8048598386112692496","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/08/10/bf524eecc37380623479be27a9095740.jpg","id":null,"qualityName":null,"scoreValue":8.100000000000001},{"name":"Smile Code ","url":"https://api3.aoneroom.com/4189680547700133456","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2025/11/03/a32e2d74ba3e5527bf744bd535967286.jpg","id":null,"qualityName":null,"scoreValue":7.4},{"name":"Forever and Ever ","url":"https://api3.aoneroom.com/4583884190999021296","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2025/11/30/7cfe56433cba77fdf656638045bb749f.jpg","id":null,"qualityName":null,"scoreValue":7.4},{"name":"The Untamed ","url":"https://api3.aoneroom.com/3919650761721923712","apiName":"MovieBox","typeName":"TvSeries","posterUrl":"https://pbcdn.aoneroom.com/image/2023/07/2
+06-10 17:10:31.003 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:31.005 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-10 17:10:31.007 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-10 17:10:31.039 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:31.041 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:31.042 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/eNIfjYji9m29Xyj4KVDiUy2UmMa.jpg
+06-10 17:10:31.044 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/rfooTavEjaWh6krAcPpHp1CPj7E.jpg
+06-10 17:10:31.046 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/kru9Y5uRXdZFcUyeRlcv4bP4hOr.jpg
+06-10 17:10:31.064 23177 23313 D libMEOW : meow new tls: 0xb400007530b08280
+06-10 17:10:31.064 23177 23313 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:31.064 23177 23313 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:31.064 23177 23313 D libMEOW : rebuild call chain: 0xb400007530b40840
+06-10 17:10:31.119 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg
+06-10 17:10:31.121 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg
+06-10 17:10:31.127 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg
+06-10 17:10:31.128 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg
+06-10 17:10:31.197 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg
+06-10 17:10:31.199 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2023/02/15/cd89650782f6a34244470855e66841b0.jpg
+06-10 17:10:31.212 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/137608c2192b3783c5132cc97613883f.jpg
+06-10 17:10:31.213 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2024/08/20/7c0bd03e682e09c2a1645d7bf3f9a623.jpg
+06-10 17:10:31.234 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/060045dbc6092d91600177395b953aa3.jpg
+06-10 17:10:31.247 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:32.153 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-10 17:10:32.155 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-10 17:10:32.157 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-10 17:10:32.212 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/10/05/6564f02e39ef34d555aae90825e2d557.jpg
+06-10 17:10:32.224 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2023/08/10/7377ec775e6f55c85c4a289d5b0d40f8.jpg
+06-10 17:10:32.277 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/26/4ca8cbd88e33131bd3c595e4716b4a47.jpg
+06-10 17:10:32.475 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/fdd5001d74a7933277d3f7f9302f8d23.jpg
+06-10 17:10:32.638 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-10 17:10:32.642 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-10 17:10:32.644 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/39323254-6f81-449d-a1ee-92e99505c6b5.jpg
+06-10 17:10:32.679 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/10/9dd86577742d9a47927936119e624e23.jpg
+06-10 17:10:32.721 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/9eaadb74928892c6605def01a809e11e.jpg
+06-10 17:10:32.722 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/10/15/66e018e7d198240b319a27894cdbfbbb.jpeg
+06-10 17:10:32.723 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2023/08/09/4ae11433789ba36032d29841f2c2103b.jpg
+06-10 17:10:32.725 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:32.725 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:32.734 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/02/14/f5e2676c69173c90459932c88ef4067c.jpg
+06-10 17:10:32.735 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/06795ca8ccc8ada5f6b4dd320ecd3c78.jpg
+06-10 17:10:32.918 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w400/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+06-10 17:10:32.920 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BNWU4ZDg1NDAtMTkyMC00NGRmLWI5YzItYWI1OWU5MzU2ZTUzXkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:32.922 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-10 17:10:32.924 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/xsjfOWNmgQX7JjQfZ88KDa80A9u.jpg
+06-10 17:10:32.925 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BYjg0MmM5ODYtNjFjYS00YTYxLTk0NDktNTAxOWViOTMzMzU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-10 17:10:32.966 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/05/07/c4833980e16b2bcdd1f38cf0d73bf629.jpg
+06-10 17:10:32.980 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/10/05/fcd985f9be6030228958b1f3baa79199.jpg
+06-10 17:10:32.998 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/26/a25925e496a5603a11bbd59e9391fcdc.jpg
+06-10 17:10:33.006 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/26/5a87aa9124c5c9f5331d0d678fe5c22d.jpg
+06-10 17:10:33.053 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/04/30/10ba179f1bff19201e3bada28936e5c6.jpg
+06-10 17:10:33.215 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/we-are-all-trying-here-season-1-dual-audio-korean-english-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:33.217 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/perfect-crown-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:33.218 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:33.222 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/reborn-rookie-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:33.238 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/03/cabbage-your-life-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-10 17:10:33.303 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/07/01/d2df4b8477e665b24a873ef2e755358a.jpg
+06-10 17:10:33.310 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/26/911b9994e951e1b6717057d603160ff6.jpg
+06-10 17:10:33.312 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/620633a5c3fd408c15e56938de51628d.jpg
+06-10 17:10:33.331 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/01/27/87166c31f78b7c8e280d612f98735643.jpg
+06-10 17:10:33.352 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2022/09/02/9c19452c4c1da8f987a90b5dfa1d48c7.jpg
+06-10 17:10:33.376 23177 23183 I rerelease.debug: Background young concurrent mark compact GC freed 80MB AllocSpace bytes, 136(6724KB) LOS objects, 57% free, 65MB/154MB, paused 2.157ms,7.632ms total 233.895ms
+06-10 17:10:33.719 23177 23177 D DataStoreDebug: Application.setKey: path=home_tab_cache_1, value={"data":{"Top C-Drama":{"list":{"name":"Top C-Drama","list":[{"name":"Revenged Love","url":"https://kisskh.nl/Revenged Love/10826","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/4705f3c1-bde4-4f12-87d9-44e285b9f8dc.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"The First Frost","url":"https://kisskh.nl/The First Frost/8316","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/aL3J5pi3bbqHPicpELZ0f5r6X34.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Hidden Love (2023)","url":"https://kisskh.nl/Hidden Love (2023)/6158","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/rtmtyqzaS0uJvVY5MNjhWImqhsh.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Speed and Love","url":"https://kisskh.nl/Speed and Love/10606","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/f7bc07be-eeed-498d-8684-77a5a91b3c57.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Falling Into Your Smile","url":"https://kisskh.nl/Falling Into Your Smile/773","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://puui.wetvinfo.com/vcover_hz_pic/0/2knhnaakii18oxj1683882661123/0?imageMogr2/thumbnail/600x|imageMogr2/thumbnail/600x","id":null,"qualityName":null,"scoreValue":null},{"name":"Pursuit of Jade - Chasing Jade","url":"https://kisskh.nl/Pursuit of Jade - Chasing Jade/10104","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/71cb08ee-5c9b-4f63-8a6b-7156bd6c89ca.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"The Best Thing","url":"https://kisskh.nl/The Best Thing/9579","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/9dbb24ec-734f-45b8-a0f3-54ecbd32ca0f.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Shine on Me","url":"https://kisskh.nl/Shine on Me/10325","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/4f5f6ed4-f89a-4d60-95e9-58d61c635eed.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Only for Love","url":"https://kisskh.nl/Only for Love/7949","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://wsrv.nl/?url=prod-images.viu.com/3300394573/71eef6533a7f8006e8595785bf1384c232a22126?im=Resize,width=1920","id":null,"qualityName":null,"scoreValue":null},{"name":"When I Fly Towards You","url":"https://kisskh.nl/When I Fly Towards You/7532","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/puu7lD9HT1l3deU2lSQvutZPoS6.jpg","id":null,"qualityName":null,"scoreValue":null}],"isHorizontalImages":true},"currentPage":1,"hasNext":true},"Chinese Dramas":{"list":{"name":"Chinese Dramas","list":[{"name":"My Special Girl Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/05/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg","id":null,"qualityName":"HD","scoreValue":null},{"name":"Release that Witch Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/04/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg","id":null,"qualityName":"HD","scoreValue":null},{"name":"Hello, I’m At Your Service Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/hello-im-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/05/hello-i-m-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg"
+06-10 17:10:33.722 23177 23177 D DataStoreDebug: setKey: path=home_tab_cache_1, value={"data":{"Top C-Drama":{"list":{"name":"Top C-Drama","list":[{"name":"Revenged Love","url":"https://kisskh.nl/Revenged Love/10826","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/4705f3c1-bde4-4f12-87d9-44e285b9f8dc.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"The First Frost","url":"https://kisskh.nl/The First Frost/8316","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/aL3J5pi3bbqHPicpELZ0f5r6X34.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Hidden Love (2023)","url":"https://kisskh.nl/Hidden Love (2023)/6158","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/rtmtyqzaS0uJvVY5MNjhWImqhsh.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Speed and Love","url":"https://kisskh.nl/Speed and Love/10606","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/f7bc07be-eeed-498d-8684-77a5a91b3c57.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Falling Into Your Smile","url":"https://kisskh.nl/Falling Into Your Smile/773","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://puui.wetvinfo.com/vcover_hz_pic/0/2knhnaakii18oxj1683882661123/0?imageMogr2/thumbnail/600x|imageMogr2/thumbnail/600x","id":null,"qualityName":null,"scoreValue":null},{"name":"Pursuit of Jade - Chasing Jade","url":"https://kisskh.nl/Pursuit of Jade - Chasing Jade/10104","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/71cb08ee-5c9b-4f63-8a6b-7156bd6c89ca.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"The Best Thing","url":"https://kisskh.nl/The Best Thing/9579","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/9dbb24ec-734f-45b8-a0f3-54ecbd32ca0f.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Shine on Me","url":"https://kisskh.nl/Shine on Me/10325","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://image-v1.pages.dev/4f5f6ed4-f89a-4d60-95e9-58d61c635eed.jpg","id":null,"qualityName":null,"scoreValue":null},{"name":"Only for Love","url":"https://kisskh.nl/Only for Love/7949","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://wsrv.nl/?url=prod-images.viu.com/3300394573/71eef6533a7f8006e8595785bf1384c232a22126?im=Resize,width=1920","id":null,"qualityName":null,"scoreValue":null},{"name":"When I Fly Towards You","url":"https://kisskh.nl/When I Fly Towards You/7532","apiName":"Kisskh","typeName":"TvSeries","posterUrl":"https://media.themoviedb.org/t/p/w1000_and_h563_face/puu7lD9HT1l3deU2lSQvutZPoS6.jpg","id":null,"qualityName":null,"scoreValue":null}],"isHorizontalImages":true},"currentPage":1,"hasNext":true},"Chinese Dramas":{"list":{"name":"Chinese Dramas","list":[{"name":"My Special Girl Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/05/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg","id":null,"qualityName":"HD","scoreValue":null},{"name":"Release that Witch Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/04/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg","id":null,"qualityName":"HD","scoreValue":null},{"name":"Hello, I’m At Your Service Season 1 Dual Audio Hindi-Chinese 480p 720p 1080p","url":"https://hindmovie.icu/hello-im-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p/","apiName":"Hindmoviez","typeName":"Movie","posterUrl":"https://hindmovie.icu/wp-content/uploads/2026/05/hello-i-m-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg","id":null,"
+06-10 17:10:33.723 23177 23177 D UltimaSync: Pref changed: home_tab_cache_1 → category settings
+06-10 17:10:33.899 23177 23177 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+06-10 17:10:33.970 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/02/15/cd89650782f6a34244470855e66841b0.jpg
+06-10 17:10:33.971 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:33.973 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/060045dbc6092d91600177395b953aa3.jpg
+06-10 17:10:33.975 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/137608c2192b3783c5132cc97613883f.jpg
+06-10 17:10:33.976 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/08/20/7c0bd03e682e09c2a1645d7bf3f9a623.jpg
+06-10 17:10:34.069 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg
+06-10 17:10:34.071 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg
+06-10 17:10:34.072 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg
+06-10 17:10:34.074 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg
+06-10 17:10:34.075 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg
+06-10 17:10:34.080 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:34.093 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/19/3ad0c370f26e074aff4bdc0be8338ec2.jpg
+06-10 17:10:34.110 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg
+06-10 17:10:34.121 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg
+06-10 17:10:34.126 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg
+06-10 17:10:34.135 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg
+06-10 17:10:34.140 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg
+06-10 17:10:34.153 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/05/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:34.154 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/04/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:34.155 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/05/hello-i-m-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:34.155 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/04/agent-from-above-season-1-multi-audio-hindi-english-chinese-480p-720p-1080p.jpg
+06-10 17:10:34.157 23177 23177 I RealImageLoader: 🏗 Cancelled - https://hindmovie.icu/wp-content/uploads/2026/04/blossom-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:34.164 23177 23177 I RealImageLoader: 🏗 Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/aL3J5pi3bbqHPicpELZ0f5r6X34.jpg
+06-10 17:10:34.165 23177 23177 I RealImageLoader: 🏗 Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/rtmtyqzaS0uJvVY5MNjhWImqhsh.jpg
+06-10 17:10:34.171 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2026/02/19/3ad0c370f26e074aff4bdc0be8338ec2.jpg
+06-10 17:10:34.179 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image-v1.pages.dev/4705f3c1-bde4-4f12-87d9-44e285b9f8dc.jpg
+06-10 17:10:34.180 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/06/08/f2eb29ef76ba779ff46b58c31c2a8713.jpg
+06-10 17:10:34.181 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2023/06/04/1473b7c500a7605fde79751028e726e8.jpg
+06-10 17:10:34.181 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2025/11/14/9dd3040d1ac43c7f4ea16658ff8911c8.jpg
+06-10 17:10:34.182 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/d1c8f48869a939f9c5f1f86c2db2fcaf.jpg
+06-10 17:10:34.182 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2023/08/11/f63b649f5bc7060980128b8ca577adb4.jpg
+06-10 17:10:34.183 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/04/10/ed7e7d0023fbcd77cf1ba027a4d6f084.jpeg
+06-10 17:10:34.245 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/14/f5e2676c69173c90459932c88ef4067c.jpg
+06-10 17:10:34.332 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/26/fd5702368f103bc4c05ebcd19d735a08.jpg
+06-10 17:10:34.333 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/21/394534b824a268d6437f65433d878d2c.jpg
+06-10 17:10:34.411 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/05/07/c4833980e16b2bcdd1f38cf0d73bf629.jpg
+06-10 17:10:34.494 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/05/21/80d1a0a0e89b051670e6bbb222a5c4cc.jpg
+06-10 17:10:34.495 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/06/08/ff394fe8385463e8a856b335a52f82d3.jpg
+06-10 17:10:34.496 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/26/07574a6486da94eed5738c9f826f378d.jpg
+06-10 17:10:34.498 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/03/20/3f7457677eea86182c4143604d05dd8b.jpeg
+06-10 17:10:34.519 23177 23177 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+06-10 17:10:34.657 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2023/08/12/cb2912506ea64fda83a7618fe0233216.jpg
+06-10 17:10:34.659 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2023/08/10/24995a301cccdbaf6c26fb6a00962feb.jpg
+06-10 17:10:34.660 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/05/31/fb3137ec2eb0184948ec602a3246dd01.jpg
+06-10 17:10:34.666 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:34.688 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/19/3ad0c370f26e074aff4bdc0be8338ec2.jpg
+06-10 17:10:34.780 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2024/11/14/fabd7d50bbef722474d884e28e2080bb.jpg
+06-10 17:10:34.801 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/81a14a1a39e056437ff90787cd102a49.jpg
+06-10 17:10:34.802 23177 23177 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+06-10 17:10:34.815 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/bc453061f343c715312e55461fcb213d.jpg
+06-10 17:10:34.816 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/11/33c807032114c5a436b20d395c0a81e0.jpg
+06-10 17:10:34.817 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/fbd9c5008cdfdfc8c3029d87a4904972.jpg
+06-10 17:10:34.817 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/08/07/3fded05f23ab0927a656bc3a293b61dc.jpg
+06-10 17:10:34.817 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/08/07/4d76e49a50fe3435c653a81521dde0ed.jpg
+06-10 17:10:34.866 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/06/15/28ccd0c6d9d90cd46aabcf2f38aab2d0.jpg
+06-10 17:10:35.009 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/56c4ace7ebf367afc8ff054600c4f6a9.jpg
+06-10 17:10:35.039 23177 23748 D libMEOW : meow new tls: 0xb40000752e8e0a80
+06-10 17:10:35.039 23177 23748 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-10 17:10:35.039 23177 23748 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-10 17:10:35.039 23177 23748 D libMEOW : rebuild call chain: 0xb40000752e8eff40
+06-10 17:10:35.042 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/09/04/8f871a3d6fa3e6898a36ae7d6f991335.jpg
+06-10 17:10:35.232 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/03/27/0fde12a302cfe0889e331fcf18c9d2dc.jpg
+06-10 17:10:35.255 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2022/11/03/b1134422e322e4aaf95198e7cbeecc97.jpg
+06-10 17:10:35.269 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/c54c6041e1e93d0372e3c3e31f58400d.jpg
+06-10 17:10:35.293 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/03/30/b88d7bbe45ef339d037fe88f493bcddf.jpg
+06-10 17:10:35.341 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2022/10/14/f54ba36db07992712006e17c19a82e88.jpg
+06-10 17:10:35.381 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/1b02a7a99ac342647a50cda27f476306.jpg
+06-10 17:10:35.439 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/10/04/b2ff4fe258d3fe679cbe6445e7e32ded.jpg
+06-10 17:10:35.557 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2022/11/21/0f1efcd77da404bdc34bd4d1b9cea2c9.jpg
+06-10 17:10:35.570 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/09/2af94ed05f9bb1f785696889870b8b80.jpg
+06-10 17:10:35.570 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/08/07/90a30dd4b544fb9ae36e4ec1b8980f19.jpg
+06-10 17:10:35.570 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/07/31/bb998d6c66d71e7534ad5d02165e89bb.jpg
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-593565088, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-593565088, valueType=class java.lang.Integer, json=null
+06-10 17:10:35.620 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:35.655 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/a87a15e56b849293deb1afd6abfd4cb6.jpg
+06-10 17:10:35.771 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/11/f0ddd72c9abb49f45db9f6d2e12db866.jpg
+06-10 17:10:37.299 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2025/11/03/d104e58667f31e0c77b8379b31a73f56.jpg
+06-10 17:10:37.328 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/09/3e24e76556b4e57506d091645f03a0a0.jpg
+06-10 17:10:37.436 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/12/ebc84bc7242c26363ae99a0ad11d66c8.jpg
+06-10 17:10:37.535 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/e417bbce3bae251ade98643a91a36e89.jpg
+06-10 17:10:37.544 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2024/08/09/c560d700e0699050d02a99406436a234.jpg
+06-10 17:10:37.554 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/4931cd399d7dfce019483094c3564976.jpg
+06-10 17:10:39.155 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/fdd5001d74a7933277d3f7f9302f8d23.jpg
+06-10 17:10:39.157 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/10/9dd86577742d9a47927936119e624e23.jpg
+06-10 17:10:39.158 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/4ca8cbd88e33131bd3c595e4716b4a47.jpg
+06-10 17:10:39.160 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/05/6564f02e39ef34d555aae90825e2d557.jpg
+06-10 17:10:39.161 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/10/7377ec775e6f55c85c4a289d5b0d40f8.jpg
+06-10 17:10:39.167 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/fdd5001d74a7933277d3f7f9302f8d23.jpg
+06-10 17:10:39.316 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/07/23/7f99884e88b9c8f6ea9b48cc8d8b4d21.jpeg
+06-10 17:10:39.337 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:39.339 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/06/04/1473b7c500a7605fde79751028e726e8.jpg
+06-10 17:10:39.342 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/19/3ad0c370f26e074aff4bdc0be8338ec2.jpg
+06-10 17:10:39.343 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/14/9dd3040d1ac43c7f4ea16658ff8911c8.jpg
+06-10 17:10:39.348 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/25/3ff9a901b8c383d789e4c4a2fc56ffdc.jpg
+06-10 17:10:39.352 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/06/04/1473b7c500a7605fde79751028e726e8.jpg
+06-10 17:10:39.361 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/02/19/3ad0c370f26e074aff4bdc0be8338ec2.jpg
+06-10 17:10:39.365 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/14/9dd3040d1ac43c7f4ea16658ff8911c8.jpg
+06-10 17:10:39.384 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2023/08/11/f63b649f5bc7060980128b8ca577adb4.jpg
+06-10 17:10:39.402 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://pbcdn.aoneroom.com/image/2023/08/11/f63b649f5bc7060980128b8ca577adb4.jpg
+06-10 17:10:39.451 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/4910fb145d1ae8fe2d6e2494ae455315.jpg
+06-10 17:10:39.464 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg
+06-10 17:10:39.465 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg
+06-10 17:10:39.467 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg
+06-10 17:10:39.469 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg
+06-10 17:10:39.470 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg
+06-10 17:10:39.475 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/05/008e2bb9339cc27f3353c9dd66aac9c6.jpg
+06-10 17:10:39.480 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/10/16/a586dd1d080efc8fa6787efddaf4e9ac.jpg
+06-10 17:10:39.485 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/08/28/f1f71825759d8e3604a3501193c1b73b.jpg
+06-10 17:10:39.489 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg
+06-10 17:10:39.493 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2023/08/12/342ab89d03b661da1da1b22b298d6bbb.jpg
+06-10 17:10:39.501 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/26/d8f92e0db596d930164b80d724f34d80.jpg
+06-10 17:10:39.507 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4705f3c1-bde4-4f12-87d9-44e285b9f8dc.jpg
+06-10 17:10:39.552 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.554 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.555 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/hello-i-m-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.557 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/agent-from-above-season-1-multi-audio-hindi-english-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.559 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/04/blossom-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.563 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4705f3c1-bde4-4f12-87d9-44e285b9f8dc.jpg
+06-10 17:10:39.568 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/aL3J5pi3bbqHPicpELZ0f5r6X34.jpg
+06-10 17:10:39.572 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/rtmtyqzaS0uJvVY5MNjhWImqhsh.jpg
+06-10 17:10:39.579 23177 23177 I RealImageLoader: 🏗 Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/rtmtyqzaS0uJvVY5MNjhWImqhsh.jpg
+06-10 17:10:39.579 23177 23177 I RealImageLoader: 🏗 Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/aL3J5pi3bbqHPicpELZ0f5r6X34.jpg
+06-10 17:10:39.580 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/05/my-special-girl-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.580 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/04/release-that-witch-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.580 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/05/hello-i-m-at-your-service-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.581 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/04/agent-from-above-season-1-multi-audio-hindi-english-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.581 23177 23177 I RealImageLoader: 💾 Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/04/blossom-season-1-dual-audio-hindi-chinese-480p-720p-1080p.jpg
+06-10 17:10:39.586 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://artworks.thetvdb.com/banners/v4/series/446385/backgrounds/6604437539c61.jpg
+06-10 17:10:39.586 23177 23177 D AutofillManager: view not autofillable - not passing ime action check
+06-10 17:10:39.588 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-10 17:10:39.590 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://wsrv.nl/?url=https://images.metahub.space/poster/small/tt34809853/img
+06-10 17:10:39.592 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://jghnmm.b-cdn.net/upload/photos/2026/06/Teach.You.a.Lesson.(2026).S01.jpg
+06-10 17:10:39.594 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p.jpg
+06-10 17:10:39.595 23177 23177 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-452465151, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/-452465151, valueType=class java.lang.Integer, json=null
+06-10 17:10:39.605 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:39.741 23177 23177 I RealImageLoader: 🏗 Cancelled - https://pbcdn.aoneroom.com/image/2026/01/26/8c51bdfbc8fa9e5276e246704bf52956.jpg
+06-10 17:10:39.781 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/yhit94ENEliV14h63Zmr6QPUGpP.png
+06-10 17:10:41.036 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://images.metahub.space/background/medium/tt8637498/img
+06-10 17:10:44.609 23177 23177 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:44.609 23177 23177 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-10 17:10:44.609 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:44.610 23177 23177 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1039318057, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-10 17:10:44.610 23177 23177 D DataStoreDebug: getKey: path=0/result_watch_state/1039318057, valueType=class java.lang.Integer, json=null
+06-10 17:10:44.610 23177 23177 D DataStoreDebug: Application.getKeyClass: result=null
+06-10 17:10:44.643 23177 23764 D DnsFallback: Request failed for images.metahub.space: Canceled. Retrying with Cloudflare DoH...
+06-10 17:10:44.643 23177 23575 D DnsFallback: Request failed for image.tmdb.org: Canceled. Retrying with Cloudflare DoH...
+06-10 17:10:44.645 23177 23177 I RealImageLoader: 🏗 Cancelled - https://images.metahub.space/background/medium/tt24532414/img
+06-10 17:10:44.646 23177 23177 I RealImageLoader: 🏗 Cancelled - https://image.tmdb.org/t/p/w500/ry5U5CgywKVlllhgTyMkcHybxYj.png
+06-10 17:10:44.786 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://image.tmdb.org/t/p/w500/iLHmXwHRQxmTGBjXuRJqmcQk8Im.png
+06-10 17:10:45.278 23177 23177 I RealImageLoader: ☁️ Successful (NETWORK) - https://images.metahub.space/background/medium/tt8824648/img
+06-10 17:10:45.358 23177 23575 D DnsFallback: DoH retry succeeded for image.tmdb.org. Marked for subsequent requests.
+06-10 17:10:45.590 23177 23764 D DnsFallback: DoH retry succeeded for images.metahub.space. Marked for subsequent requests.

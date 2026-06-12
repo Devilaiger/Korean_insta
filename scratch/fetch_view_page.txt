@@ -1,0 +1,54 @@
+Fetching https://sometv127.top/view/411...
+Response status: 200
+Title: 썸티비
+Found 50 links with '/view/' or '?source=' in href:
+Link 1: https://sometv127.top/view/411?source=0&vid=0 | Text/Title: E45.260601
+Link 2: https://sometv127.top/view/411?source=0&vid=1 | Text/Title: E44.260529
+Link 3: https://sometv127.top/view/411?source=0&vid=2 | Text/Title: E43.260528
+Link 4: https://sometv127.top/view/411?source=0&vid=3 | Text/Title: E42.260527
+Link 5: https://sometv127.top/view/411?source=0&vid=4 | Text/Title: E41.260526
+Link 6: https://sometv127.top/view/411?source=0&vid=5 | Text/Title: E40.260525
+Link 7: https://sometv127.top/view/411?source=0&vid=6 | Text/Title: E39.260522
+Link 8: https://sometv127.top/view/411?source=0&vid=7 | Text/Title: E38.260521
+Link 9: https://sometv127.top/view/411?source=0&vid=8 | Text/Title: E37.260519
+Link 10: https://sometv127.top/view/411?source=0&vid=9 | Text/Title: E35.260515
+Link 11: https://sometv127.top/view/411?source=0&vid=10 | Text/Title: E34.260514
+Link 12: https://sometv127.top/view/411?source=0&vid=11 | Text/Title: E33.260513
+Link 13: https://sometv127.top/view/411?source=0&vid=12 | Text/Title: E32.260512
+Link 14: https://sometv127.top/view/411?source=0&vid=13 | Text/Title: E30.260508
+Link 15: https://sometv127.top/view/411?source=0&vid=14 | Text/Title: E29.260507
+Link 16: https://sometv127.top/view/411?source=0&vid=15 | Text/Title: E28.260506
+Link 17: https://sometv127.top/view/411?source=0&vid=16 | Text/Title: E27.260505
+Link 18: https://sometv127.top/view/411?source=0&vid=17 | Text/Title: E25.260501
+Link 19: https://sometv127.top/view/411?source=0&vid=18 | Text/Title: E24.260430
+Link 20: https://sometv127.top/view/411?source=0&vid=19 | Text/Title: E23.260429
+Link 21: https://sometv127.top/view/411?source=0&vid=20 | Text/Title: E22.260428
+Link 22: https://sometv127.top/view/411?source=0&vid=21 | Text/Title: E20.260424
+Link 23: https://sometv127.top/view/411?source=0&vid=22 | Text/Title: E19.260423
+Link 24: https://sometv127.top/view/411?source=0&vid=23 | Text/Title: E17.260421
+Link 25: https://sometv127.top/view/411?source=0&vid=24 | Text/Title: E16.260420
+Link 26: https://sometv127.top/view/411?source=0&vid=25 | Text/Title: E11.260413
+Link 27: https://sometv127.top/view/411?source=0&vid=26 | Text/Title: E12.260414
+Link 28: https://sometv127.top/view/411?source=0&vid=27 | Text/Title: E13.260415
+Link 29: https://sometv127.top/view/411?source=0&vid=28 | Text/Title: E14.260416
+Link 30: https://sometv127.top/view/411?source=0&vid=29 | Text/Title: E15.260417
+Link 31: https://sometv127.top/view/411 | Text/Title: 기쁜 우리 좋은 날
+Link 32: https://sometv127.top/view/844 | Text/Title: 바람 피기 좋은 날 A Good Day To Have An Affair,2007.L
+Link 33: https://sometv127.top/view/3099 | Text/Title: 우리, 사랑했을까
+Link 34: https://sometv127.top/view/452 | Text/Title: 미운 우리 새끼.L
+Link 35: https://sometv127.top/view/467 | Text/Title: 우리 아이가 달라졌어요 리턴즈 .L
+Link 36: https://sometv127.top/view/218 | Text/Title: 어느 꼬인 날 One of Them Days (2025)
+Link 37: https://sometv127.top/view/1898 | Text/Title: 놈이 우리 안에 있다 WEREWOLVES WITHIN,2022
+Link 38: https://sometv127.top/view/333 | Text/Title: 만약에 우리 Once We Were Us, 2025
+Link 39: https://sometv127.top/view/397 | Text/Title: 웃음 뒤에 우리 Is This Thing On (2025)
+Link 40: https://sometv127.top/view/2225 | Text/Title: 우리 사랑이 향기로 남을 때 Love My Scent,2023
+Link 41: https://sometv127.top/view/413 | Text/Title: 첫 번째 남자
+Link 42: https://sometv127.top/view/411 | Text/Title: 기쁜 우리 좋은 날
+Link 43: https://sometv127.top/view/545 | Text/Title: 허수아비
+Link 44: https://sometv127.top/view/410 | Text/Title: 21세기 대군부인
+Link 45: https://sometv127.top/view/415 | Text/Title: 붉은 진주
+Link 46: https://sometv127.top/view/418 | Text/Title: 유미의 세포들 시즌 3
+Link 47: https://sometv127.top/view/555 | Text/Title: 오늘도 매진했습니다
+Link 48: https://sometv127.top/view/412 | Text/Title: 신이랑 법률사무소
+Link 49: https://sometv127.top/view/419 | Text/Title: 사랑을 처방해 드립니다
+Link 50: https://sometv127.top/view/599 | Text/Title: 골드랜드 Gold.Land

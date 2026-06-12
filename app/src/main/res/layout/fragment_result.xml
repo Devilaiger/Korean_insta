@@ -368,7 +368,7 @@
                                 android:textStyle="bold"
                                 tools:text="The Perfect Run The Perfect Run" />
 
-                            <com.lagradost.cloudstream3.widget.FlowLayout
+                            <com.seoulentertainment.app.widget.FlowLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 app:itemSpacing="10dp">
@@ -409,7 +409,7 @@
                                     android:id="@+id/result_meta_duration"
                                     style="@style/ResultInfoText"
                                     tools:text="121min" />
-                            </com.lagradost.cloudstream3.widget.FlowLayout>
+                            </com.seoulentertainment.app.widget.FlowLayout>
 
                             <!--
                             This has half margin and half padding to make TV focus on description look better.
@@ -542,7 +542,7 @@
                         style="@style/ChipParent"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content" />
-                    <!--<com.lagradost.cloudstream3.widget.FlowLayout
+                    <!--<com.seoulentertainment.app.widget.FlowLayout
                             android:id="@+id/result_tag"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />-->
@@ -735,7 +735,7 @@
                                     android:focusable="true"
                                     android:layout_width="match_parent" />-->
 
-                            <com.lagradost.cloudstream3.ui.download.button.DownloadButton
+                            <com.seoulentertainment.app.ui.download.button.DownloadButton
                                 android:id="@+id/download_button"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -771,7 +771,7 @@
                             android:layout_height="wrap_content"
                             android:orientation="vertical">
 
-                            <com.lagradost.cloudstream3.widget.FlowLayout
+                            <com.seoulentertainment.app.widget.FlowLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginBottom="10dp"
@@ -830,6 +830,24 @@
                                     tools:text="Dubbed1"
                                     tools:visibility="visible" />
 
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/result_provider_select"
+                                    style="@style/MultiSelectButton"
+                                    android:layout_gravity="center_vertical"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:drawableEnd="@drawable/ic_baseline_keyboard_arrow_down_24"
+                                    android:nextFocusLeft="@id/result_dub_select"
+                                    android:nextFocusRight="@id/result_season_button"
+                                    android:nextFocusUp="@id/result_description"
+                                    android:nextFocusDown="@id/result_episodes"
+                                    android:paddingStart="10dp"
+                                    android:paddingEnd="5dp"
+                                    android:visibility="gone"
+                                    tools:text="Server"
+                                    tools:visibility="visible" />
+
+
 
                                 <com.google.android.material.button.MaterialButton
                                     android:id="@+id/result_sort_button"
@@ -874,7 +892,7 @@
                                     android:textSize="17sp"
                                     android:textStyle="normal"
                                     tools:text="8 Episodes" />
-                            </com.lagradost.cloudstream3.widget.FlowLayout>
+                            </com.seoulentertainment.app.widget.FlowLayout>
 
 
                             <!--TODO add next airing-->
