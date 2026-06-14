@@ -57,37 +57,41 @@ def main():
     first_ep = episodes[0]
     episode_id = first_ep.get("id")
     print(f"First episode ID: {episode_id}, Title: {first_ep.get('title')}")
+    tracks = first_ep.get("tracks", [])
+    print("Available tracks:")
+    for t in tracks:
+        print(f"  LanguageId: {t.get('languageId')}, Name: {t.get('languageName')}, existIndividualVideo: {t.get('existIndividualVideo')}")
     
-    # 3. Call getVideo2
+    # 3. Call getVideo2 for all tracks and resolutions
     video_url = f"{base_url}/film-api/v2.0.1/movie/getVideo2?clientType=1&packageName=com.external.castle&channel=IndiaA&lang=en-US"
-    post_body = {
-        "mode": "1",
-        "appMarket": "GuanWang",
-        "clientType": "1",
-        "woolUser": "false",
-        "apkSignKey": "ED0955EB04E67A1D9F3305B95454FED485261475",
-        "androidVersion": "13",
-        "movieId": str(movie_id),
-        "episodeId": str(episode_id),
-        "isNewUser": "true",
-        "resolution": "2",
-        "packageName": "com.external.castle"
-    }
-    
-    print(f"Posting to: {video_url}")
-    print(f"Body: {json.dumps(post_body)}")
-    
-    r_video = requests.post(video_url, json=post_body, headers=headers)
-    print(f"getVideo2 response status: {r_video.status_code}")
-    print(f"getVideo2 response text length: {len(r_video.text)}")
-    
-    decrypted_video = decrypt_data(r_video.text.strip(), security_key)
-    if not decrypted_video:
-        print("Failed to decrypt getVideo2 response!")
-        return
-        
-    print("Decrypted getVideo2 response:")
-    print(decrypted_video)
+    for track in tracks:
+        lang_id = track.get("languageId")
+        lang_name = track.get("languageName")
+        print(f"\n--- Checking Track: {lang_name} (ID: {lang_id}) ---")
+        for res in [3, 2, 1]:
+            post_body = {
+                "mode": "1",
+                "appMarket": "GuanWang",
+                "clientType": "1",
+                "woolUser": "false",
+                "apkSignKey": "ED0955EB04E67A1D9F3305B95454FED485261475",
+                "androidVersion": "13",
+                "languageId": str(lang_id),
+                "movieId": str(movie_id),
+                "episodeId": str(episode_id),
+                "isNewUser": "true",
+                "resolution": str(res),
+                "packageName": "com.external.castle"
+            }
+            r_video = requests.post(video_url, json=post_body, headers=headers)
+            dec_video = decrypt_data(r_video.text.strip(), security_key)
+            if dec_video:
+                video_data = json.loads(dec_video).get("data", {})
+                url = video_data.get("videoUrl")
+                denied = video_data.get("permissionDenied")
+                print(f"  Res {res}: url={url is not None}, denied={denied}")
+            else:
+                print(f"  Res {res}: failed to decrypt")
 
 if __name__ == "__main__":
     main()

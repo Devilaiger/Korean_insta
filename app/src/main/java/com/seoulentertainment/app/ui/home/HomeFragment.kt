@@ -684,13 +684,6 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
         binding.apply {
             //homeChangeApiLoading.setOnClickListener(apiChangeClickListener)
             //homeChangeApiLoading.setOnClickListener(apiChangeClickListener)
-            homeApiFab.setOnClickListener(apiChangeClickListener)
-            homeApiFab.setOnLongClickListener {
-                if (currentApiName == noneApi.name) return@setOnLongClickListener false
-                homeViewModel.loadAndCancel(currentApiName, forceReload = true, fromUI = true)
-                showToast(R.string.action_reload, Toast.LENGTH_SHORT)
-                true
-            }
             homeChangeApi.setOnClickListener(apiChangeClickListener)
             homeSwitchAccount.setOnClickListener {
                 activity?.showAccountSelectLinear()
@@ -752,8 +745,6 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                 override fun onRequestDisallowInterceptTouchEvent(disallowIntercept: Boolean) {}
             })
 
-            homeApiFab.isVisible = isLayout(PHONE)
-
             homePreviewReloadProvider.setOnClickListener {
                 homeViewModel.loadAndCancel(
                     homeViewModel.apiName.value ?: noneApi.name,
@@ -774,11 +765,9 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                     if (isLayout(PHONE)) {
                         // Fab is only relevant to Phone
                         if (dy > 0) { //check for scroll down
-                            homeApiFab.shrink() // hide
                             homeRandom.shrink()
                         } else if (dy < -5) {
                             if (isLayout(PHONE)) {
-                                homeApiFab.extend() // show
                                 homeRandom.extend()
                             }
                         }
@@ -831,7 +820,6 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
         observe(homeViewModel.apiName) { apiName ->
             currentApiName = apiName
             binding.apply {
-                homeApiFab.text = apiName
                 homeChangeApi.text = apiName
                 homePreviewReloadProvider.isGone = (apiName == noneApi.name)
                 homePreviewSearchButton.isGone = true

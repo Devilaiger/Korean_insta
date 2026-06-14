@@ -17,8 +17,10 @@ import com.seoulentertainment.app.utils.Coroutines.runOnMainThread
 import com.lagradost.nicehttp.requestCreator
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
+import okhttp3.Headers.Companion.toHeaders
 import okhttp3.Interceptor
 import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.Response
 import java.net.URI
 
@@ -120,6 +122,8 @@ actual class WebViewResolver actual constructor(
 
         var fixedRequest: Request? = null
         val extraRequestList = atomicListOf<Request>()
+
+
 
         main {
             try {
@@ -226,20 +230,102 @@ actual class WebViewResolver actual constructor(
                                     null
                                 )
 
-                                webViewUrl.contains("recaptcha") || webViewUrl.contains("/cdn-cgi/") -> super.shouldInterceptRequest(
+                                (webViewUrl.contains("recaptcha") || webViewUrl.contains("/cdn-cgi/")) && (!webViewUrl.contains("embed69", ignoreCase = true) || request.method == "POST") -> super.shouldInterceptRequest(
                                     view,
                                     request
                                 )
 
-                                useOkhttp && request.method == "GET" -> app.get(
-                                    webViewUrl,
-                                    headers = request.requestHeaders
-                                ).okhttpResponse.toWebResourceResponse()
+                                useOkhttp && request.method == "GET" -> {
+                                    val isEmbed69 = webViewUrl.contains("embed69", ignoreCase = true)
+                                    val cleanHeaders = request.requestHeaders.toMutableMap()
+                                    if (isEmbed69) {
+                                        cleanHeaders.remove("X-Requested-With")
+                                        cleanHeaders.remove("x-requested-with")
+                                        cleanHeaders["X-From-WebView"] = "true"
+                                        if (userAgent != null) {
+                                            cleanHeaders.remove("User-Agent")
+                                            cleanHeaders.remove("user-agent")
+                                            cleanHeaders["User-Agent"] = userAgent
+                                        }
+                                        val secKeys = cleanHeaders.keys.filter { it.startsWith("sec-ch-ua", ignoreCase = true) }
+                                        for (key in secKeys) {
+                                            cleanHeaders.remove(key)
+                                        }
+                                        val webViewCookies = try {
+                                            CookieManager.getInstance().getCookie(webViewUrl)
+                                        } catch (e: Exception) {
+                                            null
+                                        }
+                                        if (!webViewCookies.isNullOrBlank()) {
+                                            cleanHeaders.remove("Cookie")
+                                            cleanHeaders.remove("cookie")
+                                            cleanHeaders["Cookie"] = webViewCookies
+                                        }
+                                    }
+                                    
+                                    val okhttpRequest = okhttp3.Request.Builder()
+                                        .url(webViewUrl)
+                                        .headers(cleanHeaders.toHeaders())
+                                        .get()
+                                        .build()
+                                    val okhttpResponse = app.baseClient.newCall(okhttpRequest).execute()
+                                    
+                                    if (isEmbed69) {
+                                        val cookies = okhttpResponse.headers("Set-Cookie")
+                                        for (cookie in cookies) {
+                                            CookieManager.getInstance().setCookie(webViewUrl, cookie)
+                                        }
+                                        CookieManager.getInstance().flush()
+                                    }
+                                    
+                                    okhttpResponse.toWebResourceResponse()
+                                }
 
-                                useOkhttp && request.method == "POST" -> app.post(
-                                    webViewUrl,
-                                    headers = request.requestHeaders
-                                ).okhttpResponse.toWebResourceResponse()
+                                useOkhttp && request.method == "POST" -> {
+                                    val isEmbed69 = webViewUrl.contains("embed69", ignoreCase = true)
+                                    val cleanHeaders = request.requestHeaders.toMutableMap()
+                                    if (isEmbed69) {
+                                        cleanHeaders.remove("X-Requested-With")
+                                        cleanHeaders.remove("x-requested-with")
+                                        cleanHeaders["X-From-WebView"] = "true"
+                                        if (userAgent != null) {
+                                            cleanHeaders.remove("User-Agent")
+                                            cleanHeaders.remove("user-agent")
+                                            cleanHeaders["User-Agent"] = userAgent
+                                        }
+                                        val secKeys = cleanHeaders.keys.filter { it.startsWith("sec-ch-ua", ignoreCase = true) }
+                                        for (key in secKeys) {
+                                            cleanHeaders.remove(key)
+                                        }
+                                        val webViewCookies = try {
+                                            CookieManager.getInstance().getCookie(webViewUrl)
+                                        } catch (e: Exception) {
+                                            null
+                                        }
+                                        if (!webViewCookies.isNullOrBlank()) {
+                                            cleanHeaders.remove("Cookie")
+                                            cleanHeaders.remove("cookie")
+                                            cleanHeaders["Cookie"] = webViewCookies
+                                        }
+                                    }
+                                    
+                                    val okhttpRequest = okhttp3.Request.Builder()
+                                        .url(webViewUrl)
+                                        .headers(cleanHeaders.toHeaders())
+                                        .post("".toRequestBody())
+                                        .build()
+                                    val okhttpResponse = app.baseClient.newCall(okhttpRequest).execute()
+                                    
+                                    if (isEmbed69) {
+                                        val cookies = okhttpResponse.headers("Set-Cookie")
+                                        for (cookie in cookies) {
+                                            CookieManager.getInstance().setCookie(webViewUrl, cookie)
+                                        }
+                                        CookieManager.getInstance().flush()
+                                    }
+                                    
+                                    okhttpResponse.toWebResourceResponse()
+                                }
 
                                 else -> super.shouldInterceptRequest(
                                     view,
@@ -259,8 +345,49 @@ actual class WebViewResolver actual constructor(
                     ) {
                         handler?.proceed() // Ignore ssl issues
                     }
+
+                    override fun onPageStarted(view: WebView?, url: String?, favicon: android.graphics.Bitmap?) {
+                        Log.i(TAG, "onPageStarted: $url")
+                    }
+
+                    override fun onPageFinished(view: WebView?, url: String?) {
+                        Log.i(TAG, "onPageFinished: $url")
+                        view?.evaluateJavascript("document.title") { title ->
+                            Log.i(TAG, "Page Title: $title")
+                        }
+                        view?.evaluateJavascript("document.documentElement.outerHTML") { html ->
+                            Log.i(TAG, "Page HTML: $html")
+                        }
+                    }
+
+                    override fun onReceivedError(
+                        view: WebView?,
+                        errorCode: Int,
+                        description: String?,
+                        failingUrl: String?
+                    ) {
+                        Log.e(TAG, "onReceivedError: code=$errorCode, desc=$description, url=$failingUrl")
+                    }
+
+                    override fun onReceivedHttpError(
+                        view: WebView?,
+                        request: WebResourceRequest?,
+                        errorResponse: WebResourceResponse?
+                    ) {
+                        Log.e(TAG, "onReceivedHttpError: url=${request?.url}, code=${errorResponse?.statusCode}, msg=${errorResponse?.reasonPhrase}")
+                    }
                 }
-                webView?.loadUrl(url, headers.toMap())
+                webView?.webChromeClient = object : WebChromeClient() {
+                    override fun onConsoleMessage(consoleMessage: ConsoleMessage?): Boolean {
+                        android.util.Log.i("WebViewConsole", "${consoleMessage?.messageLevel()}: ${consoleMessage?.message()}")
+                        return true
+                    }
+                }
+                val customHeaders = headers.toMap().toMutableMap()
+                if (url.contains("embed69", ignoreCase = true)) {
+                    customHeaders["X-Requested-With"] = "com.android.chrome"
+                }
+                webView?.loadUrl(url, customHeaders)
             } catch (e: Exception) {
                 logError(e)
             }
@@ -304,12 +431,25 @@ fun Response.toWebResourceResponse(): WebResourceResponse {
     val contentTypeValue = this.header("Content-Type")
     // 1. contentType. 2. charset
     val typeRegex = Regex("""(.*);(?:.*charset=(.*)(?:|;)|)""")
-    return if (contentTypeValue != null) {
+    val contentType = if (contentTypeValue != null) {
         val found = typeRegex.find(contentTypeValue)
-        val contentType = found?.groupValues?.getOrNull(1)?.ifBlank { null } ?: contentTypeValue
-        val charset = found?.groupValues?.getOrNull(2)?.ifBlank { null }
-        WebResourceResponse(contentType, charset, this.body.byteStream())
+        found?.groupValues?.getOrNull(1)?.ifBlank { null } ?: contentTypeValue
     } else {
-        WebResourceResponse("application/octet-stream", null, this.body.byteStream())
+        "application/octet-stream"
     }
+    val charset = if (contentTypeValue != null) {
+        val found = typeRegex.find(contentTypeValue)
+        found?.groupValues?.getOrNull(2)?.ifBlank { null }
+    } else {
+        null
+    }
+
+    return WebResourceResponse(
+        contentType,
+        charset,
+        this.code,
+        this.message.ifBlank { "OK" },
+        this.headers.toMap(),
+        this.body.byteStream()
+    )
 }

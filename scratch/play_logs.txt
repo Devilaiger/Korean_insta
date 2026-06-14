@@ -1,0 +1,1131 @@
+﻿
+06-12 16:24:32.528  7807  7807 I CS3ExoPlayer: newInstance = {}
+06-12 16:24:32.528  7807  7807 I NavComponent: Navigating to fragment: 2131362303
+06-12 16:24:32.536  7807  7807 I ImeTracker: com.seoulentertainment.app.prerelease.debug:7c568f2a: onRequestHide at 
+ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-12 16:24:32.537  7807  7807 I ImeTracker: com.seoulentertainment.app.prerelease.debug:7c568f2a: onFailed at 
+PHASE_CLIENT_VIEW_SERVED
+06-12 16:24:32.552  7807  7807 I CS3ExoPlayer: onStop
+06-12 16:24:32.552  7807  7807 I CS3ExoPlayer: saveData
+06-12 16:24:32.552  7807  7807 I CS3ExoPlayer: handleEvent Pause
+06-12 16:24:32.580  1296  2084 D SurfaceFlinger: [SF client] NEW(0xb40000763907c400) for 
+(7807:com.seoulentertainment.app.prerelease.debug)
+06-12 16:24:32.804  7807  7807 I CS3ExoPlayer: unwrapBundle = null
+06-12 16:24:32.804  7807  7807 I CS3ExoPlayer: unwrapBundle = Bundle[{resumePosition=0, 
+uuid=f00ae7b0-c5aa-4443-a2c3-1c50fdc5517f, index=0, syncData={}}]
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/resize_mode, type=java.lang.Integer, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: getKey: path=0/resize_mode, valueType=class java.lang.Integer, json=2
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: Application.getKeyClass: result=2
+06-12 16:24:32.806  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.807  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.808  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.808  7807  7807 D DataStoreDebug: Application.setKeyClass: path=0/resize_mode, value=2, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.808  7807  7807 D DataStoreDebug: setKey: path=0/resize_mode, value=2, jsonVal=2
+06-12 16:24:32.809  7807  7807 I CS3ExoPlayer: SET STYLE = SaveCaptionStyle(foregroundColor=-1, backgroundColor=0, 
+windowColor=0, edgeType=1, edgeColor=-16777216, typeface=null, typefaceFilePath=null, elevation=20, 
+fixedTextSize=null, edgeSize=null, removeCaptions=false, removeBloat=true, upperCase=false, bold=false, italic=false, 
+backgroundRadius=null, alignment=null)
+06-12 16:24:32.812  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.812  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.812  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.812  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/duration_mode, 
+type=java.lang.Boolean, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.812  7807  7807 D DataStoreDebug: getKey: path=0/duration_mode, valueType=class java.lang.Boolean, 
+json=false
+06-12 16:24:32.813  7807  7807 D DataStoreDebug: Application.getKeyClass: result=false
+06-12 16:24:32.814  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.814  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.814  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.814  7807  7807 D DataStoreDebug: Application.setKeyClass: path=0/duration_mode, value=false, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: setKey: path=0/duration_mode, value=false, jsonVal=false
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/playback_speed, type=java.lang.Float, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: getKey: path=0/playback_speed, valueType=class java.lang.Float, 
+json=1.0
+06-12 16:24:32.815  7807  7807 D DataStoreDebug: Application.getKeyClass: result=1.0
+06-12 16:24:32.816  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.816  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.816  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.816  7807  7807 D DataStoreDebug: Application.setKeyClass: path=0/playback_speed, value=1.0, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.817  7807  7807 D DataStoreDebug: setKey: path=0/playback_speed, value=1.0, jsonVal=1.0
+06-12 16:24:32.819  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.819  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.819  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.819  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/1, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.819  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/1, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.853  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@adeeb4e
+06-12 16:24:32.853  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/1, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/1, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/2, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/2, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.854  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@8f0246f
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/2, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/2, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/3, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/3, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.855  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@633857c
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/3, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/3, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/4, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.856  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/4, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@83ce05
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/4, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/4, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/5, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.858  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/5, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@dc26e5a
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/5, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/5, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.859  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.863  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/6, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.863  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/6, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@d04988b
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/6, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/6, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.864  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/7, 
+type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.866  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_types_2/7, valueType=class 
+[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-12 16:24:32.866  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@7f17d68
+06-12 16:24:32.866  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.866  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:32.866  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.869  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/7, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.869  7807  7807 D DataStoreDebug: getKey: path=0/video_profile_name/7, valueType=class 
+java.lang.String, json=null
+06-12 16:24:32.869  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:32.878  7807  7807 I PlayViewGen: attachGenerator with 
+generator=com.seoulentertainment.app.ui.player.RepoLinkGenerator@b006eb2 and index=0
+06-12 16:24:32.879  7807  7807 I CS3ExoPlayer: unwrapBundle = null
+06-12 16:24:32.879  7807  7807 I CS3ExoPlayer: unwrapBundle = Bundle[{resumePosition=0, 
+uuid=f00ae7b0-c5aa-4443-a2c3-1c50fdc5517f, index=0, syncData={}}]
+06-12 16:24:32.880  7807  7807 D DataStoreDebug: Application.getKeyClass: path=subs_auto_select, 
+type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:32.880  7807  7807 D DataStoreDebug: getKey: path=subs_auto_select, valueType=class java.lang.String, 
+json="en"
+06-12 16:24:32.880  7807  7807 D DataStoreDebug: Application.getKeyClass: result=en
+06-12 16:24:32.880  7807  7807 I PlayViewGen: loadLinks with 
+generator=com.seoulentertainment.app.ui.player.RepoLinkGenerator@b006eb2 and index=0
+06-12 16:24:32.881  7807  7921 I SYNCVM  : updateUserData
+06-12 16:24:32.886  7807  7921 D CastleTvSearch: Fetching security key from: 
+https://api.hlowb.com/v0.1/system/getSecurityKey/1?channel=IndiaA&clientType=1&lang=en-US
+06-12 16:24:33.094  7807  7807 I CS3ExoPlayer: reloadPlayer
+06-12 16:24:33.094  7807  7807 I CS3ExoPlayer: saveData
+06-12 16:24:33.094  7807  7807 I CS3ExoPlayer: releasePlayer
+06-12 16:24:33.094  7807  7807 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-12 16:24:33.096  7807  7807 I Choreographer: Skipped 66 frames!  The application may be doing too much work on its 
+main thread.
+06-12 16:24:33.105  7807  7807 W View    : requestLayout() improperly called by 
+androidx.media3.ui.AspectRatioFrameLayout{2e3f636 V.E...... ......ID 0,0-1080,2400 #7f0a01a5 app:id/exo_content_frame} 
+during layout: running second layout pass
+06-12 16:24:33.105  7807  7807 W View    : requestLayout() improperly called by android.view.View{3d87937 V.ED..... 
+......ID 0,0-1080,2400 #7f0a01da app:id/extra_brightness_overlay} during layout: running second layout pass
+06-12 16:24:33.131  7807  7807 D BufferQueueConsumer: [](id:1e7f00000004,api:0,p:-1,c:7807) connect: 
+controlledByApp=false
+06-12 16:24:33.131  7807  7807 D BLASTBufferQueue: 
+[SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#4](f:0,a:0) 
+constructor()
+06-12 16:24:33.131  7807  7807 D BLASTBufferQueue: 
+[SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#4](f:0,a:0) update 
+width=1080 height=2400 format=4 mTransformHint=0
+06-12 16:24:33.160  7807  7807 I CS3ExoPlayer: setActiveSubtitles 0
+06-12 16:24:33.160  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:33.162  7807  7807 I CS3ExoPlayer: releasePlayer
+06-12 16:24:33.163  7807  7807 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-12 16:24:33.169  7807  8348 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its 
+main thread.
+06-12 16:24:33.224  7807  7807 I ImeTracker: com.seoulentertainment.app.prerelease.debug:f1bf9172: onRequestHide at 
+ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-12 16:24:33.225  7807  7807 I ImeTracker: com.seoulentertainment.app.prerelease.debug:f1bf9172: onFailed at 
+PHASE_CLIENT_VIEW_SERVED
+06-12 16:24:33.237  7807  7807 D BLASTBufferQueue: [VRI[MainActivity]#2](f:0,a:2) update width=2400 height=1080 
+format=-3 mTransformHint=4
+06-12 16:24:33.237  7807  7807 D BLASTBufferQueue: 
+[SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#4](f:0,a:0) update 
+width=2400 height=1080 format=4 mTransformHint=4
+06-12 16:24:33.240  7807  7807 W View    : requestLayout() improperly called by 
+androidx.media3.ui.AspectRatioFrameLayout{2e3f636 V.E...... ......ID 0,0-2400,1080 #7f0a01a5 app:id/exo_content_frame} 
+during layout: running second layout pass
+06-12 16:24:33.240  7807  7807 W View    : requestLayout() improperly called by android.view.View{3d87937 V.ED..... 
+......I. 0,0-1080,2400 #7f0a01da app:id/extra_brightness_overlay} during layout: running second layout pass
+06-12 16:24:33.242  7807  7827 D Surface : Surface::disconnect
+06-12 16:24:33.279  7807  7827 D BLASTBufferQueue: [VRI[MainActivity]#2](f:0,a:2) producer disconnected before 
+acquireNextBufferLocked
+06-12 16:24:33.318  7807  7807 D Surface : Surface::disconnect
+06-12 16:24:33.319  7807  7807 D BLASTBufferQueue: 
+[SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#3](f:0,a:0) 
+destructor()
+06-12 16:24:33.319  7807  7807 D BufferQueueConsumer: 
+[SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#42436(BLAST 
+Consumer)pid:7807](id:1e7f00000003,api:0,p:-1,c:7807) disconnect
+06-12 16:24:33.377  7807  7807 I CS3ExoPlayer: releasePlayer
+06-12 16:24:33.377  7807  7807 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-12 16:24:33.424  7807  7921 D CastleTvSearch: Security key raw response: 
+{"code":200,"msg":"OK","data":"ZkpBVG0qa2dmSg=="}
+06-12 16:24:33.424  7807  7921 D CastleTvSearch: Parsed security key successfully: ZkpBVG0qa2dmSg==
+06-12 16:24:33.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:94
+06-12 16:24:33.521  1255  1344 I libPowerHal: [updateFPS] pid(7807) : -1 => 90
+06-12 16:24:33.522  1255  1374 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, 
+act:com.seoulentertainment.app.MainActivity, state:5, pid:7807, uid:10382, fps:90
+06-12 16:24:34.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:99
+06-12 16:24:35.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:78
+06-12 16:24:36.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:73
+06-12 16:24:36.668  7807  7921 I System.out: Decrypted JSON: 
+{"code":200,"msg":"OK","data":{"expireTime":1781272474446,"permissionDenied":true}}
+06-12 16:24:37.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:77
+06-12 16:24:38.061  7807  7921 I System.out: Decrypted JSON: {"code":200,"msg":"OK","data":{"videoUrl":"https://img1.sc
+xoe.com/hls_mps/240239184/720/index_252.m3u8?auth_key=%2BjsEP3myaeEW5XVnyb68l4t2LUvoVokxiEfThtec9bA%3D&expire=178127247
+6252","expireTime":1781272476252,"isPreview":false,"videos":[{"resolution":1,"resolutionDescription":"SD 
+480P","size":237184249,"premiumProPermission":false},{"resolution":2,"resolutionDescription":"HD 
+720P","size":250058212,"premiumProPermission":false},{"resolution":3,"resolutionDescription":"FHD 1080P","size":1341264
+306,"premiumProPermission":true}],"subtitles":[{"languageId":1003,"abbreviate":"en","title":"English","url":"https://im
+g1.bhcxy.com/subtitle/240239184/English.vtt","isDefault":true,"isAI":0},{"languageId":1011,"abbreviate":"ar","title":"A
+lbanian","url":"https://img1.bhcxy.com/subtitle/240239184/Arabic.vtt","isDefault":false,"isAI":0},{"languageId":1004,"a
+bbreviate":"ja","title":"Japanese","url":"https://img1.fodcyy.com/subtitle/240239184/Japanese.vtt","isDefault":false,"i
+sAI":0},{"languageId":1007,"abbreviate":"th","title":"Thai","url":"https://img1.fhxod.com/subtitle/240239184/Thai.vtt",
+"isDefault":false,"isAI":0},{"languageId":1009,"abbreviate":"de","title":"Germany","url":"https://img1.fodcyy.com/subti
+tle/240239184/Deutsch.vtt","isDefault":false,"isAI":0},{"languageId":1008,"abbreviate":"fr","title":"French","url":"htt
+ps://img1.bhcxy.com/subtitle/240239184/French.vtt","isDefault":false,"isAI":0},{"languageId":1020,"abbreviate":"id","ti
+tle":"Indonesian","url":"https://img1.fodcyy.com/subtitle/240239184/Indonesian.vtt","isDefault":false,"isAI":0},{"langu
+ageId":1031,"abbreviate":"ms","title":"Malay","url":"https://img1.fhxod.com/subtitle/240239184/Malay.vtt","isDefault":f
+alse,"isAI":0},{"languageId":1029,"abbreviate":"tr","title":"Turkish","url":"https://img1.fodcyy.com/subtitle/240239184
+/Turkish.vtt","isDefault":false,"isAI":0}],"inBlacklist":false,"permissionDenied":false,"vipCdnEnable":false}}
+06-12 16:24:38.064  7807  7921 D RepoLink: Loaded ExtractorLink: ExtractorLink(name=Castle TV (Use VLC) - Korean, url=h
+ttps://img1.scxoe.com/hls_mps/240239184/720/index_252.m3u8?auth_key=%2BjsEP3myaeEW5XVnyb68l4t2LUvoVokxiEfThtec9bA%3D&ex
+pire=1781272476252, referer=, type=M3U8)
+06-12 16:24:38.066  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=English, 
+urlCompat=https://img1.bhcxy.com/subtitle/240239184/English.vtt, headersCompat=null)
+06-12 16:24:38.068  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Albanian, 
+urlCompat=https://img1.bhcxy.com/subtitle/240239184/Arabic.vtt, headersCompat=null)
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.068  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:38.069  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.069  7807  7807 I CS3ExoPlayer: setActiveSubtitles 1
+06-12 16:24:38.069  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:38.070  7807  7807 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, 
+nameSuffix=1, url=https://img1.bhcxy.com/subtitle/240239184/English.vtt, origin=URL, mimeType=text/vtt, headers={}, 
+languageCode=en)
+06-12 16:24:38.071  7807  7807 I CS3ExoPlayer: setActiveSubtitles 2
+06-12 16:24:38.071  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Japanese, 
+urlCompat=https://img1.fodcyy.com/subtitle/240239184/Japanese.vtt, headersCompat=null)
+06-12 16:24:38.071  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:38.072  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Thai, 
+urlCompat=https://img1.fhxod.com/subtitle/240239184/Thai.vtt, headersCompat=null)
+06-12 16:24:38.072  7807  7807 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, 
+nameSuffix=1, url=https://img1.bhcxy.com/subtitle/240239184/English.vtt, origin=URL, mimeType=text/vtt, headers={}, 
+languageCode=en)
+06-12 16:24:38.073  7807  7807 I CS3ExoPlayer: setActiveSubtitles 3
+06-12 16:24:38.073  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:38.073  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Germany, 
+urlCompat=https://img1.fodcyy.com/subtitle/240239184/Deutsch.vtt, headersCompat=null)
+06-12 16:24:38.074  7807  7807 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, 
+nameSuffix=1, url=https://img1.bhcxy.com/subtitle/240239184/English.vtt, origin=URL, mimeType=text/vtt, headers={}, 
+languageCode=en)
+06-12 16:24:38.074  7807  7807 I CS3ExoPlayer: setActiveSubtitles 4
+06-12 16:24:38.074  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:38.075  7807  7807 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, 
+nameSuffix=1, url=https://img1.bhcxy.com/subtitle/240239184/English.vtt, origin=URL, mimeType=text/vtt, headers={}, 
+languageCode=en)
+06-12 16:24:38.092  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=French, 
+urlCompat=https://img1.bhcxy.com/subtitle/240239184/French.vtt, headersCompat=null)
+06-12 16:24:38.094  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Indonesian, 
+urlCompat=https://img1.fodcyy.com/subtitle/240239184/Indonesian.vtt, headersCompat=null)
+06-12 16:24:38.095  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Malay, 
+urlCompat=https://img1.fhxod.com/subtitle/240239184/Malay.vtt, headersCompat=null)
+06-12 16:24:38.096  7807  7921 D RepoLink: Loaded SubtitleFile: SubtitleFile(langCompat=Turkish, 
+urlCompat=https://img1.fodcyy.com/subtitle/240239184/Turkish.vtt, headersCompat=null)
+06-12 16:24:38.104  7807  7807 I CS3ExoPlayer: setActiveSubtitles 9
+06-12 16:24:38.104  7807  7807 I CS3ExoPlayer: autoSelectFromSettings = null
+06-12 16:24:38.105  7807  7807 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, 
+nameSuffix=1, url=https://img1.bhcxy.com/subtitle/240239184/English.vtt, origin=URL, mimeType=text/vtt, headers={}, 
+languageCode=en)
+06-12 16:24:38.395  7807  7921 I System.out: Decrypted JSON: {"code":200,"msg":"OK","data":{"videoUrl":"https://img1.wn
+owe.com/hls/240239184/480/index_276.m3u8?auth_key=VA3F8sfFu2kMFhREVrud1%2FMAv2FWwUU52LHDk7Ek0Gs%3D&expire=1781272477597
+","expireTime":1781272477597,"isPreview":false,"videos":[{"resolution":1,"resolutionDescription":"SD 
+480P","size":237184249,"premiumProPermission":false},{"resolution":2,"resolutionDescription":"HD 
+720P","size":250058212,"premiumProPermission":false},{"resolution":3,"resolutionDescription":"FHD 1080P","size":1341264
+306,"premiumProPermission":true}],"subtitles":[{"languageId":1003,"abbreviate":"en","title":"English","url":"https://im
+g1.fhxod.com/subtitle/240239184/English.vtt","isDefault":true,"isAI":0},{"languageId":1011,"abbreviate":"ar","title":"A
+lbanian","url":"https://img1.fodcyy.com/subtitle/240239184/Arabic.vtt","isDefault":false,"isAI":0},{"languageId":1004,"
+abbreviate":"ja","title":"Japanese","url":"https://img1.fhxod.com/subtitle/240239184/Japanese.vtt","isDefault":false,"i
+sAI":0},{"languageId":1007,"abbreviate":"th","title":"Thai","url":"https://img1.fodcyy.com/subtitle/240239184/Thai.vtt"
+,"isDefault":false,"isAI":0},{"languageId":1009,"abbreviate":"de","title":"Germany","url":"https://img1.bhcxy.com/subti
+tle/240239184/Deutsch.vtt","isDefault":false,"isAI":0},{"languageId":1008,"abbreviate":"fr","title":"French","url":"htt
+ps://img1.fodcyy.com/subtitle/240239184/French.vtt","isDefault":false,"isAI":0},{"languageId":1020,"abbreviate":"id","t
+itle":"Indonesian","url":"https://img1.fodcyy.com/subtitle/240239184/Indonesian.vtt","isDefault":false,"isAI":0},{"lang
+uageId":1031,"abbreviate":"ms","title":"Malay","url":"https://img1.bhcxy.com/subtitle/240239184/Malay.vtt","isDefault":
+false,"isAI":0},{"languageId":1029,"abbreviate":"tr","title":"Turkish","url":"https://img1.fhxod.com/subtitle/240239184
+/Turkish.vtt","isDefault":false,"isAI":0}],"inBlacklist":false,"permissionDenied":false,"vipCdnEnable":false}}
+06-12 16:24:38.396  7807  7921 D RepoLink: Loaded ExtractorLink: ExtractorLink(name=Castle TV (Use VLC) - Korean, url=h
+ttps://img1.wnowe.com/hls/240239184/480/index_276.m3u8?auth_key=VA3F8sfFu2kMFhREVrud1%2FMAv2FWwUU52LHDk7Ek0Gs%3D&expire
+=1781272477597, referer=, type=M3U8)
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.400  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:38.401  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:38.402  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:38.403  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:38.521  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:74
+06-12 16:24:39.139  7807  7921 I System.out: Decrypted JSON: {"code":200,"msg":"OK","data":{"videoUrl":"https://img1.hw
+mce.com/myhls_mps/7yue/DoctorStranger/S01E01/index_272.m3u8?auth_key=rCcbomscVHXgZG7O2v7twMrvT6ujY1hhwCIqeNizQxc%3D&exp
+ire=1781272478191","expireTime":1781272478191,"isPreview":false,"videos":[{"resolution":1,"resolutionDescription":"SD 
+480P","size":136799995,"premiumProPermission":false},{"resolution":2,"resolutionDescription":"HD 720P","size":246941297
+,"premiumProPermission":false}],"inBlacklist":false,"permissionDenied":false,"vipCdnEnable":false}}
+06-12 16:24:39.140  7807  7921 D RepoLink: Loaded ExtractorLink: ExtractorLink(name=Castle TV (Use VLC) - Hindi, url=ht
+tps://img1.hwmce.com/myhls_mps/7yue/DoctorStranger/S01E01/index_272.m3u8?auth_key=rCcbomscVHXgZG7O2v7twMrvT6ujY1hhwCIqe
+NizQxc%3D&expire=1781272478191, referer=, type=M3U8)
+06-12 16:24:39.142  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.143  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.144  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.144  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.144  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.144  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.144  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.145  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.145  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.145  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.145  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.145  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.146  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.524  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:77
+06-12 16:24:39.907  7807  7921 I System.out: Decrypted JSON: {"code":200,"msg":"OK","data":{"videoUrl":"https://img1.sc
+xoe.com/myhls_mps/7yue/DoctorStranger/S01E01/index_252.m3u8?auth_key=cZH9xYq6g7Gd5v2L%2BPJNNyn3FYJ3y%2FBUFfiMIOnjFk8%3D
+&expire=1781272478638","expireTime":1781272478638,"isPreview":false,"videos":[{"resolution":1,"resolutionDescription":"
+SD 480P","size":136799995,"premiumProPermission":false},{"resolution":2,"resolutionDescription":"HD 720P","size":246941
+297,"premiumProPermission":false}],"inBlacklist":false,"permissionDenied":false,"vipCdnEnable":false}}
+06-12 16:24:39.909  7807  7921 D RepoLink: Loaded ExtractorLink: ExtractorLink(name=Castle TV (Use VLC) - Hindi, url=ht
+tps://img1.scxoe.com/myhls_mps/7yue/DoctorStranger/S01E01/index_252.m3u8?auth_key=cZH9xYq6g7Gd5v2L%2BPJNNyn3FYJ3y%2FBUF
+fiMIOnjFk8%3D&expire=1781272478638, referer=, type=M3U8)
+06-12 16:24:39.913  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.913  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.913  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.914  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.915  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.915  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.915  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.915  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.915  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.916  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.917  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.917  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.918  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.919  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.919  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.919  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.919  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.920  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:39.921  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.192  7807  7921 I System.out: Decrypted JSON: {"code":200,"msg":"OK","data":{"videoUrl":"https://img1.tl
+nso.com/hls_mps/669dc70d9ae673f02e017435/480/index_275.m3u8?auth_key=p25hy%2F%2F6nD2Sc2LKVOypSdssVRc4wDxRo3owIdmtUu8%3D
+&expire=1781272479409","expireTime":1781272479409,"isPreview":false,"videos":[{"resolution":1,"resolutionDescription":"
+SD 480P","size":136799995,"premiumProPermission":false},{"resolution":2,"resolutionDescription":"HD 720P","size":246941
+297,"premiumProPermission":false}],"inBlacklist":false,"permissionDenied":false,"vipCdnEnable":false}}
+06-12 16:24:40.193  7807  7921 D RepoLink: Loaded ExtractorLink: ExtractorLink(name=Castle TV (Use VLC) - Hindi, url=ht
+tps://img1.tlnso.com/hls_mps/669dc70d9ae673f02e017435/480/index_275.m3u8?auth_key=p25hy%2F%2F6nD2Sc2LKVOypSdssVRc4wDxRo
+3owIdmtUu8%3D&expire=1781272479409, referer=, type=M3U8)
+06-12 16:24:40.195  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.196  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.196  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.196  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.196  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.196  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.197  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.198  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.199  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.201  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.201  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.201  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.201  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.201  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.202  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.202  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.202  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.203  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.203  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.203  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.203  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.204  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.204  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.204  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.204  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.204  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.205  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.205  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.206  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.206  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.207  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.208  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.208  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.208  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.215  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.216  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/1080, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/1080, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.217  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.218  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.219  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/720, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/720, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_quality_priority/1/480, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_quality_priority/1/480, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_source_priority/1/Castle TV 
+(Use VLC), type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: getKey: path=0/video_source_priority/1/Castle TV (Use VLC), 
+valueType=class java.lang.Integer, json=null
+06-12 16:24:40.220  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.226  7807  7807 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, 
+type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.226  7807  7807 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class 
+java.lang.Integer, json=null
+06-12 16:24:40.226  7807  7807 D DataStoreDebug: Application.getKeyClass: result=null
+06-12 16:24:40.227  7807  7807 D DataStoreDebug: Application.getKeyClass: path=0/video_pos_dur/919056452, 
+type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.227  7807  7807 D DataStoreDebug: getKey: path=0/video_pos_dur/919056452, valueType=class 
+com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":101638,"duration":3512960}
+06-12 16:24:40.227  7807  7807 D DataStoreDebug: Application.getKeyClass: result=PosDur(position=101638, 
+duration=3512960)
+06-12 16:24:40.229  7807  7807 I CS3ExoPlayer: loadPlayer
+06-12 16:24:40.229  7807  7807 I CS3ExoPlayer: releasePlayer
+06-12 16:24:40.229  7807  7807 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-12 16:24:40.230  7807  7807 I CS3ExoPlayer: loadOnlinePlayer ExtractorLink(name=Castle TV (Use VLC) - Hindi, url=htt
+ps://img1.hwmce.com/myhls_mps/7yue/DoctorStranger/S01E01/index_272.m3u8?auth_key=rCcbomscVHXgZG7O2v7twMrvT6ujY1hhwCIqeN
+izQxc%3D&expire=1781272478191, referer=, type=M3U8)
+06-12 16:24:40.232  7807  7923 I PreviewImgM3u8: Loading with url = https://img1.hwmce.com/myhls_mps/7yue/DoctorStrange
+r/S01E01/index_272.m3u8?auth_key=rCcbomscVHXgZG7O2v7twMrvT6ujY1hhwCIqeNizQxc%3D&expire=1781272478191 headers = 
+{Referer=https://api.hlowb.com}
+06-12 16:24:40.248  7807  7807 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and 
+remote module com.google.android.gms.cronet_dynamite:4911
+06-12 16:24:40.248  7807  7807 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, 
+version >= 4911
+06-12 16:24:40.248  7807  7807 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-12 16:24:40.270  7807  7807 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, 
+uses_libraries=ALL, library_path=/data/app/~~tMzoPxbxAe4aZ7sd3whzsg==/com.google.android.gms-Tuofty_B1KKFHZx2rvjbkw==/s
+plit_CronetDynamite_installtime.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+06-12 16:24:40.270  7807  7807 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareap
+usys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuware
+hmp.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmd
+l_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:
+libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25
+_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk
+.so:libmvpu_config.mtk.so:libteeservice_client.trustonic.so:libjni_helper.motocameradesktop.so:libimgTuner_jni.motoimag
+etuner.so
+06-12 16:24:40.273  7807  7807 D nativeloader: Load /data/app/~~tMzoPxbxAe4aZ7sd3whzsg==/com.google.android.gms-Tuofty_
+B1KKFHZx2rvjbkw==/split_CronetDynamite_installtime.apk!/lib/arm64-v8a/libcronet.148.0.7778.120.so using isolated ns 
+clns-10 (caller=/data/app/~~tMzoPxbxAe4aZ7sd3whzsg==/com.google.android.gms-Tuofty_B1KKFHZx2rvjbkw==/split_CronetDynami
+te_installtime.apk!classes2.dex): ok
+06-12 16:24:40.288  7807  7807 I cn_HttpFlagsLoader: HTTP flags log line (Impl): Using live production flag values 
+from Google
+06-12 16:24:40.291  7807  7807 I cn_CronetLibraryLoader: Cronet version: 148.0.7778.120, arch: aarch64
+06-12 16:24:40.294  7807  7807 D CS3ExoPlayer: Created CronetEngine with cache at 
+/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/CronetEngine
+06-12 16:24:40.294  7807  7807 D CS3ExoPlayer: Using CronetDataSource for ExtractorLink(name=Castle TV (Use VLC) - 
+Hindi, url=https://img1.hwmce.com/myhls_mps/7yue/DoctorStranger/S01E01/index_272.m3u8?auth_key=rCcbomscVHXgZG7O2v7twMrv
+T6ujY1hhwCIqeNizQxc%3D&expire=1781272478191, referer=, type=M3U8)
+06-12 16:24:40.311  1873  2337 D ConnectivityService: requestNetwork for uid/pid:10382/7807 activeRequest: null 
+callbackRequest: 32103 [NetworkRequest [ REQUEST id=32104, [ Capabilities: 
+INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10382 RequestorUid: 10382 RequestorPkg: 
+com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 
+isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+06-12 16:24:40.318  7807  7807 I CS3ExoPlayer: loadExo
+06-12 16:24:40.348  7807  7807 D DataStoreDebug: Application.getKeyClass: path=FILES_TO_DELETE_KEY, 
+type=java.util.Set, context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.348  7807  7807 D DataStoreDebug: getKey: path=FILES_TO_DELETE_KEY, valueType=interface java.util.Set, 
+json=["/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/exoplayer"]
+06-12 16:24:40.349  7807  7807 D DataStoreDebug: Application.getKeyClass: 
+result=[/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/exoplayer]
+06-12 16:24:40.349  7807  7807 D DataStoreDebug: Application.setKey: path=FILES_TO_DELETE_KEY, 
+value=[/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/exoplayer], 
+context=com.seoulentertainment.app.SeoulEntertainmentApplication@c653213
+06-12 16:24:40.350  7807  7807 D DataStoreDebug: setKey: path=FILES_TO_DELETE_KEY, 
+value=[/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/exoplayer], 
+jsonVal=["/data/user/0/com.seoulentertainment.app.prerelease.debug/cache/exoplayer"]
+06-12 16:24:40.367  7807  7807 I ExoPlayerImpl: Init 5f43b45 [AndroidXMedia3/1.9.3] [cancunf, moto g54 5G, motorola, 
+35]
+06-12 16:24:40.386  7807  7807 I NextRenderersFactory: Loaded FfmpegVideoRenderer.
+06-12 16:24:40.397  7807  7807 I NextRenderersFactory: Loaded FfmpegAudioRenderer.
+06-12 16:24:40.451  7807  7807 I PlayerView: Handle event: 
+PlayerAttachedEvent(player=androidx.media3.exoplayer.ExoPlayerImpl@5f43b45, source=Player)
+06-12 16:24:40.460  7807  7807 I MediaSessionImpl: Init 737943e [AndroidXMedia3/1.9.3] [cancunf, moto g54 5G, 
+motorola, 35]
+06-12 16:24:40.484  7807  7807 I MediaSessionCompat: Couldn't find a unique registered media button receiver in the 
+given context.
+06-12 16:24:40.522  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:79
+06-12 16:24:40.582  7807  7807 I PlayerView: Handle event: StatusEvent(wasPlaying=IsBuffering, isPlaying=IsBuffering, 
+source=Player)
+06-12 16:24:40.593  7807  7807 I PlayerView: Handle event: PositionEvent(source=Player, fromMs=101638, toMs=101638, 
+durationMs=-9223372036854775807)
+06-12 16:24:40.606  7807  7807 I Choreographer: Skipped 46 frames!  The application may be doing too much work on its 
+main thread.
+06-12 16:24:40.649  7807  7923 D MemoryCacheService: 
+https://img1.fodcyy.com/image/5cf732d87702c50f583b376443530127.webp: Memory cached image's size (272, 153) is smaller 
+than the target size (4096, 4096).
+06-12 16:24:40.682  7807  7923 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - 
+https://img1.fodcyy.com/image/5cf732d87702c50f583b376443530127.webp
+06-12 16:24:40.730  7807  7807 D libMEOW : meow new tls: 0xb40000750bf26300
+06-12 16:24:40.730  7807  7807 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-12 16:24:40.730  7807  7807 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-12 16:24:40.730  7807  7807 D libMEOW : rebuild call chain: 0xb40000750bf6b880
+06-12 16:24:41.522  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:81
+06-12 16:24:42.522  1255  1344 I libPerfCtl: xgfGetFPS pid:7807 fps:80
+
+

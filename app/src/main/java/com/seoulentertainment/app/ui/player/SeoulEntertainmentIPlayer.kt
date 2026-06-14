@@ -108,6 +108,7 @@ import com.seoulentertainment.app.utils.PLAYREADY_DRM_UUID
 import com.seoulentertainment.app.utils.SubtitleHelper.fromTagToLanguageName
 import com.seoulentertainment.app.utils.WIDEVINE_DRM_UUID
 import com.seoulentertainment.app.utils.videoskip.VideoSkipStamp
+import com.seoulentertainment.app.utils.UIHelper.hideSystemUI
 import kotlinx.coroutines.delay
 import okhttp3.Interceptor
 import org.chromium.net.CronetEngine
@@ -182,6 +183,8 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
     /** If we want to play the audio only in the background when the app is not open */
     private var isAudioOnlyBackground = false
+
+    private var goodstreamBackCallback: androidx.activity.OnBackPressedCallback? = null
 
     /**
      * This is a way to combine the MediaItem and its duration for the concatenating MediaSource.
@@ -598,6 +601,26 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
     private fun releasePlayer(saveTime: Boolean = true) {
         Log.i(TAG, "releasePlayer")
+        
+        // Clean up goodstream webview overlay if active
+        val root = activity?.window?.decorView?.rootView as? ViewGroup
+        root?.findViewWithTag<View>("goodstream_webview_container")?.let { container ->
+            val webView = container.findViewWithTag<WebView>("goodstream_webview")
+            webView?.stopLoading()
+            webView?.onPause()
+            webView?.clearHistory()
+            webView?.clearCache(true)
+            webView?.loadUrl("about:blank")
+            if (webView != null) {
+                (container as? ViewGroup)?.removeView(webView)
+                webView.destroy()
+            }
+            root.removeView(container)
+        }
+
+        goodstreamBackCallback?.remove()
+        goodstreamBackCallback = null
+
         eventLooperIndex += 1
         if (saveTime)
             updatedTime()
@@ -651,8 +674,12 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
     override fun onResume(context: Context) {
         isAudioOnlyBackground = false
-        if (exoPlayer == null)
+        // Do not reload if the Goodstream WebView player is currently active
+        val root = activity?.window?.decorView?.rootView as? ViewGroup
+        val hasGoodstreamWebView = root?.findViewWithTag<View>("goodstream_webview_container") != null
+        if (exoPlayer == null && !hasGoodstreamWebView) {
             reloadPlayer(context)
+        }
     }
 
     override fun release() {
@@ -1845,8 +1872,92 @@ class SeoulEntertainmentIPlayer : IPlayer {
             return
         }
 
-        // Remove any existing WebView overlay first
-        root.findViewWithTag<WebView>("goodstream_webview")?.let { root.removeView(it) }
+        // Apply immersive fullscreen using the app's standard UIHelper
+        val act = activity ?: (context as? android.app.Activity)
+        act?.hideSystemUI()
+
+        // Remove any existing back pressed callback
+        goodstreamBackCallback?.remove()
+        goodstreamBackCallback = null
+
+        // Remove and properly destroy any existing WebView container first
+        root.findViewWithTag<View>("goodstream_webview_container")?.let { oldContainer ->
+            (oldContainer as? ViewGroup)?.findViewWithTag<WebView>("goodstream_webview")?.let { oldWebView ->
+                try {
+                    oldWebView.stopLoading()
+                    oldWebView.onPause()
+                    oldWebView.clearHistory()
+                    oldWebView.clearCache(true)
+                    oldWebView.loadUrl("about:blank")
+                    oldContainer.removeView(oldWebView)
+                    oldWebView.destroy()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Error cleaning up old WebView", e)
+                }
+            }
+            root.removeView(oldContainer)
+        }
+
+        // Create container FrameLayout for WebView and Close Button
+        // Override dispatchKeyEvent to intercept the hardware/system back key on the first press
+        val container = object : FrameLayout(context) {
+            override fun dispatchKeyEvent(event: android.view.KeyEvent?): Boolean {
+                if (event?.keyCode == android.view.KeyEvent.KEYCODE_BACK) {
+                    if (event.action == android.view.KeyEvent.ACTION_UP) {
+                        goodstreamBackCallback?.handleOnBackPressed()
+                    }
+                    return true
+                }
+                return super.dispatchKeyEvent(event)
+            }
+        }.apply {
+            tag = "goodstream_webview_container"
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            fitsSystemWindows = false
+            setBackgroundColor(android.graphics.Color.BLACK)
+        }
+
+        // Track whether we entered fullscreen
+        var hasEnteredFullscreen = false
+
+        // Keep local variables for custom fullscreen views
+        var customView: View? = null
+        var customViewCallback: WebChromeClient.CustomViewCallback? = null
+
+        // Create close button with a premium floating look
+        val backButton = android.widget.ImageButton(context).apply {
+            setImageResource(R.drawable.ic_baseline_arrow_back_24)
+            
+            // Set padding and size
+            val density = context.resources.displayMetrics.density
+            val dp12 = (12 * density).toInt()
+            val dp16 = (16 * density).toInt()
+            val dp48 = (48 * density).toInt()
+            
+            setPadding(dp12, dp12, dp12, dp12)
+            layoutParams = FrameLayout.LayoutParams(dp48, dp48).apply {
+                gravity = android.view.Gravity.TOP or android.view.Gravity.START
+                topMargin = dp16
+                leftMargin = dp16
+            }
+
+            // Ripple selector background
+            val ripple = android.util.TypedValue()
+            context.theme.resolveAttribute(android.R.attr.selectableItemBackgroundBorderless, ripple, true)
+            setBackgroundResource(ripple.resourceId)
+
+            // Circular semi-transparent dark background for visibility over video
+            background = android.graphics.drawable.GradientDrawable().apply {
+                shape = android.graphics.drawable.GradientDrawable.OVAL
+                setColor(android.graphics.Color.parseColor("#80000000")) // 50% opacity black
+            }
+
+            // White color tint for contrast
+            setColorFilter(android.graphics.Color.WHITE)
+        }
 
         val webView = WebView(context).apply goodstreamWebView@ {
             tag = "goodstream_webview"
@@ -1854,6 +1965,9 @@ class SeoulEntertainmentIPlayer : IPlayer {
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.MATCH_PARENT
             )
+            fitsSystemWindows = false
+            setBackgroundColor(android.graphics.Color.BLACK)
+            alpha = 0.01f  // Start almost transparent (keeps gesture ability, avoids white flicker)
 
             settings.apply {
                 javaScriptEnabled = true
@@ -1873,7 +1987,47 @@ class SeoulEntertainmentIPlayer : IPlayer {
                 setAcceptThirdPartyCookies(this@goodstreamWebView, true)
             }
 
-            webChromeClient = WebChromeClient()
+            webChromeClient = object : WebChromeClient() {
+                override fun onShowCustomView(view: View?, callback: CustomViewCallback?) {
+                    Log.i(TAG, "WebView entered HTML5 fullscreen")
+                    if (customView != null) {
+                        callback?.onCustomViewHidden()
+                        return
+                    }
+                    customView = view
+                    customViewCallback = callback
+                    hasEnteredFullscreen = true
+                    
+                    this@goodstreamWebView.visibility = View.GONE
+                    container.addView(view, FrameLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT,
+                        ViewGroup.LayoutParams.MATCH_PARENT
+                    ))
+                    
+                    // Keep the back button visible and bring it to front
+                    backButton.visibility = View.VISIBLE
+                    backButton.bringToFront()
+                    
+                    val a = activity ?: (context as? android.app.Activity)
+                    a?.hideSystemUI()
+                }
+
+                override fun onHideCustomView() {
+                    Log.i(TAG, "WebView exited HTML5 fullscreen")
+                    val view = customView ?: return
+                    container.removeView(view)
+                    customView = null
+                    customViewCallback?.onCustomViewHidden()
+                    
+                    this@goodstreamWebView.visibility = View.VISIBLE
+                    this@goodstreamWebView.alpha = 1.0f
+                    backButton.visibility = View.VISIBLE
+                    backButton.bringToFront()
+                    
+                    val a = activity ?: (context as? android.app.Activity)
+                    a?.hideSystemUI()
+                }
+            }
 
             webViewClient = object : WebViewClient() {
                 private fun isAllowedUrl(url: String?): Boolean {
@@ -1897,6 +2051,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
                     return true
                 }
 
+                @Deprecated("Deprecated in Java")
                 override fun shouldOverrideUrlLoading(view: WebView?, url: String?): Boolean {
                     if (isAllowedUrl(url)) {
                         return false
@@ -1907,31 +2062,141 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
                 override fun onPageFinished(view: WebView?, url: String?) {
                     Log.i(TAG, "WebView page loaded: $url")
-                    // Auto-click play if the player is paused (some embeds wait for tap)
-                    view?.evaluateJavascript(
-                        "(function() { var v = document.querySelector('video'); if(v) { v.play(); } })();",
-                        null
-                    )
+                    val a = activity ?: (context as? android.app.Activity)
+                    a?.hideSystemUI()
+                    
+                    // Delay slightly to let player render, then simulate a touch gesture and request fullscreen
+                    view?.postDelayed({
+                        val width = view.width.toFloat()
+                        val height = view.height.toFloat()
+                        val x = if (width > 0) width / 2f else 500f
+                        val y = if (height > 0) height / 2f else 500f
+                        
+                        val downTime = android.os.SystemClock.uptimeMillis()
+                        val eventTime = android.os.SystemClock.uptimeMillis()
+                        val downEvent = android.view.MotionEvent.obtain(downTime, eventTime, android.view.MotionEvent.ACTION_DOWN, x, y, 0)
+                        val upEvent = android.view.MotionEvent.obtain(downTime, eventTime, android.view.MotionEvent.ACTION_UP, x, y, 0)
+                        
+                        view.dispatchTouchEvent(downEvent)
+                        view.dispatchTouchEvent(upEvent)
+                        downEvent.recycle()
+                        upEvent.recycle()
+                        
+                        // Immediately request fullscreen via JS
+                        view.evaluateJavascript(
+                            """
+                            (function() {
+                                var attempts = 0;
+                                var interval = setInterval(function() {
+                                    attempts++;
+                                    var video = document.querySelector('video');
+                                    if (video) {
+                                        clearInterval(interval);
+                                        var target = video.closest('.plyr') || video.closest('.jwplayer') || video.closest('.video-js') || video.closest('[class*="player"]') || video;
+                                        if (target.requestFullscreen) {
+                                            target.requestFullscreen();
+                                        } else if (target.webkitRequestFullscreen) {
+                                            target.webkitRequestFullscreen();
+                                        }
+                                    }
+                                    if (attempts > 20) {
+                                        clearInterval(interval);
+                                    }
+                                }, 300);
+                            })();
+                            """.trimIndent(),
+                            null
+                        )
+
+                        // Fallback: if after 4 seconds it hasn't entered fullscreen, show the webView to the user
+                        view.postDelayed({
+                            if (!hasEnteredFullscreen) {
+                                Log.i(TAG, "Goodstream: auto-fullscreen fallback triggered, showing WebView")
+                                view.animate().alpha(1.0f).setDuration(300).start()
+                            }
+                        }, 4000)
+
+                    }, 800)
                 }
             }
         }
 
-        // Add fullscreen WebView overlay on top of all player UI
-        root.addView(webView)
+        // Register standard back pressed callback to capture both system gestures and hardware back button presses
+        val compActivity = (activity as? androidx.activity.ComponentActivity) ?: (context as? androidx.activity.ComponentActivity)
+        val backCallback = object : androidx.activity.OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                // Always close the player immediately and cleanly on first press
+                if (customView != null) {
+                    customViewCallback?.onCustomViewHidden()
+                    customView?.let { container.removeView(it) }
+                    customView = null
+                }
+                try {
+                    webView.stopLoading()
+                    webView.onPause()
+                    webView.clearHistory()
+                    webView.clearCache(true)
+                    webView.loadUrl("about:blank")
+                    container.removeView(webView) // Remove from parent first to avoid window attachment warning/crash
+                    webView.destroy()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Error destroying WebView in back callback", e)
+                }
+                root.removeView(container)
+                remove()  // Remove this callback from dispatcher
+                goodstreamBackCallback = null
+                
+                // Post to the main thread's message queue to allow the current back-press dispatch loop to finish,
+                // ensuring the next back press event pops the player fragment on the very first try.
+                android.os.Handler(android.os.Looper.getMainLooper()).post {
+                    val act = activity ?: (context as? android.app.Activity)
+                    act?.onBackPressed()
+                }
+            }
+        }
+        goodstreamBackCallback = backCallback
+        compActivity?.onBackPressedDispatcher?.addCallback(compActivity, backCallback)
+
+        // Configure click listener for the back button to properly go back to show details page
+        backButton.setOnClickListener {
+            goodstreamBackCallback?.remove()
+            goodstreamBackCallback = null
+            if (customView != null) {
+                customViewCallback?.onCustomViewHidden()
+                customView?.let { container.removeView(it) }
+                customView = null
+            }
+            try {
+                webView.stopLoading()
+                webView.onPause()
+                webView.clearHistory()
+                webView.clearCache(true)
+                webView.loadUrl("about:blank")
+                container.removeView(webView) // Remove from parent first to avoid window attachment warning/crash
+                webView.destroy()
+            } catch (e: Exception) {
+                Log.e(TAG, "Error destroying WebView in back button click listener", e)
+            }
+            root.removeView(container)
+            val act = activity ?: (context as? android.app.Activity)
+            act?.onBackPressed()
+        }
+
+        container.addView(webView)
+        container.addView(backButton)
+
+        // Add container overlay on top of all player UI
+        root.addView(container)
         webView.loadUrl(iframeUrl)
 
-        // Let the back button close the WebView
-        webView.setOnKeyListener { v, keyCode, event ->
-            if (keyCode == android.view.KeyEvent.KEYCODE_BACK &&
-                event.action == android.view.KeyEvent.ACTION_UP
-            ) {
-                (v as? WebView)?.let { wv ->
-                    wv.loadUrl("about:blank")  // stop video/audio immediately
-                    root.removeView(wv)
-                }
-                true
-            } else false
-        }
+        // Safety fallback: ensure WebView becomes visible after 4 seconds even if onPageFinished is delayed or not called
+        webView.postDelayed({
+            if (webView.parent != null && !hasEnteredFullscreen) {
+                Log.i(TAG, "Goodstream: Safety timer triggered, ensuring WebView is visible")
+                webView.animate().alpha(1.0f).setDuration(300).start()
+            }
+        }, 4000)
+
         webView.isFocusableInTouchMode = true
         webView.requestFocus()
         Log.i(TAG, "loadGoodstreamWebView: WebView overlay added")
@@ -1939,10 +2204,17 @@ class SeoulEntertainmentIPlayer : IPlayer {
     // ── End Goodstream WebView player ────────────────────────────────────────────
 
     private fun getGoodstreamWebViewUrl(link: ExtractorLink): String? {
+        val extractorData = link.extractorData?.trim().orEmpty()
+        if (extractorData.startsWith("goodstream-webview:", ignoreCase = true)) {
+            val iframeUrl = extractorData.substring("goodstream-webview:".length).trim()
+            if (iframeUrl.startsWith("http", ignoreCase = true)) {
+                return iframeUrl
+            }
+        }
+
         if (!link.url.contains("goodstream.one", ignoreCase = true)) return null
         if (!link.source.equals("SomeTV", ignoreCase = true)) return null
 
-        val extractorData = link.extractorData?.trim().orEmpty()
         val iframeUrl = extractorData.removePrefix("goodstream-webview:")
         return iframeUrl.takeIf {
             it.startsWith("http", ignoreCase = true) &&
@@ -1963,6 +2235,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
             // WebView that uses the real browser TLS stack.
             getGoodstreamWebViewUrl(link)?.let { iframeUrl ->
                 Log.i(TAG, "Goodstream: launching WebView player for $iframeUrl")
+                currentLink = link
                 loadGoodstreamWebView(context, iframeUrl)
                 return
             }

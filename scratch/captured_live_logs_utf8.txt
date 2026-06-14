@@ -1,0 +1,1400 @@
+﻿--------- beginning of main
+06-13 07:29:15.635  1436  1436 I adbd    : adbd service requested 'shell,v2,raw:input tap 540 1814'
+06-13 07:29:15.707  1255  1374 I libPowerHal: [perfLockAcq] idx:4 hdl:95557 hint:25 pid:1255 duration:10000 lock_user:mtkpower@1.0-se => ret_hdl:95557
+06-13 07:29:15.708  1255  1374 I libPowerHal: [PE] MTKPOWER_HINT_APP_TOUCH update cmd:3408b00 param:1
+06-13 07:29:15.708  1255  1345 E libPowerHal: [getCPUFreq] error cid:2, nClusterNum:2
+--------- beginning of system
+06-13 07:29:15.709  1873  2091 W BoostOptController: not supported hint: 118
+06-13 07:29:15.710  1873  1900 I mtkpower_client: perf_lock_rel, hdl:95555, tid:1900
+06-13 07:29:15.710  1873  1900 I mtkpower_client: perf_lock_rel, hdl:95556, tid:1900
+06-13 07:29:15.711  1255  1309 I mtkpower@impl: [setMode] type:6, enabled:1
+06-13 07:29:15.711  1255  1309 E mtkpower@impl: [setMode] unknown type
+06-13 07:29:15.713  1255  1374 I libPowerHal: [perfLockAcq] idx:6 hdl:95558 hint:-1 pid:1255 duration:200 lock_user:mtkpower@1.0-se => ret_hdl:95558
+06-13 07:29:15.718  1255  1374 I libPowerHal: [setClusterFreq] mtkpower@1.0-se: sysfs_freq set cpu freq: 1850000 1850000 2050000 2050000 
+06-13 07:29:15.719  1255  1374 I libPowerHal: [PE] mtkpower@1.0-se update cmd:1408300, param:80
+06-13 07:29:15.720  1255  1374 I libPowerHal: [perfLockRel] hdl:95555, idx:-1
+06-13 07:29:15.720  1255  1374 I libPowerHal: [perfLockRel] hdl:95556, idx:-1
+06-13 07:29:15.721  1255  1374 I libPowerHal: [perfLockRel] hdl:95557, idx:4
+06-13 07:29:15.721  1255  1374 I libPowerHal: [PD] MTKPOWER_HINT_APP_TOUCH update cmd:3408b00 param:0
+06-13 07:29:15.729 24274 24274 I CS3ExoPlayer: newInstance = {simkl={"Tmdb":"287009","Imdb":"tt39184653"}}
+06-13 07:29:15.729 24274 24274 I NavComponent: Navigating to fragment: 2131362303
+06-13 07:29:15.733 24274 24274 I ImeTracker: com.seoulentertainment.app.prerelease.debug:7a7d4ecb: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-13 07:29:15.734  1873  2098 I ImeTracker: com.seoulentertainment.app.prerelease.debug:7a7d4ecb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-13 07:29:15.735  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=0.31 dur=29219.15 max=29150.16 min=7.27
+06-13 07:29:15.735  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.740 24274 24274 I CS3ExoPlayer: onStop
+06-13 07:29:15.740 24274 24274 I CS3ExoPlayer: saveData
+06-13 07:29:15.740 24274 24274 I CS3ExoPlayer: handleEvent Pause
+06-13 07:29:15.740  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=0.06 dur=15677.15 max=15677.15 min=15677.15
+06-13 07:29:15.744  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=0.06 dur=15670.19 max=15670.19 min=15670.19
+06-13 07:29:15.745  2923 28283 D BufferPoolAccessor2.0: bufferpool2 0xb400007d5104da28 : 1(1223 size) total buffers - 1(1223 size) used buffers - 26/106 (recycle/alloc) - 79/105 (fetch/transfer)
+06-13 07:29:15.748  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:0.063805,dur:15672.71,max:15672.71,min:15672.71  
+06-13 07:29:15.749 10110 28281 I MediaCodec: [0xb4000079a5dc2000] dequeue 9 output frames in last 15466 ms, latest timeUs 217084634935, flags 0
+06-13 07:29:15.750  1296  1417 D SurfaceFlinger: [SF client] NEW(0xb4000076390d6100) for (24274:com.seoulentertainment.app.prerelease.debug)
+06-13 07:29:15.751  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.766  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.775  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.783  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.792  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.800  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.809  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.819  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.828  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.842  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.850  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.858  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.867  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.876  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.877 24274 24274 I CS3ExoPlayer: unwrapBundle = null
+06-13 07:29:15.877 24274 24274 I CS3ExoPlayer: unwrapBundle = Bundle[{resumePosition=0, uuid=08ab8744-2347-4d72-90e1-18b468866c86, index=0, syncData={simkl={"Tmdb":"287009","Imdb":"tt39184653"}}}]
+06-13 07:29:15.877 24274 24274 I SYNCVM  : addSync simkl = {"Tmdb":"287009","Imdb":"tt39184653"}
+06-13 07:29:15.878 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.878 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.878 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.878 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/resize_mode, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.878 24274 24274 D DataStoreDebug: getKey: path=0/resize_mode, valueType=class java.lang.Integer, json=2
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: Application.getKeyClass: result=2
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: Application.setKeyClass: path=0/resize_mode, value=2, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.879 24274 24274 D DataStoreDebug: setKey: path=0/resize_mode, value=2, jsonVal=2
+06-13 07:29:15.879 24274 24274 I CS3ExoPlayer: SET STYLE = SaveCaptionStyle(foregroundColor=-1, backgroundColor=0, windowColor=0, edgeType=1, edgeColor=-16777216, typeface=null, typefaceFilePath=null, elevation=20, fixedTextSize=null, edgeSize=null, removeCaptions=false, removeBloat=true, upperCase=false, bold=false, italic=false, backgroundRadius=null, alignment=null)
+06-13 07:29:15.881 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.881 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.881 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.881 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/duration_mode, type=java.lang.Boolean, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.881 24274 24274 D DataStoreDebug: getKey: path=0/duration_mode, valueType=class java.lang.Boolean, json=false
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: result=false
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.setKeyClass: path=0/duration_mode, value=false, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: setKey: path=0/duration_mode, value=false, jsonVal=false
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/playback_speed, type=java.lang.Float, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.882 24274 24274 D DataStoreDebug: getKey: path=0/playback_speed, valueType=class java.lang.Float, json=1.0
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: Application.getKeyClass: result=1.0
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: Application.setKeyClass: path=0/playback_speed, value=1.0, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.883 24274 24274 D DataStoreDebug: setKey: path=0/playback_speed, value=1.0, jsonVal=1.0
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/1, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/1, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.884 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@5a42a6a
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/1, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/1, valueType=class java.lang.String, json=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/2, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/2, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@3ce8b5b
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.885  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.885 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/2, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/2, valueType=class java.lang.String, json=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/3, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/3, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@c93ff8
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/3, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/3, valueType=class java.lang.String, json=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/4, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.886 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/4, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@8fdfcd1
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/4, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/4, valueType=class java.lang.String, json=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/5, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/5, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.887 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@1d28336
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/5, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/5, valueType=class java.lang.String, json=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/6, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/6, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@c608237
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/6, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/6, valueType=class java.lang.String, json=null
+06-13 07:29:15.888 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_types_2/7, type=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_types_2/7, valueType=class [Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;, json=[]
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: result=[Lcom.seoulentertainment.app.ui.player.source_priority.QualityDataHelper$QualityProfileType;@a4e63a4
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: path=0/video_profile_name/7, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: getKey: path=0/video_profile_name/7, valueType=class java.lang.String, json=null
+06-13 07:29:15.889 24274 24274 D DataStoreDebug: Application.getKeyClass: result=null
+06-13 07:29:15.893 24274 24274 I PlayViewGen: attachGenerator with generator=com.seoulentertainment.app.ui.player.RepoLinkGenerator@77b0be3 and index=0
+06-13 07:29:15.893 24274 24274 I CS3ExoPlayer: unwrapBundle = null
+06-13 07:29:15.893 24274 24274 I CS3ExoPlayer: unwrapBundle = Bundle[{resumePosition=0, uuid=08ab8744-2347-4d72-90e1-18b468866c86, index=0, syncData={simkl={"Tmdb":"287009","Imdb":"tt39184653"}}}]
+06-13 07:29:15.893 24274 24274 D DataStoreDebug: Application.getKeyClass: path=subs_auto_select, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:29:15.894 24274 24274 D DataStoreDebug: getKey: path=subs_auto_select, valueType=class java.lang.String, json="en"
+06-13 07:29:15.894 24274 27119 I SYNCVM  : updateUserData
+06-13 07:29:15.894 24274 24274 D DataStoreDebug: Application.getKeyClass: result=en
+06-13 07:29:15.894 24274 24274 I PlayViewGen: loadLinks with generator=com.seoulentertainment.app.ui.player.RepoLinkGenerator@77b0be3 and index=0
+06-13 07:29:15.902 24274 28338 D Embed69CF: Routing through CloudflareKiller for host: embed69.org
+06-13 07:29:15.903  1873  4292 D PowerManagerService: nativeSetPowerMode ret:false mode:17 enabled:true duration ms: 0
+06-13 07:29:15.903  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.904  2335  2380 V WindowManagerShell: Transition requested (#2884): android.os.BinderProxy@a1052c3 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = null, endAbsBounds = null, startRotation = 0, endRotation = 1, physicalDisplayChanged = false }, flags = 0, debugId = 2884 }
+06-13 07:29:15.904  1296  2463 I BufferQueueDebug: [Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49929](this:0xb40000763b6a9020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:15.907  1296  1417 I BufferQueueDebug: [Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49930](this:0xb40000763b845820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:15.909  1296  2463 I BufferQueueDebug: [Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49931](this:0xb40000763baa1820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:15.910  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:15.911  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:15.912  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.912  1873  1932 D BrightnessThermalClamper: Thermal status observer already started
+06-13 07:29:15.913  1873  4292 I ActivityTaskManager: Config changes=20000480 {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40839 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:15.917  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:15.920  1255  1374 I mtkpower@impl: [powerd_req] TIMER_MSG_PERF_LOCK_TIMEOUT hdl:95558
+06-13 07:29:15.920  1255  1374 I libPowerHal: [perfLockRel] hdl:95558, idx:6
+06-13 07:29:15.920  1255  1374 I libPowerHal: [setClusterFreq] mtkpower@1.0-se: sysfs_freq set cpu freq: -1 1850000 -1 2050000 
+06-13 07:29:15.920  1255  1374 I libPowerHal: [PD] mtkpower@1.0-se update cmd:1408300 param:0
+06-13 07:29:15.925  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.935  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.935  9463 10079 D MCLOG   : [BrightnessTrigger] onDisplayChanged displayId = 0
+06-13 07:29:15.940  9463 10079 D MCLOG   : [BrightnessManager] displayId = 0 brightness = 0.29456815 nit = 135.74654 level = br2
+06-13 07:29:15.945  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.951  1873  4292 I WindowManager: Override config changes=20000480 {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40839 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff} for displayId=0
+06-13 07:29:15.952 10110 12265 D MediaCodec: [0xb4000079a5dc2000] [c2.android.vp8.encoder] stop
+06-13 07:29:15.952  2518  2518 V MotoDolby.RotationHelper: publishing device rotation =1 (x90deg)
+06-13 07:29:15.952 10110 28281 D MediaCodec: [0xb4000079a5dc2000] setState: 9
+06-13 07:29:15.952 10110 28281 E MediaCodec: Pending dequeue output buffer request cancelled
+06-13 07:29:15.952  2518  2518 D DolbyProvider: update() set dolby rotation to 90
+06-13 07:29:15.952 10110 10121 W studio.screen.sharing: Display 0: AMediaCodec_dequeueOutputBuffer(..., 30000000) returned -10000
+06-13 07:29:15.952  2518  2518 I AudioEffect: setParameter(): 0xb400007696865800, param: 5, param2: -1
+06-13 07:29:15.953  1192 21848 I EffectsFactory: Effect_Command(): self = 0xb40000769b2f3440, cmdCode = 5
+06-13 07:29:15.954  2518  2683 I AudioEffect: commandExecuted(): 0xb400007696865600, cmdCode = 5
+06-13 07:29:15.957 10110 28282 D BufferQueueConsumer: [GraphicBufferSource](id:277e00000034,api:1,p:1296,c:10110) disconnect
+06-13 07:29:15.957 10110 28281 D MediaCodec: [0xb4000079a5dc2000] [c2.android.vp8.encoder] kWhatStopCompleted
+06-13 07:29:15.958  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.958 10110 10118 E BufferQueueProducer: [GraphicBufferSource](id:277e00000034,api:1,p:1296,c:10110) dequeueBuffer: BufferQueue has been abandoned
+06-13 07:29:15.959  1296  1296 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [studio.screen.sharing:0] with error: -19
+06-13 07:29:15.959  1296  1296 W CompositionEngine: Dequeuing buffer for display [studio.screen.sharing:0] failed, bailing out of client composition for this frame
+06-13 07:29:15.959 10110 28281 D MediaCodec: [0xb4000079a5dc2000] setState: 2
+06-13 07:29:15.960 10110 10121 D MediaCodec: [0xb4000079a5dc2000] [c2.android.vp8.encoder] release
+06-13 07:29:15.960 10110 28281 D MediaCodec: [0xb4000079a5dc2000] setState: 10
+06-13 07:29:15.962 10110 28281 D MediaCodec: [0xb4000079a5dc2000] [c2.android.vp8.encoder] kWhatReleaseCompleted
+06-13 07:29:15.962 10110 28282 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+06-13 07:29:15.962 10110 28281 D MediaCodec: [0xb4000079a5dc2000] setState: 0
+06-13 07:29:15.962  2923 11214 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+06-13 07:29:15.962  2923 11214 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+06-13 07:29:15.968  1873  1896 V VirtualDisplayAdapter: Update surface for VirtualDisplay studio.screen.sharing:0
+06-13 07:29:15.970  1873  5099 V VirtualDisplayAdapter: Release VirtualDisplay studio.screen.sharing:0
+06-13 07:29:15.971  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.972 10110 10118 E BufferQueueProducer: [GraphicBufferSource](id:277e00000034,api:1,p:1296,c:10110) dequeueBuffer: BufferQueue has been abandoned
+06-13 07:29:15.972  1296  1296 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [studio.screen.sharing:0] with error: -19
+06-13 07:29:15.972  1296  1296 W CompositionEngine: Dequeuing buffer for display [studio.screen.sharing:0] failed, bailing out of client composition for this frame
+06-13 07:29:15.972  1873  5099 D DisplayManagerService: Virtual Display: Display Device released
+06-13 07:29:15.972  1873  5099 I VirtualDisplayAdapter: Virtual display device info: 16, studio.screen.sharing:0, virtual:com.android.shell,2000,studio.screen.sharing:0,262
+06-13 07:29:15.972  1873  5099 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,262", 400 x 890, modeId 530, renderFrameRate 60.0, defaultModeId 530, userPreferredModeId -1, supportedModes [{id=530, width=400, height=890, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=890, height=400, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 340, 340.0 x 340.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-387086725 displayWidth=400 displayHeight=890 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:15.977  1296  1296 D SurfaceFlinger: processDisplayRemoved: display size = 1
+06-13 07:29:15.977  1296  1296 I PowerHalWrapper: mEnableMultiDisplayMode enable=0 fps=120
+06-13 07:29:15.977  1296  1296 I mtkpower_client: PowerHal_Wrap_EnableMultiDisplayMode, enable:0 fps:120 CurMultiDisplayMode:42
+06-13 07:29:15.978  1255  1374 I libPowerHal: [perfLockRel] hdl:95551, idx:1
+06-13 07:29:15.978  1255  1374 I libPowerHal: [PD] MTKPOWER_HINT_MULTI_DISPLAY_WITH_GPU_FPS_120 update cmd:2020000 param:0
+06-13 07:29:15.979  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:15.980  1201  1329 I hwcomposer: [HWCDisplay] (0) setColorTransform hint:1 ok:0  
+06-13 07:29:15.981  1296  1296 W HwcComposer: command 0x2000000 generated error 8
+06-13 07:29:15.981  1296  2463 I BufferQueueDebug: [RotationLayer#49932](this:0xb40000763bae3820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:15.981  1873  1896 D DisplayManagerService: Virtual Display: creating DisplayDevice with VirtualDisplayAdapter
+06-13 07:29:15.982  1296  1418 D SurfaceFlinger: Create display ["studio.screen.sharing:0"], isSecure: 0, requestedRefreshRate: 0.000000, bypassProtected: 0
+06-13 07:29:15.983  1873  4292 D BufferQueueConsumer: [](id:7510000023b,api:0,p:-1,c:1873) connect: controlledByApp=true
+06-13 07:29:15.983  1873  4292 D Surface : Surface::disconnect
+06-13 07:29:15.983  1873  4292 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+06-13 07:29:15.984  1873  1896 I VirtualDisplayAdapter: Virtual display device info: 16, studio.screen.sharing:0, virtual:com.android.shell,2000,studio.screen.sharing:0,263
+06-13 07:29:15.984  1873  4292 D BufferQueueConsumer: [ImageReader-1080x2400f1m1-1873-344](id:7510000023b,api:0,p:-1,c:1873) disconnect
+06-13 07:29:15.985  1873  1896 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,263", 2400 x 1080, modeId 531, renderFrameRate 60.0, defaultModeId 531, userPreferredModeId -1, supportedModes [{id=531, width=2400, height=1080, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=2400, height=1080, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 1, 1.0 x 1.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-1464947851 displayWidth=2400 displayHeight=1080 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:15.987  1873  1896 I LogicalDisplayMapper: Applying layout: [{dispId: 0(ON), displayGroupName: , addr: {port=0}, mThermalBrightnessThrottlingMapId: null, mRefreshRateZoneId: null, mLeadDisplayId: -1, mLeadDisplayAddress: null, mThermalRefreshRateThrottlingMapId: null, mPowerThrottlingMapId: null}], Previous layout: [{dispId: 0(ON), displayGroupName: , addr: {port=0}, mThermalBrightnessThrottlingMapId: null, mRefreshRateZoneId: null, mLeadDisplayId: -1, mLeadDisplayAddress: null, mThermalRefreshRateThrottlingMapId: null, mPowerThrottlingMapId: null}]
+06-13 07:29:15.987  1873  1873 W WindowTokenClientController: Can't find attached WindowTokenClient for android.window.WindowTokenClient@fb53f54
+06-13 07:29:15.987  1873  1896 I LogicalDisplayMapper: Setting new display group 0 for display 266, from previous group: null isDesktopDisplay=false desktopGroupId=-1
+06-13 07:29:15.989  1873  1896 W BrightnessThrottler[266]: DeviceConfig ThermalBrightnessThrottlingData is null
+06-13 07:29:15.990  1873  4292 D ActivityTaskManager: sendShowDecorCaptionWindow Task is not organized Task{5dbd37f #15477 type=undefined I=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher}
+06-13 07:29:15.991  1873  1896 W DisplayPowerController2[266]: Screen brightness nits configuration is unavailable; falling back
+06-13 07:29:15.992  1873  1899 D BrightnessThermalClamper: New thermal throttling status = 0
+06-13 07:29:15.993  1296  1296 D Surface : Surface::disconnect
+06-13 07:29:15.994  1296  1296 D BufferQueueConsumer: [VDS: studio.screen.sharing:0](id:51000000221,api:1,p:1296,c:1296) disconnect
+06-13 07:29:15.994  1296  1296 I BufferQueueDebug: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) onDestructor()
+06-13 07:29:15.994  1296  1296 I BufferQueueDebug: [VDS-studio.screen.sharing:0 SCRATCH](this:0xb40000763830b828,id:-1,api:1,p:1296,c:1296) onDestructor()
+06-13 07:29:15.995 10110 10121 D MediaCodec: CreateByComponentName: name c2.android.vp8.encoder
+06-13 07:29:15.995  1873  4292 V WindowManager: Content Recording: Display 265 was already recording, so apply transformations if necessary
+06-13 07:29:15.995  1873  4292 V WindowManager: Content Recording: Provided surface for recording on display 265 is not present, so do not update the surface
+06-13 07:29:15.995  1873  4292 V WindowManager: Content Recording: Unable to update recording for display 265 to new bounds Rect(0, 0 - 2400, 1080) and/or orientation 2 and/or surface size null, since the surface is not available.
+06-13 07:29:15.997 10110 10121 I MediaCodec: (0xb4000079a5dc2000) init name(c2.android.vp8.encoder)
+06-13 07:29:15.999  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.000 10110 10121 D CCodecBufferChannel: mBufferCountDebug=0 mIsUserLoad=1
+06-13 07:29:16.000 10110 10121 D MBrainDateManager: MBrainDataManager Constructor caller
+06-13 07:29:16.000 10110 10121 D MBrainManager: mMBrainSupport 0, return NULL
+06-13 07:29:16.000 10110 10121 D MBrainDateManager: mMBrainManager = nullptr
+06-13 07:29:16.000 10110 10121 D CCodecBufferChannel: new MBrainDataManager() fail
+06-13 07:29:16.000 10110 10121 D MBrainDateManager: MBrainDataManager Constructor clear
+06-13 07:29:16.000 10110 10121 D MediaCodec: [0xb4000079a5dc2000] init: CCodec 0xb4000079a5d91600, CCodecBufferChannel 0xb4000079a5ccbc00
+06-13 07:29:16.000 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 1
+06-13 07:29:16.001 10110 28348 D CCodec  : allocate(c2.android.vp8.encoder)
+06-13 07:29:16.003  1873  1902 I InputManager-JNI: Viewport [0] to add: local:0, isActive: true
+06-13 07:29:16.004  9669  9669 I AppBase : AppBase.onConfigurationChanged():291 onConfigurationChanged() : NewConfig = {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40881 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.005  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.006  1873  2092 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+06-13 07:29:16.006 10110 28348 I CCodec  : setting up 'default' as default (vendor) store
+06-13 07:29:16.006 24274 24274 I CS3ExoPlayer: reloadPlayer
+06-13 07:29:16.006 24274 24274 I CS3ExoPlayer: saveData
+06-13 07:29:16.006 24274 24274 I CS3ExoPlayer: releasePlayer
+06-13 07:29:16.007 24274 24274 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-13 07:29:16.008  2923 10769 I C2SoftVpxEnc: setting temporal layering 0 + 0
+06-13 07:29:16.009 24274 24274 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+06-13 07:29:16.009  2923 10769 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+06-13 07:29:16.010  2923 10769 I C2SoftVpxEnc: setting temporal layering 0 + 0
+06-13 07:29:16.011  2923 10769 I mediaswcodec: missing struct descriptor #Param::CoreIndex(--1812) for field values of struct #Param::CoreIndex(F-11812)
+06-13 07:29:16.011  1736  1736 D b/254119092: TaskbarManager#mComponentCallbacks.onConfigurationChanged: {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40839 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.011  1736  1736 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+06-13 07:29:16.011  1736  1736 D b/254119092: ComponentCallbacks#onConfigurationChanged() configDiff={}
+06-13 07:29:16.011  1736  1736 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+06-13 07:29:16.012  1736  1736 D b/254119092: DisplayController#onConfigurationChanged: {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40839 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.012 10110 28348 I CCodec  : Created component [c2.android.vp8.encoder]
+06-13 07:29:16.012 10110 28348 D CCodecBufferChannel: [0xb4000079a5ccbc00] setComponent: mName c2.android.vp8.encoder#901, mPipelineWatcher 0xb4000079a5ccc0d8
+06-13 07:29:16.012 10110 28348 D CCodecBufferChannel: PipelineWatcher debug info [c2.android.vp8.encoder#901] enable=0
+06-13 07:29:16.013 10110 28348 D CCodecConfig: read media type: video/x-vnd.on2.vp8
+06-13 07:29:16.014  2335  2380 V ShellDragAndDrop: Display changed: 0
+06-13 07:29:16.016  2335  2380 D ShellSplitScreen: onTaskInfoChanged: taskId=4 taskAct=null
+06-13 07:29:16.016 24274 24274 W View    : requestLayout() improperly called by androidx.media3.ui.AspectRatioFrameLayout{47ec988 V.E...... ......ID 0,0-1080,2400 #7f0a01a5 app:id/exo_content_frame} during layout: running second layout pass
+06-13 07:29:16.016  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.016  2335  2380 D ShellSplitScreen: onTaskInfoChanged: taskId=3 taskAct=null
+06-13 07:29:16.017  2335  2335 D BLASTBufferQueue: [VRI[NavigationBar0]#1](f:0,a:0) update width=2400 height=1 format=-3 mTransformHint=0
+06-13 07:29:16.017  1873  1902 I PointerChoreographer: setDefaultMouseDisplayId 0
+06-13 07:29:16.017  1873  1902 I PointerChoreographer: setSCMouseDisplayId 0
+06-13 07:29:16.017 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-13 07:29:16.017  1873  2137 D AudioSystem: +setParameters(): screen_state=on 
+06-13 07:29:16.018  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1139 onConfigurationChanged() : NewConfig = {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1074dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(117, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40839 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.018 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-13 07:29:16.018  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1140 device real metrics: DisplayMetrics{density=2.125, width=2400, height=1080, scaledDensity=2.125, xdpi=405.103, ydpi=405.103}
+06-13 07:29:16.018 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-13 07:29:16.018  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1148 Maybe update OEM display config because of configuration change
+06-13 07:29:16.018  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():557 notifyCurrentInputMethodEntryOnContextChanged()
+06-13 07:29:16.018  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():574 Notify current input method entry changed on context change
+06-13 07:29:16.018 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-13 07:29:16.018 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-13 07:29:16.018  9669  9669 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-IN, source: UNSPECIFIED
+06-13 07:29:16.019 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-13 07:29:16.019  9669  9669 I KeyboardContextProvider: KeyboardContextProvider$KeyboardContextCache.createKeyboardContext():173 createKeyboardContext(): en-IN, mfd@bab9134(com.android.inputmethod.latin.LatinIME@ce6c24d), {1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1074dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(117, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.37667 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.019 10110 28348 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-13 07:29:16.019  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=true
+06-13 07:29:16.020  9669  9669 I KeyboardContextProvider: KeyboardContextProvider.setBaseContextAndInvalidKeyboardContextCache():88 setBaseContextAndInvalidKeyboardContextCache(): com.android.inputmethod.latin.LatinIME@ce6c24d
+06-13 07:29:16.021  9669  9669 I DeviceModeModule: DeviceModeModule.calculateAndNotify():238 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=1080, height=2400, scaledDensity=0.0, xdpi=405.103, ydpi=405.103}' or smallestScreenWidthDp: 508
+06-13 07:29:16.021  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2804 resetLanguages(): languages=null, conditionName=orientation
+06-13 07:29:16.021  9669  9669 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear=null, conditionName=orientation
+06-13 07:29:16.021  9669  9669 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():303 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+06-13 07:29:16.021  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2815 Clear cache for languages: null, changed=false
+06-13 07:29:16.021  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-IN, variant=qwerty}, LanguageTagVariantTuple{languageTag=ko-KR, variant=korean_two_bulsik}, LanguageTagVariantTuple{languageTag=hi-IN, variant=qwerty}]
+06-13 07:29:16.022  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+06-13 07:29:16.022  9669  9669 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-IN, variant=qwerty}, LanguageTagVariantTuple{languageTag=ko-KR, variant=korean_two_bulsik}, LanguageTagVariantTuple{languageTag=hi-IN, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+06-13 07:29:16.023  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.024 10110 28348 D ReflectedParamUpdater: ignored struct field coding.qp.values
+06-13 07:29:16.024 10110 28348 D CCodecConfig: ignoring local param raw.color (0xc2001809) as it is already supported
+06-13 07:29:16.024  1192 21848 D AudioALSAHardware: +setParameters(): screen_state=on
+06-13 07:29:16.024  1192 21848 D AudioALSAStreamOut: +setScreenState(), flag 2, mode 1
+06-13 07:29:16.024  1192 21848 D AudioALSAStreamOut: +setScreenState(), flag 8, mode 1
+06-13 07:29:16.024  1192 21848 D AudioALSAStreamOut: +setScreenState(), flag 4, mode 1
+06-13 07:29:16.024  1192 21848 D AudioALSAStreamOut: +setScreenState(), flag 32768, mode 1
+06-13 07:29:16.024  1192 21848 D AudioALSAStreamOut: +setScreenState(), flag 65536, mode 1
+06-13 07:29:16.024  1192 21848 D AudioALSAHardware: -setParameters(): screen_state=on
+06-13 07:29:16.024 24274 24274 W View    : requestLayout() improperly called by android.view.View{2936f21 V.ED..... ......ID 0,0-1080,2400 #7f0a01da app:id/extra_brightness_overlay} during layout: running second layout pass
+06-13 07:29:16.025  1192 21848 W BTAudioHw: adev_set_parameterserror paremeter : : ParamsMap=[key: 'screen_state' value: 'on'
+06-13 07:29:16.025  1192 21848 W BTAudioHw: ]
+06-13 07:29:16.025  9669  9669 I KeyboardContextProvider: KeyboardContextProvider$KeyboardContextCache.createKeyboardContext():173 createKeyboardContext(): ko-KR, mfd@e194fb8(com.android.inputmethod.latin.LatinIME@ce6c24d), {1.0 405mcc52mnc [ko_KR] ldltr sw508dp w1074dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(117, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.37667 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.025 10110 28348 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-13 07:29:16.026 10110 28348 D CCodecConfig: c2 config diff is Dict {
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 algo.bitrate-mode.value = 3
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::i32 coded.average-qp.value = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::float coded.frame-rate.value = 1
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.picture-type.value = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.pl.level = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.pl.profile = 40960
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.range = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coding.intra-refresh.mode = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::float coding.intra-refresh.period = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 coding.request-sync-frame.value = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 1000000
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   Buffer coding.temporal-layering = {
+06-13 07:29:16.026 10110 28348 D CCodecConfig:     00000000:  10 00 00 00 07 20 01 52  00 00 00 00 00 00 00 00  ..... .R........
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   }
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   string input.media-type.value = "video/raw"
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   string output.media-type.value = "video/x-vnd.on2.vp8"
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 raw.color.range = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+06-13 07:29:16.026 10110 28348 D CCodecConfig:   c2::u32 raw.size.he
+06-13 07:29:16.026 10110 28348 W ColorUtils: expected specified color aspects (0:0:0:0)
+06-13 07:29:16.027 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 2
+06-13 07:29:16.027 10110 28347 I MediaCodec: (0xb4000079a5dc2000) Component Allocated (c2.android.vp8.encoder)
+06-13 07:29:16.028  9669  9669 I KeyboardContextProvider: KeyboardContextProvider$KeyboardContextCache.createKeyboardContext():173 createKeyboardContext(): hi-IN, mfd@24ca4f7(com.android.inputmethod.latin.LatinIME@ce6c24d), {1.0 405mcc52mnc [hi_IN] ldltr sw508dp w1074dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(117, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.37667 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.029  1873  1902 W DisplayDeviceRepository: Attempted to change non-existent display device: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,262", 400 x 890, modeId 530, renderFrameRate 60.0, defaultModeId 530, userPreferredModeId -1, supportedModes [{id=530, width=400, height=890, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=890, height=400, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 340, 340.0 x 340.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-387086725 displayWidth=400 displayHeight=890 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:16.030  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.changeCurrentInputMethodEntry():3024 Set current input method entry: source=UNSPECIFIED, entryChanged=false, enablePersist=true, nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.030  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.loadAdditionalImeDefsForCurrentEntry():3057 loadAdditionalImeDefsForCurrentEntry(): nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.030  9669  9669 I InputMethodEntryManager: InputMethodEntryManager$6.onSuccess():3083 Success load additional ImeDefs, entryChanged=false, additionalImeDefsChanged=false, [ohs{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={writing_helper_enable_by_word_revert=false, variant=qwerty, true=true, language=en-IN, enable_number_row=true, device=phone, enable_number_row_in_password=true, enable_pk_simulator=false}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019378, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@29c42f, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019315, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@6e90a3c, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=number_password, language=und-Latn-x-number-password, languageTag=und-Latn-x-number-password, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019316, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@8bfd3c5, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=phone_number, language=und-Latn-x-phone-number, languageTag=und-Latn-x-phone-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019412, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@b91611a, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=date_time, language=und-Latn-x-date-time, languageTag=und-Latn-x-date-time, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132017760, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@c98744b, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}]
+06-13 07:29:16.030  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.onSuccessLoadingAdditionalImeDefs():3159 Additional ImeDefs have been loaded, maybe notify entry change: false
+06-13 07:29:16.031  9669  9669 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-IN, source: UNSPECIFIED
+06-13 07:29:16.031  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=false
+06-13 07:29:16.031  1873  1902 W DisplayDeviceRepository: Attempted to change non-existent display device: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,262", 400 x 890, modeId 530, renderFrameRate 60.0, defaultModeId 530, userPreferredModeId -1, supportedModes [{id=530, width=400, height=890, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=890, height=400, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 340, 340.0 x 340.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-387086725 displayWidth=400 displayHeight=890 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:16.031  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2539 Skip the entry change as the input method entry is consider as not changed.
+06-13 07:29:16.031 10110 10121 I MediaCodec: [0xb4000079a5dc2000] configure surface(0x0) crypto(0x0) flags(1)
+06-13 07:29:16.032  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.032  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1170 changedMask : 20000480
+06-13 07:29:16.032 10110 10121 D MediaCodec: [0xb4000079a5dc2000] configure format: AMessage(what = 0x00000000) = {
+06-13 07:29:16.032 10110 10121 D MediaCodec:       string mime = "video/x-vnd.on2.vp8"
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t color-format = 2130708361
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t i-frame-interval = 10
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int64_t repeat-previous-frame-after = 100000
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t color-standard = 4
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t width = 664
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t height = 300
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t frame-rate = 60
+06-13 07:29:16.032 10110 10121 D MediaCodec:       int32_t bitrate = 10000000
+06-13 07:29:16.032 10110 10121 D MediaCodec:     }
+06-13 07:29:16.032  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.clearInputMethodServiceData():1125 clearInputMethodServiceData for configurationChange
+06-13 07:29:16.032  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.discardAllKeyboardViewAndInputView():1361 discardAllKeyboardViewAndInputView()
+06-13 07:29:16.032  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in iae
+06-13 07:29:16.032  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in iae.
+06-13 07:29:16.032  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in iae
+06-13 07:29:16.033 10110 10121 D MediaCodec: shapeMediaFormat: deltas(1): AMessage(what = 0x00000000) = {
+06-13 07:29:16.033 10110 10121 D MediaCodec:     int32_t android._encoding-quality-level = 0
+06-13 07:29:16.033 10110 10121 D MediaCodec:   }
+06-13 07:29:16.033 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 3
+06-13 07:29:16.033  9669 28351 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213994 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+06-13 07:29:16.033  1255  1309 I mtkpower@impl: [setMode] type:6, enabled:0
+06-13 07:29:16.033  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in fis
+06-13 07:29:16.033  1255  1309 E mtkpower@impl: [setMode] unknown type
+06-13 07:29:16.033 10110 28348 D CCodec  : [c2.android.vp8.encoder] buffers are bound to CCodec for this session
+06-13 07:29:16.033  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in fis.
+06-13 07:29:16.033  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in fis
+06-13 07:29:16.033  9669 28351 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213997 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+06-13 07:29:16.033 10110 28348 D CCodecConfig: no c2 equivalents for color-format
+06-13 07:29:16.033 10110 28348 D CCodecConfig: no c2 equivalents for repeat-previous-frame-after
+06-13 07:29:16.033 10110 28348 D CCodecConfig: no c2 equivalents for color-standard
+06-13 07:29:16.033  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in idc
+06-13 07:29:16.034 10110 28348 D CCodecConfig: no c2 equivalents for flags
+06-13 07:29:16.034 10110 28348 D CCodecConfig: no c2 equivalents for encoder
+06-13 07:29:16.034  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in idc.
+06-13 07:29:16.034  9669  9669 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in idc
+06-13 07:29:16.034  9669 28351 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213998 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 1 ms
+06-13 07:29:16.034  1873  1873 I WallpaperManagerService: onDisplayRemoved displayId = 265
+06-13 07:29:16.034  1873  1873 I WallpaperManagerService: onDisplayRemoved quit Desktop mode.
+06-13 07:29:16.034  9669  9669 I DeviceModeModule: DeviceModeModule.calculateAndNotify():238 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=2400, height=1080, scaledDensity=0.0, xdpi=405.103, ydpi=405.103}' or smallestScreenWidthDp: 508
+06-13 07:29:16.035  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2804 resetLanguages(): languages=null, conditionName=keyboard_mode
+06-13 07:29:16.035  9669  9669 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear=null, conditionName=keyboard_mode
+06-13 07:29:16.035  9669  9669 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():303 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+06-13 07:29:16.035  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2815 Clear cache for languages: null, changed=false
+06-13 07:29:16.035  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-IN, variant=qwerty}, LanguageTagVariantTuple{languageTag=ko-KR, variant=korean_two_bulsik}, LanguageTagVariantTuple{languageTag=hi-IN, variant=qwerty}]
+06-13 07:29:16.035  1873  1932 I WindowManager: Display 266 turning on...
+06-13 07:29:16.035 10110 28348 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 10000000
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::float coded.frame-rate.value = 60
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 3
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 4
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::i64 coding.sync-frame-interval.value = 10000000
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 raw.color.matrix = 3
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 raw.color.primaries = 4
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 raw.size.height = 300
+06-13 07:29:16.035 10110 28348 D CCodecConfig:   c2::u32 raw.size.width = 664
+06-13 07:29:16.035  1873  1873 I WallpaperManagerService: onDisplayAdded display = 266
+06-13 07:29:16.036  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+06-13 07:29:16.036 10110 28348 W ColorUtils: expected specified color aspects (0:4:3:0)
+06-13 07:29:16.036  9669  9669 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-IN, variant=qwerty}, LanguageTagVariantTuple{languageTag=ko-KR, variant=korean_two_bulsik}, LanguageTagVariantTuple{languageTag=hi-IN, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+06-13 07:29:16.037 10110 28348 D CCodec  : encoding statistics level = 0
+06-13 07:29:16.037 10110 28348 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-13 07:29:16.037 10110 28348 D CCodec  :   Rect crop(0, 0, 663, 299)
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-standard = 4
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-range = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-transfer = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t frame-rate = 60
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t height = 300
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t intra-refresh-period = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   string mime = "video/raw"
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t video-qp-average = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t width = 664
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t android._dataspace = 262144
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t using-sw-read-often = 1
+06-13 07:29:16.037 10110 28348 D CCodec  :   int64_t android._C2MemoryUsage = 1
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-format = 2130708361
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t android._color-format = 2130708361
+06-13 07:29:16.037 10110 28348 D CCodec  : }
+06-13 07:29:16.037 10110 28348 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t bitrate = 10000000
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t bitrate-mode = 1
+06-13 07:29:16.037 10110 28348 D CCodec  :   Rect crop(0, 0, 663, 299)
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t width = 664
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-standard = 4
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-range = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t color-transfer = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t frame-rate = 60
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t height = 300
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t intra-refresh-period = 0
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t level = 1
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t max-bitrate = 10000000
+06-13 07:29:16.037 10110 28348 D CCodec  :   string mime = "video/x-vnd.on2.vp8"
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t profile = 1
+06-13 07:29:16.037 10110 28348 D CCodec  :   int32_t video-qp-average = 0
+06-13 07:29:16.037 10110 28348 D CCodec  : }
+06-13 07:29:16.038 10110 28348 I CCodecConfig: query failed after returning 15 values (BAD_INDEX)
+06-13 07:29:16.038 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 4
+06-13 07:29:16.038  9669  9815 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
+06-13 07:29:16.038 10110 10121 I studio.screen.sharing: Display 0: configured c2.android.vp8.encoder video size 664x300 bit_rate 10000000
+06-13 07:29:16.038  9669  9815 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onSuccess():552 emoticon_content_description.registerManifest() succeeded
+06-13 07:29:16.038 10110 28348 D BufferQueueConsumer: [GraphicBufferSource](id:277e00000035,api:0,p:-1,c:10110) connect: controlledByApp=false
+06-13 07:29:16.038 10110 28348 D CCodec  : hidl based PersistentSurface created
+06-13 07:29:16.040 10110 28348 D CCodec  : input format changed to AMessage(what = 0x00000000) = {
+06-13 07:29:16.040 10110 28348 D CCodec  :   Rect crop(0, 0, 663, 299)
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t color-standard = 4
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t color-range = 2
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t color-transfer = 3
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t frame-rate = 60
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t height = 300
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t intra-refresh-period = 0
+06-13 07:29:16.040 10110 28348 D CCodec  :   string mime = "video/raw"
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t video-qp-average = 0
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t width = 664
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t android._dataspace = 259
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t using-sw-read-often = 1
+06-13 07:29:16.040 10110 28348 D CCodec  :   int64_t android._C2MemoryUsage = 1
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t color-format = 2130708361
+06-13 07:29:16.040 10110 28348 D CCodec  :   int32_t android._color-format = 2130708361
+06-13 07:29:16.040 10110 28348 D CCodec  : }
+06-13 07:29:16.040  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.changeCurrentInputMethodEntry():3024 Set current input method entry: source=UNSPECIFIED, entryChanged=false, enablePersist=true, nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=floating_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.040 10110 28348 E Codec2Buffer: handle is not compatible to any gralloc C2Handle types
+06-13 07:29:16.040 10110 28348 D C2NodeImpl: Loading .so success
+06-13 07:29:16.040  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.loadAdditionalImeDefsForCurrentEntry():3057 loadAdditionalImeDefsForCurrentEntry(): nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=floating_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.040  9669  9669 I InputMethodEntryManager: InputMethodEntryManager$6.onSuccess():3083 Success load additional ImeDefs, entryChanged=false, additionalImeDefsChanged=false, [ohs{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={writing_helper_enable_by_word_revert=false, variant=qwerty, true=true, language=en-IN, enable_number_row=true, device=phone, enable_number_row_in_password=true, enable_pk_simulator=false}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019378, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@29c42f, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019315, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@6e90a3c, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=number_password, language=und-Latn-x-number-password, languageTag=und-Latn-x-number-password, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019316, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@8bfd3c5, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=phone_number, language=und-Latn-x-phone-number, languageTag=und-Latn-x-phone-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019412, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@b91611a, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, ohs{stringId=date_time, language=und-Latn-x-date-time, languageTag=und-Latn-x-date-time, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132017760, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ohl{}, processors=ojm@c00320e, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=oiu@c98744b, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}]
+06-13 07:29:16.040  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.onSuccessLoadingAdditionalImeDefs():3159 Additional ImeDefs have been loaded, maybe notify entry change: false
+06-13 07:29:16.040  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=true, keyboardContextChanged=false
+06-13 07:29:16.041 10110 28348 D GraphicBufferSource: setting dataspace: 0x103, acquired=0
+06-13 07:29:16.041 10110 28348 D CCodec  : ISConfig minFps=10 => repeatDelayUs=100000
+06-13 07:29:16.042  1296  2463 I SurfaceFlinger: onHandleDestroyed: name=Display Overlays#49911, layerId=49911, parentId=0
+06-13 07:29:16.042  1873  1873 W WindowTokenClientController: Can't find attached WindowTokenClient for android.window.WindowTokenClient@7fca2d6
+06-13 07:29:16.042  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=MirrorRoot#49925, layerId=49925, parentId=0
+06-13 07:29:16.042  1873  1932 V DisplayPowerController2[266]: Brightness [0.0] reason changing to: 'manual', previous reason: '0'.
+06-13 07:29:16.042  9669  9669 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-IN, source: UNSPECIFIED
+06-13 07:29:16.043  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.043  1873  1932 I DisplayPowerController2[266]: 06-13 07:29:16.042 - BrightnessEvent: disp=266, physDisp=virtual:com.android.shell,2000,studio.screen.sharing:0,263, displayState=ON, displayPolicy=BRIGHT, brt=0.0, initBrt=NaN, rcmdBrt=NaN, preBrt=NaN, lux=0.0, preLux=0.0, brtNits=-1.0, hdrNits=NaN, initNits=-1.0, preNits=-1.0, rcmdNits=-1.0, hdrBrightness=NaN, brt(%)=0%, brtInt=1, hbmPolicy=none, hbmMax=1.0, hbmMode=off, rbcStrength=-1, thrmMax=1.0, powerFactor=1.0, wasShortTermModelActive=false, flags=, reason=manual, autoBrightness=true, strategy=InvalidBrightnessStrategy, autoBrightnessMode=default
+06-13 07:29:16.043  9669  9669 I GoogleInputMethodService: GoogleInputMethodService$8.onWindowMetricsChanged():835 windowMetrics: bounds() = Rect(117, 60 - 2400, 1080), insets() = Rect(0, 0 - 0, 0)
+06-13 07:29:16.043  9669  9669 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():326 Null input view, cannot update padding!
+06-13 07:29:16.044  1296  2463 I BufferQueueDebug: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49933](this:0xb40000763baff020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.044  9669  9669 I WindowMetricsNotification: WindowMetricsNotification.notify():158 rme[bounds=Rect(117, 60 - 2400, 1080), insets=Rect(0, 0 - 0, 0), densityDpi=340, smallestScreenWidthDp=508, displayWidth=2400, displayHeight=1080, xdpi=405.103, ydpi=405.103, isTrustable=true, displayId=0]; DisplayMetrics{density=2.125, width=2400, height=1080, scaledDensity=2.125, xdpi=405.103, ydpi=405.103}
+06-13 07:29:16.044  9669  9669 I WindowMetricsHelper: WindowMetricsHelper.predictAndNotify():145 Window metrics predicted.
+06-13 07:29:16.044  9669  9814 W ModuleManager: ModuleManager.loadModule():634 Module qey is not available
+06-13 07:29:16.044  1296  2771 I SurfaceFlinger: onHandleDestroyed: name=Input Overlays#49912, layerId=49912, parentId=0
+06-13 07:29:16.044  1296  2771 I SurfaceFlinger: onHandleDestroyed: name=Accessibility Overlays#49913, layerId=49913, parentId=0
+06-13 07:29:16.044  9669  9814 W LatinCommonMetricsProcessor: LatinCommonMetricsProcessor.processInputMethodEntryChanged():2578 The new entry is equal to the old entry
+06-13 07:29:16.045  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.initializeInputMethodServiceData():890 initializeInputMethodServiceData for nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=floating_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.045  1873  4291 V VirtualDisplayAdapter: Resize VirtualDisplay studio.screen.sharing:0 to 664 300
+06-13 07:29:16.046  4485  4485 I MotoFreeForm: [MinimizedBubble] onConfigurationChanged new orientation = 2 mOrientation = 1
+06-13 07:29:16.046  4485  4485 I MotoFreeForm: [MinimizedBubble] onConfigurationChanged new orientation -> 2
+06-13 07:29:16.046  4485  4485 E MotoFreeForm: [MinimizedBubble] View=J1.G{106a9c3 V.E...... ......ID 0,0-162,146} not attached to window manager
+06-13 07:29:16.047  9669  9669 I KeyboardThemeProvider: KeyboardThemeProvider.applyKeyboardTheme():27 Apply keyboard theme: theme,!gsf,!pgsans,!pgsf,!pk_simulator_flag,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,KEYBOARD_MODE=3,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=false,ORIENTATION=2,PHYSICAL_DIAGONAL=7.3544054,POPUP,SCREEN_SHORTEST_WIDTH=508,SCREEN_SHORTEST_WIDTH_NO_SCALE=508,SW400DP,XXHDPI,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,silkpopup,zip_user_theme_package_001756692321339_00.zip
+06-13 07:29:16.047  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2471 getAdditionalImeDefs() called, flag enabled: false, isUserUnlocked: true
+06-13 07:29:16.047  9669  9669 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2479 OptimizeAdditionalImeDefLoadingFlag disabled, retrieving additional ImeDefs synchronously for entry: nmi{languageTag=en-IN, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1748337439146_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=floating_language=en-IN_layout_9key_split=false_orientation=landscape_physical_keyboard=nokeys_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_india, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-IN}
+06-13 07:29:16.047  9669  9669 I InputBundle: InputBundle.prefetchKeyboard():670 prefetchKeyboard: prime
+06-13 07:29:16.047  9669  9669 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():128 requestKeyboardDef(): type=prime, info=oir{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+06-13 07:29:16.047  9669  9669 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():195 requestKeyboardDef(): getOrCreate from cache, info=oir{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+06-13 07:29:16.047  1255  1309 I mtkpower@impl: [setMode] type:9, enabled:0
+06-13 07:29:16.047  1255  1309 I mtkpower@impl: [setMode] Mode::DISPLAY_INACTIVE: 0, -1
+06-13 07:29:16.047  9669  9669 I KeyboardDefManager: KeyboardDefManager$Companion$addFutureCallbackForKeyboardDefReceiver$1.onSuccess():425 requestKeyboardDef onSuccess(): info=oir{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+06-13 07:29:16.048  9669  9669 I KeyboardInterfacePrivate: IKeyboard.createKeyboard():67 Keyboard created from HiltKeyboardFactory: com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard
+06-13 07:29:16.048  9669  9669 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-IN, ime_english_india
+06-13 07:29:16.048  1296  2463 I BufferQueueDebug: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#49934](this:0xb40000763bb02820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.049  1873 28359 D PowerManagerService: nativeSetPowerMode ret:true mode:9 enabled:false duration ms: 1
+06-13 07:29:16.049  1873 28359 I VirtualDisplayAdapter: Virtual display device info: 16, studio.screen.sharing:0, virtual:com.android.shell,2000,studio.screen.sharing:0,263
+06-13 07:29:16.049  1296  2463 I BufferQueueDebug: [Background for SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49935](this:0xb40000763bb09820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.049  1873  1932 I WindowManager: Display 266 turned on...
+06-13 07:29:16.050  1296  1296 I BufferQueueDebug: [MirrorRoot#49925](this:0xb40000763833f820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.050  1296  1296 I BufferQueueDebug: [Display Overlays#49911](this:0xb40000763ba86020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Leaf:15:36#49909, layerId=49909, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=ImeContainer#49908, layerId=49908, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Display 265 name="studio.screen.sharing:0"#49910, layerId=49910, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Leaf:3:12#49907, layerId=49907, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=DefaultTaskDisplayArea#49906, layerId=49906, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Leaf:0:1#49905, layerId=49905, parentId=0
+06-13 07:29:16.051  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=WindowingLayer:0:36#49904, layerId=49904, parentId=0
+06-13 07:29:16.051  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.051  1736  1736 D RotationTouchHelper: mDisplayRotation : 1
+06-13 07:29:16.054  1873 28365 D MotoSecureProxyService: getReadyForDisplayCount()
+06-13 07:29:16.055  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.seoulentertainment.app.prerelease.debug, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+06-13 07:29:16.055  9669  9669 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+06-13 07:29:16.056  9669  9669 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():326 Null input view, cannot update padding!
+06-13 07:29:16.057  9669  9669 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():127 repeatCheckTimes = 1, locked = false
+06-13 07:29:16.058  1873  1902 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,263", 664 x 300, modeId 532, renderFrameRate 60.0, defaultModeId 532, userPreferredModeId -1, supportedModes [{id=532, width=664, height=300, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=664, height=300, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 340, 340.0 x 340.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-641122821 displayWidth=664 displayHeight=300 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:16.058 24274 24274 D BufferQueueConsumer: [](id:5ed200000007,api:0,p:-1,c:24274) connect: controlledByApp=false
+06-13 07:29:16.058 24274 24274 D BLASTBufferQueue: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#7](f:0,a:0) constructor()
+06-13 07:29:16.058 24274 24274 D BLASTBufferQueue: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#7](f:0,a:0) update width=1080 height=2400 format=4 mTransformHint=0
+06-13 07:29:16.058  1296  2771 D SurfaceFlinger: [SF client] NEW(0xb4000076390d6200) for (1873:system_server)
+06-13 07:29:16.059  9669  9669 W PrimesLoggerHolder: FrameMetricServiceImpl.start():170 measurement already started: MeasurementKey{rawStringEventName=null, noPiiEventName=OnConfigurationChanged, isActivity=false}
+06-13 07:29:16.060  2474 28087 D NetworkMonitor/183: Sim state is ready, return original context.
+06-13 07:29:16.060  9669  9815 I SP      : Syncing emoticon_content_description (2022081613) with slices: [7a635888cb828dfa2fc744b7b9b50f04, 1c2e182df2a80224fe7a6295c720d8e5, 29fe8c144c5c3425c72d8a5aca007cc9], metadata: false
+06-13 07:29:16.060  1873  4291 W PackageConfigPersister: App-specific configuration not found for packageName: com.seoulentertainment.app.prerelease.debug and userId: 0
+06-13 07:29:16.061  2474 28101 D NetworkMonitor/159: Sim state is ready, return original context.
+06-13 07:29:16.061  2474  8386 D NetworkMonitor/147: Sim state is ready, return original context.
+06-13 07:29:16.062  9669  9814 W ModuleManager: ModuleManager.loadModule():634 Module qey is not available
+06-13 07:29:16.062  9669  9814 W LatinCommonMetricsProcessor: LatinCommonMetricsProcessor.processInputMethodEntryChanged():2578 The new entry is equal to the old entry
+06-13 07:29:16.062  1873  1873 I BrightnessSynchronizer: New Update: {[5608] 0.29456815(f), mUpdatedTypes=0, mConfirmedTypes=0, mTimeUpdated=0, mState=2}
+06-13 07:29:16.063  1873  1902 D DisplayManagerService: Ignore redundant display event 266/4 to 10385/5247
+06-13 07:29:16.063  1873  1902 D DisplayManagerService: Ignore redundant display event 266/4 to 10243/11712
+06-13 07:29:16.063  1873  1902 D DisplayManagerService: Ignore redundant display event 266/4 to 10269/14809
+06-13 07:29:16.063  1873  1896 V VirtualDisplayAdapter: Update surface for VirtualDisplay studio.screen.sharing:0
+06-13 07:29:16.063  1873  1902 D DisplayManagerService: Ignore redundant display event 266/4 to 10235/20453
+06-13 07:29:16.064 10110 10121 I MediaCodec: (0xb4000079a5dc2000) start
+06-13 07:29:16.064  1873  1873 I BrightnessSynchronizer: New Update: {[5609] 0.29456815(f), mUpdatedTypes=0, mConfirmedTypes=0, mTimeUpdated=0, mState=2}
+06-13 07:29:16.064 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 5
+06-13 07:29:16.065  2923 28349 D C2SoftVpxEnc: VPx: initEncoder. BRMode: 0. TSLayers: 0. KF: 600. QP: 0 - 0
+06-13 07:29:16.073 10110 28348 W Codec2Client: query -- param skipped: index = 1342179345.
+06-13 07:29:16.073 10110 28348 W Codec2Client: query -- param skipped: index = 2415921170.
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Accessibility Overlays#49913](this:0xb40000763bae0020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Input Overlays#49912](this:0xb40000763babb020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [DefaultTaskDisplayArea#49906](this:0xb40000763802f820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073 10110 28348 D CCodecBufferChannel: [c2.android.vp8.encoder#901] Using basic input block pool with poolID 1 => got 1 - OK (0)
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [WindowingLayer:0:36#49904](this:0xb40000763809a020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Leaf:3:12#49907](this:0xb4000076381a8820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [ImeContainer#49908](this:0xb4000076381e3020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Leaf:15:36#49909](this:0xb400007638326820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Leaf:0:1#49905](this:0xb400007639417820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BufferQueueDebug: [Display 265 name="studio.screen.sharing:0"#49910](this:0xb40000763b647020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.073  1296  1296 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-13 07:29:16.074  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.075 24274 24274 I CS3ExoPlayer: setActiveSubtitles 5
+06-13 07:29:16.075 24274 24274 I CS3ExoPlayer: autoSelectFromSettings = null
+06-13 07:29:16.075  2923 11674 D BufferPoolAccessor2.0: bufferpool2 0xb400007d511fd228 : 0(0 size) total buffers - 0(0 size) used buffers - 0/0 (recycle/alloc) - 0/0 (fetch/transfer)
+06-13 07:29:16.075  2923 11674 D BufferPoolAccessor2.0: bufferpool2 0xb400007d511fd428 : 2(16384 size) total buffers - 2(16384 size) used buffers - 55017/55326 (recycle/alloc) - 972/55326 (fetch/transfer)
+06-13 07:29:16.076 24274 24274 I CS3ExoPlayer: setPreferredSubtitles init SubtitleData(originalName=English, nameSuffix=1, url=https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962372827, origin=URL, mimeType=application/x-subrip, headers={}, languageCode=en)
+06-13 07:29:16.076 10110 28348 I CCodecBufferChannel: [c2.android.vp8.encoder#901] Created output block pool with allocatorID 16 => poolID 3411 - OK
+06-13 07:29:16.076 24274 24274 I CS3ExoPlayer: releasePlayer
+06-13 07:29:16.076 10110 28348 D CCodecBufferChannel: [c2.android.vp8.encoder#901] Configured output block pool ids 3411 => OK
+06-13 07:29:16.076 10110 28348 D CCodecBufferChannel: [0xb4000079a5ccbc00] [c2.android.vp8.encoder#901] start: output->outputDelay 0, output->numSlots 4
+06-13 07:29:16.076 24274 24274 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-13 07:29:16.077 10110 28348 D CCodecBuffers: [c2.android.vp8.encoder#901:1D-Output.Impl[N]] converted 0 buffers to array mode of 4
+06-13 07:29:16.077  1296  1418 I BufferQueueDebug: [WindowingLayer:0:36#49936](this:0xb400007639417820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.077 10110 28347 I MediaCodec: (0xb4000079a5dc2000) kWhatStartCompleted
+06-13 07:29:16.078  1558 24439 W ResourceManagerServiceUtils: Ignoring request to add new resource entry with value <= 0
+06-13 07:29:16.078  1296  1417 I BufferQueueDebug: [Leaf:0:1#49937](this:0xb40000763802f820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.080 10110 28347 D MediaCodec: [0xb4000079a5dc2000] setState: 6
+06-13 07:29:16.080  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.081  1296  1417 I BufferQueueDebug: [DefaultTaskDisplayArea#49938](this:0xb40000763809a020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.083  1296  1417 I BufferQueueDebug: [Leaf:3:12#49939](this:0xb4000076381a8820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.084  2335  2335 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+06-13 07:29:16.084  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.085  1296  1417 I BufferQueueDebug: [ImeContainer#49940](this:0xb4000076381e3020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.089  1296  2771 I BufferQueueDebug: [Leaf:15:36#49941](this:0xb400007638326820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.091  9669  9815 I SP      : Registering content_cache.2024032915, url: https://www.gstatic.com/android/keyboard/modelpack/contentcache/202403291544/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2024032915, current: 2024032915
+06-13 07:29:16.092  1296  1417 I BufferQueueDebug: [Display 266 name="studio.screen.sharing:0"#49942](this:0xb40000763833f820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.092  1296  2463 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-13 07:29:16.093  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.094  1296  1418 I BufferQueueDebug: [Display Overlays#49943](this:0xb40000763b647020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.096  1296  1417 I BufferQueueDebug: [Input Overlays#49944](this:0xb40000763ba86020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.098  1296  1417 I BufferQueueDebug: [Accessibility Overlays#49945](this:0xb40000763babb020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.103  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.104  1873  1900 I VirtualDisplayAdapter: Virtual display device info: 16, studio.screen.sharing:0, virtual:com.android.shell,2000,studio.screen.sharing:0,263
+06-13 07:29:16.107  1873  1900 I WindowManager: Override config changes=20005df8 {0.0 ?mcc0mnc ?localeList ?layoutDir sw141dp w312dp h141dp 340dpi smll land ?uimode ?night ?mot-uimode -touch -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 664, 300) mAppBounds=Rect(0, 0 - 664, 300) mMaxBounds=Rect(0, 0 - 664, 300) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment ?spn ?gid} for displayId=266
+06-13 07:29:16.107  1873  1900 V WindowManager: Content Recording: Successfully created a ContentRecordingSession for displayId=266 to mirror content from displayId=0
+06-13 07:29:16.107  2335  2380 W DisplayController: Skipping Display Configuration change on non-added display.
+06-13 07:29:16.108  1873  1900 I DisplayDevice: [266] Layerstack set to 266 for virtual:com.android.shell,2000,studio.screen.sharing:0,263 mDisplayToken=android.os.BinderProxy@3b7f4f0 t=Transaction{mNativeObject=-5476376644780305280, mHashCode=0}
+06-13 07:29:16.111  1873  1900 W WindowManager: All windows drawn on display 266
+06-13 07:29:16.113  9669  9815 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onSuccess():552 content_cache.registerManifest() succeeded
+06-13 07:29:16.113  9669  9815 I SP      : Sync for emoticon_content_description succeeded in 75 ms: no changes
+06-13 07:29:16.114  1296  1296 I SurfaceFlinger: Display 0(studio.screen.sharing:0) layer stack changed to 266
+06-13 07:29:16.114  9669  9815 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+06-13 07:29:16.114  1873 28369 D MotoSecureProxyService: getReadyForDisplayCount()
+06-13 07:29:16.114  1296  1296 I SurfaceFlinger: specificKindDisplay dpyName:studio.screen.sharing:0 is not WIFI display
+06-13 07:29:16.114  1296  1296 I CompositionEngine: createDisplayTemplated Display:studio.screen.sharing:0 is not WIFI display
+06-13 07:29:16.114  1296  1296 D BufferQueueConsumer: [](id:51000000222,api:0,p:-1,c:1296) connect: controlledByApp=false
+06-13 07:29:16.114  1296  1296 I BufferQueueDebug: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.114  9669  9815 I SP      : Syncing content_cache (2024032915) with slices: [74ed8b2e38ec1bc8af70aa63d8ec49de, 8722425f4121ffdea802b1066df73991, fa1da98da1212aad6fb9a8efaff48148], metadata: true
+06-13 07:29:16.115  1296  1296 I BufferQueueDebug: [VDS-studio.screen.sharing:0 SCRATCH](this:0xb40000763830b828,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.115  1873  1902 I DisplayDeviceRepository: Display device changed state: "studio.screen.sharing:0", ON
+06-13 07:29:16.115  1296  1296 W SurfaceFlinger: Can't cast to HalDisplayId displayId = 11529215048434744556
+06-13 07:29:16.115  1296  1296 W SurfaceFlinger: Invalid hwcDisplayId
+06-13 07:29:16.115  1296  1296 E SurfaceFlinger: [studio.screen.sharing:0] getUniqueId: Invalid operation on virtual display
+06-13 07:29:16.115  9669  9815 I SuperpacksManagerImpl: SuperpacksManagerImpl$19.onSyncSuccess():947 emoticon_content_description.sync() succeeded
+06-13 07:29:16.115  1296  1296 E SurfaceFlinger: [studio.screen.sharing:0] getUniqueId: Invalid operation on virtual display
+06-13 07:29:16.115  1296  1296 E Surface : Failed to getUniqueId()
+06-13 07:29:16.116  1296  1296 W CompositionEngine: setLogExpensiveRendering: Invalid operation on virtual display
+06-13 07:29:16.116  1296  1296 D SurfaceFlinger: processDisplayAdded: display size = 2
+06-13 07:29:16.116  1296  1296 I PowerHalWrapper: mEnableMultiDisplayMode enable=1 fps=120
+06-13 07:29:16.116  1296  1296 I mtkpower_client: PowerHal_Wrap_EnableMultiDisplayMode, enable:1 fps:120 CurMultiDisplayMode:-1
+06-13 07:29:16.116  1296  1296 D SurfaceFlinger: processDisplayChanged: display size = 2
+06-13 07:29:16.116  1296  1296 I SurfaceFlinger: processDisplayChanged: DisplayDevice is recreated
+06-13 07:29:16.116  1873  1902 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"studio.screen.sharing:0": uniqueId="virtual:com.android.shell,2000,studio.screen.sharing:0,263", 664 x 300, modeId 532, renderFrameRate 60.0, defaultModeId 532, userPreferredModeId -1, supportedModes [{id=532, width=664, height=300, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], supportedReadyForModes [{id=0, width=664, height=300, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 340, 340.0 x 340.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner com.android.shell (uid 2000), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, installOrientation 0, displayShape DisplayShape{ spec=-641122821 displayWidth=664 displayHeight=300 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+06-13 07:29:16.117  1255  1374 I libPowerHal: [perfLockAcq] idx:1 hdl:95559 hint:42 pid:1255 duration:268435455 lock_user:mtkpower@1.0-se => ret_hdl:95559
+06-13 07:29:16.118  1255  1374 I libPowerHal: [PE] MTKPOWER_HINT_MULTI_DISPLAY_WITH_GPU_FPS_120 update cmd:2020000, param:31
+06-13 07:29:16.118  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.121  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10385/5247
+06-13 07:29:16.122  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10243/11712
+06-13 07:29:16.122  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10269/14809
+06-13 07:29:16.122  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10235/20453
+06-13 07:29:16.124  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10385/5247
+06-13 07:29:16.124  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10243/11712
+06-13 07:29:16.124  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10269/14809
+06-13 07:29:16.124  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10235/20453
+06-13 07:29:16.125  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.126  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10385/5247
+06-13 07:29:16.127  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10243/11712
+06-13 07:29:16.127  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10269/14809
+06-13 07:29:16.127  2335  2335 I NoBackGesture: Config changed: newConfig={1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40921 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff} lastReportedConfig={1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w508dp h1129dp 340dpi lrg long layoutCompatNeeded hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.4 s.40833 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff}
+06-13 07:29:16.127  1873  1902 D DisplayManagerService: Ignore redundant display event 266/2 to 10235/20453
+06-13 07:29:16.127  2335  2335 I NoBackGesture: NavbarController: newConfig={1.0 405mcc52mnc [en_IN,ko_KR] ldltr sw508dp w1129dp h508dp 340dpi lrg long layoutCompatNeeded hdr widecg land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} as.4 s.40921 fontWeightAdjustment=0 spnairtel gidffffffffffffffffffff} mTaskbarDelegate initialized=false willApplyConfigToNavbars=false navBarCount=1
+06-13 07:29:16.129  1873  1900 V WindowManager: Content Recording: Display 266 state was (1), is now (2), so update recording?
+06-13 07:29:16.129  1873  1873 W WindowTokenClientController: Can't find attached WindowTokenClient for android.window.WindowTokenClient@485def2
+06-13 07:29:16.130  1873  1900 V WindowManager: Content Recording: Display 266 has no content and is on, so start recording for state 2
+06-13 07:29:16.130  1296  2771 I BufferQueueDebug: [MirrorRoot#49947](this:0xb40000763bae0020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.130  1296  2771 I BufferQueueDebug: [Display 0 name="Built-in Screen"#43 (Mirror)#49948](this:0xb40000763bb06020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.131  2335  2335 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+06-13 07:29:16.132  1873  1900 V WindowManager: Content Recording: Apply transformations of shift 0 x 0, scale 0.27666667103767395 x 0.27666667103767395, crop (aka recorded content size) 2400 x 1080 for display 266; display has size 312 x 141; surface has size 664 x 300
+06-13 07:29:16.132 24274 24274 I ImeTracker: com.seoulentertainment.app.prerelease.debug:4f6122be: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-13 07:29:16.132  2335  2335 I QSModernPanelContainer: updateResources
+06-13 07:29:16.133  1873  2098 I ImeTracker: com.seoulentertainment.app.prerelease.debug:4f6122be: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-13 07:29:16.133  1873  1900 I MediaProjectionManagerService: Cannot log MediaProjectionTargetChanged atom due to null projection
+06-13 07:29:16.136  2335  2335 V MotionLayout: .(go/retraceme 9539a7d892d73e1bced70b7fdd44d428621fec4b4c25e722fc3e835863611016:50) transitionToStart 
+06-13 07:29:16.138  1873  1900 V WindowManager: Content Recording: Display 266 state was (2), is now (2), so update recording?
+06-13 07:29:16.139 24274 27258 E BLASTBufferQueue: [VRI[MainActivity]#1](f:0,a:4) Faking releaseBufferCallback from transactionCompleteCallback 8237
+06-13 07:29:16.141  1296  1296 I BufferQueueDebug: [Display 0 name="Built-in Screen"#43 (Mirror)#49948](this:0xb40000763bb06020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.141  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.142 24274 24274 D BLASTBufferQueue: [VRI[MainActivity]#1](f:0,a:4) update width=2400 height=1080 format=-3 mTransformHint=4
+06-13 07:29:16.143 24274 24303 D Surface : Surface::disconnect
+06-13 07:29:16.143 24274 24274 D BLASTBufferQueue: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#7](f:0,a:0) update width=2400 height=1080 format=4 mTransformHint=4
+06-13 07:29:16.145 24274 24274 W View    : requestLayout() improperly called by androidx.media3.ui.AspectRatioFrameLayout{47ec988 V.E...... ......ID 0,0-2400,1080 #7f0a01a5 app:id/exo_content_frame} during layout: running second layout pass
+06-13 07:29:16.145 24274 24274 W View    : requestLayout() improperly called by android.view.View{2936f21 V.ED..... ......I. 0,0-1080,2400 #7f0a01da app:id/extra_brightness_overlay} during layout: running second layout pass
+06-13 07:29:16.147 10110 10118 D GraphicBufferSource: got buffer with new dataSpace 0x103
+06-13 07:29:16.147 10110 10118 D C2NodeImpl: dataspace changed to 0x103 pixel format: 0x1
+06-13 07:29:16.149  2923 28349 D SimpleC2Component: Using output block pool with poolID 3411 => got 3411 - 0
+06-13 07:29:16.149  2923 28349 D SimpleC2Component: applied 2 configUpdates => BAD_INDEX (6)
+06-13 07:29:16.153  9669  9815 I SP      : Sync for content_cache succeeded in 39 ms: no changes
+06-13 07:29:16.153  9669  9815 I SP      : GC for 'content_cache' (10) with ttl of 0 ms took 0 ms (0/0/0)
+06-13 07:29:16.153  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.153  9669  9815 I SuperpacksManagerImpl: SuperpacksManagerImpl$19.onSyncSuccess():947 content_cache.sync() succeeded
+06-13 07:29:16.159 24274 24303 D BLASTBufferQueue: [VRI[MainActivity]#1](f:0,a:4) producer disconnected before acquireNextBufferLocked
+06-13 07:29:16.160  2335  2380 D BufferQueueConsumer: [](id:91f00001030,api:0,p:-1,c:2335) connect: controlledByApp=true
+06-13 07:29:16.162  1873  4292 I WindowManager: finishDrawing of orientation change: Window{b0f0140 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity} 165ms
+06-13 07:29:16.163  1296  1417 I BufferQueueDebug: [Transition Root: Display 0 name="Built-in Screen"#49949](this:0xb40000763bb06020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.165  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.167  1873  1899 V WindowManager: Sent Transition (#2884) createdAt=06-13 07:29:15.902 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = null, endAbsBounds = null, startRotation = 0, endRotation = 1, physicalDisplayChanged = false }, flags = 0, debugId = 2884 }
+06-13 07:29:16.167  2335  2335 I CarrierNetworkType: loadMotoRatMap carrierId 1961 show5gUCFor5gPlus false
+06-13 07:29:16.167  1873  1899 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+06-13 07:29:16.167  1873  1899 V WindowManager:     info={id=2884 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-13 07:29:16.167  1873  1899 V WindowManager:         {WCT{RemoteToken{c331b14 Task{afccc02 #15754 type=standard A=10390:com.seoulentertainment.app.prerelease.debug}}} m=CHANGE f=NONE p=WCT{RemoteToken{de6d46a DefaultTaskDisplayArea@39933151(displayId=0)}} pTaskId=-1 leash=Surface(name=Task=15754)/@0x3446068 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:0 taskParent=-1},
+06-13 07:29:16.167  1873  1899 V WindowManager:         {WCT{RemoteToken{de6d46a DefaultTaskDisplayArea@39933151(displayId=0)}} m=CHANGE f=NONE p=WCT{RemoteToken{bedff3a Display{#0 state=ON size=2400x1080 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0x173087 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},
+06-13 07:29:16.167  1873  1899 V WindowManager:         {WCT{RemoteToken{bedff3a Display{#0 state=ON size=2400x1080 ROTATION_90}}} m=CHANGE f=IS_DISPLAY|DISPLAY_HAS_ALERT_WINDOWS leash=Surface(name=WindowedMagnification:0:31)/@0x7c4aa0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1}
+06-13 07:29:16.167  1873  1899 V WindowManager:     ]}
+06-13 07:29:16.169  2335  5295 V WindowManagerShell: onTransitionReady(transaction=8044473984401)
+06-13 07:29:16.169  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.173  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.173 24274 24274 D Surface : Surface::disconnect
+06-13 07:29:16.173 24274 24274 D BLASTBufferQueue: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#6](f:0,a:0) destructor()
+06-13 07:29:16.173 24274 24274 D BufferQueueConsumer: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#49825(BLAST Consumer)pid:24274](id:5ed200000006,api:0,p:-1,c:24274) disconnect
+06-13 07:29:16.175  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.175 10110 28348 D CCodecBuffers: [c2.android.vp8.encoder#901:Output[N]] popFromStashAndRegister: at 217085042987us, output format changed to AMessage(what = 0x00000000) = {
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t bitrate = 10000000
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t bitrate-mode = 1
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   Rect crop(0, 0, 663, 299)
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t width = 664
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t color-standard = 4
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t color-range = 2
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t color-transfer = 3
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t frame-rate = 60
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t height = 300
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t intra-refresh-period = 0
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t level = 1
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t max-bitrate = 10000000
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   string mime = "video/x-vnd.on2.vp8"
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t profile = 1
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t video-qp-average = 0
+06-13 07:29:16.175 10110 28348 D CCodecBuffers:   int32_t android._dataspace = 281280512
+06-13 07:29:16.175 10110 28348 D CCodecBuffers: }
+06-13 07:29:16.175  2335  2335 D BufferQueueConsumer: [ImageReader-1x1f1m1-2335-407](id:91f0000102f,api:0,p:-1,c:2335) disconnect
+06-13 07:29:16.176  2335  2380 D BufferQueueConsumer: [ImageReader-36x36f1u2816m2-2335-490](id:91f00001030,api:0,p:-1,c:2335) disconnect
+06-13 07:29:16.176 10110 10121 W studio.screen.sharing: Display 0: AMediaCodec_dequeueOutputBuffer(..., 200000) returned -2
+06-13 07:29:16.177  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.178 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue first output frame, timeUs = 217085042987
+06-13 07:29:16.178 10110 10121 I MediaCodec: (0xb4000079a5dc2000) setParameters
+06-13 07:29:16.178 10110 10121 I MediaCodec: (0xb4000079a5dc2000) setParameters AMessage(what = 0x00000000) = {
+06-13 07:29:16.178 10110 10121 I MediaCodec:       int32_t request-sync = 0
+06-13 07:29:16.178 10110 10121 I MediaCodec:     }
+06-13 07:29:16.178 10110 28347 D CCodec  : ISConfig not changed
+06-13 07:29:16.180 10110 28347 D CCodecConfig: c2 config diff is   c2::u32 coding.request-sync-frame.value = 1
+06-13 07:29:16.185  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.186  2335  2380 D Bubbs.StackCtrl: Setting position to (112.000000, 484.518066).
+06-13 07:29:16.193 24274 24274 I CS3ExoPlayer: releasePlayer
+06-13 07:29:16.193 24274 24274 I PlayerView: Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-13 07:29:16.194  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.199  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.206  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.211  2335  2380 D BufferQueueConsumer: [](id:91f00001031,api:0,p:-1,c:2335) connect: controlledByApp=true
+06-13 07:29:16.215  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.218  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.219  2335  2380 D BufferQueueConsumer: [ImageReader-36x36f1u2816m2-2335-491](id:91f00001031,api:0,p:-1,c:2335) disconnect
+06-13 07:29:16.222  2335  2335 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+06-13 07:29:16.223  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.224  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.225  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.226  2335  2380 D Bubbs.StackCtrl: Setting position to (112.000000, 484.518066).
+06-13 07:29:16.228  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.231  2335  2380 W Bubbs.PAL: Only the active animation controller is allowed to start animations. Use PhysicsAnimationLayout#setActiveController to set the active animation controller.
+06-13 07:29:16.231  2335  2335 D BLASTBufferQueue: [VRI[FreeformPillView]#3245](f:0,a:1) destructor()
+06-13 07:29:16.231  2335  2335 D BufferQueueConsumer: [FreeformPillView#49823(BLAST Consumer)pid:2335](id:91f00001026,api:0,p:-1,c:2335) disconnect
+06-13 07:29:16.231  2335  2380 D Bubbs.StackCtrl: Setting position to (112.000000, 484.518066).
+06-13 07:29:16.231  2335  2380 W View    : requestLayout() improperly called by com.android.wm.shell.bubbles.animation.PhysicsAnimationLayout{1c1172d V.E...... ......ID 0,0-1080,2400} during layout: running second layout pass
+06-13 07:29:16.231  2335  2380 W View    : requestLayout() improperly called by com.android.wm.shell.common.bubbles.DismissCircleView{65f045 V.E...... ......I. 0,0-0,0 #7f0a0339 app:id/dismiss_view} during layout: running second layout pass
+06-13 07:29:16.232  2335  2380 V WindowManagerShell: onTransitionReady (#2884) android.os.BinderProxy@a1052c3: {id=2884 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@3ed3f66} m=CHANGE f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@43942a7} pTaskId=-1 leash=Surface(name=Task=15754)/@0xf75bbdf sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@2da7354} m=CHANGE f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@d1ee2fd} leash=Surface(name=DefaultTaskDisplayArea)/@0x1d9202c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bfdebf2} m=CHANGE f=IS_DISPLAY|DISPLAY_HAS_ALERT_WINDOWS leash=Surface(name=WindowedMagnification:0:31)/@0xf484af5 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1 snapshot=Surface(name=RotationLayer)/@0x71cc08a}]}
+06-13 07:29:16.232  2335  2380 V WindowManagerShell: Playing animation for (#2884) android.os.BinderProxy@a1052c3@0
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.taskview.TaskViewTransitions@9ac3b42
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@6369c62
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@eb2a1f3
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@4592eb0
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@252b129
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@de61cae
+06-13 07:29:16.232  2335  2380 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@44b6a4f
+06-13 07:29:16.232  2335  2380 D ShellSplitScreen: startAnimation: transition=2884 isSplitActive=false
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@69a85dc
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@8bc36e5
+06-13 07:29:16.232  2335  2335 V MotoExtHwManager: disableGripSuppress edge = 0, leftStart = -1, leftEnd = -1, rightStart = -1, rightEnd = -1, TOKEN = motorola.core_services.misc.MotoExtHwManager$RemoteCallback@10d732c by (com.android.systemui)
+06-13 07:29:16.232  2335  2380 V WindowManagerShell: start default transition animation, info = {id=2884 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@3ed3f66} m=CHANGE f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@43942a7} pTaskId=-1 leash=Surface(name=Task=15754)/@0xf75bbdf sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@2da7354} m=CHANGE f=NONE p=WCT{android.window.IWindowContainerToken$Stub$Proxy@d1ee2fd} leash=Surface(name=DefaultTaskDisplayArea)/@0x1d9202c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bfdebf2} m=CHANGE f=IS_DISPLAY|DISPLAY_HAS_ALERT_WINDOWS leash=Surface(name=WindowedMagnification:0:31)/@0xf484af5 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) d=0 r=0->1:-1 snapshot=Surface(name=RotationLayer)/@0x71cc08a}]}
+06-13 07:29:16.232  2335  2380 V WindowManagerShell: Display is changing, resolve the animation hint.
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:   task 15754 isn't requesting seamless, so not seamless.
+06-13 07:29:16.232  2335  2380 V WindowManagerShell:   display has system alert windows, so not seamless.
+06-13 07:29:16.233  1296  2463 I BufferQueueDebug: [Animation leash of screenshot rotation#49950](this:0xb40000763bb14020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.234  1296  2463 I SurfaceFlinger: onHandleDestroyed: name=SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#49825, layerId=49825, parentId=0
+06-13 07:29:16.234  1873  1896 I WindowManager: finishDrawing of orientation change: Window{b1b5b41 u0 FreeformPillView} 238ms
+06-13 07:29:16.234  1296  2771 I BufferQueueDebug: [BackColorSurface#49951](this:0xb40000763bb17820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.235  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=FreeformPillView#49823, layerId=49823, parentId=0
+06-13 07:29:16.235  1296  2463 I SurfaceFlinger: onHandleDestroyed: name=SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49824, layerId=49824, parentId=0
+06-13 07:29:16.235  1296  2463 I SurfaceFlinger: onHandleDestroyed: name=Background for SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49826, layerId=49826, parentId=0
+06-13 07:29:16.236  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.243  2335  2380 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@8bc36e5
+06-13 07:29:16.247  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.249  1296  1296 I BufferQueueDebug: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#49825](this:0xb40000763baca020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.249  1296  1296 I BufferQueueDebug: [Background for SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49826](this:0xb40000763bacd820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.249  1296  1296 I BufferQueueDebug: [FreeformPillView#49823](this:0xb40000763bad1020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.250  1296  1296 I BufferQueueDebug: [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#49824](this:0xb40000763bad4820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.250  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.253  1201  1329 I hwcomposer: [HWCDisplay] (0) setColorTransform hint:1 ok:0  
+06-13 07:29:16.253  1296  1296 W HwcComposer: command 0x2000000 generated error 8
+06-13 07:29:16.254  1296  2463 I BufferQueueDebug: [Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49952](this:0xb40000763bad1020,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.258  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.259  1296  2084 I BufferQueueDebug: [Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49953](this:0xb40000763bad4820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.261  2335  2335 D BLASTBufferQueue: [VRI[StatusBar]#3](f:0,a:1) update width=2400 height=60 format=-3 mTransformHint=4
+06-13 07:29:16.263  2335  2457 D Surface : Surface::disconnect
+06-13 07:29:16.264  1296  1417 I BufferQueueDebug: [Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49954](this:0xb40000763bb1e820,id:-1,api:0,p:-1,c:-1) BufferQueue core=(1296:/system/bin/surfaceflinger)
+06-13 07:29:16.265  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.266  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:16.266  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:16.268  2335  2335 D BufferQueueConsumer: [](id:91f00001032,api:0,p:-1,c:2335) connect: controlledByApp=true
+06-13 07:29:16.273  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.275  1873  1904 W BoostOptController: not supported hint: 118
+06-13 07:29:16.281  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.283  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.284  2335  2457 D BLASTBufferQueue: [VRI[StatusBar]#3](f:0,a:2) producer disconnected before acquireNextBufferLocked
+06-13 07:29:16.291  1296  1296 I BufferQueueProducer: [StatusBar#90](this:0xb400007638eb3020,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=0.06 dur=16240.28 max=16240.28 min=16240.28
+06-13 07:29:16.292  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.301  1873  2019 W UserManagerService: Requested status bar icon for non-badged user 0
+06-13 07:29:16.309  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.310  2335  2335 V MotoExtHwManager: disableGripSuppress edge = 0, leftStart = -1, leftEnd = -1, rightStart = -1, rightEnd = -1, TOKEN = motorola.core_services.misc.MotoExtHwManager$RemoteCallback@10d732c by (com.android.systemui)
+06-13 07:29:16.317  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.325  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.333  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.334  2335  2335 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+06-13 07:29:16.334  2335  2335 V MotoExtHwManager: disableGripSuppress edge = 0, leftStart = -1, leftEnd = -1, rightStart = -1, rightEnd = -1, TOKEN = motorola.core_services.misc.MotoExtHwManager$RemoteCallback@10d732c by (com.android.systemui)
+06-13 07:29:16.340  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.340  2335  2335 V MotoExtHwManager: disableGripSuppress edge = 0, leftStart = -1, leftEnd = -1, rightStart = -1, rightEnd = -1, TOKEN = motorola.core_services.misc.MotoExtHwManager$RemoteCallback@10d732c by (com.android.systemui)
+06-13 07:29:16.342  2335  2335 V MotoExtHwManager: disableGripSuppress edge = 0, leftStart = -1, leftEnd = -1, rightStart = -1, rightEnd = -1, TOKEN = motorola.core_services.misc.MotoExtHwManager$RemoteCallback@10d732c by (com.android.systemui)
+06-13 07:29:16.344  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.344  2335  2335 D DefaultDeviceEntrySection: isUdfpsSupported=false
+06-13 07:29:16.347  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.356  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.361  1255  1309 I mtkpower@impl: [setMode] type:6, enabled:1
+06-13 07:29:16.361  1255  1309 E mtkpower@impl: [setMode] unknown type
+06-13 07:29:16.365  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.373  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.373  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.380  1873  2098 I ImeTracker: com.seoulentertainment.app.prerelease.debug:93d95d67: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+06-13 07:29:16.380  1873  2098 I ImeTracker: com.seoulentertainment.app.prerelease.debug:93d95d67: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-13 07:29:16.382  1207  3010 D C2MtkComponentStore: setDmaBufUsage: usage 5, flags 0, heapName mtk_mm for decoder.
+06-13 07:29:16.385  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+06-13 07:29:16.385  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.386  9669  9669 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():127 repeatCheckTimes = 0, locked = false
+06-13 07:29:16.387  9669  9669 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.seoulentertainment.app.prerelease.debug, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+06-13 07:29:16.387  9669  9669 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():326 Null input view, cannot update padding!
+06-13 07:29:16.388  9669  9669 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():127 repeatCheckTimes = 1, locked = false
+06-13 07:29:16.389  1873  1896 W PackageConfigPersister: App-specific configuration not found for packageName: com.seoulentertainment.app.prerelease.debug and userId: 0
+06-13 07:29:16.395  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.406  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.417  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.431  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.444  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.453  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.467  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.483  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.493  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49952, layerId=49952, parentId=0
+06-13 07:29:16.493  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49954, layerId=49954, parentId=0
+06-13 07:29:16.493  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49953, layerId=49953, parentId=0
+06-13 07:29:16.493  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.506  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49952](this:0xb40000763bad1020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.506  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49953](this:0xb40000763bad4820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.506  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49954](this:0xb40000763bb1e820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.507  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.529  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.541  2335  2380 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#2884) android.os.BinderProxy@a1052c3@0
+06-13 07:29:16.543  1873  2019 D PowerManagerService: nativeSetPowerMode ret:false mode:17 enabled:false duration ms: 0
+06-13 07:29:16.543  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.546  1296  1418 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49931, layerId=49931, parentId=0
+06-13 07:29:16.546  1873  1899 V WindowManager: Finish Transition (#2884): created at 06-13 07:29:15.902 collect-started=0.036ms request-sent=0.126ms started=147.67ms ready=150.022ms sent=263.793ms finished=640.924ms
+06-13 07:29:16.547  1296  1418 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49930, layerId=49930, parentId=0
+06-13 07:29:16.547  1296  1418 I SurfaceFlinger: onHandleDestroyed: name=Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49929, layerId=49929, parentId=0
+06-13 07:29:16.548  2335  2380 V WindowManagerShell: Track 0 became idle
+06-13 07:29:16.549  2335  2380 V WindowManagerShell: All active transition animations finished
+06-13 07:29:16.555  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{fdafd68 type=2038 android.os.BinderProxy@ccf4102})/@0x2f0e87b - animation-leash of token_transform#49929](this:0xb40000763b6a9020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.555  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{f45c9b9 type=2019 android.os.BinderProxy@2ce4403})/@0x85b6ef1 - animation-leash of token_transform#49930](this:0xb40000763b845820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.555  1296  1296 I BufferQueueDebug: [Surface(name=WindowToken{e8a300f type=2000 android.os.BinderProxy@7a110e9})/@0x89b9157 - animation-leash of token_transform#49931](this:0xb40000763baa1820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.555  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Transition Root: Display 0 name="Built-in Screen"#49949, layerId=49949, parentId=0
+06-13 07:29:16.555  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=RotationLayer#49932, layerId=49932, parentId=0
+06-13 07:29:16.555  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=BackColorSurface#49951, layerId=49951, parentId=0
+06-13 07:29:16.555  1296  1296 I SurfaceFlinger: onHandleDestroyed: name=Animation leash of screenshot rotation#49950, layerId=49950, parentId=0
+06-13 07:29:16.555  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.571  1296  1296 I BufferQueueDebug: [RotationLayer#49932](this:0xb40000763bae3820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.571  1296  1296 I BufferQueueDebug: [Transition Root: Display 0 name="Built-in Screen"#49949](this:0xb40000763bb06020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.571  1296  1296 I BufferQueueDebug: [Animation leash of screenshot rotation#49950](this:0xb40000763bb14020,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.571  1296  1296 I BufferQueueDebug: [BackColorSurface#49951](this:0xb40000763bb17820,id:-1,api:0,p:-1,c:1296) onDestructor()
+06-13 07:29:16.572  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.591  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.603  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.614  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.630  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.642  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.658  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.671  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.682  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.692  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.703  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.720  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.729  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.731  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:16.731  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:87
+06-13 07:29:16.732  1255  1344 I libPowerHal: [updateFPS] pid(24274) : -1 => 90
+06-13 07:29:16.732  1255  1374 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:24274, uid:10390, fps:90
+06-13 07:29:16.733  1255  1374 I UxUtility: notifyForegroundApp pack:com.seoulentertainment.app.prerelease.debug, uid:10390
+06-13 07:29:16.733  1255  1374 I TouchUtility: notifyAppState error = NULL
+06-13 07:29:16.738  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=84.73 dur=1003.15 max=30.91 min=6.22
+06-13 07:29:16.739  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.750  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:86.747475,dur:1002.91,max:24.91,min:6.93  
+06-13 07:29:16.752  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.758  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=86.83 dur=1013.49 max=27.62 min=5.89
+06-13 07:29:16.762  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.776  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.780  2308  2308 D android.hardware.wifi@1.0-service-lazy: WifiRequest::create vendor command to iface 37, vendor_id=0x1a11, subcmd=0x0002, res=0
+06-13 07:29:16.781  2308  2308 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+06-13 07:29:16.781  2308  2308 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+06-13 07:29:16.781  2308  2308 I WifiHAL : feature_set=0x8488141a
+06-13 07:29:16.783  1873  1873 D WiFiBlocklistController: Wifi onCapabilitiesChanged
+06-13 07:29:16.783  1873  2150 I EnhancedConnectivity: [DataStallService] NetworkCallback  isDataStallNetwork=false isLabCard=false
+06-13 07:29:16.785  1873  1873 D WiFiBlocklistController: Default net onCapabilitiesChanged
+06-13 07:29:16.786  1873  1873 D WiFiBlocklistController: updateDefaultNet:147
+06-13 07:29:16.786  1873  1873 D WiFiBlocklistController: mayUpdateNotification: shouldShow=false,UidsBlocked=false, net info=net:147,ifName=wlan0,securityType=2,isDefault=true,ssid="AirFiber-oBnaQ9",notificationId=0
+06-13 07:29:16.786  1873  2114 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-13 07:29:16.787  4140  7438 I ModemStats: [DataStallDetectService] onCapabilitiesChanged networkCapabilities=[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=60000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /192.168.31.205, Security type: 2, Supplicant state: COMPLETED, Wi-Fi standard: 11ac, RSSI: -54, Link speed: 351Mbps, Tx Link speed: 351Mbps, Max Supported Tx Link speed: 433Mbps, Calculated Tx : 0Mbps, Rx Link speed: 433Mbps, Max Supported Rx Link speed: 433Mbps, Calculated Rx : 0Mbps, Frequency: 5220MHz, Net ID: -1, Metered hint: false, score: 100, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -54 UnderlyingNetworks: Null]
+06-13 07:29:16.788  4140  7438 I ModemStats: [DataStallDetectService] onCapabilitiesChanged NET_CAPABILITY_VALIDATED=true
+06-13 07:29:16.788  4140  7438 I ModemStats: [DataStallDetectService] onCapabilitiesChanged mDataStallManager.mDataStallInstance=null
+06-13 07:29:16.788  4140  7438 I ModemStats: [DataStallDetectService] onCapabilitiesChanged mDataStallSmart5gManager.mDataStallInstance=null
+06-13 07:29:16.790  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.791 16191 16205 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-13 07:29:16.791 16191 16205 W Binder  : reply too large data on java level: InterfaceDescriptor = null, code = 1
+06-13 07:29:16.791 16191 16205 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+06-13 07:29:16.792  4573  4843 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[b79140b3-8f72]>Handler" thread_id=245 ]
+06-13 07:29:16.794  4573  4761 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=236 ]
+06-13 07:29:16.796 18424 18550 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-13 07:29:16.802  1873  2121 D ConnectivityService: NetReassign [no changes] [c 1] [a 1] [i 1]
+06-13 07:29:16.803  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.804 16191 26990 I NearbyMediums: Wifi changed new SSID: "AirFiber-oBnaQ9"
+06-13 07:29:16.804 16191 26990 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+06-13 07:29:16.815  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.829  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.842  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.854  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.865  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.877  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.888  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.900  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.917  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.929  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.939  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.952  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.961  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.964 24274 28338 D CloudflareKiller: Loading webview to solve cloudflare for https://embed69.org/f/tt39184653-1x01. Old clearance: VY_wF0F6Tb_xUx.bBZbwls6h92bqJAzYJQK2P5CZp.M-1781315138-1.2.1.1-NJ6dQHIHe0KjF.yKeWqPpkmm2L3Qb_NfIDmvIMWEw48UtnDx2KEyd6njZFXLcjeRtPIXh7qLyn81w67aDfr29kGeIEhYT95EJ75BLLL2mc49CmrHG9Oo2Ohj1lwPGIWn2dNks20267t.M4ZhTAfItwN8d04OSDkUDgMAFarTKe1c_epxjjbH4GsACL3XUmiSOeXdCDG0QPyF1GbPYQW1_zgMA_qy9KCw8w20coocBv7.LQM9NpyvrffNMsgPZsUTd3dTPnP.Kis4SxvYNxPV1ix7b2yDYm.ux3rmbFomrfqnX.h_AqxawLUvaC2StONIrJ4JM20DAMvHj3XVrngkyg
+06-13 07:29:16.965 24274 28338 I WebViewResolver: Initial web-view request: https://embed69.org/f/tt39184653-1x01
+06-13 07:29:16.974  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.989  1873  2780 D ConnectivityService: requestNetwork for uid/pid:10390/24274 activeRequest: null callbackRequest: 41505 [NetworkRequest [ REQUEST id=41506, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10390 RequestorUid: 10390 RequestorPkg: com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+06-13 07:29:16.994  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:16.994  1873  2114 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41506, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10390 RequestorUid: 10390 RequestorPkg: com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]
+06-13 07:29:16.995  1873  2114 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41506, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10390 RequestorUid: 10390 RequestorPkg: com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]
+06-13 07:29:16.995  1873  2114 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=41506, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10390 RequestorUid: 10390 RequestorPkg: com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]
+06-13 07:29:16.995  1873  2114 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=41506, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10390 RequestorUid: 10390 RequestorPkg: com.seoulentertainment.app.prerelease.debug UnderlyingNetworks: Null] ]
+06-13 07:29:16.996  1873  2121 D ConnectivityService: NetReassign [41506 : null ΓåÆ 147] [c 1] [a 1] [i 3]
+06-13 07:29:17.002  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.002  1873  2121 D ConnectivityService: NetReassign [no changes] [c 1] [a 2] [i 3]
+06-13 07:29:17.010  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.014  1873  5099 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@4f4b7234 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-13 07:29:17.017  1873  1910 W MotoBatteryCareService: uid: 10390 pkgName:com.seoulentertainment.app.prerelease.debug come to foreground
+06-13 07:29:17.021 24274 26380 I WebViewResolver: Loading WebView URL: https://embed69.org/f/tt39184653-1x01
+06-13 07:29:17.026  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.028 32099 32099 D Zygote  : Forked child process 28377
+06-13 07:29:17.032  1873  5099 D ActivityManager: unfreezing ProcessRecord{70e5bb6 30777:com.google.android.gms/u0a210}, reason = unfreezeTemporarily, adj = 925, adjType = cch-empty, adjSource = null
+06-13 07:29:17.036 28377 28377 E libc    : SetHeapTaggingLevel: re-enabling tagging after it was disabled is not supported
+06-13 07:29:17.036  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.041  1873  5099 D ActivityManager: sync unfroze 30777 com.google.android.gms for 27
+06-13 07:29:17.043 28377 28377 I ocessService0:1: Using generational CollectorTypeCMC GC.
+06-13 07:29:17.045  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.048  1873  1913 I ActivityManager: Start proc 28377:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0i167 for  {com.seoulentertainment.app.prerelease.debug/org.chromium.content.app.SandboxedProcessService0:1}
+06-13 07:29:17.051 28377 28377 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-13 07:29:17.064  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.071 30777 30777 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+06-13 07:29:17.071 30777 30777 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+06-13 07:29:17.072  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.079 28377 28377 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+06-13 07:29:17.079 28377 28377 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+06-13 07:29:17.084 28377 28377 I cr_WebViewApkApp: version=150.0.7871.13 (787101313) minSdkVersion=29 processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 splits=<none>
+06-13 07:29:17.085 28377 28377 I Typeface: updateThemeFont new=RobotoSlab-Regular;old=sans-serif;new=RobotoSlab-Stacked;old=
+06-13 07:29:17.085  1873  2019 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 99167. pid: 28377
+06-13 07:29:17.086  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.086 28377 28377 I cr_ChildProcessService: Creating new ChildProcessService pid=28377
+06-13 07:29:17.103  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.105 28377 28388 I cr_LibraryLoader: Successfully loaded native library
+06-13 07:29:17.108 28377 28388 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+06-13 07:29:17.109 28377 28388 W chromium: [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+06-13 07:29:17.115  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.124 28377 28388 W chromium: [WARNING:content/child/runtime_features.cc:541] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+06-13 07:29:17.124 28377 28388 W chromium: [WARNING:content/child/runtime_features.cc:566] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+06-13 07:29:17.124 28377 28388 W chromium: [WARNING:content/child/runtime_features.cc:587] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+06-13 07:29:17.126  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.134  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.145  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.154  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.156  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=82.41 dur=1007.14 max=23.08 min=7.10
+06-13 07:29:17.168  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.175  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.180 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 84 output frames in last 1001 ms, latest timeUs 217086051455, flags 0
+06-13 07:29:17.182  1873  1873 I EnhancedConnectivity: [DataStallService] isPoorSignal = false
+06-13 07:29:17.185  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.196  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.205  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.207 24274 24274 E WebViewResolver: onReceivedHttpError: url=https://embed69.org/f/tt39184653-1x01, code=403, msg=OK
+06-13 07:29:17.217  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.219 24274 26380 I WebViewResolver: Loading WebView URL: https://embed69.org/cdn-cgi/styles/cf.errors.css
+06-13 07:29:17.225 24274 24274 I WebViewResolver: onPageStarted: https://embed69.org/f/tt39184653-1x01
+06-13 07:29:17.225 24274 24274 E WebViewResolver: onReceivedHttpError: url=https://embed69.org/cdn-cgi/styles/cf.errors.css, code=404, msg=Not Found
+06-13 07:29:17.227  1255  1309 I mtkpower@impl: [setMode] type:6, enabled:0
+06-13 07:29:17.227  1255  1309 E mtkpower@impl: [setMode] unknown type
+06-13 07:29:17.228  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.240  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.248 24274 24274 I WebViewResolver: onPageFinished: https://embed69.org/f/tt39184653-1x01
+06-13 07:29:17.249 24274 26383 I WebViewResolver: Loading WebView URL: https://embed69.org/cdn-cgi/challenge-platform/scripts/jsd/main.js
+06-13 07:29:17.250 24274 26380 I WebViewResolver: Loading WebView URL: https://embed69.org/favicon.ico
+06-13 07:29:17.251  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.253 24274 24274 I WebViewResolver: Page Title: "Attention Required! | Cloudflare"
+06-13 07:29:17.253 24274 24274 I WebViewResolver: Page HTML: "\u003Chtml class=\"no-js\" lang=\"en-US\">\u003C!--\u003C![endif]-->\u003Chead>\n\u003Ctitle>Attention Required! | Cloudflare\u003C/title>\n\u003Cmeta charset=\"UTF-8\">\n\u003Cmeta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n\u003Cmeta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\">\n\u003Cmeta name=\"robots\" content=\"noindex, nofollow\">\n\u003Cmeta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n\u003Clink rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/cf.errors.css\">\n\u003C!--[if lt IE 9]>\u003Clink rel=\"stylesheet\" id='cf_styles-ie-css' href=\"/cdn-cgi/styles/cf.errors.ie.css\" />\u003C![endif]-->\n\u003Cstyle>body{margin:0;padding:0}\u003C/style>\n\n\n\u003C!--[if gte IE 10]>\u003C!-->\n\u003Cscript>\n  if (!navigator.cookieEnabled) {\n    window.addEventListener('DOMContentLoaded', function () {\n      var cookieEl = document.getElementById('cookie-alert');\n      cookieEl.style.display = 'block';\n    })\n  }\n\u003C/script>\n\u003C!--\u003C![endif]-->\n\n\u003C/head>\n\u003Cbody>\n  \u003Cdiv id=\"cf-wrapper\">\n    \u003Cdiv class=\"cf-alert cf-alert-error cf-cookie-error\" id=\"cookie-alert\" data-translate=\"enable_cookies\">Please enable cookies.\u003C/div>\n    \u003Cdiv id=\"cf-error-details\" class=\"cf-error-details-wrapper\">\n      \u003Cdiv class=\"cf-wrapper cf-header cf-error-overview\">\n        \u003Ch1 data-translate=\"block_headline\">Sorry, you have been blocked\u003C/h1>\n        \u003Ch2 class=\"cf-subheadline\">\u003Cspan data-translate=\"unable_to_access\">You are unable to access\u003C/span> embed69.org\u003C/h2>\n      \u003C/div>\u003C!-- /.header -->\n\n      \u003Cdiv class=\"cf-section cf-highlight\">\n        \u003Cdiv class=\"cf-wrapper\">\n          \u003Cdiv class=\"cf-screenshot-container cf-screenshot-full\">\n            \n              \u003Cspan class=\"cf-no-screenshot error\">\u003C/span>\n            \n          \u003C/div>\n        \u003C/div>\n      \u003C/div>\u003C!-- /.captcha-container -->\n\n      \u003Cdiv class=\"cf-section cf-wrapper\">\n        \u003Cdiv class=\"cf-columns two\">\n          \u003Cdiv class=\"cf-column\">\n            \u003Ch2 data-translate=\"blocked_why_headline\">Why have I been blocked?\u003C/h2>\n\n            \u003Cp data-translate=\"blocked_why_detail\">This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\u003C/p>\n          \u003C/div>\n\n          \u003Cdiv class=\"cf-column\">\n            \u003Ch2 data-translate=\"blocked_resolve_headline\">What can I do to resolve this?\u003C/h2>\n\n            \u003Cp data-translate=\"blocked_resolve_detail\">You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\u003C/p>\n          \u003C/div>\n        \u003C/div>\n      \u003C/div>\u003C!-- /.section -->\n\n      \u003Cdiv class=\"cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300\">\n    \u003Cp class=\"text-13\">\n      \u003Cspan class=\"cf-footer-item sm:block sm:mb-1\">Cloudflare Ray ID: \u003Cstrong class=\"font-semibold\">a0ad7eb80b80fd96\u003C/strong>\u003C/span>\n      \u003Cspan class=\"cf-footer-separator sm:hidden\">ΓÇó\u003C/span>\n      \u003Cspan id=\"cf-footer-item-ip\" class=\"cf-footer-item sm:block sm:mb-1\">\n        Your IP:\n        \u003Cbutton type=\"button\" id=\"cf-footer-ip-reveal\" class=\"cf-footer-ip-reveal-btn\">Click to reveal\u003C/button>\n        \u003Cspan class=\"hidden\" id=\"cf-footer-ip\">2409:40e4:1086:f235:f453:2506:d8da:354b\u003C/span>\n        \u003Cspan class=\"cf-footer-separator sm:hidden\">ΓÇó\u003C/span>\n      \u003C/span>\n      \u003C
+06-13 07:29:17.256 24274 24274 E WebViewResolver: onReceivedHttpError: url=https://embed69.org/favicon.ico, code=404, msg=Not Found
+06-13 07:29:17.266  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.284  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.301 16191 26990 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+06-13 07:29:17.306  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.330  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.353  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.377  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.399  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.418  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.441  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.458  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.472  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.486  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.500  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.511  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.522  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.533  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.538 24274 26380 I WebViewResolver: Loading WebView URL: https://embed69.org/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8fc8ed1d8752/0.5935042214154429:1781312723:h82p3JibhJeaol8ePaHMV7Uu-XDuGLmShEu68DrfxEQ/a0ad7eb80b80fd96
+06-13 07:29:17.543  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.557  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.575  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.589  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.604  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.619  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.643  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.668  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.691  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.714  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.732  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:17.732  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:71
+06-13 07:29:17.737  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.757  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:69.547684,dur:1006.50,max:25.56,min:7.21  
+06-13 07:29:17.760  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=69.51 dur=1021.41 max=25.34 min=7.56
+06-13 07:29:17.762  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.782  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=68.37 dur=1023.85 max=25.71 min=5.82
+06-13 07:29:17.787  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.810  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.834  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.857  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.880  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.904  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.931  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.956  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:17.982  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.007  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.031  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.055  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.079  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.105  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.129  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.155  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.160  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=52.80 dur=1003.75 max=26.12 min=7.50
+06-13 07:29:18.174  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.187 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 54 output frames in last 1007 ms, latest timeUs 217087073410, flags 0
+06-13 07:29:18.193  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.219  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.243  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.269  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.293  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.319  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.345  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.370  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.396  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.422  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.448  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.474  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.500  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.526  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.551  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.578  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.602  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.627  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.652  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.677  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.702  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.726  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.732  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:18.732  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:40
+06-13 07:29:18.732  1255  1344 I libPowerHal: [updateFPS] pid(24274) : 90 => 60
+06-13 07:29:18.733  1255  1374 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:24274, uid:10390, fps:60
+06-13 07:29:18.734  1255  1374 I UxUtility: notifyForegroundApp pack:com.seoulentertainment.app.prerelease.debug, uid:10390
+06-13 07:29:18.735  1255  1374 I TouchUtility: notifyAppState error = NULL
+06-13 07:29:18.751  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.773  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:40.341274,dur:1016.33,max:26.58,min:19.17  
+06-13 07:29:18.777  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=40.31 dur=1017.06 max=27.00 min=18.55
+06-13 07:29:18.778  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.798  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=40.32 dur=1016.79 max=26.77 min=19.21
+06-13 07:29:18.803  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.829  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.855  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.881  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.905  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.930  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.955  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:18.980  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.005  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.030  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.056  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.080  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.105  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.130  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.155  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.180  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.185  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=40.00 dur=1025.04 max=27.46 min=18.67
+06-13 07:29:19.197 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 40 output frames in last 1010 ms, latest timeUs 217088079611, flags 0
+06-13 07:29:19.205  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.229  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.254  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.281  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.306  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.332  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.358  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.384  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.409  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.434  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.459  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.485  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.510  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.536  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.561  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.586  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.606  1873  2071 D PowerManagerService: nativeAcquireSuspendBlocker name:PowerManagerService.WakeLocks duration ms: 4
+06-13 07:29:19.609 16191 16292 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+06-13 07:29:19.611  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.614 16191 28020 W SystemServiceRegistry: No service published for: wifirtt
+06-13 07:29:19.623  1533  1533 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-13 07:29:19.628  1533  1533 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-13 07:29:19.631  1533  1533 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-13 07:29:19.634  2308  2321 D WifiHAL : event received NL80211_CMD_TRIGGER_SCAN
+06-13 07:29:19.637  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.662  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.687  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.711  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.732  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:19.732  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:39
+06-13 07:29:19.735  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.761  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.781  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:39.687836,dur:1007.87,max:26.76,min:23.92  
+06-13 07:29:19.784  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=39.69 dur=1007.69 max=26.40 min=23.49
+06-13 07:29:19.786  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.804  2308  2308 D android.hardware.wifi@1.0-service-lazy: WifiRequest::create vendor command to iface 37, vendor_id=0x1a11, subcmd=0x0002, res=0
+06-13 07:29:19.804  2308  2308 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+06-13 07:29:19.804  2308  2308 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+06-13 07:29:19.804  2308  2308 I WifiHAL : feature_set=0x8488141a
+06-13 07:29:19.807  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.66 dur=1008.50 max=26.89 min=23.75
+06-13 07:29:19.807  1873  2114 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-13 07:29:19.811  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.837  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.861  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.887  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.913  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.913  1207 12117 W C2BqBuffer: last successful dequeue was 890662580 us ago, 41099 consecutive failures
+06-13 07:29:19.938  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.962  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:19.987  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.012  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.037  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.062  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.087  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.113  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.139  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.163  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.188  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.194  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.66 dur=1008.63 max=27.12 min=23.35
+06-13 07:29:20.205 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 40 output frames in last 1007 ms, latest timeUs 217089087298, flags 0
+06-13 07:29:20.213  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.238  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.262  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.288  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.313  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.339  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.365  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.389  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.414  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.439  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.466  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.491  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.515  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.541  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.554  2308  2321 D WifiHAL : event received NL80211_CMD_NEW_SCAN_RESULTS
+06-13 07:29:20.555  1873  5099 D WifiNl80211Manager: Scan result ready event
+06-13 07:29:20.555  1873  5099 D WifiNative: Scan result ready event
+06-13 07:29:20.556  2474  2803 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 37 up
+06-13 07:29:20.562 16191 16199 I WifiScanner: onFullResults
+06-13 07:29:20.562 16191 16205 I WifiScanner: onFullResults
+06-13 07:29:20.568  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.569  2308  2308 D android.hardware.wifi@1.0-service-lazy: WifiRequest::create vendor command to iface 37, vendor_id=0x1a11, subcmd=0x0002, res=0
+06-13 07:29:20.570  2308  2308 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+06-13 07:29:20.570  2308  2308 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+06-13 07:29:20.570  2308  2308 I WifiHAL : feature_set=0x8488141a
+06-13 07:29:20.573  1873  2114 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-13 07:29:20.575  1873  2019 D PowerManagerService: nativeReleaseSuspendBlocker name:PowerManagerService.WakeLocks duration ms: 1
+06-13 07:29:20.593  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.618  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.644  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.668  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.694  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.720  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.732  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:20.732  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:39
+06-13 07:29:20.744  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.746  2923  2948 D BufferPoolAccessor2.0: bufferpool2 0xb400007d5104da28 : 0(0 size) total buffers - 0(0 size) used buffers - 26/123 (recycle/alloc) - 97/123 (fetch/transfer)
+06-13 07:29:20.747  2923  2948 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+06-13 07:29:20.771  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.792  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:39.582157,dur:1010.56,max:26.76,min:23.69  
+06-13 07:29:20.794  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=39.60 dur=1010.01 max=26.52 min=24.10
+06-13 07:29:20.796  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.816  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.62 dur=1009.53 max=26.84 min=23.76
+06-13 07:29:20.821  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.846  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.871  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.895  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.920  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.946  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.972  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:20.997  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.022  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.047  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.073  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.098  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.124  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.149  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.163  2923 28349 D BufferPoolAccessor2.0: bufferpool2 0xb400007d5104dc28 : 53(12498 size) total buffers - 1(243 size) used buffers - 164/256 (recycle/alloc) - 124/255 (fetch/transfer)
+06-13 07:29:21.174  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.200  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.205  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.54 dur=1011.54 max=27.37 min=22.81
+06-13 07:29:21.217 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 40 output frames in last 1012 ms, latest timeUs 217090099294, flags 0
+06-13 07:29:21.225  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.250  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.275  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.300  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.325  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.350  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.374  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.400  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.426  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.450  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.473  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.499  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.524  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.551  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.576  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.602  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.626  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.651  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.678  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.702  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.728  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.732  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:21.733  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:39
+06-13 07:29:21.751  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.778  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.798  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:39.736015,dur:1006.64,max:26.73,min:22.96  
+06-13 07:29:21.801  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=39.73 dur=1006.73 max=26.50 min=22.79
+06-13 07:29:21.803  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.824  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.71 dur=1007.32 max=26.75 min=23.04
+06-13 07:29:21.829  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.854  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.878  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.903  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.927  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.952  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:21.978  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.002  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.028  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.053  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.079  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.105  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.129  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.154  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.180  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.205  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.210  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.81 dur=1004.68 max=27.08 min=23.18
+06-13 07:29:22.222 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 40 output frames in last 1004 ms, latest timeUs 217091104251, flags 0
+06-13 07:29:22.230  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.255  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.281  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.303  1873  1873 I EnhancedConnectivity: [DataStallService] isPoorSignal = false
+06-13 07:29:22.305  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.329  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.355  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.381  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.406  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.432  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.457  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.482  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.506  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.532  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.557  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.582  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.608  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.634  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.660  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.686  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.710  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.733  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:22.733  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:39
+06-13 07:29:22.736  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.759  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.784  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.806  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:39.709660,dur:1007.31,max:26.94,min:23.98  
+06-13 07:29:22.808  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=39.70 dur=1007.47 max=26.99 min=24.01
+06-13 07:29:22.810  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.820  2308  2308 D android.hardware.wifi@1.0-service-lazy: WifiRequest::create vendor command to iface 37, vendor_id=0x1a11, subcmd=0x0002, res=0
+06-13 07:29:22.821  2308  2308 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+06-13 07:29:22.821  2308  2308 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+06-13 07:29:22.821  2308  2308 I WifiHAL : feature_set=0x8488141a
+06-13 07:29:22.826  1873  2114 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-13 07:29:22.832  1296  1296 I BufferQueueProducer: [FramebufferSurface](this:0xb40000765e7806d0,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.69 dur=1007.92 max=26.94 min=24.04
+06-13 07:29:22.836  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.861  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.887  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.913  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.938  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.962  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:22.988  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.014  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.040  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.065  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.089  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.114  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.140  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.165  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.190  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.216  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.220  1296  1296 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000763830b798,id:-1,api:1,p:1296,c:1296) queueBuffer: fps=39.58 dur=1010.60 max=26.68 min=22.95
+06-13 07:29:23.233 10110 28347 I MediaCodec: [0xb4000079a5dc2000] dequeue 40 output frames in last 1011 ms, latest timeUs 217092115519, flags 0
+06-13 07:29:23.241  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.267  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.293  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.318  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.343  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.369  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.395  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.424  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.449  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.474  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.498  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.523  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.547  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.572  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.597  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.622  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.648  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.673  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.698  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.723  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.733  1255  1344 I libPerfCtl: xgfGetFPS pid:2335 fps:-1
+06-13 07:29:23.733  1255  1344 I libPerfCtl: xgfGetFPS pid:24274 fps:39
+06-13 07:29:23.749  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.773  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.792  1436  1436 I adbd    : adbd service requested 'shell,v2:export ANDROID_LOG_TAGS=''; exec logcat '-d''
+06-13 07:29:23.800  1296  1296 E HWC2    : Invalid CT ID. displayId: 0
+06-13 07:29:23.827  1201  1329 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:39.147957,dur:1021.76,max:31.37,min:23.83  
+06-13 07:29:23.829  1296  1296 I BufferQueueProducer: [com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity#49759](this:0xb40000763ba97820,id:-1,api:0,p:-1,c:1296) queueBuffer: fps=39.18 dur=1020.98 max=31.01 min=24.18
+06-13 07:29:23.831  1296  1296 E HWC2    : Invalid CT ID. displayId: 0

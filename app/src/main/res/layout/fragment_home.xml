@@ -245,15 +245,7 @@
             tools:visibility="gone" />
     </LinearLayout>
 
-    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
-        android:id="@+id/home_api_fab"
-        style="@style/ExtendedFloatingActionButton"
-        android:text="@string/home_source"
-        android:textColor="?attr/textColor"
-        android:visibility="gone"
-        app:icon="@drawable/ic_baseline_filter_list_24"
-        tools:ignore="ContentDescription"
-        tools:visibility="visible" />
+
 
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/home_random"

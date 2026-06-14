@@ -1,0 +1,409 @@
+﻿06-13 07:14:15.400 E/ActivityThread(24274): Failed to find provider info for android.media.tv
+06-13 07:14:15.402 E/ActivityThread(24274): Failed to find provider info for android.media.tv
+06-13 07:16:38.949 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:116
+06-13 07:16:39.422 D/RepoLink(24274): Loaded SubtitleFile: com.seoulentertainment.app.SubtitleFile@8a23267
+06-13 07:16:39.422 D/RepoLink(24274): Loaded SubtitleFile: com.seoulentertainment.app.SubtitleFile@b150814
+06-13 07:16:39.422 D/RepoLink(24274): Loaded SubtitleFile: com.seoulentertainment.app.SubtitleFile@3e2b8bd
+06-13 07:16:39.422 W/rerelease.debug(24274): Monitor::Inflate: Install failed 0x25fa978
+06-13 07:16:39.423 D/RepoLink(24274): Loaded SubtitleFile: com.seoulentertainment.app.SubtitleFile@b006eb2
+06-13 07:16:39.423 W/rerelease.debug(24274): Monitor::Inflate: Install failed 0x25fa978
+06-13 07:16:39.423 D/RepoLink(24274): Loaded SubtitleFile: com.seoulentertainment.app.SubtitleFile@958e03
+06-13 07:16:39.453 I/CS3ExoPlayer(24274): setActiveSubtitles 1
+06-13 07:16:39.454 I/CS3ExoPlayer(24274): autoSelectFromSettings = null
+06-13 07:16:39.457 I/CS3ExoPlayer(24274): setPreferredSubtitles init SubtitleData(originalName=English, nameSuffix=1, url=https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962372827, origin=URL, mimeType=application/x-subrip, headers={}, languageCode=en)
+06-13 07:16:39.458 I/CS3ExoPlayer(24274): setActiveSubtitles 3
+06-13 07:16:39.458 I/CS3ExoPlayer(24274): autoSelectFromSettings = null
+06-13 07:16:39.460 I/CS3ExoPlayer(24274): setPreferredSubtitles init SubtitleData(originalName=English, nameSuffix=1, url=https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962372827, origin=URL, mimeType=application/x-subrip, headers={}, languageCode=en)
+06-13 07:16:39.486 I/CS3ExoPlayer(24274): setActiveSubtitles 4
+06-13 07:16:39.486 I/CS3ExoPlayer(24274): autoSelectFromSettings = null
+06-13 07:16:39.488 I/CS3ExoPlayer(24274): setPreferredSubtitles init SubtitleData(originalName=English, nameSuffix=1, url=https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962372827, origin=URL, mimeType=application/x-subrip, headers={}, languageCode=en)
+06-13 07:16:39.489 I/CS3ExoPlayer(24274): setActiveSubtitles 5
+06-13 07:16:39.489 I/CS3ExoPlayer(24274): autoSelectFromSettings = null
+06-13 07:16:39.491 I/CS3ExoPlayer(24274): setPreferredSubtitles init SubtitleData(originalName=English, nameSuffix=1, url=https://subs5.strem.io/en/download/subencoding-stremio-utf8/src-api/file/1962372827, origin=URL, mimeType=application/x-subrip, headers={}, languageCode=en)
+06-13 07:16:39.493 I/COMPACT (24274): showToast = No Links Found
+06-13 07:16:39.505 E/Toast   (24274): setGravity() shouldn't be called on text toasts, the values won't be used
+06-13 07:16:39.516 D/SurfaceFlinger( 1296): [SF client] NEW(0xb400007638e10d80) for (24274:com.seoulentertainment.app.prerelease.debug)
+06-13 07:16:39.535 D/popFragment(24274): Destroying Fragment
+06-13 07:16:39.550 D/BufferQueueConsumer(24274): [](id:5ed200000005,api:0,p:-1,c:24274) connect: controlledByApp=false
+06-13 07:16:39.550 D/BLASTBufferQueue(24274): [VRI[Toast]#5](f:0,a:0) constructor()
+06-13 07:16:39.551 D/BLASTBufferQueue(24274): [VRI[Toast]#5](f:0,a:0) update width=303 height=141 format=-3 mTransformHint=4
+06-13 07:16:39.566 D/BLASTBufferQueue(24274): [VRI[Toast]#5](f:0,a:1) acquireNextBufferLocked size=303x141 mFrameNumber=1 applyTransaction=true mTimestamp=216328461984432(auto) mPendingTransactions.size=0 graphicBufferId=104256036143243 transform=7
+06-13 07:16:39.570 D/popFragment(24274): Destroying Fragment
+06-13 07:16:39.586 I/ImeTracker(24274): com.seoulentertainment.app.prerelease.debug:a8a8574e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-13 07:16:39.590 I/CS3ExoPlayer(24274): onStop
+06-13 07:16:39.590 I/CS3ExoPlayer(24274): saveData
+06-13 07:16:39.590 I/CS3ExoPlayer(24274): handleEvent Pause
+06-13 07:16:39.798 D/SurfaceFlinger( 1296): [SF client] NEW(0xb400007639118000) for (24274:com.seoulentertainment.app.prerelease.debug)
+06-13 07:16:39.950 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:119
+06-13 07:16:40.315 W/Resources(24274): Drawable com.seoulentertainment.app.prerelease.debug:drawable/go_forward_30 has unresolved theme attributes! Consider using Resources.getDrawable(int, Theme) or Context.getDrawable(int).
+06-13 07:16:40.315 W/Resources(24274): java.lang.RuntimeException
+06-13 07:16:40.315 W/Resources(24274): 	at android.content.res.Resources.getDrawable(Resources.java:921)
+06-13 07:16:40.315 W/Resources(24274): 	at com.google.android.gms.cast.framework.media.widget.zzq.zzd(com.google.android.gms:play-services-cast-framework@@22.1.0:2)
+06-13 07:16:40.315 W/Resources(24274): 	at com.google.android.gms.cast.framework.media.widget.zzq.zzc(com.google.android.gms:play-services-cast-framework@@22.1.0:1)
+06-13 07:16:40.315 W/Resources(24274): 	at com.google.android.gms.cast.framework.media.widget.MiniControllerFragment.zza(com.google.android.gms:play-services-cast-framework@@22.1.0:41)
+06-13 07:16:40.315 W/Resources(24274): 	at com.google.android.gms.cast.framework.media.widget.MiniControllerFragment.onCreateView(com.google.android.gms:play-services-cast-framework@@22.1.0:30)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.Fragment.performCreateView(Fragment.java:3119)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentStateManager.ensureInflatedView(FragmentStateManager.java:418)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:285)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentLayoutInflaterFactory.onCreateView(FragmentLayoutInflaterFactory.java:142)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater$FactoryMerger.onCreateView(LayoutInflater.java:222)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.tryCreateView(LayoutInflater.java:949)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:885)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:849)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1011)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1014)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1014)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.inflate(LayoutInflater.java:570)
+06-13 07:16:40.315 W/Resources(24274): 	at android.view.LayoutInflater.inflate(LayoutInflater.java:462)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.databinding.FragmentResultSwipeBinding.inflate(FragmentResultSwipeBinding.java:140)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.ui.result.ResultFragmentPhone$1.invoke(ResultFragmentPhone.kt:112)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.ui.result.ResultFragmentPhone$1.invoke(ResultFragmentPhone.kt:112)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.ui.BaseFragmentHelper$-CC.$default$createBinding(BaseFragment.kt:51)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.ui.BaseFragment.createBinding(BaseFragment.kt:124)
+06-13 07:16:40.315 W/Resources(24274): 	at com.seoulentertainment.app.ui.BaseFragment.onCreateView(BaseFragment.kt:160)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.Fragment.performCreateView(Fragment.java:3119)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentStateManager.createView(FragmentStateManager.java:577)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:286)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager.executeOpsTogether(FragmentManager.java:2205)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(FragmentManager.java:2115)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager.popBackStackImmediate(FragmentManager.java:1116)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager.popBackStackImmediate(FragmentManager.java:998)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager.handleOnBackPressed(FragmentManager.java:914)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.fragment.app.FragmentManager$1.handleOnBackPressed(FragmentManager.java:572)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.activity.OnBackPressedCallback$OnBackPressedEventHandler.onBackCompleted(OnBackPressedCallback.kt:172)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.navigationevent.NavigationEventHandler.doOnBackCompleted$navigationevent(NavigationEventHandler.kt:242)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.navigationevent.NavigationEventProcessor.dispatchOnCompleted(NavigationEventProcessor.kt:487)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.navigationevent.NavigationEventDispatcher.dispatchOnCompleted$navigationevent(NavigationEventDispatcher.kt:383)
+06-13 07:16:40.315 W/Resources(24274): 	at androidx.navigationevent.NavigationEventInput.dispatchOnBackCompleted(NavigationEventInput.kt:227)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.activity.OnBackPressedDispatcher$OnBackPressedEventInput.backCompleted(OnBackPressedDispatcher.kt:303)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.activity.OnBackPressedDispatcher.onBackPressed(OnBackPressedDispatcher.kt:248)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.BackPressedCallbackHelper$CallbackHelper.runDefault(BackPressedCallbackHelper.kt:22)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.MainActivity.onCreate$lambda$25(MainActivity.kt:2052)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.MainActivity$$ExternalSyntheticLambda16.invoke(D8$$SyntheticClass:0)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.BackPressedCallbackHelper$attachBackPressedCallback$newCallback$1.handleOnBackPressed(BackPressedCallbackHelper.kt:40)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.activity.OnBackPressedCallback$OnBackPressedEventHandler.onBackCompleted(OnBackPressedCallback.kt:172)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.navigationevent.NavigationEventHandler.doOnBackCompleted$navigationevent(NavigationEventHandler.kt:242)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.navigationevent.NavigationEventProcessor.dispatchOnCompleted(NavigationEventProcessor.kt:487)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.navigationevent.NavigationEventDispatcher.dispatchOnCompleted$navigationevent(NavigationEventDispatcher.kt:383)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.navigationevent.NavigationEventInput.dispatchOnBackCompleted(NavigationEventInput.kt:227)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.activity.OnBackPressedDispatcher$OnBackPressedEventInput.backCompleted(OnBackPressedDispatcher.kt:303)
+06-13 07:16:40.316 W/Resources(24274): 	at androidx.activity.OnBackPressedDispatcher.onBackPressed(OnBackPressedDispatcher.kt:248)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.UIHelper$popCurrentPage$1.invokeSuspend(UIHelper.kt:291)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.UIHelper$popCurrentPage$1.invoke(UIHelper.kt:8)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.UIHelper$popCurrentPage$1.invoke(UIHelper.kt:4)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.Coroutines$main$1.invokeSuspend(Coroutines.kt:18)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.Coroutines$main$1.invoke(Coroutines.kt:8)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.utils.Coroutines$main$1.invoke(Coroutines.kt:4)
+06-13 07:16:40.316 W/Resources(24274): 	at com.seoulentertainment.app.mvvm.ArchComponentExtKt$launchSafe$obj$1.invokeSuspend(ArchComponentExt.kt:154)
+06-13 07:16:40.316 W/Resources(24274): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+06-13 07:16:40.316 W/Resources(24274): 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+06-13 07:16:40.316 W/Resources(24274): 	at android.os.Handler.handleCallback(Handler.java:1001)
+06-13 07:16:40.316 W/Resources(24274): 	at android.os.Handler.dispatchMessage(Handler.java:105)
+06-13 07:16:40.316 W/Resources(24274): 	at android.os.Looper.loopOnce(Looper.java:268)
+06-13 07:16:40.316 W/Resources(24274): 	at android.os.Looper.loop(Looper.java:384)
+06-13 07:16:40.316 W/Resources(24274): 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+06-13 07:16:40.316 W/Resources(24274): 	at java.lang.reflect.Method.invoke(Native Method)
+06-13 07:16:40.316 W/Resources(24274): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+06-13 07:16:40.316 W/Resources(24274): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.339 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: path=0/resize_mode, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.339 D/DataStoreDebug(24274): getKey: path=0/resize_mode, valueType=class java.lang.Integer, json=2
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: result=2
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.339 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:40.339 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:40.340 D/DataStoreDebug(24274): Application.setKeyClass: path=0/resize_mode, value=2, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.342 D/DataStoreDebug(24274): setKey: path=0/resize_mode, value=2, jsonVal=2
+06-13 07:16:40.342 I/CS3ExoPlayer(24274): SET STYLE = SaveCaptionStyle(foregroundColor=-1, backgroundColor=0, windowColor=0, edgeType=1, edgeColor=-16777216, typeface=null, typefaceFilePath=null, elevation=20, fixedTextSize=null, edgeSize=null, removeCaptions=false, removeBloat=true, upperCase=false, bold=false, italic=false, backgroundRadius=null, alignment=null)
+06-13 07:16:40.345 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.345 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:40.345 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:40.345 D/DataStoreDebug(24274): Application.getKeyClass: path=0/duration_mode, type=java.lang.Boolean, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.345 D/DataStoreDebug(24274): getKey: path=0/duration_mode, valueType=class java.lang.Boolean, json=false
+06-13 07:16:40.345 D/DataStoreDebug(24274): Application.getKeyClass: result=false
+06-13 07:16:40.345 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.346 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:40.346 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:40.346 D/DataStoreDebug(24274): Application.setKeyClass: path=0/duration_mode, value=false, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:40.346 D/DataStoreDebug(24274): setKey: path=0/duration_mode, value=false, jsonVal=false
+06-13 07:16:40.351 I/ImeTracker(24274): com.seoulentertainment.app.prerelease.debug:78129754: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-13 07:16:40.354 I/SYNCVM  (24274): addFromUrl = {"id":287009,"type":"tv","aniId":null,"malId":null}
+06-13 07:16:40.404 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//gBMouxOXSMyV7FIroOh9pfaB2JA.jpg
+06-13 07:16:40.512 I/SYNCVM  (24274): addFromUrl = {"id":287009,"type":"tv","aniId":null,"malId":null}
+06-13 07:16:40.518 I/CS3ExoPlayer(24274): reloadPlayer
+06-13 07:16:40.518 I/CS3ExoPlayer(24274): saveData
+06-13 07:16:40.518 I/CS3ExoPlayer(24274): releasePlayer
+06-13 07:16:40.518 I/PlayerView(24274): Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-13 07:16:40.520 I/Choreographer(24274): Skipped 115 frames!  The application may be doing too much work on its main thread.
+06-13 07:16:40.717 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602747, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.718 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602747, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.724 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602747, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.757 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602748, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.758 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602748, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.764 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602748, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.793 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602749, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.793 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602749, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.800 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602749, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.829 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602750, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.829 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602750, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.835 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602750, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.854 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602751, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.855 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602751, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.857 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602751, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.874 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602752, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.875 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602752, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.876 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602752, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.892 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602753, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.893 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602753, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.894 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602753, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.911 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602754, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.913 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602754, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.915 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602754, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.934 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602755, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.936 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602755, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.937 D/InteractionJankMonitor(24274): begin failed due to timeout, CUJ=IME_INSETS_SHOW_ANIMATION
+06-13 07:16:40.940 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602755, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.940 I/Choreographer(24274): Skipped 65 frames!  The application may be doing too much work on its main thread.
+06-13 07:16:40.950 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602756, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.950 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:113
+06-13 07:16:40.950 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602756, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.951 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602756, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.972 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602757, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.972 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602757, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.974 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602757, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.991 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602758, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.991 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602758, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:40.992 D/DataStoreDebug(24274): getKeyInline: path=download_info/1702602758, type=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadedFileInfo, json=null
+06-13 07:16:41.044 W/View    (24274): requestLayout() improperly called by androidx.media3.ui.AspectRatioFrameLayout{ddaca81 V.E...... ......ID 0,0-2283,425 #7f0a01a5 app:id/exo_content_frame} during layout: running second layout pass
+06-13 07:16:41.044 W/View    (24274): requestLayout() improperly called by android.view.View{a1b726 V.ED..... ......ID 0,0-2283,425 #7f0a01da app:id/extra_brightness_overlay} during layout: running second layout pass
+06-13 07:16:41.044 W/View    (24274): requestLayout() improperly called by android.widget.FrameLayout{80cbf67 I.E...... ......I. 0,0-0,0 #7f0a054a app:id/start_panel} during layout: running second layout pass
+06-13 07:16:41.044 W/View    (24274): requestLayout() improperly called by android.widget.FrameLayout{691114 I.E...... ......ID 2283,0-2283,914 #7f0a0184 app:id/end_panel} during layout: running second layout pass
+06-13 07:16:41.055 D/BufferQueueConsumer(24274): [](id:5ed200000006,api:0,p:-1,c:24274) connect: controlledByApp=false
+06-13 07:16:41.056 D/BLASTBufferQueue(24274): [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#6](f:0,a:0) constructor()
+06-13 07:16:41.056 D/BLASTBufferQueue(24274): [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#6](f:0,a:0) update width=2283 height=425 format=4 mTransformHint=4
+06-13 07:16:41.058 D/MemoryCacheService(24274): https://image.tmdb.org/t/p/original//vllHmrJ2pKSjRlqOVY9SYWXcbeo.jpg: Memory cached image's size (1080, 608) is smaller than the target size (2283, 425).
+06-13 07:16:41.059 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//9dsWM2kiXO4utrg4GctdXDvhOKD.jpg
+06-13 07:16:41.060 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//dGJRM6rEdk9NLdryDUg172XK5ip.jpg
+06-13 07:16:41.061 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//dzVsNHfyq0iBEYVRIJqHKx466yA.jpg
+06-13 07:16:41.064 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//5an5tKfx3U2UUEN5uck2W1KfZS.jpg
+06-13 07:16:41.065 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//rOzQPM9ufU59fuHA9vBgLAhQvjv.jpg
+06-13 07:16:41.069 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//XpR2i9sF1PbM4bZGaO89PiBF9W.jpg
+06-13 07:16:41.071 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//gSWhouPoeJT79AidWtXkiT8s16J.jpg
+06-13 07:16:41.072 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//pv3gk8gAm3nuTlfkWHACVvFObSZ.jpg
+06-13 07:16:41.074 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//ctkuBJAkIe1CxsyaVhtYuIqbBgD.jpg
+06-13 07:16:41.137 D/libMEOW (24274): meow new tls: 0xb400007515fe0fc0
+06-13 07:16:41.137 D/libMEOW (24274): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-13 07:16:41.137 D/libMEOW (24274):   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+06-13 07:16:41.137 D/libMEOW (24274): rebuild call chain: 0xb400007515fef7c0
+06-13 07:16:41.179 I/Choreographer(24274): Skipped 78 frames!  The application may be doing too much work on its main thread.
+06-13 07:16:41.188 I/HWUI    (24274): Davey! duration=1597ms; Flags=0, FrameTimelineVsyncId=142477184, IntendedVsync=216328455410663, Vsync=216329408320213, InputEventId=0, HandleInputStart=216329416817971, AnimationStart=216329416819201, PerformTraversalsStart=216329417015509, DrawStart=216329970917355, FrameDeadline=216330033476529, FrameInterval=216329416395509, FrameStartTime=8286785, SyncQueued=216330006377355, SyncStart=216330019724509, IssueDrawCommandsStart=216330025770894, SwapBuffers=216330062397355, FrameCompleted=216330066652201, DequeueBufferDuration=47770, QueueBufferDuration=917154, GpuCompleted=216330064594278, SwapBuffersCompleted=216330066652201, DisplayPresentTime=-2, CommandSubmissionCompleted=216330062397355, 
+06-13 07:16:41.708 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//ifvFJ9xaKPJX2Il78lXMoeUQbMn.jpg
+06-13 07:16:41.709 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//9K4rTjVM9YLsYLeQxgKuea8qonE.jpg
+06-13 07:16:41.710 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//j2w2PZ5JHEv0HUXwrhsToYiTP4r.jpg
+06-13 07:16:41.710 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//8lj40cE1DhW9jBe07fOI18MDQDK.jpg
+06-13 07:16:41.711 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//jVNNZFiC4FwNOfV8O6SMWff2Bb.jpg
+06-13 07:16:41.712 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//3XtQTSWYpmv9NpC9MJt96nJ9fbf.jpg
+06-13 07:16:41.712 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//eyAwSSZ1Io21PivjYM0gsOv0ACx.jpg
+06-13 07:16:41.713 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//l2EzNJQNh2onlefGuucboFy8WV8.jpg
+06-13 07:16:41.713 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//97PM3x5ejUtWRYbkHYNL8u0BYHM.jpg
+06-13 07:16:41.714 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//9GqvDevsEgRThGdqmCv5xxLFVow.jpg
+06-13 07:16:41.714 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//ke8TBxDU56rzx2EHVpPxjYlTSnn.jpg
+06-13 07:16:41.716 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//6ig2QeFmZuiHi07wpD4OULQiUmx.jpg
+06-13 07:16:41.716 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//vTNfkuSSAIZrpFupV3WCb9EQSaA.jpg
+06-13 07:16:41.717 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//26dU2y9x8P0vQ6CqABQTqzi9k0U.jpg
+06-13 07:16:41.718 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//2ZAquQpSHOBWZNjPM0jmqqKv8X8.jpg
+06-13 07:16:41.718 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//zYPRXAImgarNSKrwd4kXobjXQNQ.jpg
+06-13 07:16:41.719 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//eQ6gaUaBVd0izneGEa3t137yRyK.jpg
+06-13 07:16:41.720 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//pNnmxTSc2ixac4xk8T80wchec0r.jpg
+06-13 07:16:41.721 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//amt802bt0oRMGsOXYGT3P7EyDYh.jpg
+06-13 07:16:41.721 I/RealImageLoader(24274): ???? Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//pW20ANAGdrgreYJExduUVaWos6H.jpg
+06-13 07:16:41.752 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//2mfEbiYfezKfC2XJ7WXcEARct.jpg
+06-13 07:16:41.752 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//45wk9yWgIAUxzB195VTiLn1zQe2.jpg
+06-13 07:16:41.753 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//irb2tfnDe6N2b0E9okUKx30oBCR.jpg
+06-13 07:16:41.753 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//p3H4MdWh49zcqFd2Skvtme9O7c.jpg
+06-13 07:16:41.754 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//vllHmrJ2pKSjRlqOVY9SYWXcbeo.jpg
+06-13 07:16:41.754 I/RealImageLoader(24274): ???? Successful (DISK) - https://image.tmdb.org/t/p/original//fmmv8RwxdypWAFc7KTJKJWQBRE4.jpg
+06-13 07:16:41.754 I/Choreographer(24274): Skipped 68 frames!  The application may be doing too much work on its main thread.
+06-13 07:16:41.800 W/WindowOnBackDispatcher(24274): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@8949e44
+06-13 07:16:41.801 I/HWUI    (24274): Davey! duration=1222ms; Flags=0, FrameTimelineVsyncId=142478779, IntendedVsync=216329424894074, Vsync=216330071281400, InputEventId=0, HandleInputStart=216330075872124, AnimationStart=216330075876432, PerformTraversalsStart=216330077984124, DrawStart=216330617988740, FrameDeadline=216330654988717, FrameInterval=216330074889432, FrameStartTime=8288302, SyncQueued=216330631598971, SyncStart=216330640765048, IssueDrawCommandsStart=216330641261432, SwapBuffers=216330654600817, FrameCompleted=216330656669125, DequeueBufferDuration=12418846, QueueBufferDuration=234847, GpuCompleted=216330656669125, SwapBuffersCompleted=216330655257125, DisplayPresentTime=216329565586971, CommandSubmissionCompleted=216330654600817, 
+06-13 07:16:41.815 D/Surface (24274): Surface::disconnect
+06-13 07:16:41.815 D/BLASTBufferQueue(24274): [VRI[Toast]#5](f:0,a:1) destructor()
+06-13 07:16:41.815 D/BufferQueueConsumer(24274): [Toast#49821(BLAST Consumer)pid:24274](id:5ed200000005,api:0,p:-1,c:24274) disconnect
+06-13 07:16:41.825 D/Surface (24274): Surface::disconnect
+06-13 07:16:41.826 D/BLASTBufferQueue(24274): [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity]#4](f:0,a:0) destructor()
+06-13 07:16:41.826 D/BufferQueueConsumer(24274): [SurfaceView[com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity](BLAST)#49779(BLAST Consumer)pid:24274](id:5ed200000004,api:0,p:-1,c:24274) disconnect
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602747, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 I/SYNCVM  (24274): updateUserData
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602747, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602747, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602747, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602748, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602748, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.830 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.830 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602748, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602748, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602749, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602749, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602749, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602749, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602750, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602750, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602750, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602750, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602751, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602751, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602751, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602751, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.831 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.831 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602752, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.832 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602752, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.832 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.832 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602752, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.833 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602752, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.833 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.833 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.833 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.833 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.833 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602753, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.833 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602753, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.833 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602753, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602753, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602754, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602754, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602754, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602754, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602755, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602755, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.834 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.834 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602755, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602755, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602756, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602756, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602756, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602756, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602757, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.835 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602757, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.835 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602757, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602757, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_pos_dur/1702602758, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=0/video_pos_dur/1702602758, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: path=0/video_watch_state/1702602758, type=com.seoulentertainment.app.ui.result.VideoWatchState, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.836 D/DataStoreDebug(24274): getKey: path=0/video_watch_state/1702602758, valueType=class com.seoulentertainment.app.ui.result.VideoWatchState, json=null
+06-13 07:16:41.836 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.837 D/DataStoreDebug(24274): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.837 D/DataStoreDebug(24274): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-13 07:16:41.837 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.837 D/DataStoreDebug(24274): Application.getKeyClass: path=0/result_resume_watching_2/1702502745, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@8221a4d
+06-13 07:16:41.837 D/DataStoreDebug(24274): getKey: path=0/result_resume_watching_2/1702502745, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json=null
+06-13 07:16:41.837 D/DataStoreDebug(24274): Application.getKeyClass: result=null
+06-13 07:16:41.837 I/CS3ExoPlayer(24274): releasePlayer
+06-13 07:16:41.838 I/PlayerView(24274): Handle event: PlayerAttachedEvent(player=null, source=Player)
+06-13 07:16:41.950 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:95
+06-13 07:16:41.950 I/libPowerHal( 1255): [updateFPS] pid(24274) : 120 => 90
+06-13 07:16:41.951 I/libPowerHal( 1255): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:24274, uid:10390, fps:90
+06-13 07:16:42.951 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:55
+06-13 07:16:42.951 I/libPowerHal( 1255): [updateFPS] pid(24274) : 90 => 60
+06-13 07:16:42.951 I/libPowerHal( 1255): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:24274, uid:10390, fps:60
+06-13 07:16:43.951 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:43.951 I/libPowerHal( 1255): [updateFPS] pid(24274) : 60 => -1
+06-13 07:16:43.952 I/libPowerHal( 1255): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:24274, uid:10390, fps:-1
+06-13 07:16:44.951 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:45.951 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:46.951 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:47.952 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:48.952 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:49.952 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:50.952 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1
+06-13 07:16:51.952 I/libPerfCtl( 1255): xgfGetFPS pid:24274 fps:-1

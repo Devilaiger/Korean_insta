@@ -454,76 +454,152 @@ class HomeViewModel : ViewModel() {
         }
     }
 
-    private fun toSearchResponse(simple: SimpleSearchResponse): SearchResponse {
-        val typeEnum = simple.typeName?.let {
+    private fun toSearchResponse(
+        name: String,
+        url: String,
+        apiName: String,
+        typeName: String?,
+        posterUrl: String?,
+        id: Int?,
+        qualityName: String?,
+        scoreValue: Double?
+    ): SearchResponse {
+        val typeEnum = typeName?.let {
             try { com.seoulentertainment.app.TvType.valueOf(it) } catch (e: Exception) { null }
         }
-        val qualityEnum = simple.qualityName?.let {
+        val qualityEnum = qualityName?.let {
             try { com.seoulentertainment.app.SearchQuality.valueOf(it) } catch (e: Exception) { null }
         }
-        val scoreObj = simple.scoreValue?.let {
+        val scoreObj = scoreValue?.let {
             com.seoulentertainment.app.Score.from(it, 10)
         }
 
         return com.lagradost.cloudstream3.MovieSearchResponse(
-            name = simple.name,
-            url = simple.url,
-            apiName = simple.apiName,
+            name = name,
+            url = url,
+            apiName = apiName,
             type = typeEnum,
-            posterUrl = simple.posterUrl,
-            id = simple.id,
+            posterUrl = posterUrl,
+            id = id,
             quality = qualityEnum,
             score = scoreObj
         )
     }
 
-    private fun fromSearchResponse(item: SearchResponse): SimpleSearchResponse {
-        return SimpleSearchResponse(
-            name = item.name,
-            url = item.url,
-            apiName = item.apiName,
-            typeName = getCardTypeName(item),
-            posterUrl = item.posterUrl,
-            id = item.id,
-            qualityName = getCardQualityName(item),
-            scoreValue = getCardScoreValue(item)
-        )
-    }
-
     private fun saveTabCache(tabIndex: Int, expandable: Map<String, ExpandableHomepageList>) {
+        val ctx = context ?: return
+        val file = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin")
         try {
-            val simpleData = expandable.mapValues { (_, value) ->
-                SimpleExpandableHomepageList(
-                    list = SimpleHomePageList(
-                        name = value.list.name,
-                        list = value.list.list.map { fromSearchResponse(it) },
-                        isHorizontalImages = value.list.isHorizontalImages
-                    ),
-                    currentPage = value.currentPage,
-                    hasNext = value.hasNext
-                )
+            java.io.FileOutputStream(file).use { fos ->
+                java.io.BufferedOutputStream(fos).use { bos ->
+                    java.io.DataOutputStream(bos).use { dos ->
+                        dos.writeInt(tabIndex)
+                        dos.writeInt(expandable.size)
+                        for ((key, value) in expandable) {
+                            dos.writeUTF(key)
+                            dos.writeInt(value.currentPage)
+                            dos.writeBoolean(value.hasNext)
+                            
+                            val list = value.list
+                            dos.writeUTF(list.name)
+                            dos.writeBoolean(list.isHorizontalImages)
+                            dos.writeInt(list.list.size)
+                            for (item in list.list) {
+                                dos.writeUTF(item.name)
+                                dos.writeUTF(item.url)
+                                dos.writeUTF(item.apiName)
+                                
+                                val typeName = getCardTypeName(item)
+                                dos.writeBoolean(typeName != null)
+                                if (typeName != null) dos.writeUTF(typeName)
+                                
+                                val posterUrl = item.posterUrl
+                                dos.writeBoolean(posterUrl != null)
+                                if (posterUrl != null) dos.writeUTF(posterUrl)
+                                
+                                val id = item.id
+                                dos.writeBoolean(id != null)
+                                if (id != null) dos.writeInt(id)
+                                
+                                val qualName = getCardQualityName(item)
+                                dos.writeBoolean(qualName != null)
+                                if (qualName != null) dos.writeUTF(qualName)
+                                
+                                val scoreVal = getCardScoreValue(item)
+                                dos.writeBoolean(scoreVal != null)
+                                if (scoreVal != null) dos.writeDouble(scoreVal)
+                            }
+                        }
+                    }
+                }
             }
-            val cachedMap = CachedHomepageMap(simpleData)
-            setKey("home_tab_cache_$tabIndex", cachedMap.toJson())
         } catch (e: Exception) {
             logError(e)
         }
     }
 
     private fun loadTabCache(tabIndex: Int): Map<String, ExpandableHomepageList>? {
-        val cachedJson = getKey<String>("home_tab_cache_$tabIndex") ?: return null
+        val ctx = context ?: return null
+        val file = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin")
+        if (!file.exists()) return null
         return try {
-            val cachedMap = parseJson<CachedHomepageMap>(cachedJson)
-            cachedMap.data.mapValues { (_, value) ->
-                ExpandableHomepageList(
-                    list = HomePageList(
-                        name = value.list.name,
-                        list = value.list.list.map { toSearchResponse(it) },
-                        isHorizontalImages = value.list.isHorizontalImages
-                    ),
-                    currentPage = value.currentPage,
-                    hasNext = value.hasNext
-                )
+            java.io.FileInputStream(file).use { fis ->
+                java.io.BufferedInputStream(fis).use { bis ->
+                    java.io.DataInputStream(bis).use { dis ->
+                        val readTabIdx = dis.readInt()
+                        if (readTabIdx != tabIndex) return null
+                        val mapSize = dis.readInt()
+                        val map = LinkedHashMap<String, ExpandableHomepageList>()
+                        for (i in 0 until mapSize) {
+                            val key = dis.readUTF()
+                            val currentPage = dis.readInt()
+                            val hasNext = dis.readBoolean()
+                            
+                            val name = dis.readUTF()
+                            val isHorizontalImages = dis.readBoolean()
+                            val listSize = dis.readInt()
+                            val list = java.util.concurrent.CopyOnWriteArrayList<SearchResponse>()
+                            for (j in 0 until listSize) {
+                                val itemName = dis.readUTF()
+                                val itemUrl = dis.readUTF()
+                                val itemApiName = dis.readUTF()
+                                
+                                val hasTypeName = dis.readBoolean()
+                                val typeName = if (hasTypeName) dis.readUTF() else null
+                                
+                                val hasPosterUrl = dis.readBoolean()
+                                val posterUrl = if (hasPosterUrl) dis.readUTF() else null
+                                
+                                val hasId = dis.readBoolean()
+                                val id = if (hasId) dis.readInt() else null
+                                
+                                val hasQualName = dis.readBoolean()
+                                val qualName = if (hasQualName) dis.readUTF() else null
+                                
+                                val hasScoreVal = dis.readBoolean()
+                                val scoreVal = if (hasScoreVal) dis.readDouble() else null
+                                
+                                val searchResponse = toSearchResponse(
+                                    name = itemName,
+                                    url = itemUrl,
+                                    apiName = itemApiName,
+                                    typeName = typeName,
+                                    posterUrl = posterUrl,
+                                    id = id,
+                                    qualityName = qualName,
+                                    scoreValue = scoreVal
+                                )
+                                list.add(searchResponse)
+                            }
+                            map[key] = ExpandableHomepageList(
+                                list = HomePageList(name, list, isHorizontalImages),
+                                currentPage = currentPage,
+                                hasNext = hasNext
+                            )
+                        }
+                        map
+                    }
+                }
             }
         } catch (e: Exception) {
             logError(e)
@@ -550,30 +626,35 @@ class HomeViewModel : ViewModel() {
         _currentTab.value = position
         val state = tabStates[position]
         
-        // Immediately load cache (memory or disk) and display it
-        if (state.expandable.isNotEmpty()) {
-            _page.postValue(Resource.Success(state.expandable))
-            if (state.previewResponses.isNotEmpty()) {
-                _preview.postValue(Resource.Success((state.previewResponsesAdded.size < state.currentShuffledList.size) to state.previewResponses))
-            }
-            _randomItems.postValue(state.currentShuffledList)
-        } else {
-            val cachedData = loadTabCache(position)
-            if (cachedData != null) {
-                state.expandable.clear()
-                state.expandable.putAll(cachedData)
+        viewModelScope.launchSafe {
+            // Immediately load cache (memory or disk) and display it
+            if (state.expandable.isNotEmpty()) {
                 _page.postValue(Resource.Success(state.expandable))
+                if (state.previewResponses.isNotEmpty()) {
+                    _preview.postValue(Resource.Success((state.previewResponsesAdded.size < state.currentShuffledList.size) to state.previewResponses))
+                }
+                _randomItems.postValue(state.currentShuffledList)
             } else {
-                _page.postValue(Resource.Loading())
-                _preview.postValue(Resource.Loading())
+                val cachedData = withContext(Dispatchers.IO) { loadTabCache(position) }
+                if (position == _currentTab.value) {
+                    if (cachedData != null) {
+                        state.expandable.clear()
+                        state.expandable.putAll(cachedData)
+                        _page.postValue(Resource.Success(state.expandable))
+                    } else {
+                        _page.postValue(Resource.Loading())
+                        _preview.postValue(Resource.Loading())
+                    }
+                }
             }
-        }
 
-        // Always fetch latest from network in the background to update the cache/UI if TTL has expired or banner is empty
-        val shouldRefresh = (System.currentTimeMillis() - state.lastRefreshTime > 300000L || state.expandable.isEmpty() || state.previewResponses.isEmpty()) && !state.isLoading
-        if (shouldRefresh) {
-            viewModelScope.launchSafe {
-                loadTabContentInternal(position)
+            // Always fetch latest from network in the background to update the cache/UI if TTL has expired or banner is empty
+            val shouldRefresh = (System.currentTimeMillis() - state.lastRefreshTime > 300000L || state.expandable.isEmpty() || state.previewResponses.isEmpty()) && !state.isLoading
+            if (shouldRefresh && position == _currentTab.value) {
+                tabLoadJobs[position]?.cancel()
+                tabLoadJobs[position] = viewModelScope.launchSafe {
+                    loadTabContentInternal(position)
+                }
             }
         }
     }
@@ -928,7 +1009,9 @@ class HomeViewModel : ViewModel() {
         state.isLoaded = true
         state.isLoading = false
         state.lastRefreshTime = System.currentTimeMillis()
-        saveTabCache(tabIndex, state.expandable)
+        withContext(Dispatchers.IO) {
+            saveTabCache(tabIndex, state.expandable)
+        }
 
         if (tabIndex == _currentTab.value) {
             _page.postValue(Resource.Success(state.expandable))
@@ -1049,6 +1132,31 @@ class HomeViewModel : ViewModel() {
         MainActivity.mainPluginsLoadedEvent += ::afterMainPluginsLoaded
         MainActivity.reloadHomeEvent += ::reloadHome
         MainActivity.reloadAccountEvent += ::reloadAccount
+
+        // Preload all caches asynchronously into memory state
+        viewModelScope.launchSafe {
+            withContext(Dispatchers.IO) {
+                for (i in 0 until 6) {
+                    try {
+                        val cachedData = loadTabCache(i)
+                        if (cachedData != null) {
+                            val state = tabStates[i]
+                            if (state.expandable.isEmpty()) {
+                                state.expandable.putAll(cachedData)
+                            }
+                        }
+                    } catch (e: Exception) {
+                        logError(e)
+                    }
+                }
+            }
+            // Once preloaded, if the current tab is still loading, notify success if we have the cached data
+            val currentIdx = _currentTab.value ?: 0
+            val state = tabStates[currentIdx]
+            if (state.expandable.isNotEmpty() && _page.value is Resource.Loading) {
+                _page.postValue(Resource.Success(state.expandable))
+            }
+        }
     }
 
     override fun onCleared() {

@@ -144,6 +144,93 @@ class Http11ForcedInterceptor(private val clientProvider: () -> OkHttpClient) : 
     }
 }
 
+class Embed69CloudflareInterceptor(private val cloudflareKiller: CloudflareKiller) : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        if (request.header("X-From-WebView") == "true") {
+            val cleanRequest = request.newBuilder()
+                .removeHeader("X-From-WebView")
+                .build()
+            return chain.proceed(cleanRequest)
+        }
+        val host = request.url.host
+        if (host.contains("embed69", ignoreCase = true)) {
+            val cookie = request.header("Cookie")
+            if (cookie != null && cookie.contains("cf_clearance")) {
+                return chain.proceed(request)
+            }
+            android.util.Log.d("Embed69CF", "Routing through CloudflareKiller for host: $host")
+            return cloudflareKiller.intercept(chain)
+        }
+        return chain.proceed(request)
+    }
+}
+
+class Embed69CookieSyncInterceptor : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val url = request.url
+        val host = url.host
+        val response = chain.proceed(request)
+        if (host.contains("embed69", ignoreCase = true)) {
+            val setCookies = response.headers("Set-Cookie")
+            if (setCookies.isNotEmpty()) {
+                val urlString = url.toString()
+                for (cookie in setCookies) {
+                    try {
+                        android.webkit.CookieManager.getInstance().setCookie(urlString, cookie)
+                    } catch (e: Exception) {
+                        // ignore
+                    }
+                }
+                try {
+                    android.webkit.CookieManager.getInstance().flush()
+                } catch (e: Exception) {
+                    // ignore
+                }
+            }
+        }
+        return response
+    }
+}
+
+class WebViewCookieJar : okhttp3.CookieJar {
+    override fun saveFromResponse(url: okhttp3.HttpUrl, cookies: List<okhttp3.Cookie>) {
+        val host = url.host
+        if (!host.contains("embed69", ignoreCase = true)) return
+        val urlString = url.toString()
+        val cookieManager = android.webkit.CookieManager.getInstance()
+        for (cookie in cookies) {
+            try {
+                cookieManager.setCookie(urlString, cookie.toString())
+            } catch (e: Exception) {}
+        }
+        try {
+            cookieManager.flush()
+        } catch (e: Exception) {}
+    }
+
+    override fun loadForRequest(url: okhttp3.HttpUrl): List<okhttp3.Cookie> {
+        val host = url.host
+        if (!host.contains("embed69", ignoreCase = true)) return emptyList()
+        val urlString = url.toString()
+        val cookieManager = android.webkit.CookieManager.getInstance()
+        val cookieString = try {
+            cookieManager.getCookie(urlString)
+        } catch (e: Exception) {
+            null
+        }
+        if (cookieString.isNullOrBlank()) return emptyList()
+        return cookieString.split(";").mapNotNull {
+            try {
+                okhttp3.Cookie.parse(url, it.trim())
+            } catch (e: Exception) {
+                null
+            }
+        }
+    }
+}
+
 class MirrorRedirectInterceptor : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
@@ -199,8 +286,10 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
     val redirectInterceptor = MirrorRedirectInterceptor()
     val fallbackInterceptor = DnsFallbackInterceptor { client }
     val http11Interceptor = Http11ForcedInterceptor { client }
+    val embed69Interceptor = Embed69CloudflareInterceptor(CloudflareKiller())
 
     client = OkHttpClient.Builder()
+        .cookieJar(WebViewCookieJar())
         .connectTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
         .readTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
         .writeTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
@@ -219,9 +308,11 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
                 maxSize = 50L * 1024L * 1024L // 50 MiB
             )
         )
+        .addInterceptor(embed69Interceptor)
         .addInterceptor(redirectInterceptor)
         .addInterceptor(http11Interceptor)
         .addInterceptor(fallbackInterceptor)
+        .addNetworkInterceptor(Embed69CookieSyncInterceptor())
         // Needs to be build as otherwise the other builders will change this object
         .build()
     return client

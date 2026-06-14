@@ -1651,6 +1651,21 @@ class GeneratorPlayer : FullScreenPlayer() {
     override fun onDestroy() {
         ResultFragment.updateUI()
         currentVerifyLink?.cancel()
+        if (activity?.isChangingConfigurations == false) {
+            val current = currentMeta as? ResultEpisode
+            if (current != null) {
+                synchronized(RepoLinkGenerator.cache) {
+                    val cacheItem = RepoLinkGenerator.cache[current.apiName to current.id]
+                    val isGoodstream = cacheItem?.linkCache?.any { link ->
+                        link.url.contains("goodstream", ignoreCase = true) ||
+                        link.extractorData?.contains("goodstream", ignoreCase = true) == true
+                    } == true
+                    if (isGoodstream) {
+                        RepoLinkGenerator.cache.remove(current.apiName to current.id)
+                    }
+                }
+            }
+        }
         super.onDestroy()
     }
 
@@ -2156,6 +2171,19 @@ class GeneratorPlayer : FullScreenPlayer() {
     fun exitPlayer() {
         playerHostView?.exitFullscreen()
         player.release()
+        val current = currentMeta as? ResultEpisode
+        if (current != null) {
+            synchronized(RepoLinkGenerator.cache) {
+                val cacheItem = RepoLinkGenerator.cache[current.apiName to current.id]
+                val isGoodstream = cacheItem?.linkCache?.any { link ->
+                    link.url.contains("goodstream", ignoreCase = true) ||
+                    link.extractorData?.contains("goodstream", ignoreCase = true) == true
+                } == true
+                if (isGoodstream) {
+                    RepoLinkGenerator.cache.remove(current.apiName to current.id)
+                }
+            }
+        }
         activity?.popCurrentPage()
     }
 
