@@ -731,9 +731,16 @@ fun MainAPI.fixUrlNull(url: String?): String? {
 }
 
 fun MainAPI.fixUrl(url: String): String {
-    if (url.startsWith("http") ||
-        // Do not fix JSON objects and arrays when passed as urls.
-        url.startsWith("{\"") || url.startsWith("[")
+    val trimmed = url.trim()
+    if (trimmed.startsWith("http") ||
+        trimmed.startsWith("{") ||
+        trimmed.startsWith("[") ||
+        trimmed.contains("|") ||
+        trimmed.contains(" ") ||
+        trimmed.contains("\n") ||
+        trimmed.contains("\r") ||
+        trimmed.contains(":") ||
+        (trimmed.contains("_") && !trimmed.contains("/") && !trimmed.contains("."))
     ) {
         return url
     }

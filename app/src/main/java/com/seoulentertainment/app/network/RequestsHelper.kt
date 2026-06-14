@@ -53,6 +53,7 @@ class DnsFallbackInterceptor(private val clientProvider: () -> OkHttpClient) : I
         val bootstrapClient = base.newBuilder()
             .apply {
                 interceptors().removeAll { it is DnsFallbackInterceptor }
+                interceptors().removeAll { it is Http11ForcedInterceptor }
                 dns(IPv4OnlyDns)
             }
             .build()
@@ -81,13 +82,21 @@ class DnsFallbackInterceptor(private val clientProvider: () -> OkHttpClient) : I
             .build()
     }
 
+    private val dohHttp11Client: OkHttpClient by lazy {
+        dohClient.newBuilder()
+            .protocols(listOf(okhttp3.Protocol.HTTP_1_1))
+            .build()
+    }
+
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         val host = request.url.host
+        val isForcedHttp11Host = host.contains("rezka", ignoreCase = true) || host.contains("megakino", ignoreCase = true)
+        val activeClient = if (isForcedHttp11Host) dohHttp11Client else dohClient
 
         if (dohHosts.containsKey(host)) {
             return try {
-                dohClient.newCall(request).execute()
+                activeClient.newCall(request).execute()
             } catch (e: IOException) {
                 throw e
             }
@@ -98,7 +107,7 @@ class DnsFallbackInterceptor(private val clientProvider: () -> OkHttpClient) : I
         } catch (e: IOException) {
             android.util.Log.d("DnsFallback", "Request failed for $host: ${e.message}. Retrying with Cloudflare DoH...")
             try {
-                val response = dohClient.newCall(request).execute()
+                val response = activeClient.newCall(request).execute()
                 if (response.isSuccessful || response.code < 500) {
                     dohHosts[host] = true
                     android.util.Log.d("DnsFallback", "DoH retry succeeded for $host. Marked for subsequent requests.")
@@ -113,6 +122,69 @@ class DnsFallbackInterceptor(private val clientProvider: () -> OkHttpClient) : I
     }
 }
 
+class Http11ForcedInterceptor(private val clientProvider: () -> OkHttpClient) : Interceptor {
+    private val http11Client: OkHttpClient by lazy {
+        val base = clientProvider()
+        base.newBuilder()
+            .apply {
+                interceptors().removeAll { it is Http11ForcedInterceptor }
+            }
+            .protocols(listOf(okhttp3.Protocol.HTTP_1_1))
+            .build()
+    }
+
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val host = request.url.host
+        if (host.contains("rezka", ignoreCase = true) || host.contains("megakino", ignoreCase = true)) {
+            android.util.Log.d("RequestsHelper", "Forcing HTTP/1.1 for $host")
+            return http11Client.newCall(request).execute()
+        }
+        return chain.proceed(request)
+    }
+}
+
+class MirrorRedirectInterceptor : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val originalUrl = request.url
+        val host = originalUrl.host
+
+        if (host.equals("rezka.ag", ignoreCase = true) || host.endsWith(".rezka.ag", ignoreCase = true)) {
+            val newHost = if (host.equals("rezka.ag", ignoreCase = true)) {
+                "hdrezka.me"
+            } else {
+                host.substringBefore("rezka.ag") + "hdrezka.me"
+            }
+            val newUrl = originalUrl.newBuilder()
+                .host(newHost)
+                .build()
+
+            val newHeaders = request.headers.newBuilder()
+            request.header("Referer")?.let { referer ->
+                if (referer.contains("rezka.ag", ignoreCase = true)) {
+                    newHeaders.set("Referer", referer.replace("rezka.ag", "hdrezka.me", ignoreCase = true))
+                }
+            }
+            request.header("Origin")?.let { origin ->
+                if (origin.contains("rezka.ag", ignoreCase = true)) {
+                    newHeaders.set("Origin", origin.replace("rezka.ag", "hdrezka.me", ignoreCase = true))
+                }
+            }
+
+            val newRequest = request.newBuilder()
+                .url(newUrl)
+                .headers(newHeaders.build())
+                .build()
+
+            android.util.Log.d("MirrorRedirect", "Redirecting request from $host to $newHost")
+            return chain.proceed(newRequest)
+        }
+
+        return chain.proceed(request)
+    }
+}
+
 // Backwards compatible constructor, mark as deprecated later
 fun buildDefaultClient(context: Context): OkHttpClient {
     return buildDefaultClient(context, false)
@@ -124,7 +196,9 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
     safe { Security.insertProviderAt(Conscrypt.newProvider(), 1) }
     
     lateinit var client: OkHttpClient
+    val redirectInterceptor = MirrorRedirectInterceptor()
     val fallbackInterceptor = DnsFallbackInterceptor { client }
+    val http11Interceptor = Http11ForcedInterceptor { client }
 
     client = OkHttpClient.Builder()
         .connectTimeout(30, java.util.concurrent.TimeUnit.SECONDS)
@@ -145,6 +219,8 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
                 maxSize = 50L * 1024L * 1024L // 50 MiB
             )
         )
+        .addInterceptor(redirectInterceptor)
+        .addInterceptor(http11Interceptor)
         .addInterceptor(fallbackInterceptor)
         // Needs to be build as otherwise the other builders will change this object
         .build()

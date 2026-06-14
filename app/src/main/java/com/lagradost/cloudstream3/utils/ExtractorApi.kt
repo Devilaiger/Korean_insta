@@ -47,3 +47,24 @@ open class ExtractorLink(
         @JvmName("getType") get() = super.type.toLagradostExtractorLinkType()
         @JvmName("setType") set(value) { super.type = value.toHostExtractorLinkType() }
 }
+
+suspend fun newExtractorLink(
+    source: String,
+    name: String,
+    url: String,
+    type: ExtractorLinkType? = null,
+    initializer: suspend ExtractorLink.() -> Unit = { }
+): ExtractorLink {
+    val builder = ExtractorLink(
+        source = source,
+        name = name,
+        url = url,
+        referer = "",
+        quality = 0,
+        headers = mapOf(),
+        extractorData = null,
+        type = type ?: ExtractorLinkType.VIDEO
+    )
+    builder.initializer()
+    return builder
+}

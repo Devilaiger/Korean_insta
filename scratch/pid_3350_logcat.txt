@@ -1,0 +1,351 @@
+13651: 06-11 06:52:01.552  1873  1913 I ActivityManager: Start proc 3350:com.seoulentertainment.app.prerelease.debug/u0a382 for next-top-activity {com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity}
+13963: 06-11 06:52:08.533  3350  3350 E ActivityThread: Failed to find provider info for android.media.tv
+13964: 06-11 06:52:08.538  3350  3350 E ActivityThread: Failed to find provider info for android.media.tv
+14249: 06-11 06:53:11.928  3350  3587 W ResourcesManager: Found a null ResourcesImpl, skipped.
+14250: 06-11 06:53:11.928  3350  3587 W ResourcesManager: Found a null ResourcesImpl, skipped.
+14251: 06-11 06:53:11.928  3350  3587 W ResourcesManager: Found a null ResourcesImpl, skipped.
+14252: 06-11 06:53:11.990  3350  3587 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=8d81fe91 mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/NavigationBarModeHideGestural/NavigationBarModeHideGesturalOverlay.apk,/product/overlay/IconShapePebble/IconShapePebbleOverlay.apk,/product/overlay/FontRobotoSlabRegular/FontRobotoSlabRegularOverlay.apk,/data/resource-cache/com.android.systemui-neutral-a1j3.frro,/data/resource-cache/com.android.systemui-accent-Tcss.frro,/data/resource-cache/com.android.systemui-dynamic-Y3W9.frro] mLibDirs=[/data/app/~~deyWSsBqaDImRruElH90Xw==/com.google.android.webview-7L8-7_8SWocvQ37Q4u1vsA==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v35 mCompatInfo={400dpi always-compat} mLoaders=[]}
+14571: 06-11 06:53:51.026  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pic.bstarstatic.com/ugc/b9a4e00619dba0e585fec5b764d94296.jpg
+14575: 06-11 06:53:51.058  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://www.1tamilblasters.republican/wp-content/uploads/2026/06/image-43.png
+14576: 06-11 06:53:51.060  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://www.1tamilblasters.republican/wp-content/uploads/2025/11/image-79.png
+14578: 06-11 06:53:51.076  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+14593: 06-11 06:53:51.097  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pic.bstarstatic.com/ugc/7f24f3c3b0074df20c0672e6080a784e.jpg
+14595: 06-11 06:53:51.099  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pic.bstarstatic.com/ugc/9f1a8fee25a7df13acf02b35987253c0.jpg
+14895: 06-11 06:53:51.865  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+15098: 06-11 06:53:52.472  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pinoymoviepedia.ru/wp-content/uploads/2019/11/Wild-Little-Love-2019NmU0NjdlMjM1ZWI2XkEyXkFqcGdeQXVyNjE2MjUwNTk@._V1_-150x150.jpg
+15111: 06-11 06:53:52.557  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://img.rtally.xyz/adc7f948ef6138c908d2ea517c4f8d648b1efb3f-600x900.webp
+15123: 06-11 06:53:52.632  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pinoymoviepedia.ru/wp-content/uploads/2024/12/Teachers-Pet-09587ruyg-300x300.jpg
+15265: 06-11 06:53:53.166  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg
+15266: 06-11 06:53:53.168  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/xfIcONZO4AiWpzm3jEpbR4llzVX.jpg
+15267: 06-11 06:53:53.169  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/FbWfEeTrv74cOlfNpP5NPStGqh.jpg
+15404: 06-11 06:53:53.647  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w500/6FN0FAhkMeGmU3xAn4D1FmMJvtZ.jpg
+15536: 06-11 06:53:54.400  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://masstamilan.dev/i/enna-solla-pogirai-bgm-original-background-score-tamil-2022.jpg
+15537: 06-11 06:53:54.402  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://masstamilan.dev/i/life-of-pi-tamil-2012.jpg
+15539: 06-11 06:53:54.404  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://masstamilan.dev/i/enai-noki-paayum-thota-bgm-original-background-score-tamil-2019.jpg
+15541: 06-11 06:53:54.406  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://masstamilan.dev/i/nedu-neer-tamil-2022.jpg
+15542: 06-11 06:53:54.408  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://masstamilan.dev/i/raja-rani-bgm-original-background-score-tamil-2013.jpg
+15544: 06-11 06:53:54.424  3350  3355 I rerelease.debug: Background young concurrent mark compact GC freed 80MB AllocSpace bytes, 0(0B) LOS objects, 42% free, 120MB/209MB, paused 4.528ms,9.243ms total 271.891ms
+15652: 06-11 06:53:54.809  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+15653: 06-11 06:53:54.809  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+15654: 06-11 06:53:54.810  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+15655: 06-11 06:53:54.810  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+15656: 06-11 06:53:54.810  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+15657: 06-11 06:53:54.810  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+15728: 06-11 06:53:55.038  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://i.ibb.co/SXRvKF2n/You-and-I-Are-Polar-Opposites.jpg
+15743: 06-11 06:53:55.137  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p.jpg
+15746: 06-11 06:53:55.147  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2025/08/lessons-in-chemistry-season-1-english-with-subtitle-720p-1080p.jpg
+15748: 06-11 06:53:55.154  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2025/06/lesson-plan-2022-dual-audio-hindi-english-480p-720p-1080p.jpg
+15749: 06-11 06:53:55.156  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2025/12/love-take-two-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+15750: 06-11 06:53:55.157  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2025/08/about-a-boy-2002-dual-audio-hindi-english-480p-720p.jpg
+15773: 06-11 06:53:55.215  3350  4971 D libMEOW : meow new tls: 0xb400007511130d80
+15774: 06-11 06:53:55.215  3350  4971 D libMEOW : applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+15775: 06-11 06:53:55.215  3350  4971 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000769681ba00
+15776: 06-11 06:53:55.215  3350  4971 D libMEOW : rebuild call chain: 0xb40000751118d3c0
+15779: 06-11 06:53:55.231  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://bollyflixcdn.site/wp-content/uploads/2024/08/Lesson-Plan-2002.jpg
+15786: 06-11 06:53:55.273  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://bollyflixcdn.site/wp-content/uploads/2025/02/Lesson-Learned-2024.jpg
+15810: 06-11 06:53:55.351  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://i.ibb.co/0yyLVt3H/A-Misanthrope-Teaches-a-Class-for-Demi-Humans-Season-1.jpg
+15820: 06-11 06:53:55.426  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://bollyflixcdn.site/wp-content/uploads/2026/05/Paap-Ki-Kamai-Thangamagan-2015.jpg
+15821: 06-11 06:53:55.428  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://i.ibb.co/YBhJYjYX/Your-Lie-in-April.jpg
+15825: 06-11 06:53:55.445  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://bollyflixcdn.site/wp-content/uploads/2024/11/10-Lives-2024.jpg
+15826: 06-11 06:53:55.446  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://i.ibb.co/j9gbtRpf/With-You-Our-Love-Will-Make-It-Through.jpg
+15827: 06-11 06:53:55.449  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://bollyflixcdn.site/wp-content/uploads/2026/01/Sagwaan-2025.jpg
+15865: 06-11 06:53:55.729  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://www.topstreamfilm.live/uploads/thumb/300x450-0-80/2024-08/1722996006-435308197.jpg
+15898: 06-11 06:53:55.826  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://www.topstreamfilm.live/uploads/thumb/300x450-0-80/2026-06/1780751954-278419017.jpg
+15939: 06-11 06:53:56.042  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://i.imgur.com/l3PwEUX.jpg
+16075: 06-11 06:53:56.491  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://d3sgzbosmwirao.cloudfront.net/pic/93f7d9a261038df4c2fddff1e9923c47/en/2x3/320x480/test_pic1773883270518.jpg
+16076: 06-11 06:53:56.493  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://d3sgzbosmwirao.cloudfront.net/pic/436e88dd81b5d56cdd157cd9b7c8371e/en/2x3/320x480/test_pic1738932106359.jpg
+16078: 06-11 06:53:56.497  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://d3sgzbosmwirao.cloudfront.net/pic/ed38f1e13384088f605e8153b299c571/en/2x3/320x480/test_pic1758517216062.jpg
+16090: 06-11 06:53:56.502  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://d3sgzbosmwirao.cloudfront.net/pic/777ace20105ca8b22d73b000070597ea/en/2x3/320x480/test_pic1727274550737.jpg
+16094: 06-11 06:53:56.508  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://d3sgzbosmwirao.cloudfront.net/pic/5b77e79933bba675a81f45a719f6a3a1/en/2x3/320x480/test_pic1727792834131.jpg
+16097: 06-11 06:53:56.527  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+16237: 06-11 06:53:57.060  3350  3350 E RealImageLoader: ≡ƒÜ¿ Failed - https://media.themoviedb.org/t/p/w1000_and_h563_face/xR126BEtfrU2cwIB2hIJVDMr6MO.jpg - Graceful Network Error: Connection reset
+16240: 06-11 06:53:57.078  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pic.bstarstatic.com/ugc/9f1a8fee25a7df13acf02b35987253c0.jpg
+16242: 06-11 06:53:57.084  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pic.bstarstatic.com/ugc/0b0ad4c76bb027b23b4173bca3b7fd47.jpg
+16243: 06-11 06:53:57.088  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pic.bstarstatic.com/ugc/b9a4e00619dba0e585fec5b764d94296.jpg
+16256: 06-11 06:53:57.090  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pic.bstarstatic.com/ugc/7f24f3c3b0074df20c0672e6080a784e.jpg
+16259: 06-11 06:53:57.099  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pic.bstarstatic.com/ugc/65e3ced754a43ad4e23d9f26b188a440.jpg
+16368: 06-11 06:53:57.627  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://kayifamilytv.com/wp-content/uploads/2021/05/Watch-Payitaht-AbdulHamid-Season-3-with-English-Subtitles-pa3-400x240.jpg
+16388: 06-11 06:53:57.660  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://kayifamilytv.com/wp-content/uploads/Abdul-Qadir-Gilani-Episode-15-400x240.jpg
+16390: 06-11 06:53:57.678  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://kayifamilytv.com/wp-content/uploads/HACI-BAYRAM-VELi-EPISODE-13-400x240.jpg
+16418: 06-11 06:53:57.748  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://kayifamilytv.com/wp-content/uploads/2021/09/Tozkoparan-Episode-36-400x240.jpg
+16426: 06-11 06:53:57.810  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://wsrv.nl/?url=kocowa-img.imgix.net/images/41fee2c9-96d8-4820-85c5-abd35376a578.jpg
+16434: 06-11 06:53:57.872  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+16490: 06-11 06:53:58.088  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://puui.wetvinfo.com/vcover_hz_pic/0/vgvvqlyemq5oz7y1604636175237/0?.jpg
+16574: 06-11 06:53:58.432  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://moviesmod.army/wp-content/uploads/2026/06/Download-Teach-You-a-Lesson-MoviesMod.jpg
+16649: 06-11 06:53:58.751  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://puui.qpic.cn/vcover_hz_pic/0/ggeu8wduhf4kzdp1591325398482/0
+16694: 06-11 06:53:58.929  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pinoymoviepedia.ru/wp-content/uploads/2024/12/Teachers-Pet-09587ruyg-300x300.jpg
+16696: 06-11 06:53:58.935  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pinoymoviepedia.ru/wp-content/uploads/2019/11/Wild-Little-Love-2019NmU0NjdlMjM1ZWI2XkEyXkFqcGdeQXVyNjE2MjUwNTk@._V1_-150x150.jpg
+16861: 06-11 06:53:59.581  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/6FN0FAhkMeGmU3xAn4D1FmMJvtZ.jpg
+16873: 06-11 06:53:59.646  3350  3350 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+16923: 06-11 06:53:59.832  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+16924: 06-11 06:53:59.832  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+16925: 06-11 06:53:59.832  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+16926: 06-11 06:53:59.833  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+16928: 06-11 06:53:59.833  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+16929: 06-11 06:53:59.833  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+16930: 06-11 06:53:59.836  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://tukoz.com/t/wp-content/uploads/thumb/kamen-rider-hibiki-hyper-battle-thumb.png
+16932: 06-11 06:53:59.847  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://tukoz.com/t/wp-content/uploads/thumb/kamen-rider-kiva-adventure-battle-dvd-you-can-also-be-kiva-thumb.png
+17035: 06-11 06:54:00.196  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://ww105.pencurimoviesubmalay.guru/wp-content/themes/zetaflix.1.4.7/assets/img/no/zt_poster.png
+17045: 06-11 06:54:00.242  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://i.ibb.co/0yyLVt3H/A-Misanthrope-Teaches-a-Class-for-Demi-Humans-Season-1.jpg
+17046: 06-11 06:54:00.245  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://i.ibb.co/SXRvKF2n/You-and-I-Are-Polar-Opposites.jpg
+17048: 06-11 06:54:00.247  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://i.ibb.co/j9gbtRpf/With-You-Our-Love-Will-Make-It-Through.jpg
+17049: 06-11 06:54:00.252  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://i.ibb.co/YBhJYjYX/Your-Lie-in-April.jpg
+17050: 06-11 06:54:00.253  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://i.imgur.com/l3PwEUX.jpg
+17053: 06-11 06:54:00.295  3350  3350 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg
+17081: 06-11 06:54:00.458  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w185/9cgHfgBXVZmVR63AhwJ82R1kAFS.jpg
+17086: 06-11 06:54:00.480  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w185/eAL7WGUsQOJSjQHlHmY1YwE9caz.jpg
+17172: 06-11 06:54:00.798  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://bollyflixcdn.site/wp-content/uploads/2024/08/Lesson-Plan-2002.jpg
+17173: 06-11 06:54:00.799  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://bollyflixcdn.site/wp-content/uploads/2026/05/Paap-Ki-Kamai-Thangamagan-2015.jpg
+17174: 06-11 06:54:00.801  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://bollyflixcdn.site/wp-content/uploads/2026/01/Sagwaan-2025.jpg
+17176: 06-11 06:54:00.803  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://bollyflixcdn.site/wp-content/uploads/2025/02/Lesson-Learned-2024.jpg
+17177: 06-11 06:54:00.806  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://bollyflixcdn.site/wp-content/uploads/2024/11/10-Lives-2024.jpg
+17397: 06-11 06:54:01.650  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://www.topstreamfilm.live/uploads/thumb/300x450-0-80/2024-08/1722996006-435308197.jpg
+17398: 06-11 06:54:01.653  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://www.topstreamfilm.live/uploads/thumb/300x450-0-80/2026-06/1780751954-278419017.jpg
+17505: 06-11 06:54:02.310  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://uhdmovies.food/wp-content/uploads/tyal-270x400.webp
+17528: 06-11 06:54:02.350  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://vegamovies.mq/wp-content/uploads/2026/06/Teach-You-a-Lesson-2026-Hindi.jpg
+17766: 06-11 06:54:03.465  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+17767: 06-11 06:54:03.468  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=kocowa-img.imgix.net/images/41fee2c9-96d8-4820-85c5-abd35376a578.jpg
+17769: 06-11 06:54:03.475  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://puui.wetvinfo.com/vcover_hz_pic/0/vgvvqlyemq5oz7y1604636175237/0?.jpg
+17770: 06-11 06:54:03.477  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://puui.qpic.cn/vcover_hz_pic/0/ggeu8wduhf4kzdp1591325398482/0
+17775: 06-11 06:54:03.516  3350  3350 I RealImageLoader: ≡ƒÅù Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/xR126BEtfrU2cwIB2hIJVDMr6MO.jpg
+17957: 06-11 06:54:04.185  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://kayifamilytv.com/wp-content/uploads/Abdul-Qadir-Gilani-Episode-15-400x240.jpg
+17958: 06-11 06:54:04.187  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://kayifamilytv.com/wp-content/uploads/HACI-BAYRAM-VELi-EPISODE-13-400x240.jpg
+17959: 06-11 06:54:04.189  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://kayifamilytv.com/wp-content/uploads/2021/09/Tozkoparan-Episode-36-400x240.jpg
+17960: 06-11 06:54:04.191  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://kayifamilytv.com/wp-content/uploads/2021/05/Watch-Payitaht-AbdulHamid-Season-3-with-English-Subtitles-pa3-400x240.jpg
+18118: 06-11 06:54:04.794  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://rogmovies.club/wp-content/uploads/2025/12/B.-Tech.jpg
+18128: 06-11 06:54:04.844  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+18129: 06-11 06:54:04.844  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+18130: 06-11 06:54:04.844  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+18131: 06-11 06:54:04.845  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+18132: 06-11 06:54:04.845  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+18133: 06-11 06:54:04.845  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+18167: 06-11 06:54:04.956  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://rogmovies.club/wp-content/uploads/2025/06/Six-Each.png
+18261: 06-11 06:54:05.445  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://moviesmod.army/wp-content/uploads/2026/06/Download-Teach-You-a-Lesson-MoviesMod.jpg
+18415: 06-11 06:54:06.077  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/04/03/2026040322034370168.jpg
+18417: 06-11 06:54:06.094  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/04/02/2026040214420836928.jpg
+18419: 06-11 06:54:06.117  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/03/29/2026032907001374212.jpg
+18436: 06-11 06:54:06.141  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://tukoz.com/t/wp-content/uploads/thumb/kamen-rider-kiva-adventure-battle-dvd-you-can-also-be-kiva-thumb.png
+18438: 06-11 06:54:06.145  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://tukoz.com/t/wp-content/uploads/thumb/kamen-rider-hibiki-hyper-battle-thumb.png
+18629: 06-11 06:54:07.040  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://mbpimages.chuaxin.com/uploadimg/tv/2026/06/05/2026060507020233256.jpg
+18655: 06-11 06:54:07.182  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://ereviewwala.com/Poster/Series/H2/Teach%20You%20a%20Lesson%20Season%201.jpg
+19184: 06-11 06:54:07.578  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+19186: 06-11 06:54:07.582  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/eAL7WGUsQOJSjQHlHmY1YwE9caz.jpg
+19187: 06-11 06:54:07.586  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/9cgHfgBXVZmVR63AhwJ82R1kAFS.jpg
+19189: 06-11 06:54:07.587  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://ww105.pencurimoviesubmalay.guru/wp-content/themes/zetaflix.1.4.7/assets/img/no/zt_poster.png
+19343: 06-11 06:54:08.376  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w342/v1KjQC0hG3ass76WOnI0eU9cixm.jpg
+19346: 06-11 06:54:08.399  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w342/uz7eucj2EgBLC0KVjkiCbVrvuX9.jpg
+19354: 06-11 06:54:08.437  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://md.goojara.to/20237743.jpg
+19371: 06-11 06:54:08.462  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w342/ktB7bt09HRQT701hVS8C23tkN6N.jpg
+19375: 06-11 06:54:08.497  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://md.goojara.to/10041662.jpg
+19388: 06-11 06:54:08.546  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://md.goojara.to/10219391.jpg
+19389: 06-11 06:54:08.548  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w342/fQbzcpARHKilrmyKZPnwrJm8rWb.jpg
+19390: 06-11 06:54:08.549  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/w342/uHn18BF9uL49UTTeMj6TK6MSlyV.jpg
+19406: 06-11 06:54:08.569  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://md.goojara.to/10213302.jpg
+19411: 06-11 06:54:08.585  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg
+19422: 06-11 06:54:08.646  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://uhdmovies.food/wp-content/uploads/tyal-270x400.webp
+19445: 06-11 06:54:08.713  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://static-jpg.lk21.party/wp-content/uploads/2026/06/film-teach-you-lesson-2026-lk21.jpg
+19448: 06-11 06:54:08.720  3350  3350 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://md.goojara.to/10017413.jpg
+19493: 06-11 06:54:08.906  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://vegamovies.mq/wp-content/uploads/2026/06/Teach-You-a-Lesson-2026-Hindi.jpg
+19643: 06-11 06:54:09.540  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://rogmovies.club/wp-content/uploads/2025/12/B.-Tech.jpg
+19644: 06-11 06:54:09.542  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://rogmovies.club/wp-content/uploads/2025/06/Six-Each.png
+19743: 06-11 06:54:09.848  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+19744: 06-11 06:54:09.849  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+19745: 06-11 06:54:09.849  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+19746: 06-11 06:54:09.849  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+19747: 06-11 06:54:09.849  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+19748: 06-11 06:54:09.849  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+19940: 06-11 06:54:10.618  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://mbpimages.chuaxin.com/uploadimg/tv/2026/06/05/2026060507020233256.jpg
+19941: 06-11 06:54:10.620  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/04/02/2026040214420836928.jpg
+19943: 06-11 06:54:10.623  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/04/03/2026040322034370168.jpg
+19947: 06-11 06:54:10.626  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://mbpimages.chuaxin.com/uploadimg/movie/2026/03/29/2026032907001374212.jpg
+20241: 06-11 06:54:11.761  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://ereviewwala.com/Poster/Series/H2/Teach%20You%20a%20Lesson%20Season%201.jpg
+20263: 06-11 06:54:11.827  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://md.goojara.to/10017413.jpg
+20264: 06-11 06:54:11.829  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://md.goojara.to/10213302.jpg
+20265: 06-11 06:54:11.830  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://md.goojara.to/10219391.jpg
+20267: 06-11 06:54:11.839  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://md.goojara.to/10041662.jpg
+20269: 06-11 06:54:11.842  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://md.goojara.to/20237743.jpg
+20278: 06-11 06:54:11.899  3350  3597 D libMEOW : meow delete tls: 0xb4000075619a6480
+20279: 06-11 06:54:11.899  3350  3517 D libMEOW : meow delete tls: 0xb400007561a14640
+20285: 06-11 06:54:11.935  3350  3649 D libMEOW : meow delete tls: 0xb4000075619c2280
+20286: 06-11 06:54:11.937  3350  3594 D libMEOW : meow delete tls: 0xb4000075619f8900
+20341: 06-11 06:54:12.084  3350  4963 E DnsFallback: DoH retry also failed for 111.90.159.132
+20342: 06-11 06:54:12.084  3350  4963 E DnsFallback: java.net.SocketTimeoutException: failed to connect to /111.90.159.132 (port 443) from /192.168.31.205 (port 48256) after 30000ms
+20343: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:235)
+20344: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at libcore.io.IoBridge.connect(IoBridge.java:179)
+20345: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+20346: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+20347: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+20348: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+20349: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+20350: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.net.Socket.connect(Socket.java:646)
+20351: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:148)
+20352: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at okhttp3.internal.connection.ConnectPlan.connectSocket(ConnectPlan.kt:276)
+20353: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at okhttp3.internal.connection.ConnectPlan.connectTcp(ConnectPlan.kt:135)
+20354: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at okhttp3.internal.connection.FastFallbackExchangeFinder$launchTcpConnect$1.runOnce(FastFallbackExchangeFinder.kt:141)
+20355: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at okhttp3.internal.concurrent.TaskRunner$runnable$1.run(TaskRunner.kt:81)
+20356: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+20357: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+20358: 06-11 06:54:12.084  3350  4963 E DnsFallback: 	at java.lang.Thread.run(Thread.java:1572)
+20359: 06-11 06:54:12.084  3350  4963 I System.out: Exception in NiceHttp: java.net.SocketTimeoutException failed to connect to /111.90.159.132 (port 443) from /192.168.31.205 (port 44690) after 30000ms
+20360: 06-11 06:54:12.087  3350  4759 D ApiError: -------------------------------------------------------------------
+20361: 06-11 06:54:12.087  3350  4759 D ApiError: safeApiCall: failed to connect to /111.90.159.132 (port 443) from /192.168.31.205 (port 44690) after 30000ms
+20362: 06-11 06:54:12.087  3350  4759 D ApiError: safeApiCall: failed to connect to /111.90.159.132 (port 443) from /192.168.31.205 (port 44690) after 30000ms
+20363: 06-11 06:54:12.087  3350  4759 W System.err: java.net.SocketTimeoutException: failed to connect to /111.90.159.132 (port 443) from /192.168.31.205 (port 44690) after 30000ms
+20364: 06-11 06:54:12.087  3350  4759 W System.err: 	at libcore.io.IoBridge.connectErrno(IoBridge.java:235)
+20365: 06-11 06:54:12.087  3350  4759 W System.err: 	at libcore.io.IoBridge.connect(IoBridge.java:179)
+20366: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+20367: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+20368: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+20369: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+20370: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+20371: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.net.Socket.connect(Socket.java:646)
+20372: 06-11 06:54:12.087  3350  4759 W System.err: 	at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:148)
+20373: 06-11 06:54:12.087  3350  4759 W System.err: 	at okhttp3.internal.connection.ConnectPlan.connectSocket(ConnectPlan.kt:276)
+20374: 06-11 06:54:12.087  3350  4759 W System.err: 	at okhttp3.internal.connection.ConnectPlan.connectTcp(ConnectPlan.kt:135)
+20375: 06-11 06:54:12.087  3350  4759 W System.err: 	at okhttp3.internal.connection.FastFallbackExchangeFinder$launchTcpConnect$1.runOnce(FastFallbackExchangeFinder.kt:141)
+20376: 06-11 06:54:12.087  3350  4759 W System.err: 	at okhttp3.internal.concurrent.TaskRunner$runnable$1.run(TaskRunner.kt:81)
+20377: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+20378: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+20379: 06-11 06:54:12.087  3350  4759 W System.err: 	at java.lang.Thread.run(Thread.java:1572)
+20380: 06-11 06:54:12.088  3350  4759 D ApiError: -------------------------------------------------------------------
+20385: 06-11 06:54:12.097  3350  3350 D DataStoreDebug: Application.getKeyClass: path=user_pinned_providers, type=[Ljava.lang.String;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+20386: 06-11 06:54:12.097  3350  3350 D DataStoreDebug: getKey: path=user_pinned_providers, valueType=class [Ljava.lang.String;, json=null
+20387: 06-11 06:54:12.097  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+20443: 06-11 06:54:12.197  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w342/v1KjQC0hG3ass76WOnI0eU9cixm.jpg
+20444: 06-11 06:54:12.199  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w342/ktB7bt09HRQT701hVS8C23tkN6N.jpg
+20445: 06-11 06:54:12.200  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w342/uz7eucj2EgBLC0KVjkiCbVrvuX9.jpg
+20446: 06-11 06:54:12.202  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w342/fQbzcpARHKilrmyKZPnwrJm8rWb.jpg
+20447: 06-11 06:54:12.203  3350  3350 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w342/uHn18BF9uL49UTTeMj6TK6MSlyV.jpg
+20887: 06-11 06:54:14.294  3350  3507 D libMEOW : meow delete tls: 0xb4000075619601c0
+20888: 06-11 06:54:14.295  3350  3609 D libMEOW : meow delete tls: 0xb4000075617dd000
+20908: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+20909: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+20910: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+20911: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+20912: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+20913: 06-11 06:54:14.852  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21036: 06-11 06:54:19.070  3350  3505 D libMEOW : meow delete tls: 0xb400007561a567c0
+21039: 06-11 06:54:19.147  3350  3519 D libMEOW : meow delete tls: 0xb4000075618ac980
+21044: 06-11 06:54:19.429  3350  3610 D libMEOW : meow delete tls: 0xb4000075618f6dc0
+21048: 06-11 06:54:19.714  3350  3587 D libMEOW : meow delete tls: 0xb400007561a78c00
+21050: 06-11 06:54:19.856  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21051: 06-11 06:54:19.857  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+21052: 06-11 06:54:19.857  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21053: 06-11 06:54:19.857  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21054: 06-11 06:54:19.857  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+21055: 06-11 06:54:19.857  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21218: 06-11 06:54:24.864  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21219: 06-11 06:54:24.865  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+21220: 06-11 06:54:24.865  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21221: 06-11 06:54:24.865  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21222: 06-11 06:54:24.866  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+21223: 06-11 06:54:24.866  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21331: 06-11 06:54:29.870  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21332: 06-11 06:54:29.871  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+21333: 06-11 06:54:29.871  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21334: 06-11 06:54:29.871  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21335: 06-11 06:54:29.871  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+21336: 06-11 06:54:29.871  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21949: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21950: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+21951: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+21952: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+21953: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+21954: 06-11 06:54:34.874  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22251: 06-11 06:54:39.878  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22252: 06-11 06:54:39.878  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+22253: 06-11 06:54:39.878  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22254: 06-11 06:54:39.879  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22255: 06-11 06:54:39.879  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+22256: 06-11 06:54:39.879  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22333: 06-11 06:54:44.885  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22334: 06-11 06:54:44.886  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+22335: 06-11 06:54:44.886  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22336: 06-11 06:54:44.886  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22337: 06-11 06:54:44.886  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+22338: 06-11 06:54:44.886  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22432: 06-11 06:54:49.892  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22433: 06-11 06:54:49.892  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+22434: 06-11 06:54:49.893  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22435: 06-11 06:54:49.893  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22436: 06-11 06:54:49.893  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+22437: 06-11 06:54:49.893  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22500: 06-11 06:54:54.899  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22501: 06-11 06:54:54.899  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+22502: 06-11 06:54:54.900  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22503: 06-11 06:54:54.900  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+22504: 06-11 06:54:54.900  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+22505: 06-11 06:54:54.900  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+22511: 06-11 06:54:55.230  3350  4971 D libMEOW : meow delete tls: 0xb400007511130d80
+23183: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23184: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23185: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23186: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23187: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+23188: 06-11 06:54:59.905  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23322: 06-11 06:55:04.910  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23323: 06-11 06:55:04.911  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23324: 06-11 06:55:04.911  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23325: 06-11 06:55:04.912  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23326: 06-11 06:55:04.912  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+23327: 06-11 06:55:04.912  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23419: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23420: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23421: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23422: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23423: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+23424: 06-11 06:55:09.917  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23542: 06-11 06:55:14.922  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23543: 06-11 06:55:14.923  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23544: 06-11 06:55:14.923  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23545: 06-11 06:55:14.923  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23546: 06-11 06:55:14.923  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+23547: 06-11 06:55:14.923  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23822: 06-11 06:55:19.929  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23823: 06-11 06:55:19.929  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23824: 06-11 06:55:19.929  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23825: 06-11 06:55:19.930  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23826: 06-11 06:55:19.930  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+23827: 06-11 06:55:19.930  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23897: 06-11 06:55:24.935  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23898: 06-11 06:55:24.935  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23899: 06-11 06:55:24.935  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23900: 06-11 06:55:24.936  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23901: 06-11 06:55:24.936  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+23902: 06-11 06:55:24.936  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23975: 06-11 06:55:29.942  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23976: 06-11 06:55:29.943  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+23977: 06-11 06:55:29.943  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+23978: 06-11 06:55:29.943  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+23979: 06-11 06:55:29.943  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+23980: 06-11 06:55:29.943  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24052: 06-11 06:55:34.950  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24053: 06-11 06:55:34.950  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+24054: 06-11 06:55:34.951  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24055: 06-11 06:55:34.951  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24056: 06-11 06:55:34.951  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+24057: 06-11 06:55:34.951  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24129: 06-11 06:55:39.958  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24130: 06-11 06:55:39.958  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+24131: 06-11 06:55:39.959  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24132: 06-11 06:55:39.959  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24133: 06-11 06:55:39.959  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+24134: 06-11 06:55:39.959  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24203: 06-11 06:55:44.966  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24204: 06-11 06:55:44.966  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+24205: 06-11 06:55:44.966  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24206: 06-11 06:55:44.967  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24207: 06-11 06:55:44.967  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+24208: 06-11 06:55:44.967  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24300: 06-11 06:55:49.972  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24301: 06-11 06:55:49.973  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+24302: 06-11 06:55:49.973  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24303: 06-11 06:55:49.973  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1107482624, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24304: 06-11 06:55:49.974  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/-1107482624, valueType=class java.lang.Integer, json=null
+24305: 06-11 06:55:49.974  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24365: 06-11 06:55:54.979  3350  3350 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24366: 06-11 06:55:54.980  3350  3350 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+24367: 06-11 06:55:54.980  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null
+24368: 06-11 06:55:54.980  3350  3350 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/423971912, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@b4cd95
+24369: 06-11 06:55:54.980  3350  3350 D DataStoreDebug: getKey: path=0/result_watch_state/423971912, valueType=class java.lang.Integer, json=null
+24370: 06-11 06:55:54.980  3350  3350 D DataStoreDebug: Application.getKeyClass: result=null

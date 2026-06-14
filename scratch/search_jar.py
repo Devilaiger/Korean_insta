@@ -1,17 +1,27 @@
+import os
 import zipfile
-import re
 
-jar_path = r"c:\Users\Anurag\Desktop\KoreanDrama\Korean_insta\Server_for_Korean_insta\local-repo\com\github\recloudstream\gradle\gradle\master-SNAPSHOT\gradle-master-SNAPSHOT.jar"
+def search_in_dir(directory):
+    print(f"Searching in {directory}...")
+    for root, dirs, files in os.walk(directory):
+        for file in files:
+            if file.endswith(".jar"):
+                jar_path = os.path.join(root, file)
+                try:
+                    with zipfile.ZipFile(jar_path, 'r') as z:
+                        names = z.namelist()
+                        if 'com/lagradost/cloudstream3/MovieSearchResponse.class' in names:
+                            print(f"Found in JAR: {jar_path}")
+                            # Let's inspect if it has setYear
+                            data = z.read('com/lagradost/cloudstream3/MovieSearchResponse.class')
+                            print(f"  has setYear: {b'setYear' in data}")
+                except Exception:
+                    pass
 
-try:
-    with zipfile.ZipFile(jar_path, 'r') as z:
-        for name in z.namelist():
-            if name.endswith(".class"):
-                data = z.read(name)
-                # Search for any references to http, https, or .jar in class files
-                content_str = data.decode('utf-8', errors='ignore')
-                urls = re.findall(r'https?://[^\s"\'()<>]+', content_str)
-                if urls:
-                    print(f"Found URLs in {name}: {urls}")
-except Exception as e:
-    print("Error:", e)
+if __name__ == '__main__':
+    # Search local build folder
+    search_in_dir('.')
+    # Search Gradle caches
+    gradle_cache = os.path.expanduser('~/.gradle/caches')
+    if os.path.exists(gradle_cache):
+        search_in_dir(gradle_cache)

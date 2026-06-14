@@ -440,23 +440,21 @@ object AppContextUtils {
     }
 
     fun MainAPI.safeGetSupportedTypes(): Set<TvType> {
-        val rawSet = this.supportedTypes as Any
-        if (rawSet is Set<*>) {
-            return rawSet.mapNotNull { item ->
-                if (item == null) return@mapNotNull null
-                if (item is TvType) {
-                    item
-                } else {
-                    try {
-                        val name = item.javaClass.getMethod("name").invoke(item) as? String
-                        if (name != null) TvType.valueOf(name) else null
-                    } catch (e: Exception) {
-                        null
-                    }
-                }
-            }.toSet()
-        }
-        return emptySet()
+        val rawSet = try {
+            this.javaClass.getMethod("getSupportedTypes").invoke(this) as? Set<*>
+        } catch (e: Throwable) {
+            null
+        } ?: return emptySet()
+
+        return rawSet.mapNotNull { item ->
+            if (item == null) return@mapNotNull null
+            try {
+                val name = item.javaClass.getMethod("name").invoke(item) as? String
+                if (name != null) TvType.valueOf(name) else null
+            } catch (e: Exception) {
+                null
+            }
+        }.toSet()
     }
 
     fun Context.filterProviderByPreferredMedia(hasHomePageIsRequired: Boolean = true): List<MainAPI> {

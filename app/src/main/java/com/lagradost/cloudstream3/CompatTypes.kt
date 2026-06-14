@@ -2,7 +2,7 @@
 package com.lagradost.cloudstream3
 
 import com.seoulentertainment.app.TrailerData
-import com.seoulentertainment.app.ActorData
+import com.seoulentertainment.app.ActorData as HostActorData
 import com.seoulentertainment.app.SearchQuality as HostSearchQuality
 import com.seoulentertainment.app.Score as HostScore
 import com.seoulentertainment.app.TvType as HostTvType
@@ -107,7 +107,8 @@ class Score private constructor(
     }
 
     fun toHostScore(): HostScore {
-        return HostScore.from(toDouble(), 10)!!
+        val scoreVal = toDouble(10).coerceIn(0.0, 10.0)
+        return HostScore.from(scoreVal, 10) ?: HostScore.from(0.0, 10)!!
     }
 
     override fun equals(other: Any?): Boolean {
@@ -122,8 +123,18 @@ class Score private constructor(
 
     companion object {
         const val MAX: Int = 1000_000_000
-        fun from(value: Int?, maxScore: Int): Score? = value?.let { Score((MAX / maxScore) * it) }
-        fun from(value: Double?, maxScore: Int): Score? = value?.let { Score((MAX / maxScore * it).toInt()) }
+        fun from(value: Int?, maxScore: Int): Score? = value?.let { 
+            if (maxScore <= 0) return null
+            val calculated = (MAX.toLong() / maxScore.toLong()) * it.toLong()
+            val coerced = calculated.coerceIn(0L, MAX.toLong()).toInt()
+            Score(coerced)
+        }
+        fun from(value: Double?, maxScore: Int): Score? = value?.let { 
+            if (maxScore <= 0 || it.isNaN()) return null
+            val calculated = (MAX.toDouble() / maxScore.toDouble()) * it
+            val coerced = calculated.coerceIn(0.0, MAX.toDouble()).toInt()
+            Score(coerced)
+        }
         fun from10(value: Float?): Score? = from(value?.toDouble(), 10)
         fun from100(value: Float?): Score? = from(value?.toDouble(), 100)
         fun from5(value: String?): Score? = from(value?.toDoubleOrNull(), 5)
@@ -247,7 +258,8 @@ data class MovieSearchResponse(
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
     override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null
+    override var score: HostScore? = null,
+    var year: Int? = null
 ) : SearchResponse {
     override fun getType(): TvType? = type?.toLagradostTvType()
     override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
@@ -266,7 +278,9 @@ data class TvSeriesSearchResponse(
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
     override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null
+    override var score: HostScore? = null,
+    var year: Int? = null,
+    var episodes: Int? = null
 ) : SearchResponse {
     override fun getType(): TvType? = type?.toLagradostTvType()
     override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
@@ -285,7 +299,8 @@ data class AnimeSearchResponse(
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
     override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null
+    override var score: HostScore? = null,
+    var year: Int? = null
 ) : SearchResponse {
     override fun getType(): TvType? = type?.toLagradostTvType()
     override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
@@ -304,7 +319,8 @@ data class TorrentSearchResponse(
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
     override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null
+    override var score: HostScore? = null,
+    var year: Int? = null
 ) : SearchResponse {
     override fun getType(): TvType? = type?.toLagradostTvType()
     override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
@@ -323,7 +339,8 @@ data class LiveSearchResponse(
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
     override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null
+    override var score: HostScore? = null,
+    var year: Int? = null
 ) : SearchResponse {
     override fun getType(): TvType? = type?.toLagradostTvType()
     override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
@@ -370,7 +387,7 @@ interface LoadResponse : HostLoadResponse {
     override var duration: Int?
     override var trailers: MutableList<TrailerData>
     override var recommendations: List<HostSearchResponse>?
-    override var actors: List<ActorData>?
+    override var actors: List<HostActorData>?
     override var comingSoon: Boolean
     override var syncData: MutableMap<String, String>
     override var posterHeaders: Map<String, String>?
@@ -399,7 +416,7 @@ data class MovieLoadResponse(
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
     override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<ActorData>? = null,
+    override var actors: List<HostActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -435,7 +452,7 @@ data class TvSeriesLoadResponse(
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
     override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<ActorData>? = null,
+    override var actors: List<HostActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -500,7 +517,7 @@ data class AnimeLoadResponse(
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
     override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<ActorData>? = null,
+    override var actors: List<HostActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -565,7 +582,7 @@ data class TorrentLoadResponse(
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
     override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<ActorData>? = null,
+    override var actors: List<HostActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -594,7 +611,7 @@ data class LiveStreamLoadResponse(
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
     override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<ActorData>? = null,
+    override var actors: List<HostActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -646,7 +663,7 @@ class LoadResponseWrapper(val original: LoadResponse) : HostLoadResponse {
     override var recommendations: List<HostSearchResponse>?
         get() = original.recommendations
         set(value) { original.recommendations = value }
-    override var actors: List<ActorData>?
+    override var actors: List<HostActorData>?
         get() = original.actors
         set(value) { original.actors = value }
     override var comingSoon: Boolean
@@ -698,6 +715,69 @@ data class SubtitleFile(
     }
 }
 
+enum class ActorRole {
+    Main,
+    Supporting,
+    Background;
+
+    fun toHostActorRole(): com.seoulentertainment.app.ActorRole {
+        return com.seoulentertainment.app.ActorRole.valueOf(this.name)
+    }
+}
+
+fun com.seoulentertainment.app.ActorRole.toLagradostActorRole(): ActorRole {
+    return ActorRole.valueOf(this.name)
+}
+
+data class Actor(
+    val name: String,
+    val image: String? = null,
+) {
+    fun toHostActor(): com.seoulentertainment.app.Actor {
+        return com.seoulentertainment.app.Actor(name, image)
+    }
+}
+
+fun com.seoulentertainment.app.Actor.toLagradostActor(): Actor {
+    return Actor(name, image)
+}
+
+data class ActorData(
+    val actor: Actor,
+    val role: ActorRole? = null,
+    val roleString: String? = null,
+    val voiceActor: Actor? = null,
+) {
+    fun toHostActorData(): HostActorData {
+        return HostActorData(
+            actor.toHostActor(),
+            role?.toHostActorRole(),
+            roleString,
+            voiceActor?.toHostActor()
+        )
+    }
+}
+
+fun HostActorData.toLagradostActorData(): ActorData {
+    return ActorData(
+        actor.toLagradostActor(),
+        role?.toLagradostActorRole(),
+        roleString,
+        voiceActor?.toLagradostActor()
+    )
+}
+
+fun List<*>?.toHostActorDataList(): List<HostActorData>? {
+    if (this == null) return null
+    return this.map {
+        when (it) {
+            is HostActorData -> it
+            is ActorData -> it.toHostActorData()
+            else -> throw IllegalArgumentException("Unknown actor data type: ${it?.javaClass}")
+        }
+    }
+}
+
 fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
     if (result is LoadResponse) {
         return when (result) {
@@ -716,7 +796,7 @@ fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
                     duration = result.duration,
                     trailers = result.trailers,
                     recommendations = result.recommendations,
-                    actors = result.actors,
+                    actors = result.actors.toHostActorDataList(),
                     comingSoon = result.comingSoon,
                     syncData = result.syncData,
                     posterHeaders = result.posterHeaders,
@@ -742,7 +822,7 @@ fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
                     duration = result.duration,
                     trailers = result.trailers,
                     recommendations = result.recommendations,
-                    actors = result.actors,
+                    actors = result.actors.toHostActorDataList(),
                     comingSoon = result.comingSoon,
                     syncData = result.syncData,
                     posterHeaders = result.posterHeaders,
@@ -773,7 +853,7 @@ fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
                     duration = result.duration,
                     trailers = result.trailers,
                     recommendations = result.recommendations,
-                    actors = result.actors,
+                    actors = result.actors.toHostActorDataList(),
                     comingSoon = result.comingSoon,
                     syncData = result.syncData,
                     posterHeaders = result.posterHeaders,
@@ -803,7 +883,7 @@ fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
                     duration = result.duration,
                     trailers = result.trailers,
                     recommendations = result.recommendations,
-                    actors = result.actors,
+                    actors = result.actors.toHostActorDataList(),
                     comingSoon = result.comingSoon,
                     syncData = result.syncData,
                     posterHeaders = result.posterHeaders,
@@ -828,7 +908,7 @@ fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
                     duration = result.duration,
                     trailers = result.trailers,
                     recommendations = result.recommendations,
-                    actors = result.actors,
+                    actors = result.actors.toHostActorDataList(),
                     comingSoon = result.comingSoon,
                     syncData = result.syncData,
                     posterHeaders = result.posterHeaders,

@@ -122,6 +122,7 @@ import android.webkit.WebChromeClient
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.webkit.WebResourceRequest
 import android.view.View
 import android.view.ViewGroup
 import kotlin.uuid.toJavaUuid
@@ -1862,6 +1863,8 @@ class SeoulEntertainmentIPlayer : IPlayer {
                 useWideViewPort = true
                 mixedContentMode = WebSettings.MIXED_CONTENT_COMPATIBILITY_MODE
                 userAgentString = null  // keep default Android WebView UA (Chrome)
+                setSupportMultipleWindows(false)
+                setJavaScriptCanOpenWindowsAutomatically(false)
             }
 
             // Accept third-party cookies (needed for goodstream CDN tokens)
@@ -1873,6 +1876,35 @@ class SeoulEntertainmentIPlayer : IPlayer {
             webChromeClient = WebChromeClient()
 
             webViewClient = object : WebViewClient() {
+                private fun isAllowedUrl(url: String?): Boolean {
+                    if (url == null) return false
+                    if (url.startsWith("about:blank") || url.startsWith("javascript:")) return true
+                    val parsedUri = try {
+                        android.net.Uri.parse(url)
+                    } catch (e: Exception) {
+                        return false
+                    }
+                    val host = parsedUri.host ?: return false
+                    return host.contains("goodstream", ignoreCase = true)
+                }
+
+                override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
+                    val url = request?.url?.toString()
+                    if (isAllowedUrl(url)) {
+                        return false
+                    }
+                    Log.w(TAG, "Blocked popup/redirect request: $url")
+                    return true
+                }
+
+                override fun shouldOverrideUrlLoading(view: WebView?, url: String?): Boolean {
+                    if (isAllowedUrl(url)) {
+                        return false
+                    }
+                    Log.w(TAG, "Blocked popup/redirect URL: $url")
+                    return true
+                }
+
                 override fun onPageFinished(view: WebView?, url: String?) {
                     Log.i(TAG, "WebView page loaded: $url")
                     // Auto-click play if the player is paused (some embeds wait for tap)

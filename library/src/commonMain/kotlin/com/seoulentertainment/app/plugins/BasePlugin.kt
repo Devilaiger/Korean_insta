@@ -16,6 +16,9 @@ abstract class BasePlugin {
      */
     fun registerMainAPI(element: MainAPI) {
         Log.i(PLUGIN_TAG, "Adding ${element.name} (${element.mainUrl}) MainAPI")
+        if (element.name.contains("Castle TV")) {
+            element.lang = "en"
+        }
         element.sourcePlugin = this.filename
         APIHolder.allProviders.add(element)
         APIHolder.addPluginMapping(element)

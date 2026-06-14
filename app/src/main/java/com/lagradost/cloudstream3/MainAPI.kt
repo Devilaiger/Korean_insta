@@ -269,6 +269,147 @@ suspend fun <T> MainAPI.newMovieLoadResponse(
     return builder
 }
 
+suspend fun MainAPI.newMovieLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    dataUrl: String,
+    initializer: suspend MovieLoadResponse.() -> Unit = { }
+): MovieLoadResponse {
+    return newMovieLoadResponse<String>(
+        name = name,
+        url = url,
+        type = type,
+        data = dataUrl,
+        initializer = initializer
+    )
+}
+
+suspend fun MainAPI.newTvSeriesLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    episodes: List<Episode>,
+    initializer: suspend TvSeriesLoadResponse.() -> Unit = { }
+): TvSeriesLoadResponse {
+    val builder = TvSeriesLoadResponse(
+        name = name,
+        url = url,
+        apiName = this.name,
+        type = type.toHostTvType() ?: HostTvType.TvSeries,
+        episodes = episodes,
+        comingSoon = episodes.isEmpty()
+    )
+    builder.initializer()
+    return builder
+}
+
+suspend fun MainAPI.newAnimeLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    episodes: Map<DubStatus, List<Episode>>,
+    initializer: suspend AnimeLoadResponse.() -> Unit = { }
+): AnimeLoadResponse {
+    val builder = AnimeLoadResponse(
+        name = name,
+        url = url,
+        apiName = this.name,
+        type = type.toHostTvType() ?: HostTvType.Anime,
+        episodes = episodes.toMutableMap(),
+        comingSoon = episodes.isEmpty()
+    )
+    builder.initializer()
+    return builder
+}
+
+suspend fun MainAPI.newAnimeLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    comingSoonIfNone: Boolean = true,
+    initializer: suspend AnimeLoadResponse.() -> Unit = { }
+): AnimeLoadResponse {
+    val builder = AnimeLoadResponse(
+        name = name,
+        url = url,
+        apiName = this.name,
+        type = type.toHostTvType() ?: HostTvType.Anime,
+        comingSoon = comingSoonIfNone
+    )
+    builder.initializer()
+    return builder
+}
+
+suspend fun MainAPI.newTorrentLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    magnet: String?,
+    torrent: String?,
+    initializer: suspend TorrentLoadResponse.() -> Unit = { }
+): TorrentLoadResponse {
+    val builder = TorrentLoadResponse(
+        name = name,
+        url = url,
+        apiName = this.name,
+        type = type.toHostTvType() ?: HostTvType.Torrent,
+        magnet = magnet,
+        torrent = torrent,
+        comingSoon = magnet.isNullOrBlank() && torrent.isNullOrBlank()
+    )
+    builder.initializer()
+    return builder
+}
+
+suspend fun MainAPI.newLiveStreamLoadResponse(
+    name: String,
+    url: String,
+    type: TvType,
+    dataUrl: String,
+    initializer: suspend LiveStreamLoadResponse.() -> Unit = { }
+): LiveStreamLoadResponse {
+    val builder = LiveStreamLoadResponse(
+        name = name,
+        url = url,
+        apiName = this.name,
+        type = type.toHostTvType() ?: HostTvType.Live,
+        dataUrl = dataUrl,
+        comingSoon = dataUrl.isBlank()
+    )
+    builder.initializer()
+    return builder
+}
+
+
+fun MainAPI.newEpisode(
+    url: String,
+    initializer: Episode.() -> Unit = { },
+    fix: Boolean = true,
+): Episode {
+    val builder = Episode(
+        data = if (fix) fixUrl(url) else url
+    )
+    builder.initializer()
+    return builder
+}
+
+fun <T> MainAPI.newEpisode(
+    data: T,
+    initializer: Episode.() -> Unit = { }
+): Episode {
+    if (data is String) return newEpisode(
+        url = data,
+        initializer = initializer
+    )
+
+    val builder = Episode(
+        data = data?.toJson() ?: throw com.seoulentertainment.app.ErrorLoadingException("invalid newEpisode")
+    )
+    builder.initializer()
+    return builder
+}
+
 fun newEpisode(
     data: String,
     initializer: Episode.() -> Unit = { }
@@ -340,5 +481,35 @@ fun base64Decode(string: String): String {
 
 fun base64DecodeArray(string: String): ByteArray {
     return com.seoulentertainment.app.base64DecodeArray(string)
+}
+
+suspend fun newSubtitleFile(
+    lang: String,
+    url: String,
+    headers: Map<String, String>? = null,
+    initializer: suspend SubtitleFile.() -> Unit = { }
+): SubtitleFile {
+    val builder = SubtitleFile(
+        langCompat = lang,
+        urlCompat = url,
+        headersCompat = headers
+    )
+    builder.initializer()
+    return builder
+}
+
+@Deprecated("Backwards compatibility", level = DeprecationLevel.HIDDEN)
+suspend fun newSubtitleFile(
+    lang: String,
+    url: String,
+    initializer: suspend SubtitleFile.() -> Unit = { }
+): SubtitleFile {
+    val builder = SubtitleFile(
+        langCompat = lang,
+        urlCompat = url,
+        headersCompat = null
+    )
+    builder.initializer()
+    return builder
 }
 

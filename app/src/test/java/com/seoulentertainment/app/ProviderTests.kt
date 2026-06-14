@@ -365,4 +365,157 @@ class ProviderTests {
             e.printStackTrace()
         }
     }
+
+    @Test
+    fun testHDRezkaLoad() {
+        val url = "https://rezka.ag/series/melodrama/90031-stoykiy-doktor-2026.html"
+
+        println("--- Testing HTTP/1.1 Only ---")
+        try {
+            val client11 = OkHttpClient.Builder()
+                .protocols(listOf(okhttp3.Protocol.HTTP_1_1))
+                .followRedirects(true)
+                .followSslRedirects(true)
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+                .build()
+            client11.newCall(request).execute().use { response ->
+                println("HTTP/1.1 GET code: ${response.code}")
+                println("HTTP/1.1 Response body length: ${response.body?.string()?.length}")
+            }
+        } catch (e: Exception) {
+            println("HTTP/1.1 Failed:")
+            e.printStackTrace()
+        }
+
+        println("--- Testing HTTP/2 and HTTP/1.1 (Default) ---")
+        try {
+            val clientDefault = OkHttpClient.Builder()
+                .followRedirects(true)
+                .followSslRedirects(true)
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+                .build()
+            clientDefault.newCall(request).execute().use { response ->
+                println("Default GET code: ${response.code}")
+                println("Default Response body length: ${response.body?.string()?.length}")
+            }
+        } catch (e: Exception) {
+            println("Default Failed:")
+            e.printStackTrace()
+        }
+    }
+
+    @Test
+    fun testCastleLinks() {
+        val client = OkHttpClient()
+        val mapper = com.fasterxml.jackson.module.kotlin.jacksonObjectMapper().apply {
+            configure(com.fasterxml.jackson.databind.DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false)
+        }
+
+        try {
+            // 1. Get Security Key
+            val keyUrl = "https://api.hlowb.com/v0.1/system/getSecurityKey/1?channel=IndiaA&clientType=1&lang=en-US"
+            val keyReq = Request.Builder().url(keyUrl).build()
+            val securityKey = client.newCall(keyReq).execute().use { response ->
+                val body = response.body?.string() ?: ""
+                val json = mapper.readTree(body)
+                json.get("data")?.asText()
+            } ?: throw Exception("Failed to get security key")
+            println("Security Key: $securityKey")
+
+            // 2. Fetch Home Page to get a movie ID
+            val homeUrl = "https://api.hlowb.com/film-api/v0.1/category/home?channel=IndiaA&clientType=1&clientType=1&lang=en-US&locationId=1001&mode=1&packageName=com.external.castle&page=1&size=17"
+            val homeReq = Request.Builder().url(homeUrl).build()
+            val homeEncrypted = client.newCall(homeReq).execute().use { it.body?.string()?.trim() ?: "" }
+            val homeDecrypted = decryptCastle(homeEncrypted, securityKey) ?: throw Exception("Failed to decrypt home page")
+            val homeJson = mapper.readTree(homeDecrypted)
+            val firstMovie = homeJson.get("data").get("rows").get(0).get("contents").get(0)
+            val movieId = firstMovie.get("redirectId").asLong().toString()
+            val movieTitle = firstMovie.get("title").asText()
+            println("Found movie: $movieTitle (ID: $movieId)")
+
+            // 3. Fetch Movie Details to get an episode ID
+            val detailsUrl = "https://api.hlowb.com/film-api/v1.9.9/movie?channel=IndiaA&clientType=1&clientType=1&lang=en-US&movieId=$movieId&packageName=com.external.castle"
+            val detailsReq = Request.Builder().url(detailsUrl).build()
+            val detailsEncrypted = client.newCall(detailsReq).execute().use { it.body?.string()?.trim() ?: "" }
+            val detailsDecrypted = decryptCastle(detailsEncrypted, securityKey) ?: throw Exception("Failed to decrypt movie details")
+            val detailsJson = mapper.readTree(detailsDecrypted)
+            val episodesNode = detailsJson.get("data").get("episodes")
+            val firstEp = episodesNode.get(0)
+            val episodeId = firstEp.get("id").asLong().toString()
+            println("Found first episode ID: $episodeId")
+
+            // 4. Fetch getVideo2 for resolutions 3, 2, 1
+            val videoUrl = "https://api.hlowb.com/film-api/v2.0.1/movie/getVideo2?clientType=1&packageName=com.external.castle&channel=IndiaA&lang=en-US"
+            for (resolution in listOf(3, 2, 1)) {
+                val postBodyJson = """
+                    {
+                      "mode": "1",
+                      "appMarket": "GuanWang",
+                      "clientType": "1",
+                      "woolUser": "false",
+                      "apkSignKey": "ED0955EB04E67A1D9F3305B95454FED485261475",
+                      "androidVersion": "13",
+                      "movieId": "$movieId",
+                      "episodeId": "$episodeId",
+                      "isNewUser": "true",
+                      "resolution": "$resolution",
+                      "packageName": "com.external.castle"
+                    }
+                """.trimIndent()
+                val mediaType = "application/json; charset=utf-8".toMediaType()
+                val reqBody = postBodyJson.toRequestBody(mediaType)
+                val videoReq = Request.Builder().url(videoUrl).post(reqBody).build()
+                client.newCall(videoReq).execute().use { resp ->
+                    val videoEncrypted = resp.body?.string()?.trim() ?: ""
+                    val videoDecrypted = decryptCastle(videoEncrypted, securityKey)
+                    println("=== RESOLUTION $resolution ===")
+                    if (videoDecrypted != null) {
+                        val videoData = mapper.readTree(videoDecrypted)
+                        println("Response: $videoDecrypted")
+                        val streamUrl = videoData.get("data")?.get("videoUrl")?.asText()
+                        println("Extracted Video URL: $streamUrl")
+                        if (streamUrl != null) {
+                            val streamReq = Request.Builder().url(streamUrl).build()
+                            client.newCall(streamReq).execute().use { streamResp ->
+                                val streamBody = streamResp.body?.string() ?: ""
+                                println("M3U8 Content (First 15 lines):")
+                                println(streamBody.lines().take(15).joinToString("\n"))
+                            }
+                        }
+                    } else {
+                        println("Failed to decrypt video data!")
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+
+    private fun decryptCastle(encryptedB64: String, apiKeyB64: String): String? {
+        return try {
+            val keyMaterial = java.util.Base64.getDecoder().decode(apiKeyB64) + "T!BgJB".toByteArray(java.nio.charset.StandardCharsets.US_ASCII)
+            val aesKey = when {
+                keyMaterial.size < 16 -> keyMaterial + ByteArray(16 - keyMaterial.size)
+                keyMaterial.size > 16 -> keyMaterial.copyOfRange(0, 16)
+                else -> keyMaterial
+            }
+            val cipher = javax.crypto.Cipher.getInstance("AES/CBC/PKCS5Padding")
+            val secretKey = javax.crypto.spec.SecretKeySpec(aesKey, "AES")
+            val ivSpec = javax.crypto.spec.IvParameterSpec(aesKey)
+            cipher.init(javax.crypto.Cipher.DECRYPT_MODE, secretKey, ivSpec)
+            val encryptedData = java.util.Base64.getDecoder().decode(encryptedB64)
+            val decryptedBytes = cipher.doFinal(encryptedData)
+            String(decryptedBytes, java.nio.charset.StandardCharsets.UTF_8)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
+        }
+    }
 }

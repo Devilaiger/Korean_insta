@@ -271,6 +271,11 @@ dependencies {
     implementation(project(":library"))
 }
 
+configurations.all {
+    exclude(group = "com.github.recloudstream", module = "cloudstream")
+}
+
+
 tasks.register<Jar>("androidSourcesJar") {
     archiveClassifier.set("sources")
     from(android.sourceSets.getByName("main").java.directories) // Full Sources

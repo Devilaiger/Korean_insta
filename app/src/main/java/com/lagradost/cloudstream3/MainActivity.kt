@@ -1,6 +1,13 @@
 package com.lagradost.cloudstream3
 
 import com.lagradost.cloudstream3.utils.Event
+import com.lagradost.nicehttp.Requests
+
+val app: Requests
+    get() = com.seoulentertainment.app.app
+
+val insecureApp: Requests
+    get() = com.seoulentertainment.app.insecureApp
 
 class MainActivity : androidx.appcompat.app.AppCompatActivity() {
     companion object {
