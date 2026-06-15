@@ -158,14 +158,15 @@ class HomeViewModel : ViewModel() {
                 "animedekho" to listOf("anime", "crunchyroll"),
                 "animecloud" to listOf("anime", "english sub"),
                 "animesalt" to listOf("anime", "crunchyroll", "netflix"),
-                "multimovies" to listOf("anime"),
-                "superstream" to listOf("anime"),
+                "toonhub4u" to listOf("anime series", "anime movies", "animated movies", "animated series", "crunchyroll"),
+                "anichi" to listOf("new series", "latest anime", "latest donghua", "popular", "movie"),
                 "donghuastream" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
                 "donghuaword" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
-                "donghuaworld" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed")
+                "donghuaworld" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
+                "allmovieland" to listOf("cartoons")
             ),
             3 to mapOf( // Hollywood
-                "allmovieland" to listOf("*"),
+                "allmovieland" to listOf("movies", "hollywood movies", "tv shows"),
                 "kisskh" to listOf("popular movies")
             ),
             4 to mapOf( // KTV
@@ -196,6 +197,20 @@ class HomeViewModel : ViewModel() {
 
         fun isSectionAllowedForApi(apiName: String, sectionName: String, tabIndex: Int): Boolean {
             val cleanSection = cleanForMatch(sectionName)
+            if (tabIndex == 2 && (cleanSection.contains("animeseries") || cleanSection.contains("animemovies"))) {
+                val cleanName = getCleanApiName(apiName)
+                if (cleanName != "toonhub4u" &&
+                    cleanName != "anichi" &&
+                    cleanName != "animedekho" &&
+                    cleanName != "animecloud" &&
+                    cleanName != "animesalt" &&
+                    cleanName != "donghuastream" &&
+                    cleanName != "donghuaword" &&
+                    cleanName != "donghuaworld" &&
+                    cleanName != "allmovieland") {
+                    return false
+                }
+            }
             if (tabIndex == 1 && getCleanApiName(apiName) == "kisskh" && cleanSection.contains("bestchinesedramas")) {
                 return false
             }
@@ -229,10 +244,11 @@ class HomeViewModel : ViewModel() {
             if (keywords.contains("*")) return true
             
             val isKissKhKorean = cleanName == "kisskh" && tabIndex == 0
+            val isExactMatch = isKissKhKorean || cleanName == "allmovieland"
             
             return keywords.any { keyword ->
                 val cleanKeyword = cleanForMatch(keyword)
-                if (isKissKhKorean) {
+                if (isExactMatch) {
                     cleanSection == cleanKeyword
                 } else {
                     cleanSection.contains(cleanKeyword)
@@ -821,10 +837,24 @@ class HomeViewModel : ViewModel() {
         val mapping = tabExtensionMapping[tabIndex] ?: return false
         return mapping.any { (apiName, keywords) ->
             val cleanApiName = getCleanApiName(apiName)
+            if (tabIndex == 2 && (cleanSection.contains("animeseries") || cleanSection.contains("animemovies"))) {
+                if (cleanApiName != "toonhub4u" &&
+                    cleanApiName != "anichi" &&
+                    cleanApiName != "animedekho" &&
+                    cleanApiName != "animecloud" &&
+                    cleanApiName != "animesalt" &&
+                    cleanApiName != "donghuastream" &&
+                    cleanApiName != "donghuaword" &&
+                    cleanApiName != "donghuaworld" &&
+                    cleanApiName != "allmovieland") {
+                    return@any false
+                }
+            }
             val isKissKhKorean = cleanApiName == "kisskh" && tabIndex == 0
+            val isExactMatch = isKissKhKorean || cleanApiName == "allmovieland"
             keywords.contains("*") || keywords.any { keyword ->
                 val cleanKeyword = cleanForMatch(keyword)
-                if (isKissKhKorean) {
+                if (isExactMatch) {
                     cleanSection == cleanKeyword
                 } else {
                     cleanSection.contains(cleanKeyword)
@@ -1258,6 +1288,17 @@ class HomeViewModel : ViewModel() {
         state.previewResponses.clear()
         state.previewResponsesAdded.clear()
         removeKey("home_tab_cache_$currentIdx")
+        val ctx = context
+        if (ctx != null) {
+            val file = ctx.filesDir.resolve("home_tab_cache_$currentIdx.bin")
+            if (file.exists()) {
+                try {
+                    file.delete()
+                } catch (e: Exception) {
+                    logError(e)
+                }
+            }
+        }
         viewModelScope.launchSafe {
             _page.postValue(Resource.Loading())
             _preview.postValue(Resource.Loading())

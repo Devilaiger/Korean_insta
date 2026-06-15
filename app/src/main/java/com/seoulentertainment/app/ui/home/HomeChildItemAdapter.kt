@@ -164,6 +164,12 @@ open class HomeChildItemAdapter(
         val sharedPool =
             newSharedPool { setMaxRecycledViews(CONTENT, 20) }
 
+        val sharedVerticalPool =
+            newSharedPool { setMaxRecycledViews(CONTENT, 20) }
+
+        val sharedHorizontalPool =
+            newSharedPool { setMaxRecycledViews(CONTENT, 20) }
+
         var minPosterSize: Int = 0
         var maxPosterSize: Int = 0
 

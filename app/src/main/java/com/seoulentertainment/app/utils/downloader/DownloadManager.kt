@@ -204,6 +204,7 @@ object VideoDownloadManager {
 //    private const val KEY_RESUME_QUEUE_PACKAGES = "download_q_resume"
 
     val downloadStatus = HashMap<Int, DownloadType>()
+    val rangeSupportMap = java.util.concurrent.ConcurrentHashMap<Int, Boolean>()
     val downloadStatusEvent = Event<Pair<Int, DownloadType>>()
     val downloadDeleteEvent = Event<Int>()
     val downloadEvent = Event<Pair<Int, DownloadActionType>>()
@@ -891,7 +892,8 @@ object VideoDownloadManager {
         bufferSize: Int = DEFAULT_BUFFER_SIZE,
         /** how many bytes bytes it should require to use the parallel downloader instead,
          * if we download a very small file we don't want it parallel */
-        maximumSmallSize: Long = chuckSize * 2
+        maximumSmallSize: Long = chuckSize * 2,
+        parentId: Int? = null
     ): LazyStreamDownloadData {
         // we don't want to make a separate connection for every 1kb
         require(chuckSize > 1000)
@@ -945,6 +947,10 @@ object VideoDownloadManager {
                 // supports range if status is partial content https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/206
                 getRequest.code == 206
             }
+        }
+
+        if (parentId != null) {
+            rangeSupportMap[parentId] = hasRangeSupport
         }
 
         Log.d(
@@ -1042,7 +1048,8 @@ object VideoDownloadManager {
                     mapOf(
                         "user-agent" to USER_AGENT,
                     )
-                )
+                ),
+                parentId = parentId
             )
 
             // too short file, treat it as a invalid link
@@ -1552,7 +1559,12 @@ object VideoDownloadManager {
 
                 else -> throw IllegalArgumentException("Unsupported download type")
             }
-        } catch (_: Throwable) {
+        } catch (e: Throwable) {
+            logError(e)
+            val errMsg = e.localizedMessage ?: e.message ?: "Unknown error"
+            main {
+                showToast("Download failed: $errMsg", Toast.LENGTH_LONG)
+            }
             return DOWNLOAD_FAILED
         } finally {
             extractorJob.cancel()
@@ -1826,7 +1838,9 @@ object VideoDownloadManager {
                 isFailed = true
                 logError(e)
             } finally {
-                isFailed = !isCompleted
+                if (!isCancelled) {
+                    isFailed = !isCompleted
+                }
                 _currentDownloads.update { downloads ->
                     downloads - id
                 }
@@ -1886,6 +1900,9 @@ object VideoDownloadManager {
                         sortUrls(downloadQueueWrapper.downloadItem.links.toSet()),
                         downloadQueueWrapper.downloadItem.subs
                     )
+                } else {
+                    Log.e(TAG, "startDownload called with no valid download data or links")
+                    isFailed = true
                 }
             }
         }
@@ -2057,10 +2074,14 @@ object VideoDownloadManager {
                 isCancelled = true
                 return
             } else if (currentLinks.isEmpty()) {
+                val cached = synchronized(RepoLinkGenerator.cache) {
+                    RepoLinkGenerator.cache[downloadItem.episode.apiName to downloadItem.episode.id]
+                }
+                val hasUnsupportedLinks = cached != null && cached.linkCache.isNotEmpty()
                 main {
                     showToast(
-                        R.string.no_links_found_toast,
-                        Toast.LENGTH_SHORT
+                        if (hasUnsupportedLinks) R.string.download_unsupported_format else R.string.no_links_found_toast,
+                        Toast.LENGTH_LONG
                     )
                 }
                 isFailed = true

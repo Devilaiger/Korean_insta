@@ -1,0 +1,138 @@
+06-15 11:41:41.794 I/ActivityManager( 2106): Start proc 819:com.seoulentertainment.app.prerelease.debug/u0a395 for next-top-activity {com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity}
+06-15 11:46:08.407 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:90
+06-15 11:46:08.408 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:08.408 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:09.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:75
+06-15 11:46:10.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:75
+06-15 11:46:11.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:72
+06-15 11:46:12.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:72
+06-15 11:46:13.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:14.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:15.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:16.408 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:67
+06-15 11:46:17.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:66
+06-15 11:46:17.409 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 60
+06-15 11:46:17.409 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:60
+06-15 11:46:18.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:67
+06-15 11:46:18.409 I/libPowerHal( 1518): [updateFPS] pid(819) : 60 => 90
+06-15 11:46:18.409 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:19.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:67
+06-15 11:46:20.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:21.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:22.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:68
+06-15 11:46:23.409 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:69
+06-15 11:46:24.410 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:66
+06-15 11:46:24.410 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 60
+06-15 11:46:24.410 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:60
+06-15 11:46:25.410 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:99
+06-15 11:46:25.410 I/libPowerHal( 1518): [updateFPS] pid(819) : 60 => 90
+06-15 11:46:25.410 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:26.410 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:117
+06-15 11:46:26.410 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:26.411 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:27.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:27.411 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => -1
+06-15 11:46:27.412 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:-1
+06-15 11:46:28.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:120
+06-15 11:46:28.411 I/libPowerHal( 1518): [updateFPS] pid(819) : -1 => 120
+06-15 11:46:28.411 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:29.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:120
+06-15 11:46:30.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:105
+06-15 11:46:31.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:93
+06-15 11:46:31.411 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:31.412 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:32.411 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:91
+06-15 11:46:33.412 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:102
+06-15 11:46:33.412 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:33.413 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:34.412 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:95
+06-15 11:46:34.412 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:34.413 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:35.412 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:100
+06-15 11:46:35.412 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:35.412 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:36.412 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:116
+06-15 11:46:37.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:114
+06-15 11:46:38.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:120
+06-15 11:46:39.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:112
+06-15 11:46:40.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:88
+06-15 11:46:40.413 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:40.413 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:41.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:106
+06-15 11:46:41.413 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:41.414 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:42.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:120
+06-15 11:46:43.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:111
+06-15 11:46:44.413 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:87
+06-15 11:46:44.414 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:44.414 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:45.414 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:86
+06-15 11:46:46.414 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:96
+06-15 11:46:47.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:96
+06-15 11:46:48.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:99
+06-15 11:46:49.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:114
+06-15 11:46:49.415 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:49.415 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:50.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:89
+06-15 11:46:50.415 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => 90
+06-15 11:46:50.416 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:46:51.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:91
+06-15 11:46:52.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:113
+06-15 11:46:52.415 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => 120
+06-15 11:46:52.416 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:120
+06-15 11:46:53.415 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:120
+06-15 11:46:54.416 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:54.416 I/libPowerHal( 1518): [updateFPS] pid(819) : 120 => -1
+06-15 11:46:54.416 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:-1
+06-15 11:46:55.416 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:56.416 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:57.416 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:58.417 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:46:59.417 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:00.417 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:01.417 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:02.417 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:17.300 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:80
+06-15 11:47:17.301 I/libPowerHal( 1518): [updateFPS] pid(819) : -1 => 90
+06-15 11:47:17.301 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:47:18.301 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:82
+06-15 11:47:19.301 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:79
+06-15 11:47:20.301 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:20.301 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => -1
+06-15 11:47:20.302 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:-1
+06-15 11:47:21.302 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:22.302 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:23.302 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:24.303 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:25.303 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:26.303 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:27.304 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:47:28.304 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:05.052 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:74
+06-15 11:48:05.053 I/libPowerHal( 1518): [updateFPS] pid(819) : -1 => 90
+06-15 11:48:05.053 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:48:06.053 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:06.053 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => -1
+06-15 11:48:06.054 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:-1
+06-15 11:48:07.053 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:08.054 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:09.054 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:10.054 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:11.055 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:12.055 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:13.055 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:14.056 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:23.790 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:70
+06-15 11:48:23.791 I/libPowerHal( 1518): [updateFPS] pid(819) : -1 => 90
+06-15 11:48:23.791 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:90
+06-15 11:48:24.791 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:24.791 I/libPowerHal( 1518): [updateFPS] pid(819) : 90 => -1
+06-15 11:48:24.792 I/libPowerHal( 1518): [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:819, uid:10395, fps:-1
+06-15 11:48:25.791 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:26.791 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:27.791 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:28.792 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:29.792 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:30.792 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:31.792 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1
+06-15 11:48:32.792 I/libPerfCtl( 1518): xgfGetFPS pid:819 fps:-1

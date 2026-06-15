@@ -333,7 +333,7 @@ class APIRepository(val api: MainAPI) {
             withTimeout(getTimeout(api.getMainPageTimeoutMs)) {
                 api.lastHomepageRequest = unixTimeMS
 
-                nameIndex?.let { mainPage.getOrNull(it) }?.let { data ->
+                val responses = nameIndex?.let { mainPage.getOrNull(it) }?.let { data ->
                     listOf(
                         api.getMainPage(
                             page,
@@ -371,6 +371,29 @@ class APIRepository(val api: MainAPI) {
                                 }
                             }.map { it.await() }
                         }
+                    }
+                }
+
+                responses.map { response ->
+                    response?.let { res ->
+                        res.items.forEach { row ->
+                            row.list.forEach { item ->
+                                try {
+                                    val field = item.javaClass.getDeclaredField("apiName")
+                                    field.isAccessible = true
+                                    field.set(item, api.name)
+                                } catch (e: Exception) {
+                                    try {
+                                        val field = item.javaClass.superclass?.getDeclaredField("apiName")
+                                        field?.isAccessible = true
+                                        field?.set(item, api.name)
+                                    } catch (e2: Exception) {
+                                        // ignore
+                                    }
+                                }
+                            }
+                        }
+                        res
                     }
                 }
             }

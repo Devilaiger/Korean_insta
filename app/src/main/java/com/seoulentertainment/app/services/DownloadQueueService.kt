@@ -21,6 +21,9 @@ import com.seoulentertainment.app.mvvm.debugAssert
 import com.seoulentertainment.app.mvvm.debugWarning
 import com.seoulentertainment.app.mvvm.logError
 import com.seoulentertainment.app.mvvm.safe
+import com.seoulentertainment.app.CommonActivity.showToast
+import com.seoulentertainment.app.utils.Coroutines.main
+import android.widget.Toast
 import com.seoulentertainment.app.plugins.PluginManager
 import com.seoulentertainment.app.utils.AppContextUtils.createNotificationChannel
 import com.seoulentertainment.app.utils.Coroutines.ioSafe
@@ -186,6 +189,16 @@ class DownloadQueueService : Service() {
             })
             debugAssert({ timeTaken == null }, { "Downloader startup should not time out" })
 
+            if (timeTaken == null) {
+                Log.e(TAG, "Downloader startup timed out waiting for plugins to load.")
+                main {
+                    showToast(
+                        R.string.download_plugins_timeout_toast,
+                        Toast.LENGTH_LONG
+                    )
+                }
+            }
+
             totalDownloadFlow
                 .debounce { (instances, queue) ->
                     // Filter away incorrect transient queue states.
@@ -212,7 +225,10 @@ class DownloadQueueService : Service() {
                     }
 
                     val maxDownloads = VideoDownloadManager.maxConcurrentDownloads(context)
-                    val currentInstanceCount = newInstances.size
+                    val currentInstanceCount = newInstances.count {
+                        val id = it.downloadQueueWrapper.id
+                        VideoDownloadManager.downloadStatus[id] != VideoDownloadManager.DownloadType.IsPaused
+                    }
 
                     val newDownloads = minOf(
                         // Cannot exceed the max downloads
@@ -235,11 +251,14 @@ class DownloadQueueService : Service() {
                     }
 
                     // The downloads actually displayed to the user with a notification
-                    val currentVisualDownloads =
-                        currentDownloads.size + newInstances.count {
-                            currentDownloads.contains(it.downloadQueueWrapper.id)
-                                .not()
-                        }
+                    val runningDownloadsCount = currentDownloads.count { id ->
+                        VideoDownloadManager.downloadStatus[id] != VideoDownloadManager.DownloadType.IsPaused
+                    }
+                    val runningNewInstancesCount = newInstances.count {
+                        val id = it.downloadQueueWrapper.id
+                        !currentDownloads.contains(id) && VideoDownloadManager.downloadStatus[id] != VideoDownloadManager.DownloadType.IsPaused
+                    }
+                    val currentVisualDownloads = runningDownloadsCount + runningNewInstancesCount
                     // Just the queue
                     val currentVisualQueue = queue.size
 

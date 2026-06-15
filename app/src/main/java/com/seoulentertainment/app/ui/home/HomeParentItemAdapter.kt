@@ -98,7 +98,12 @@ open class ParentItemAdapter(
         binding.apply {
             val currentAdapter = homeChildRecyclerview.adapter as? HomeChildItemAdapter
             if (currentAdapter == null) {
-                homeChildRecyclerview.setRecycledViewPool(HomeChildItemAdapter.sharedPool)
+                val pool = if (info.isHorizontalImages) {
+                    HomeChildItemAdapter.sharedHorizontalPool
+                } else {
+                    HomeChildItemAdapter.sharedVerticalPool
+                }
+                homeChildRecyclerview.setRecycledViewPool(pool)
                 homeChildRecyclerview.adapter = HomeChildItemAdapter(
                     id = id + position + 100,
                     clickCallback = clickCallback,

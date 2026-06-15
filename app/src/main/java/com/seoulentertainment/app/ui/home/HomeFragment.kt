@@ -1,11 +1,17 @@
 package com.seoulentertainment.app.ui.home
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
 import android.content.DialogInterface
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
+import android.content.pm.PackageManager
+import androidx.core.content.ContextCompat
+import androidx.core.app.ActivityCompat
+import com.seoulentertainment.app.utils.UIHelper.requestRW
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -637,6 +643,78 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
             handleTvBackPress(this)
         }
 
+        context?.let { ctx ->
+            val pm = ctx.getSystemService(Context.POWER_SERVICE) as? android.os.PowerManager
+            if (pm != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                val packageName = ctx.packageName
+                if (!pm.isIgnoringBatteryOptimizations(packageName)) {
+                    val sp = PreferenceManager.getDefaultSharedPreferences(ctx)
+                    val askedBattery = sp.getBoolean("asked_battery_optimization", false)
+                    if (!askedBattery) {
+                        AlertDialog.Builder(ctx)
+                            .setTitle("Background Sync Exemption")
+                            .setMessage("To allow background content preloading and prevent startup delays, we recommend exempting the app from battery optimizations. Would you like to enable it?")
+                            .setPositiveButton("Enable") { _, _ ->
+                                sp.edit().putBoolean("asked_battery_optimization", true).apply()
+                                try {
+                                    val intent = Intent(android.provider.Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+                                        data = android.net.Uri.parse("package:$packageName")
+                                    }
+                                    startActivity(intent)
+                                } catch (e: Exception) {
+                                    logError(e)
+                                }
+                            }
+                            .setNegativeButton("Maybe Later") { _, _ ->
+                                sp.edit().putBoolean("asked_battery_optimization", true).apply()
+                            }
+                            .show()
+                    }
+                }
+            }
+        }
+
+        activity?.let { act ->
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+                if (ContextCompat.checkSelfPermission(act, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED) {
+                    val sp = PreferenceManager.getDefaultSharedPreferences(act)
+                    val askedStorage = sp.getBoolean("asked_storage_permission_home", false)
+                    if (!askedStorage) {
+                        AlertDialog.Builder(act)
+                            .setTitle("Storage Permission Required")
+                            .setMessage("This app requires storage permissions to download films and cache offline content reliably. Would you like to grant it?")
+                            .setPositiveButton("Grant") { _, _ ->
+                                sp.edit().putBoolean("asked_storage_permission_home", true).apply()
+                                act.requestRW()
+                            }
+                            .setNegativeButton("Cancel") { _, _ ->
+                                sp.edit().putBoolean("asked_storage_permission_home", true).apply()
+                            }
+                            .show()
+                    }
+                }
+            } else {
+                val videoPermission = Manifest.permission.READ_MEDIA_VIDEO
+                if (ContextCompat.checkSelfPermission(act, videoPermission) != PackageManager.PERMISSION_GRANTED) {
+                    val sp = PreferenceManager.getDefaultSharedPreferences(act)
+                    val askedStorage = sp.getBoolean("asked_storage_permission_home", false)
+                    if (!askedStorage) {
+                        AlertDialog.Builder(act)
+                            .setTitle("Media Permission Required")
+                            .setMessage("This app requires permission to access media storage to play offline downloads. Would you like to grant it?")
+                            .setPositiveButton("Grant") { _, _ ->
+                                sp.edit().putBoolean("asked_storage_permission_home", true).apply()
+                                ActivityCompat.requestPermissions(act, arrayOf(videoPermission, Manifest.permission.READ_MEDIA_AUDIO), 1338)
+                            }
+                            .setNegativeButton("Cancel") { _, _ ->
+                                sp.edit().putBoolean("asked_storage_permission_home", true).apply()
+                            }
+                            .show()
+                    }
+                }
+            }
+        }
+
         binding.homeTabLayout.removeAllTabs()
         val tabs = listOf("Korean", "Asian", "Anime", "Hollywood", "KTV", "Adult")
         tabs.forEach { tabName ->
@@ -644,6 +722,22 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
         }
 
         binding.homeTabLayout.addOnTabSelectedListener(object : com.google.android.material.tabs.TabLayout.OnTabSelectedListener {
+            private var lastSelectedTime = 0L
+            private var pendingSelectionRunnable: Runnable? = null
+            private val selectionHandler = android.os.Handler(android.os.Looper.getMainLooper())
+
+            private fun selectTabWithDebounce(position: Int) {
+                pendingSelectionRunnable?.let { selectionHandler.removeCallbacks(it) }
+                val now = System.currentTimeMillis()
+                val delay = if (now - lastSelectedTime < 200L) 200L - (now - lastSelectedTime) else 0L
+                val run = Runnable {
+                    lastSelectedTime = System.currentTimeMillis()
+                    homeViewModel.selectTab(position)
+                }
+                pendingSelectionRunnable = run
+                selectionHandler.postDelayed(run, delay)
+            }
+
             override fun onTabSelected(tab: com.google.android.material.tabs.TabLayout.Tab?) {
                 val position = tab?.position ?: 0
                 if (position == 5) { // Adult tab
@@ -655,7 +749,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                             .setMessage("You must be 18 years or older and confirm your full consent to view adult content. Do you want to proceed?")
                             .setPositiveButton("Confirm") { _, _ ->
                                 sp.edit().putBoolean("isAdultConfirmed", true).apply()
-                                homeViewModel.selectTab(position)
+                                selectTabWithDebounce(position)
                             }
                             .setNegativeButton("Cancel") { _, _ ->
                                 binding.homeTabLayout.getTabAt(0)?.select()
@@ -665,10 +759,10 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                             }
                             .show()
                     } else {
-                        homeViewModel.selectTab(position)
+                        selectTabWithDebounce(position)
                     }
                 } else {
-                    homeViewModel.selectTab(position)
+                    selectTabWithDebounce(position)
                 }
             }
             override fun onTabUnselected(tab: com.google.android.material.tabs.TabLayout.Tab?) = Unit

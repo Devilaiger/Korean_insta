@@ -1,0 +1,1091 @@
+06-15 11:41:44.593 V/ResourcesManager(  819): The following library key has been added: ResourcesKey{ mHash=97d85fa0 mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/NavigationBarModeHideGestural/NavigationBarModeHideGesturalOverlay.apk,/product/overlay/IconShapePebble/IconShapePebbleOverlay.apk,/product/overlay/FontRobotoSlabRegular/FontRobotoSlabRegularOverlay.apk,/data/resource-cache/com.android.systemui-neutral-vhXP.frro,/data/resource-cache/com.android.systemui-accent-KxLT.frro,/data/resource-cache/com.android.systemui-dynamic-sPhA.frro] mLibDirs=[/data/app/~~YEh6CPW1eCAFDm78dI7vvQ==/com.google.android.webview-BWi4qh2hsUl_u_5krkCBsA==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v35 mCompatInfo={400dpi always-compat} mLoaders=[]}
+06-15 11:41:46.924 E/ActivityThread(  819): Failed to find provider info for android.media.tv
+06-15 11:41:46.930 E/ActivityThread(  819): Failed to find provider info for android.media.tv
+06-15 11:46:24.864 I/ImeTracker(  819): com.seoulentertainment.app.prerelease.debug:22d08dfd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-15 11:46:25.030 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.030 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.030 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: path=0/home_bookmarked_last_list, type=[I, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.031 D/DataStoreDebug(  819): getKey: path=0/home_bookmarked_last_list, valueType=class [I, json=[]
+06-15 11:46:25.031 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: result=[I@abf9668
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.031 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.031 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.032 D/DataStoreDebug(  819): Application.getKeyClass: path=0/home_api_used, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.032 D/DataStoreDebug(  819): getKey: path=0/home_api_used, valueType=class java.lang.String, json="AllMovieLand"
+06-15 11:46:25.032 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.032 D/DataStoreDebug(  819): Application.getKeyClass: result=AllMovieLand
+06-15 11:46:25.032 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.032 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.034 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.034 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.034 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.034 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1468201318, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.034 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1468201318, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1468201318,"episodeId":1468301321,"episode":2,"season":1,"updateTime":1781059364889,"isFromDownload":false}
+06-15 11:46:25.036 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1468201318, episodeId=1468301321, episode=2, season=1, updateTime=1781059364889, isFromDownload=false)
+06-15 11:46:25.036 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.036 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.036 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.037 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/92837140, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.037 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/92837140, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":92837140,"episodeId":92837142,"episode":1,"season":null,"updateTime":1781058437269,"isFromDownload":false}
+06-15 11:46:25.038 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=92837140, episodeId=92837142, episode=1, season=null, updateTime=1781058437269, isFromDownload=false)
+06-15 11:46:25.039 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.039 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.039 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.039 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-172336763, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.039 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-172336763, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-172336763,"episodeId":-172336761,"episode":1,"season":null,"updateTime":1781054477059,"isFromDownload":false}
+06-15 11:46:25.041 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-172336763, episodeId=-172336761, episode=1, season=null, updateTime=1781054477059, isFromDownload=false)
+06-15 11:46:25.041 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.041 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.041 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.041 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1124207436, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.041 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1124207436, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1124207436,"episodeId":-1124107434,"episode":1,"season":1,"updateTime":1781058840236,"isFromDownload":false}
+06-15 11:46:25.042 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1124207436, episodeId=-1124107434, episode=1, season=1, updateTime=1781058840236, isFromDownload=false)
+06-15 11:46:25.042 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.042 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.042 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.042 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1210837755, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.042 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1210837755, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1210837755,"episodeId":1210937757,"episode":1,"season":1,"updateTime":1781055817194,"isFromDownload":false}
+06-15 11:46:25.043 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1210837755, episodeId=1210937757, episode=1, season=1, updateTime=1781055817194, isFromDownload=false)
+06-15 11:46:25.043 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.043 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.043 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.043 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1005888807, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.044 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1005888807, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1005888807,"episodeId":1005988809,"episode":1,"season":1,"updateTime":1781055891906,"isFromDownload":false}
+06-15 11:46:25.045 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1005888807, episodeId=1005988809, episode=1, season=1, updateTime=1781055891906, isFromDownload=false)
+06-15 11:46:25.045 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.046 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/927899005, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.046 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/927899005, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":927899005,"episodeId":927999007,"episode":1,"season":1,"updateTime":1780985155132,"isFromDownload":false}
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=927899005, episodeId=927999007, episode=1, season=1, updateTime=1780985155132, isFromDownload=false)
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.046 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.046 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/684825001, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.046 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/684825001, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":684825001,"episodeId":684825001,"episode":0,"season":null,"updateTime":1781055841871,"isFromDownload":false}
+06-15 11:46:25.047 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=684825001, episodeId=684825001, episode=0, season=null, updateTime=1781055841871, isFromDownload=false)
+06-15 11:46:25.047 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.047 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.047 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.047 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1707932517, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.047 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1707932517, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1707932517,"episodeId":1707932519,"episode":1,"season":null,"updateTime":1781055736683,"isFromDownload":false}
+06-15 11:46:25.048 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1707932517, episodeId=1707932519, episode=1, season=null, updateTime=1781055736683, isFromDownload=false)
+06-15 11:46:25.048 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.048 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.048 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.048 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-862303363, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.048 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-862303363, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-862303363,"episodeId":-862203361,"episode":1,"season":1,"updateTime":1781059058923,"isFromDownload":false}
+06-15 11:46:25.049 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-862303363, episodeId=-862203361, episode=1, season=1, updateTime=1781059058923, isFromDownload=false)
+06-15 11:46:25.049 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.049 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.049 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.049 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/2084616584, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.049 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/2084616584, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":2084616584,"episodeId":2084616584,"episode":0,"season":null,"updateTime":1781320135542,"isFromDownload":false}
+06-15 11:46:25.050 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=2084616584, episodeId=2084616584, episode=0, season=null, updateTime=1781320135542, isFromDownload=false)
+06-15 11:46:25.050 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.050 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.050 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.050 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1455382589, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.050 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1455382589, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1455382589,"episodeId":1455882592,"episode":2,"season":5,"updateTime":1781320026243,"isFromDownload":false}
+06-15 11:46:25.051 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1455382589, episodeId=1455882592, episode=2, season=5, updateTime=1781320026243, isFromDownload=false)
+06-15 11:46:25.051 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.051 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.051 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.051 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1435903160, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.051 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1435903160, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1435903160,"episodeId":-1435893159,"episode":1,"season":1,"updateTime":1781059888645,"isFromDownload":false}
+06-15 11:46:25.052 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1435903160, episodeId=-1435893159, episode=1, season=1, updateTime=1781059888645, isFromDownload=false)
+06-15 11:46:25.052 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.052 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.052 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.052 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/545271582, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.052 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/545271582, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":545271582,"episodeId":545271584,"episode":1,"season":null,"updateTime":1781059189518,"isFromDownload":false}
+06-15 11:46:25.053 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=545271582, episodeId=545271584, episode=1, season=null, updateTime=1781059189518, isFromDownload=false)
+06-15 11:46:25.053 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.053 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.053 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.054 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1152733832, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.054 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1152733832, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1152733832,"episodeId":-1152733832,"episode":0,"season":null,"updateTime":1781320090264,"isFromDownload":false}
+06-15 11:46:25.055 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1152733832, episodeId=-1152733832, episode=0, season=null, updateTime=1781320090264, isFromDownload=false)
+06-15 11:46:25.055 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.055 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.055 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.055 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1229032601, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.055 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1229032601, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1229032601,"episodeId":1229032603,"episode":1,"season":null,"updateTime":1781055621880,"isFromDownload":false}
+06-15 11:46:25.056 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1229032601, episodeId=1229032603, episode=1, season=null, updateTime=1781055621880, isFromDownload=false)
+06-15 11:46:25.056 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.056 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.056 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.056 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1714002707, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.056 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1714002707, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1714002707,"episodeId":-1713902705,"episode":1,"season":1,"updateTime":1781320191109,"isFromDownload":false}
+06-15 11:46:25.057 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1714002707, episodeId=-1713902705, episode=1, season=1, updateTime=1781320191109, isFromDownload=false)
+06-15 11:46:25.057 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.057 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.057 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.057 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/2123457277, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.057 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/2123457277, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":2123457277,"episodeId":2123557279,"episode":1,"season":1,"updateTime":1780983745099,"isFromDownload":false}
+06-15 11:46:25.058 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=2123457277, episodeId=2123557279, episode=1, season=1, updateTime=1780983745099, isFromDownload=false)
+06-15 11:46:25.058 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.058 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.058 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.058 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-861351190, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.058 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-861351190, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-861351190,"episodeId":-861251188,"episode":1,"season":1,"updateTime":1781319958938,"isFromDownload":false}
+06-15 11:46:25.059 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-861351190, episodeId=-861251188, episode=1, season=1, updateTime=1781319958938, isFromDownload=false)
+06-15 11:46:25.059 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.059 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.059 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.059 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1833850581, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.059 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1833850581, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1833850581,"episodeId":1833850583,"episode":1,"season":null,"updateTime":1781055785337,"isFromDownload":false}
+06-15 11:46:25.060 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1833850581, episodeId=1833850583, episode=1, season=null, updateTime=1781055785337, isFromDownload=false)
+06-15 11:46:25.060 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.060 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.060 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.060 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/226172796, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.060 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/226172796, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":226172796,"episodeId":226172798,"episode":1,"season":null,"updateTime":1781059690248,"isFromDownload":false}
+06-15 11:46:25.060 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=226172796, episodeId=226172798, episode=1, season=null, updateTime=1781059690248, isFromDownload=false)
+06-15 11:46:25.061 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.061 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.061 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.061 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1438537922, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.061 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1438537922, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1438537922,"episodeId":-1438437920,"episode":1,"season":1,"updateTime":1781059533312,"isFromDownload":false}
+06-15 11:46:25.062 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1438537922, episodeId=-1438437920, episode=1, season=1, updateTime=1781059533312, isFromDownload=false)
+06-15 11:46:25.063 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.063 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.063 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.063 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/-1440329716, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.063 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/-1440329716, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":-1440329716,"episodeId":-1440229714,"episode":1,"season":1,"updateTime":1781059448429,"isFromDownload":false}
+06-15 11:46:25.063 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=-1440329716, episodeId=-1440229714, episode=1, season=1, updateTime=1781059448429, isFromDownload=false)
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.064 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/1228064051, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.064 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/1228064051, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1228064051,"episodeId":1228164053,"episode":1,"season":1,"updateTime":1781059657455,"isFromDownload":false}
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=1228064051, episodeId=1228164053, episode=1, season=1, updateTime=1781059657455, isFromDownload=false)
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.064 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.064 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/964450405, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.065 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/964450405, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":964450405,"episodeId":964450405,"episode":0,"season":null,"updateTime":1781059154431,"isFromDownload":false}
+06-15 11:46:25.065 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=964450405, episodeId=964450405, episode=0, season=null, updateTime=1781059154431, isFromDownload=false)
+06-15 11:46:25.065 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.066 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.066 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.066 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/620842361, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.066 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/620842361, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":620842361,"episodeId":620942363,"episode":1,"season":1,"updateTime":1781058870146,"isFromDownload":false}
+06-15 11:46:25.066 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=620842361, episodeId=620942363, episode=1, season=1, updateTime=1781058870146, isFromDownload=false)
+06-15 11:46:25.067 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.067 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.067 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.067 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_resume_watching_2/276124531, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.067 D/DataStoreDebug(  819): getKey: path=0/result_resume_watching_2/276124531, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":276124531,"episodeId":276224533,"episode":1,"season":1,"updateTime":1781058938283,"isFromDownload":false}
+06-15 11:46:25.067 D/DataStoreDebug(  819): Application.getKeyClass: result=ResumeWatching(parentId=276124531, episodeId=276224533, episode=1, season=1, updateTime=1781058938283, isFromDownload=false)
+06-15 11:46:25.847 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-15 11:46:25.849 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2022/10/14/e8d0076ede0762900a9eff29fe02f2cb.jpg
+06-15 11:46:25.850 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/b6c50f68a70b2611ca9eb01ac9b66b25.jpg
+06-15 11:46:25.851 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/6ca97cd51efe04c264285f7f7cca6c67.jpg
+06-15 11:46:25.851 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/0843d871eb77d650d88b1a7bad05cba9.jpg
+06-15 11:46:25.852 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/04/25/a7a0f0eb9ae6c07864637d9c1fef12fb.jpeg
+06-15 11:46:25.853 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/bd36ba372cf256159f28c3ed3cab1609.jpg
+06-15 11:46:25.855 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg
+06-15 11:46:25.857 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/07/24/b8b8baa1a7a91e09407fab8c763313c7.jpg
+06-15 11:46:25.858 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/05/01/99da9f2ea71d052e8274a49c3bb0177e.jpg
+06-15 11:46:25.859 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-15 11:46:25.860 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:25.860 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-15 11:46:25.861 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-15 11:46:25.864 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-15 11:46:25.864 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-15 11:46:25.866 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:25.867 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:25.868 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:25.869 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-15 11:46:25.869 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-15 11:46:25.872 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-15 11:46:25.914 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.914 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.914 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.914 D/DataStoreDebug(  819): Application.setKeyClass: path=0/home_bookmarked_last_list, value=[I@9d88af4, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.915 D/DataStoreDebug(  819): setKey: path=0/home_bookmarked_last_list, value=[I@9d88af4, jsonVal=[]
+06-15 11:46:25.916 I/Choreographer(  819): Skipped 104 frames!  The application may be doing too much work on its main thread.
+06-15 11:46:25.940 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1714002707, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.940 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1714002707, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"PMSM","url":"https://ww105.pencurimoviesubmalay.guru/tvshows/doctor-on-the-edge/","type":"TvSeries","name":"Doctor on the Edge","poster":"https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg","cacheTime":1781320168646,"id":-1714002707}
+06-15 11:46:25.942 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=PMSM, url=https://ww105.pencurimoviesubmalay.guru/tvshows/doctor-on-the-edge/, type=TvSeries, name=Doctor on the Edge, poster=https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg, cacheTime=1781320168646, id=-1714002707)
+06-15 11:46:25.942 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.942 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.942 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.943 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1713902705, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.943 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1713902705, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":6955,"duration":3641686}
+06-15 11:46:25.944 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=6955, duration=3641686)
+06-15 11:46:25.944 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/2084616584, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.944 D/DataStoreDebug(  819): getKey: path=download_header_cache/2084616584, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Castle TV (Use VLC)","url":"https://api.hlowb.com/6615032351361024","type":"Movie","name":"GODZILLA City on the Edge of Battle","poster":"https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg","cacheTime":1781320101505,"id":2084616584}
+06-15 11:46:25.946 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Castle TV (Use VLC), url=https://api.hlowb.com/6615032351361024, type=Movie, name=GODZILLA City on the Edge of Battle, poster=https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg, cacheTime=1781320101505, id=2084616584)
+06-15 11:46:25.946 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.946 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.946 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.946 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/2084616584, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.946 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/2084616584, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":50424,"duration":6048125}
+06-15 11:46:25.948 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=50424, duration=6048125)
+06-15 11:46:25.948 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1152733832, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.948 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1152733832, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MoviesDrive","url":"https://new3.moviesdrives.my/doctor-strange-in-the-multiverse-of-madness-2022-bluray-dual-audio-hindi-english-480p-400mb-720p-1-3gb-1080p-3gb-60fps-2160p-4k-hdr/","type":"Movie","name":"Doctor Strange in the Multiverse of Madness (2022) BluRay Dual Audio {Hindi-English} 480p [400MB] | 720p [1.3GB] | 1080p [3GB] | 60FPS ΓÇô 2160p 4K HDR ΓÇô MoviesDrive","poster":"","cacheTime":1781320054854,"id":-1152733832}
+06-15 11:46:25.949 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MoviesDrive, url=https://new3.moviesdrives.my/doctor-strange-in-the-multiverse-of-madness-2022-bluray-dual-audio-hindi-english-480p-400mb-720p-1-3gb-1080p-3gb-60fps-2160p-4k-hdr/, type=Movie, name=Doctor Strange in the Multiverse of Madness (2022) BluRay Dual Audio {Hindi-English} 480p [400MB] | 720p [1.3GB] | 1080p [3GB] | 60FPS ΓÇô 2160p 4K HDR ΓÇô MoviesDrive, poster=, cacheTime=1781320054854, id=-1152733832)
+06-15 11:46:25.950 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.950 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.950 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.950 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1152733832, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.950 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1152733832, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":8445,"duration":7591232}
+06-15 11:46:25.952 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=8445, duration=7591232)
+06-15 11:46:25.952 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1455382589, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.953 D/DataStoreDebug(  819): getKey: path=download_header_cache/1455382589, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"VegaMovies","url":"https://vegamovies.mq/download-the-good-doctor-season-7-english-web-series-480p-720p-1080p-web-dl/","type":"TvSeries","name":"The Good Doctor (Season 5 - 7) {English With Subtitles} WEB-DL 480p | 720p | 1080p - Vegamovies.mq","poster":"data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=","cacheTime":1781319969020,"id":1455382589}
+06-15 11:46:25.954 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=VegaMovies, url=https://vegamovies.mq/download-the-good-doctor-season-7-english-web-series-480p-720p-1080p-web-dl/, type=TvSeries, name=The Good Doctor (Season 5 - 7) {English With Subtitles} WEB-DL 480p | 720p | 1080p - Vegamovies.mq, poster=data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=, cacheTime=1781319969020, id=1455382589)
+06-15 11:46:25.955 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.955 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.955 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.955 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1455882592, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.955 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1455882592, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":1793,"duration":2586676}
+06-15 11:46:25.956 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=1793, duration=2586676)
+06-15 11:46:25.957 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-861351190, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.957 D/DataStoreDebug(  819): getKey: path=download_header_cache/-861351190, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Movix","url":"https://movix.golf/tv/287009","type":"TvSeries","name":"Doctor on the Edge","poster":"https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg","cacheTime":1781319909947,"id":-861351190}
+06-15 11:46:25.958 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Movix, url=https://movix.golf/tv/287009, type=TvSeries, name=Doctor on the Edge, poster=https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg, cacheTime=1781319909947, id=-861351190)
+06-15 11:46:25.959 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.959 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.959 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.959 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-861251188, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.959 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-861251188, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":3513,"duration":3636733}
+06-15 11:46:25.961 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=3513, duration=3636733)
+06-15 11:46:25.961 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1435903160, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.962 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1435903160, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"CineStream","url":"{\"id\":\"tt34809853\",\"type\":\"series\"}","type":"TvSeries","name":"Chamgyoyuk","poster":"https://wsrv.nl/?url=https://images.metahub.space/poster/small/tt34809853/img","cacheTime":1781059710592,"id":-1435903160}
+06-15 11:46:25.963 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=CineStream, url={"id":"tt34809853","type":"series"}, type=TvSeries, name=Chamgyoyuk, poster=https://wsrv.nl/?url=https://images.metahub.space/poster/small/tt34809853/img, cacheTime=1781059710592, id=-1435903160)
+06-15 11:46:25.964 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.964 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.964 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.964 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1435893159, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.964 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1435893159, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":1964,"duration":3162943}
+06-15 11:46:25.965 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=1964, duration=3162943)
+06-15 11:46:25.966 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/226172796, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.966 D/DataStoreDebug(  819): getKey: path=download_header_cache/226172796, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"FibWatch","url":"https://fibwatch.art/watch/teach-you-a-lesson-2026-s01-dual-audio-hindi-korean-netflix-web-dl-480p_6V6AM8EyIKQuua9.html","type":"TvSeries","name":"Teach You a Lesson (2026) ","poster":"https://jghnmm.b-cdn.net/upload/photos/2026/06/Teach.You.a.Lesson.(2026).S01.jpg","cacheTime":1781059669190,"id":226172796}
+06-15 11:46:25.969 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=FibWatch, url=https://fibwatch.art/watch/teach-you-a-lesson-2026-s01-dual-audio-hindi-korean-netflix-web-dl-480p_6V6AM8EyIKQuua9.html, type=TvSeries, name=Teach You a Lesson (2026) , poster=https://jghnmm.b-cdn.net/upload/photos/2026/06/Teach.You.a.Lesson.(2026).S01.jpg, cacheTime=1781059669190, id=226172796)
+06-15 11:46:25.969 I/HWUI    (  819): Davey! duration=892ms; Flags=0, FrameTimelineVsyncId=18051984, IntendedVsync=22429109529893, Vsync=22429971280029, InputEventId=0, HandleInputStart=22429977907490, AnimationStart=22429977909028, PerformTraversalsStart=22429978369336, DrawStart=22429991441952, FrameDeadline=22429121529892, FrameInterval=22429977500336, FrameStartTime=8285780, SyncQueued=22429996348413, SyncStart=22429998841952, IssueDrawCommandsStart=22429999271413, SwapBuffers=22430001943182, FrameCompleted=22430004787798, DequeueBufferDuration=24923, QueueBufferDuration=726462, GpuCompleted=22430004787798, SwapBuffersCompleted=22430003744952, DisplayPresentTime=-2, CommandSubmissionCompleted=22430001943182,
+06-15 11:46:25.969 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.970 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.970 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.970 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/226172798, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.970 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/226172798, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":27181,"duration":38443732}
+06-15 11:46:25.971 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=27181, duration=38443732)
+06-15 11:46:25.972 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1228064051, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.972 D/DataStoreDebug(  819): getKey: path=download_header_cache/1228064051, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Hindmoviez","url":"https://hindmovie.icu/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p/","type":"TvSeries","name":"Chamgyoyuk","poster":"https://hindmovie.icu/wp-content/uploads/2026/06/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p.jpg","cacheTime":1781059582898,"id":1228064051}
+06-15 11:46:25.974 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Hindmoviez, url=https://hindmovie.icu/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p/, type=TvSeries, name=Chamgyoyuk, poster=https://hindmovie.icu/wp-content/uploads/2026/06/teach-you-a-lesson-season-1-multi-audio-hindi-korean-english-480p-720p-1080p.jpg, cacheTime=1781059582898, id=1228064051)
+06-15 11:46:25.974 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.974 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.974 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.975 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1228164053, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.975 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1228164053, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":36693,"duration":3162965}
+06-15 11:46:25.975 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=36693, duration=3162965)
+06-15 11:46:25.975 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1438537922, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.976 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1438537922, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MultiMovies","url":"https://multimovies.homes/tvshows/teach-you-a-lesson/","type":"TvSeries","name":"Teach You a Lesson","poster":"https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg","cacheTime":1781059476348,"id":-1438537922}
+06-15 11:46:25.977 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MultiMovies, url=https://multimovies.homes/tvshows/teach-you-a-lesson/, type=TvSeries, name=Teach You a Lesson, poster=https://image.tmdb.org/t/p/w185/gN7Tq35raryabkPGcKlb4ZKeutm.jpg, cacheTime=1781059476348, id=-1438537922)
+06-15 11:46:25.977 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.977 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.977 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.978 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1438437920, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.978 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1438437920, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":21062,"duration":3162868}
+06-15 11:46:25.978 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=21062, duration=3162868)
+06-15 11:46:25.978 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1440329716, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.978 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1440329716, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"4K HDHUB","url":"https://4khdhub.one/teach-you-a-lesson-series-7066/","type":"TvSeries","name":"Teach You a Lesson","poster":"https://image.tmdb.org/t/p/original/wd14C18cey46iCj9pedMSM4kXE6.jpg","cacheTime":1781059379654,"id":-1440329716}
+06-15 11:46:25.979 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=4K HDHUB, url=https://4khdhub.one/teach-you-a-lesson-series-7066/, type=TvSeries, name=Teach You a Lesson, poster=https://image.tmdb.org/t/p/original/wd14C18cey46iCj9pedMSM4kXE6.jpg, cacheTime=1781059379654, id=-1440329716)
+06-15 11:46:25.979 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.979 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.979 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.979 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1440229714, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.979 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1440229714, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":2809,"duration":3162944}
+06-15 11:46:25.980 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=2809, duration=3162944)
+06-15 11:46:25.980 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1468201318, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.980 D/DataStoreDebug(  819): getKey: path=download_header_cache/1468201318, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"StreamPlay","url":"{\"id\":276161,\"type\":\"tv\",\"aniId\":null,\"malId\":null}","type":"TvSeries","name":"Teach You a Lesson","poster":"https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg","cacheTime":1781059197635,"id":1468201318}
+06-15 11:46:25.980 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=StreamPlay, url={"id":276161,"type":"tv","aniId":null,"malId":null}, type=TvSeries, name=Teach You a Lesson, poster=https://image.tmdb.org/t/p/original//wd14C18cey46iCj9pedMSM4kXE6.jpg, cacheTime=1781059197635, id=1468201318)
+06-15 11:46:25.980 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.980 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.980 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.981 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1468301321, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.981 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1468301321, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":692,"duration":3448150}
+06-15 11:46:25.981 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=692, duration=3448150)
+06-15 11:46:25.981 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/545271582, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.982 D/DataStoreDebug(  819): getKey: path=download_header_cache/545271582, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Hdmovie2","url":"https://hdmovie2a.com/movies/teach-you-a-lesson-2026-hindi-season-1-complete-netflix/","type":"TvSeries","name":"Teach You a Lesson (2026) Hindi Season 1 Complete Netflix","poster":"https://imb.hair/wp-content/uploads/2026/06/wqdwqdqwd.webp","cacheTime":1781059160204,"id":545271582}
+06-15 11:46:25.982 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Hdmovie2, url=https://hdmovie2a.com/movies/teach-you-a-lesson-2026-hindi-season-1-complete-netflix/, type=TvSeries, name=Teach You a Lesson (2026) Hindi Season 1 Complete Netflix, poster=https://imb.hair/wp-content/uploads/2026/06/wqdwqdqwd.webp, cacheTime=1781059160204, id=545271582)
+06-15 11:46:25.982 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.982 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.983 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.983 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/545271584, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.983 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/545271584, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":34708,"duration":3162868}
+06-15 11:46:25.985 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=34708, duration=3162868)
+06-15 11:46:25.985 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/964450405, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.985 D/DataStoreDebug(  819): getKey: path=download_header_cache/964450405, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Tamilblasters","url":"https://www.1tamilblasters.republican/teach-you-a-lesson-2026-s01-ep-01-08-tam-tel-hin-eng/","type":"Movie","name":"Teach You a Lesson","poster":"https://www.1tamilblasters.republican/wp-content/uploads/2026/06/image-43.png","cacheTime":1781059085080,"id":964450405}
+06-15 11:46:25.987 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Tamilblasters, url=https://www.1tamilblasters.republican/teach-you-a-lesson-2026-s01-ep-01-08-tam-tel-hin-eng/, type=Movie, name=Teach You a Lesson, poster=https://www.1tamilblasters.republican/wp-content/uploads/2026/06/image-43.png, cacheTime=1781059085080, id=964450405)
+06-15 11:46:25.987 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.987 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.987 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.988 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/964450405, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.988 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/964450405, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":42650,"duration":3697903}
+06-15 11:46:25.989 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=42650, duration=3697903)
+06-15 11:46:25.989 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-862303363, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.990 D/DataStoreDebug(  819): getKey: path=download_header_cache/-862303363, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Movix","url":"https://movix.golf/tv/276161","type":"TvSeries","name":"Que ├ºa vous serve de le├ºon !","poster":"https://image.tmdb.org/t/p/w500/6FN0FAhkMeGmU3xAn4D1FmMJvtZ.jpg","cacheTime":1781058993297,"id":-862303363}
+06-15 11:46:25.991 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Movix, url=https://movix.golf/tv/276161, type=TvSeries, name=Que ├ºa vous serve de le├ºon !, poster=https://image.tmdb.org/t/p/w500/6FN0FAhkMeGmU3xAn4D1FmMJvtZ.jpg, cacheTime=1781058993297, id=-862303363)
+06-15 11:46:25.991 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.991 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.991 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.991 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-862203361, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.991 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-862203361, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":14756,"duration":3162967}
+06-15 11:46:25.992 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=14756, duration=3162967)
+06-15 11:46:25.992 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/276124531, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.992 D/DataStoreDebug(  819): getKey: path=download_header_cache/276124531, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Netflix","url":"{\"id\":\"81947300\"}","type":"TvSeries","name":"Teach You a Lesson","poster":"https://imgcdn.kim/poster/v/81947300.jpg","cacheTime":1781058908432,"id":276124531}
+06-15 11:46:25.992 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Netflix, url={"id":"81947300"}, type=TvSeries, name=Teach You a Lesson, poster=https://imgcdn.kim/poster/v/81947300.jpg, cacheTime=1781058908432, id=276124531)
+06-15 11:46:25.992 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.992 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.993 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.993 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/276224533, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.993 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/276224533, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":2784,"duration":3162868}
+06-15 11:46:25.993 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=2784, duration=3162868)
+06-15 11:46:25.994 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/620842361, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.994 D/DataStoreDebug(  819): getKey: path=download_header_cache/620842361, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MovieBoxIN","url":"https://api3.aoneroom.com/4439270089858372624","type":"TvSeries","name":"Teach You A Lesson ","poster":"https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg","cacheTime":1781058852096,"id":620842361}
+06-15 11:46:25.994 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MovieBoxIN, url=https://api3.aoneroom.com/4439270089858372624, type=TvSeries, name=Teach You A Lesson , poster=https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg, cacheTime=1781058852096, id=620842361)
+06-15 11:46:25.995 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.995 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.995 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.995 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/620942363, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.995 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/620942363, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":4409,"duration":3162868}
+06-15 11:46:25.995 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=4409, duration=3162868)
+06-15 11:46:25.996 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-1124207436, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.996 D/DataStoreDebug(  819): getKey: path=download_header_cache/-1124207436, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"VegaMovies","url":"https://vegamovies.mq/download-teach-you-a-lesson-2026-season-1/","type":"TvSeries","name":"Chamgyoyuk","poster":"https://images.metahub.space/poster/small/tt34809853/img","cacheTime":1781058803759,"id":-1124207436}
+06-15 11:46:25.996 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=VegaMovies, url=https://vegamovies.mq/download-teach-you-a-lesson-2026-season-1/, type=TvSeries, name=Chamgyoyuk, poster=https://images.metahub.space/poster/small/tt34809853/img, cacheTime=1781058803759, id=-1124207436)
+06-15 11:46:25.996 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.997 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:25.997 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:25.997 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-1124107434, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.997 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-1124107434, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":41706,"duration":3162944}
+06-15 11:46:25.999 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=41706, duration=3162944)
+06-15 11:46:25.999 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/92837140, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:25.999 D/DataStoreDebug(  819): getKey: path=download_header_cache/92837140, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Kisskh","url":"https://kisskh.nl/The Handmaiden/3595","type":"Movie","name":"The Handmaiden","poster":"https://image.tmdb.org/t/p/original/dLlH4aNHdnmf62umnInL8xPlPzw.jpg","cacheTime":1781058420050,"id":92837140}
+06-15 11:46:26.000 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Kisskh, url=https://kisskh.nl/The Handmaiden/3595, type=Movie, name=The Handmaiden, poster=https://image.tmdb.org/t/p/original/dLlH4aNHdnmf62umnInL8xPlPzw.jpg, cacheTime=1781058420050, id=92837140)
+06-15 11:46:26.000 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.000 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.000 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.000 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/92837142, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.000 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/92837142, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":37168,"duration":10107763}
+06-15 11:46:26.000 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=37168, duration=10107763)
+06-15 11:46:26.001 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1005888807, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.001 D/DataStoreDebug(  819): getKey: path=download_header_cache/1005888807, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"VegaMovies","url":"https://vegamovies.mq/download-feel-good-to-die-season-1-hindi-dubbed-series-480p-720p-1080p-web-dl/","type":"TvSeries","name":"Feel Good To Die","poster":"https://live.metahub.space/poster/small/tt9143894/img","cacheTime":1781055863461,"id":1005888807}
+06-15 11:46:26.002 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=VegaMovies, url=https://vegamovies.mq/download-feel-good-to-die-season-1-hindi-dubbed-series-480p-720p-1080p-web-dl/, type=TvSeries, name=Feel Good To Die, poster=https://live.metahub.space/poster/small/tt9143894/img, cacheTime=1781055863461, id=1005888807)
+06-15 11:46:26.002 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.002 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.002 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.002 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1005988809, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.002 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1005988809, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":10259,"duration":3601897}
+06-15 11:46:26.003 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=10259, duration=3601897)
+06-15 11:46:26.003 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/684825001, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.003 D/DataStoreDebug(  819): getKey: path=download_header_cache/684825001, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MovieBox","url":"https://api3.aoneroom.com/8222622922205184848","type":"Movie","name":"Bad Class","poster":"https://pbcdn.aoneroom.com/image/2025/11/01/2361e45775a269ce9608520524fe7058.jpg","cacheTime":1781055826593,"id":684825001}
+06-15 11:46:26.004 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MovieBox, url=https://api3.aoneroom.com/8222622922205184848, type=Movie, name=Bad Class, poster=https://pbcdn.aoneroom.com/image/2025/11/01/2361e45775a269ce9608520524fe7058.jpg, cacheTime=1781055826593, id=684825001)
+06-15 11:46:26.004 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.004 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.004 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.004 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/684825001, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.004 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/684825001, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":6181,"duration":6366159}
+06-15 11:46:26.005 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=6181, duration=6366159)
+06-15 11:46:26.005 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1210837755, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.005 D/DataStoreDebug(  819): getKey: path=download_header_cache/1210837755, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MovieBox","url":"https://api3.aoneroom.com/973677887465357256","type":"TvSeries","name":"The Universe's Star","poster":"https://pbcdn.aoneroom.com/image/2026/01/27/be51662f8a9c1d076a24e42479dd111c.jpg","cacheTime":1781055796989,"id":1210837755}
+06-15 11:46:26.007 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MovieBox, url=https://api3.aoneroom.com/973677887465357256, type=TvSeries, name=The Universe's Star, poster=https://pbcdn.aoneroom.com/image/2026/01/27/be51662f8a9c1d076a24e42479dd111c.jpg, cacheTime=1781055796989, id=1210837755)
+06-15 11:46:26.007 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.007 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.007 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.007 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1210937757, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.007 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1210937757, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":7936,"duration":1751000}
+06-15 11:46:26.008 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=7936, duration=1751000)
+06-15 11:46:26.008 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1833850581, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.008 D/DataStoreDebug(  819): getKey: path=download_header_cache/1833850581, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Kisskh","url":"https://kisskh.nl/Salmokji: Whispering Water/12904","type":"Movie","name":"Salmokji: Whispering Water","poster":"https://image.tmdb.org/t/p/original/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg","cacheTime":1781055759109,"id":1833850581}
+06-15 11:46:26.009 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Kisskh, url=https://kisskh.nl/Salmokji: Whispering Water/12904, type=Movie, name=Salmokji: Whispering Water, poster=https://image.tmdb.org/t/p/original/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg, cacheTime=1781055759109, id=1833850581)
+06-15 11:46:26.009 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.009 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.009 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.009 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1833850583, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.009 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1833850583, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":1697,"duration":5725469}
+06-15 11:46:26.010 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=1697, duration=5725469)
+06-15 11:46:26.010 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1707932517, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.010 D/DataStoreDebug(  819): getKey: path=download_header_cache/1707932517, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"KissKH","url":"Doctor on the Edge (2026)/12922","type":"TvSeries","name":"Doctor on the Edge (2026)","poster":"https://image.tmdb.org/t/p/original//vllHmrJ2pKSjRlqOVY9SYWXcbeo.jpg","cacheTime":1781320146485,"id":1707932517}
+06-15 11:46:26.011 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=KissKH, url=Doctor on the Edge (2026)/12922, type=TvSeries, name=Doctor on the Edge (2026), poster=https://image.tmdb.org/t/p/original//vllHmrJ2pKSjRlqOVY9SYWXcbeo.jpg, cacheTime=1781320146485, id=1707932517)
+06-15 11:46:26.011 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.011 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.011 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.011 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1707932519, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.011 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1707932519, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":68246,"duration":3636633}
+06-15 11:46:26.012 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=68246, duration=3636633)
+06-15 11:46:26.012 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/1229032601, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.012 D/DataStoreDebug(  819): getKey: path=download_header_cache/1229032601, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Kisskh","url":"https://kisskh.nl/Teach You a Lesson (2026)/12864","type":"TvSeries","name":"Teach You a Lesson (2026)","poster":"https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg","cacheTime":1781055459610,"id":1229032601}
+06-15 11:46:26.012 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Kisskh, url=https://kisskh.nl/Teach You a Lesson (2026)/12864, type=TvSeries, name=Teach You a Lesson (2026), poster=https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg, cacheTime=1781055459610, id=1229032601)
+06-15 11:46:26.012 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.013 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.013 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.013 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/1229032603, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.013 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/1229032603, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":145610,"duration":3162868}
+06-15 11:46:26.015 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=145610, duration=3162868)
+06-15 11:46:26.015 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/-172336763, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.015 D/DataStoreDebug(  819): getKey: path=download_header_cache/-172336763, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"Kisskh","url":"https://kisskh.nl/Twinkling Watermelon/7977","type":"TvSeries","name":"Twinkling Watermelon","poster":"https://image.tmdb.org/t/p/original/bwTzW1wTgUxUOQruhT8DvinUYgR.jpg","cacheTime":1781054398925,"id":-172336763}
+06-15 11:46:26.016 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=Kisskh, url=https://kisskh.nl/Twinkling Watermelon/7977, type=TvSeries, name=Twinkling Watermelon, poster=https://image.tmdb.org/t/p/original/bwTzW1wTgUxUOQruhT8DvinUYgR.jpg, cacheTime=1781054398925, id=-172336763)
+06-15 11:46:26.016 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.016 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.016 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.016 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/-172336761, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.016 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/-172336761, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":26714,"duration":3937088}
+06-15 11:46:26.016 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=26714, duration=3937088)
+06-15 11:46:26.017 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/927899005, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.017 D/DataStoreDebug(  819): getKey: path=download_header_cache/927899005, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"StreamPlay","url":"{\"id\":311722,\"type\":\"tv\",\"aniId\":null,\"malId\":null}","type":"TvSeries","name":"Deepmate","poster":"https://image.tmdb.org/t/p/original//2IGSx9aqsFESW06rJroXDMDrANJ.jpg","cacheTime":1780985093261,"id":927899005}
+06-15 11:46:26.017 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=StreamPlay, url={"id":311722,"type":"tv","aniId":null,"malId":null}, type=TvSeries, name=Deepmate, poster=https://image.tmdb.org/t/p/original//2IGSx9aqsFESW06rJroXDMDrANJ.jpg, cacheTime=1780985093261, id=927899005)
+06-15 11:46:26.017 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.017 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.017 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.017 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/927999007, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.017 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/927999007, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":27437,"duration":1427145}
+06-15 11:46:26.018 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=27437, duration=1427145)
+06-15 11:46:26.018 D/DataStoreDebug(  819): Application.getKeyClass: path=download_header_cache/2123457277, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.018 D/DataStoreDebug(  819): getKey: path=download_header_cache/2123457277, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"MoviesDrive","url":"https://new3.moviesdrives.my/my-love-from-another-star-season-1-2013-2014-hindi-korean-netflix-series-720p-1080p-web-dl/","type":"TvSeries","name":"My Love from the Star","poster":"https://artworks.thetvdb.com/banners/posters/275771-3.jpg","cacheTime":1780983703497,"id":2123457277}
+06-15 11:46:26.019 D/DataStoreDebug(  819): Application.getKeyClass: result=DownloadHeaderCached(apiName=MoviesDrive, url=https://new3.moviesdrives.my/my-love-from-another-star-season-1-2013-2014-hindi-korean-netflix-series-720p-1080p-web-dl/, type=TvSeries, name=My Love from the Star, poster=https://artworks.thetvdb.com/banners/posters/275771-3.jpg, cacheTime=1780983703497, id=2123457277)
+06-15 11:46:26.019 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.019 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:26.019 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:26.020 D/DataStoreDebug(  819): Application.getKeyClass: path=0/video_pos_dur/2123557279, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:26.020 D/DataStoreDebug(  819): getKey: path=0/video_pos_dur/2123557279, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":72197,"duration":3554486}
+06-15 11:46:26.020 D/DataStoreDebug(  819): Application.getKeyClass: result=PosDur(position=72197, duration=3554486)
+06-15 11:46:28.139 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-15 11:46:28.140 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-15 11:46:28.141 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-15 11:46:28.141 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-15 11:46:28.142 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/16/3b2a5c9633081e373612b3d3eaaf3e89.jpeg
+06-15 11:46:28.221 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:28.224 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:28.224 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:28.224 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:28.224 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/626072622, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:28.224 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/626072622, valueType=class java.lang.Integer, json=null
+06-15 11:46:28.224 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:28.332 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:28.332 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:28.332 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:28.333 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/626072622, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:28.333 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/626072622, valueType=class java.lang.Integer, json=null
+06-15 11:46:28.333 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:28.336 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg
+06-15 11:46:28.336 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg
+06-15 11:46:28.337 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=
+06-15 11:46:28.338 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg
+06-15 11:46:28.339 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/uBp9d5J58yzjafKiWsz7cdctmIY.jpg
+06-15 11:46:30.040 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-15 11:46:30.042 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2022/10/14/e8d0076ede0762900a9eff29fe02f2cb.jpg
+06-15 11:46:30.043 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/b6c50f68a70b2611ca9eb01ac9b66b25.jpg
+06-15 11:46:30.045 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/6ca97cd51efe04c264285f7f7cca6c67.jpg
+06-15 11:46:30.046 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/0843d871eb77d650d88b1a7bad05cba9.jpg
+06-15 11:46:30.190 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/04/25/a7a0f0eb9ae6c07864637d9c1fef12fb.jpeg
+06-15 11:46:30.193 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/bd36ba372cf256159f28c3ed3cab1609.jpg
+06-15 11:46:30.195 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg
+06-15 11:46:30.198 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/07/24/b8b8baa1a7a91e09407fab8c763313c7.jpg
+06-15 11:46:30.201 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/05/01/99da9f2ea71d052e8274a49c3bb0177e.jpg
+06-15 11:46:30.646 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-15 11:46:30.649 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:30.651 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-15 11:46:31.042 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:31.043 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:31.070 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-15 11:46:31.072 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-15 11:46:31.075 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-15 11:46:31.146 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-15 11:46:31.147 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-15 11:46:31.148 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-15 11:46:31.170 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:31.174 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:31.177 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:31.185 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:31.191 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:31.196 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:31.764 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-15 11:46:31.767 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-15 11:46:31.769 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-15 11:46:31.777 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-15 11:46:31.785 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-15 11:46:31.790 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-15 11:46:32.319 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:32.381 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+06-15 11:46:32.382 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://wsrv.nl/?url=kocowa-img.imgix.net/images/fada9c86-d4ca-464d-877e-9165da917b51.jpg
+06-15 11:46:32.574 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-15 11:46:32.575 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:32.603 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-15 11:46:32.940 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-15 11:46:32.942 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-15 11:46:32.944 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-15 11:46:32.945 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-15 11:46:32.949 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/16/3b2a5c9633081e373612b3d3eaaf3e89.jpeg
+06-15 11:46:33.061 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/9FQ6dh021UJiBBZZQ6CUho4LfNE.jpg
+06-15 11:46:33.062 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/o5EYVYCVtDUdajP4rWfv6q0BTmm.jpg
+06-15 11:46:33.090 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://vegamovies.mq/wp-content/uploads/2026/04/Absolute-Value-of-Romance.jpg
+06-15 11:46:33.091 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/mDIJIDZflq4W2BeD1WJ7ypMcyVG.jpg
+06-15 11:46:33.097 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/b1zh3YzVTHKLj5iCmUMR5jA1WWg.jpg
+06-15 11:46:33.494 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/08/19/b1834656497742840641bb4064d2d6a3.jpg
+06-15 11:46:33.496 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2022/10/14/e8d0076ede0762900a9eff29fe02f2cb.jpg
+06-15 11:46:33.498 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/b6c50f68a70b2611ca9eb01ac9b66b25.jpg
+06-15 11:46:33.499 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/6ca97cd51efe04c264285f7f7cca6c67.jpg
+06-15 11:46:33.501 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/26/0843d871eb77d650d88b1a7bad05cba9.jpg
+06-15 11:46:33.507 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/my-royal-nemesis-season-1-dual-audio-korean-english-with-hindi-subtitle-480p-720p-1080p.jpg
+06-15 11:46:33.515 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/reborn-rookie-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-15 11:46:33.547 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/05/the-legend-of-kitchen-soldier-season-1-korean-with-hindi-subtitle-720p-1080p-1.jpg
+06-15 11:46:33.551 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/03/cabbage-your-life-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-15 11:46:33.552 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-15 11:46:33.623 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/04/25/a7a0f0eb9ae6c07864637d9c1fef12fb.jpeg
+06-15 11:46:33.625 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/bd36ba372cf256159f28c3ed3cab1609.jpg
+06-15 11:46:33.628 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/03/e091d06123fc5c4eea1b18c9ddf366f4.jpg
+06-15 11:46:33.631 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/07/24/b8b8baa1a7a91e09407fab8c763313c7.jpg
+06-15 11:46:33.633 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/05/01/99da9f2ea71d052e8274a49c3bb0177e.jpg
+06-15 11:46:33.642 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/8VCLKvxUpnsRH4ZjECM5e22KcIB.jpg
+06-15 11:46:33.647 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w400/79RBp8afL4u4z3nVGR78z6eIvBB.jpg
+06-15 11:46:33.653 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-15 11:46:33.659 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/gN7Tq35raryabkPGcKlb4ZKeutm.jpg
+06-15 11:46:33.664 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/eNIfjYji9m29Xyj4KVDiUy2UmMa.jpg
+06-15 11:46:34.094 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-15 11:46:34.096 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-15 11:46:34.098 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-15 11:46:34.204 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/8VCLKvxUpnsRH4ZjECM5e22KcIB.jpg
+06-15 11:46:34.205 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w400/3ppxP6yFoKxkA3jQkDdv3E9u1tc.jpg
+06-15 11:46:34.206 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BNWU4ZDg1NDAtMTkyMC00NGRmLWI5YzItYWI1OWU5MzU2ZTUzXkEyXkFqcGc@._V1_SX500.jpg
+06-15 11:46:34.206 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMjM4MzhmYTAtY2EwYi00ZTI1LWI0OTYtZmNkNzFiYWM0NzU2XkEyXkFqcGc@._V1_SX500.jpg
+06-15 11:46:34.207 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/xsjfOWNmgQX7JjQfZ88KDa80A9u.jpg
+06-15 11:46:34.538 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:34.540 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:34.542 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:34.546 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg
+06-15 11:46:34.552 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//hF9WdEMmEndkkBpOGSzez6Adjdw.jpg
+06-15 11:46:34.634 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//5Sd01WeraL2oA3Vv6O4rcRxockn.jpg
+06-15 11:46:34.644 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg
+06-15 11:46:34.646 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+06-15 11:46:35.751 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/9FQ6dh021UJiBBZZQ6CUho4LfNE.jpg
+06-15 11:46:35.753 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/o5EYVYCVtDUdajP4rWfv6q0BTmm.jpg
+06-15 11:46:35.755 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/mDIJIDZflq4W2BeD1WJ7ypMcyVG.jpg
+06-15 11:46:35.759 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/b1zh3YzVTHKLj5iCmUMR5jA1WWg.jpg
+06-15 11:46:35.762 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://vegamovies.mq/wp-content/uploads/2026/04/Absolute-Value-of-Romance.jpg
+06-15 11:46:36.602 D/ApiError(  819): -------------------------------------------------------------------
+06-15 11:46:36.602 D/ApiError(  819): safeApiCall: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+06-15 11:46:36.602 D/ApiError(  819): safeApiCall: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+06-15 11:46:36.603 W/System.err(  819): java.lang.ClassCastException: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invokeSuspend(APIRepository.kt:429)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invoke(APIRepository.kt:8)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invoke(APIRepository.kt:4)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturnIgnoreTimeout(Undispatched.kt:50)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.TimeoutKt.setupTimeout(Timeout.kt:233)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.TimeoutKt.withTimeout(Timeout.kt:29)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invokeSuspend(APIRepository.kt:333)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invoke(APIRepository.kt:8)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invoke(APIRepository.kt:2)
+06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.mvvm.ArchComponentExtKt$safeApiCall$2.invokeSuspend(ArchComponentExt.kt:240)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+06-15 11:46:36.604 D/ApiError(  819): -------------------------------------------------------------------
+06-15 11:46:36.622 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:36.623 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+06-15 11:46:36.625 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=kocowa-img.imgix.net/images/fada9c86-d4ca-464d-877e-9165da917b51.jpg
+06-15 11:46:36.824 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/uBp9d5J58yzjafKiWsz7cdctmIY.jpg
+06-15 11:46:36.826 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:36.829 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg
+06-15 11:46:36.831 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg
+06-15 11:46:36.836 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=
+06-15 11:46:36.839 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg
+06-15 11:46:36.843 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:36.843 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:36.843 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:36.844 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/626072622, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:36.844 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/626072622, valueType=class java.lang.Integer, json=null
+06-15 11:46:36.844 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:36.875 I/Choreographer(  819): Skipped 31 frames!  The application may be doing too much work on its main thread.
+06-15 11:46:36.892 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up6a1b52c4c5efb7216.jpg
+06-15 11:46:36.909 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up6a10c4107544b4967.jpg
+06-15 11:46:36.910 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up69fe502dc484e1375.jpg
+06-15 11:46:36.912 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up69dd5e4da699e7346.jpg
+06-15 11:46:36.913 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up69dc5ada1302d8657.jpg
+06-15 11:46:38.977 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/9FQ6dh021UJiBBZZQ6CUho4LfNE.jpg
+06-15 11:46:38.980 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/o5EYVYCVtDUdajP4rWfv6q0BTmm.jpg
+06-15 11:46:38.983 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/mDIJIDZflq4W2BeD1WJ7ypMcyVG.jpg
+06-15 11:46:38.985 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/b1zh3YzVTHKLj5iCmUMR5jA1WWg.jpg
+06-15 11:46:38.987 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://vegamovies.mq/wp-content/uploads/2026/04/Absolute-Value-of-Romance.jpg
+06-15 11:46:39.028 D/libMEOW (  819): meow new tls: 0xb4000073f8b8ac00
+06-15 11:46:39.029 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:39.029 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:39.029 D/libMEOW (  819): rebuild call chain: 0xb4000073f8b99e80
+06-15 11:46:39.040 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-15 11:46:39.045 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:39.048 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/54deb8a2-70c4-4fae-88e6-a4deca59e00b.jpg
+06-15 11:46:39.123 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-03/1639763_poster_1773681313.jpg
+06-15 11:46:39.125 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-06/obsess-2026-hindi-audio-hq-hdtc-720p-480p-1080p.webp
+06-15 11:46:39.128 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-05/1705065_poster_1780194692.jpg
+06-15 11:46:39.130 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-06/mortalll.jpg
+06-15 11:46:39.178 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-04/1239134_poster_1776619375.jpg
+06-15 11:46:39.205 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-03/1582770_poster_1773907827.jpg
+06-15 11:46:39.219 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-05/1228710_poster_1779459511.jpg
+06-15 11:46:39.221 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-04/1511057_poster_1776641581.jpg
+06-15 11:46:39.251 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-04/1613798_poster_1776641549.jpg
+06-15 11:46:39.312 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2025-10/1179317_poster_1760259253.jpg
+06-15 11:46:40.081 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up6a1b52c4c5efb7216.jpg
+06-15 11:46:40.084 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up6a10c4107544b4967.jpg
+06-15 11:46:40.086 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up69fe502dc484e1375.jpg
+06-15 11:46:40.088 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up69dc5ada1302d8657.jpg
+06-15 11:46:40.091 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up69dd5e4da699e7346.jpg
+06-15 11:46:40.265 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-05/undekhi-4.webp
+06-15 11:46:40.266 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-06/259200_poster_1781459986.jpg
+06-15 11:46:40.267 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-04/124364_poster_1776653601.jpg
+06-15 11:46:40.267 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-04/249765_poster_1776644667.jpg
+06-15 11:46:40.268 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://allmovieland.you/uploads/posts/2026-05/299167_poster_1779579853.jpg
+06-15 11:46:40.341 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-15 11:46:40.343 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f18ba823-c279-4e56-8077-9283399ff281.jpg
+06-15 11:46:40.344 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/a3404414-7a7e-4037-a376-0ae4cf5ef301.jpg
+06-15 11:46:40.348 D/MemoryCacheService(  819): https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-15 11:46:40.353 D/MemoryCacheService(  819): https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-15 11:46:40.360 D/MemoryCacheService(  819): https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg: Memory cached image's size (430, 242) is smaller than the target size (242, 382).
+06-15 11:46:40.380 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:40.388 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2025-10/1179317_poster_1760259253.jpg
+06-15 11:46:40.414 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1239134_poster_1776619375.jpg
+06-15 11:46:40.417 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-03/1639763_poster_1773681313.jpg
+06-15 11:46:40.419 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/obsess-2026-hindi-audio-hq-hdtc-720p-480p-1080p.webp
+06-15 11:46:40.422 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1705065_poster_1780194692.jpg
+06-15 11:46:40.428 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-03/1582770_poster_1773907827.jpg
+06-15 11:46:40.457 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/mortalll.jpg
+06-15 11:46:40.460 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1228710_poster_1779459511.jpg
+06-15 11:46:40.462 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2025-10/1179317_poster_1760259253.jpg
+06-15 11:46:40.465 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1613798_poster_1776641549.jpg
+06-15 11:46:40.468 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1511057_poster_1776641581.jpg
+06-15 11:46:40.527 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/undekhi-4.webp
+06-15 11:46:40.530 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/249765_poster_1776644667.jpg
+06-15 11:46:40.533 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/124364_poster_1776653601.jpg
+06-15 11:46:40.535 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/259200_poster_1781459986.jpg
+06-15 11:46:40.538 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/299167_poster_1779579853.jpg
+06-15 11:46:40.542 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/260592_poster_1781110745.jpg
+06-15 11:46:40.543 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/312493_poster_1781196075.jpg
+06-15 11:46:40.551 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:40.552 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:40.552 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/heer_sara.jpg
+06-15 11:46:40.553 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2022-09/698508_poster_1663108859.jpg
+06-15 11:46:40.553 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2025-09/1249926_poster_1757230325.jpg
+06-15 11:46:40.553 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2025-10/1761625384_111111.jpg
+06-15 11:46:40.553 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2022-09/698508_poster_1663108859.jpg
+06-15 11:46:40.554 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/1699155_poster_1781264241.jpg
+06-15 11:46:40.554 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/1551003_poster_1781264467.jpg
+06-15 11:46:40.554 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/1275779_poster_1781310599.jpg
+06-15 11:46:40.555 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/1541560_poster_1781404628.jpg
+06-15 11:46:40.555 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/284631_poster_1781264963.jpg
+06-15 11:46:40.555 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-06/325316_poster_1781310787.jpg
+06-15 11:46:40.556 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2023-01/90966_poster_1674985143.jpg
+06-15 11:46:40.708 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:40.715 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:40.720 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:40.827 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:40.827 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:40.907 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:40.908 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:40.912 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:40.914 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:40.915 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:42.501 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/uBp9d5J58yzjafKiWsz7cdctmIY.jpg
+06-15 11:46:42.504 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:42.506 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg
+06-15 11:46:42.509 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg
+06-15 11:46:42.513 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=
+06-15 11:46:42.529 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg
+06-15 11:46:42.534 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:42.534 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:42.534 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:42.535 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/626072622, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:42.535 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/626072622, valueType=class java.lang.Integer, json=null
+06-15 11:46:42.535 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:42.543 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/657ee5ec-6165-4b14-9972-c5178aa7a237.jpg
+06-15 11:46:42.545 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+06-15 11:46:42.546 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/pNenAgAq7rObNflDgifLxq62Vjx.jpg
+06-15 11:46:42.840 E/DnsFallback(  819): DoH retry also failed for allmovieland.you
+06-15 11:46:42.840 E/DnsFallback(  819): java.net.SocketException: Connection reset
+06-15 11:46:42.840 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:191)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:920)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:884)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.access$100(ConscryptEngineSocket.java:706)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:230)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:209)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTls(ConnectPlan.kt:351)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTlsEtc(ConnectPlan.kt:206)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.FastFallbackExchangeFinder.find(FastFallbackExchangeFinder.kt:78)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:298)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:101)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:85)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:74)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.execute(RealCall.kt:178)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.DnsFallbackInterceptor.intercept(RequestsHelper.kt:110)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Http11ForcedInterceptor.intercept(RequestsHelper.kt:143)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:574)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-15 11:46:42.840 E/DnsFallback(  819): 	at java.lang.Thread.run(Thread.java:1572)
+06-15 11:46:42.840 E/DnsFallback(  819): 	Suppressed: java.net.SocketException: Connection reset
+06-15 11:46:42.840 E/DnsFallback(  819): 		... 38 more
+06-15 11:46:42.844 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:42.931 E/DnsFallback(  819): DoH retry also failed for allmovieland.you
+06-15 11:46:42.931 E/DnsFallback(  819): java.net.SocketException: Connection reset
+06-15 11:46:42.931 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:191)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:920)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:884)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.access$100(ConscryptEngineSocket.java:706)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:230)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:209)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTls(ConnectPlan.kt:351)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTlsEtc(ConnectPlan.kt:206)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.FastFallbackExchangeFinder.find(FastFallbackExchangeFinder.kt:78)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:298)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:101)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:85)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:74)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.execute(RealCall.kt:178)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.DnsFallbackInterceptor.intercept(RequestsHelper.kt:110)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Http11ForcedInterceptor.intercept(RequestsHelper.kt:143)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:574)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-15 11:46:42.931 E/DnsFallback(  819): 	at java.lang.Thread.run(Thread.java:1572)
+06-15 11:46:42.931 E/DnsFallback(  819): 	Suppressed: java.net.SocketException: Connection reset
+06-15 11:46:42.931 E/DnsFallback(  819): 		... 38 more
+06-15 11:46:42.932 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:43.035 E/DnsFallback(  819): DoH retry also failed for allmovieland.you
+06-15 11:46:43.035 E/DnsFallback(  819): java.net.SocketException: Connection reset
+06-15 11:46:43.035 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:191)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:920)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:884)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket$SSLInputStream.access$100(ConscryptEngineSocket.java:706)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:230)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:209)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTls(ConnectPlan.kt:351)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectPlan.connectTlsEtc(ConnectPlan.kt:206)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.FastFallbackExchangeFinder.find(FastFallbackExchangeFinder.kt:78)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:298)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:101)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:85)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:74)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.execute(RealCall.kt:178)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.DnsFallbackInterceptor.intercept(RequestsHelper.kt:110)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Http11ForcedInterceptor.intercept(RequestsHelper.kt:143)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.MirrorRedirectInterceptor.intercept(RequestsHelper.kt:271)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at com.seoulentertainment.app.network.Embed69CloudflareInterceptor.intercept(RequestsHelper.kt:165)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:126)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:226)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:574)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-15 11:46:43.035 E/DnsFallback(  819): 	at java.lang.Thread.run(Thread.java:1572)
+06-15 11:46:43.035 E/DnsFallback(  819): 	Suppressed: java.net.SocketException: Connection reset
+06-15 11:46:43.035 E/DnsFallback(  819): 		... 38 more
+06-15 11:46:43.036 D/DnsFallback(  819): Request failed for allmovieland.you: Canceled. Retrying with Cloudflare DoH...
+06-15 11:46:43.505 W/rerelease.debug(  819): Cleared Reference was only reachable from finalizer (only reported once)
+06-15 11:46:43.627 I/rerelease.debug(  819): Background young concurrent mark compact GC freed 67MB AllocSpace bytes, 85(8496KB) LOS objects, 46% free, 81MB/152MB, paused 3.127ms,4.331ms total 284.741ms
+06-15 11:46:43.748 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/mortalll.jpg
+06-15 11:46:43.751 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1228710_poster_1779459511.jpg
+06-15 11:46:43.754 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2025-10/1179317_poster_1760259253.jpg
+06-15 11:46:43.756 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1613798_poster_1776641549.jpg
+06-15 11:46:43.758 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1511057_poster_1776641581.jpg
+06-15 11:46:43.800 D/libMEOW (  819): meow new tls: 0xb40000783dd1dd40
+06-15 11:46:43.801 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:43.801 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:43.801 D/libMEOW (  819): rebuild call chain: 0xb400007848739ec0
+06-15 11:46:43.818 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2023/05/Battle-Through-the-Heavens-Season-5-btth-Season-5-µûùτá┤Φïìτ⌐╣-τ¼¼5σ¡ú-dou-po-cangqiong-season-5-1.jpg
+06-15 11:46:43.844 D/libMEOW (  819): meow new tls: 0xb4000078330f7b40
+06-15 11:46:43.844 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:43.844 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:43.844 D/libMEOW (  819): rebuild call chain: 0xb400007833279400
+06-15 11:46:43.854 D/libMEOW (  819): meow new tls: 0xb4000078332c2e40
+06-15 11:46:43.855 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:43.855 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:43.855 D/libMEOW (  819): rebuild call chain: 0xb4000078333ec800
+06-15 11:46:43.868 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2025/12/Beyond-Times-Gaze-Guangyin-Zhi-Wai-σàëΘÿ┤Σ╣ïσñû.jpeg
+06-15 11:46:43.876 D/libMEOW (  819): meow new tls: 0xb400007833403ac0
+06-15 11:46:43.877 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:43.877 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:43.877 D/libMEOW (  819): rebuild call chain: 0xb400007833435bc0
+06-15 11:46:43.889 D/libMEOW (  819): meow new tls: 0xb400007833470e80
+06-15 11:46:43.889 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:43.889 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:43.889 D/libMEOW (  819): rebuild call chain: 0xb400007833490cc0
+06-15 11:46:43.894 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2024/10/Tales-of-herding-gods0AτëºτÑ₧Φ«░-Mu-shen-ji-Tale-of-herding-gods.jpg
+06-15 11:46:43.902 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2026/06/A-Record-Of-Mortals-Journey-To-Immortality-Season-5-σçíΣ║║Σ┐«Σ╗ÖΣ╝á-τ¼¼τ¼¼Σ║öσ¡ú-Fanren-Xiu-Xian-Chuan-5th-Season-13-jun-2026.jpeg
+06-15 11:46:43.903 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2023/09/Renegade-Immortal-Xian-Ni-Σ╗ÖΘÇå-1-1.jpg
+06-15 11:46:44.068 D/DnsFallback(  819): DoH retry succeeded for allmovieland.you. Marked for subsequent requests.
+06-15 11:46:44.102 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-15 11:46:44.105 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-15 11:46:44.106 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-15 11:46:44.161 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2023/08/A-Record-Of-Mortals-Journey-To-Immortality-Season-3-.webp
+06-15 11:46:44.175 D/DnsFallback(  819): DoH retry succeeded for allmovieland.you. Marked for subsequent requests.
+06-15 11:46:44.178 D/DnsFallback(  819): DoH retry succeeded for allmovieland.you. Marked for subsequent requests.
+06-15 11:46:44.193 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2024/08/A-moment-but-forever-Anime-A-moment-but-forever-σ┐╡µùáσÅî-Nian-Wushuang-σñ⌐Σ╕ïµùáσÅî.jpeg
+06-15 11:46:44.194 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2023/09/Against-the-Gods-2023-Nitian-Xie-Shen-2023-ΘÇåσñ⌐Θé¬τÑ₧3D-.jpeg
+06-15 11:46:44.195 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2023/05/A-Will-Eternal-Season-2.jpg
+06-15 11:46:44.205 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuastream.org/wp-content/uploads/2024/10/All-Female-Spies-Are-In-My-Sect-Spy-x-Sect-σ«ùΘù¿ΘçîΘÖñΣ║åµêæΘâ╜µÿ»σìºσ║ò.jpg
+06-15 11:46:44.248 D/DnsFallback(  819): DoH retry succeeded for allmovieland.you. Marked for subsequent requests.
+06-15 11:46:44.258 D/DnsFallback(  819): DoH retry succeeded for allmovieland.you. Marked for subsequent requests.
+06-15 11:46:44.429 D/ApiError(  819): -------------------------------------------------------------------
+06-15 11:46:44.430 D/ApiError(  819): safeApiCall: Cannot deserialize value of type `com.phisher98.AllMovieLandProvider$Extract` from Array value (token `JsonToken.START_ARRAY`)
+06-15 11:46:44.430 D/ApiError(  819):  at [Source: (String)"[[],{"title":"English","id":"e483d4336fbc6964701bb7a4cefded60","translator":"1","targets":"in*Assam**2*0","file":"~govcFs3-eeN4xabIUHG$XnDw$xsE6D18cVjqdWeAcWHT5UWArgb4-CmBTcXBoFEtg9ARz6ind1AfKgxOuvN14T3w9dJczqRc7KMRhMMzh0NpL5oaiztF-Z9AsgZi-ZjNvrQgk-1rj4nDCljvxjQELFBnIHO-ICZHMreQuibO3Pl+hbzNrSffDuj5oCMCrI0eXG0RsShyPqsAJrv$XznRG3Og8AR6dL1SYA0sqy46z7x+dLO9wCcIofoJbHlMQwLwOqVoxV8an7zdD-VCWtBmXQE680PuzluriglaNtdy1Fo!"}]"; line: 1, column: 2] (through reference chain: java.util.ArrayList[0])
+06-15 11:46:44.430 D/ApiError(  819): safeApiCall: Cannot deserialize value of type `com.phisher98.AllMovieLandProvider$Extract` from Array value (token `JsonToken.START_ARRAY`)
+06-15 11:46:44.430 D/ApiError(  819):  at [Source: (String)"[[],{"title":"English","id":"e483d4336fbc6964701bb7a4cefded60","translator":"1","targets":"in*Assam**2*0","file":"~govcFs3-eeN4xabIUHG$XnDw$xsE6D18cVjqdWeAcWHT5UWArgb4-CmBTcXBoFEtg9ARz6ind1AfKgxOuvN14T3w9dJczqRc7KMRhMMzh0NpL5oaiztF-Z9AsgZi-ZjNvrQgk-1rj4nDCljvxjQELFBnIHO-ICZHMreQuibO3Pl+hbzNrSffDuj5oCMCrI0eXG0RsShyPqsAJrv$XznRG3Og8AR6dL1SYA0sqy46z7x+dLO9wCcIofoJbHlMQwLwOqVoxV8an7zdD-VCWtBmXQE680PuzluriglaNtdy1Fo!"}]"; line: 1, column: 2] (through reference chain: java.util.ArrayList[0])
+06-15 11:46:44.431 W/System.err(  819): com.fasterxml.jackson.databind.exc.MismatchedInputException: Cannot deserialize value of type `com.phisher98.AllMovieLandProvider$Extract` from Array value (token `JsonToken.START_ARRAY`)
+06-15 11:46:44.431 W/System.err(  819):  at [Source: (String)"[[],{"title":"English","id":"e483d4336fbc6964701bb7a4cefded60","translator":"1","targets":"in*Assam**2*0","file":"~govcFs3-eeN4xabIUHG$XnDw$xsE6D18cVjqdWeAcWHT5UWArgb4-CmBTcXBoFEtg9ARz6ind1AfKgxOuvN14T3w9dJczqRc7KMRhMMzh0NpL5oaiztF-Z9AsgZi-ZjNvrQgk-1rj4nDCljvxjQELFBnIHO-ICZHMreQuibO3Pl+hbzNrSffDuj5oCMCrI0eXG0RsShyPqsAJrv$XznRG3Og8AR6dL1SYA0sqy46z7x+dLO9wCcIofoJbHlMQwLwOqVoxV8an7zdD-VCWtBmXQE680PuzluriglaNtdy1Fo!"}]"; line: 1, column: 2] (through reference chain: java.util.ArrayList[0])
+06-15 11:46:44.431 W/System.err(  819): 	at com.fasterxml.jackson.databind.DeserializationContext.reportInputMismatch(DeserializationContext.java:1741)
+06-15 11:46:44.431 W/System.err(  819): 	at com.fasterxml.jackson.databind.DeserializationContext.handleUnexpectedToken(DeserializationContext.java:1515)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.DeserializationContext.handleUnexpectedToken(DeserializationContext.java:1462)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.BeanDeserializer._deserializeFromArray(BeanDeserializer.java:638)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.BeanDeserializer._deserializeOther(BeanDeserializer.java:210)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:186)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer._deserializeFromArray(CollectionDeserializer.java:355)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer.deserialize(CollectionDeserializer.java:244)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.std.CollectionDeserializer.deserialize(CollectionDeserializer.java:28)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:322)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4674)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3629)
+06-15 11:46:44.432 W/System.err(  819): 	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3612)
+06-15 11:46:44.432 W/System.err(  819): 	at com.seoulentertainment.app.utils.AppUtils.parseJson(AppUtils.kt:98)
+06-15 11:46:44.432 W/System.err(  819): 	at com.phisher98.AllMovieLandProvider.getDlPayload(AllMovieLandProvider.kt:394)
+06-15 11:46:44.432 W/System.err(  819): 	at com.phisher98.AllMovieLandProvider.access$getDlPayload(AllMovieLandProvider.kt:16)
+06-15 11:46:44.432 W/System.err(  819): 	at com.phisher98.AllMovieLandProvider$getDlPayload$1.invokeSuspend(AllMovieLandProvider.kt:15)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+06-15 11:46:44.432 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+06-15 11:46:44.432 D/ApiError(  819): -------------------------------------------------------------------
+06-15 11:46:44.546 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:44.547 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:44.547 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:44.547 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/-1864086698, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:44.547 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/-1864086698, valueType=class java.lang.Integer, json=null
+06-15 11:46:44.547 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:44.576 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:44.576 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:44.576 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:44.576 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/-1864086698, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:44.576 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/-1864086698, valueType=class java.lang.Integer, json=null
+06-15 11:46:44.576 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:44.578 W/View    (  819): requestLayout() improperly called by com.google.android.material.textview.MaterialTextView{5183b97 VFED..C.. ......ID 233,62-382,150 #7f0a0235 app:id/home_preview_bookmark} during layout: running second layout pass
+06-15 11:46:45.885 D/libMEOW (  819): meow new tls: 0xb4000078334a3d80
+06-15 11:46:45.885 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:45.885 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:45.885 D/libMEOW (  819): rebuild call chain: 0xb4000078334c1b00
+06-15 11:46:45.889 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://allmovieland.you/uploads/posts/2026-06/1228564_poster_1781044325.jpg
+06-15 11:46:45.955 D/libMEOW (  819): meow new tls: 0xb4000078334d7fc0
+06-15 11:46:45.955 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:45.955 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:45.956 D/libMEOW (  819): rebuild call chain: 0xb4000078334f3600
+06-15 11:46:45.958 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://allmovieland.you/uploads/posts/2026-06/hoppers.jpg
+06-15 11:46:46.164 D/libMEOW (  819): meow new tls: 0xb40000783356a280
+06-15 11:46:46.164 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:46.164 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:46.165 D/libMEOW (  819): rebuild call chain: 0xb400007833587f40
+06-15 11:46:46.189 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://allmovieland.you/uploads/posts/2022-09/60625_poster_1662758497.jpg
+06-15 11:46:46.457 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://allmovieland.you/uploads/posts/2023-01/135934_poster_1673456930.jpg
+06-15 11:46:46.465 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://allmovieland.you/uploads/posts/2026-05/1206167_poster_1780239639.jpg
+06-15 11:46:46.700 I/RealImageLoader(  819): Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/original//cAXIDXCAJprkmq24BjwynBUhcZ1.jpg
+06-15 11:46:46.705 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/1239134_poster_1776619375.jpg
+06-15 11:46:46.707 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-03/1639763_poster_1773681313.jpg
+06-15 11:46:46.708 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/obsess-2026-hindi-audio-hq-hdtc-720p-480p-1080p.webp
+06-15 11:46:46.709 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1705065_poster_1780194692.jpg
+06-15 11:46:46.711 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-03/1582770_poster_1773907827.jpg
+06-15 11:46:46.741 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/undekhi-4.webp
+06-15 11:46:46.743 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/249765_poster_1776644667.jpg
+06-15 11:46:46.744 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-04/124364_poster_1776653601.jpg
+06-15 11:46:46.745 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/259200_poster_1781459986.jpg
+06-15 11:46:46.747 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/299167_poster_1779579853.jpg
+06-15 11:46:46.790 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/n8tBDlRzWOA8ywyQNv3t9EokHVx.jpg
+06-15 11:46:46.798 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:46.801 D/libMEOW (  819): meow new tls: 0xb4000073f5ce7780
+06-15 11:46:46.801 D/libMEOW (  819): applied 1 plugins for [com.seoulentertainment.app.prerelease.debug]:
+06-15 11:46:46.801 D/libMEOW (  819):   plugin 1: [libMEOW_gift.so]: 0xb400007b796226c0
+06-15 11:46:46.802 D/libMEOW (  819): rebuild call chain: 0xb4000073f5cf6180
+06-15 11:46:46.803 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg
+06-15 11:46:46.808 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/zrnUnV0PFWnJ1G6wDvzkQL2HL9d.jpg
+06-15 11:46:46.812 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/vgUQaunqSLmTtU38VmRntz8aVsN.jpg
+06-15 11:46:46.824 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/n8tBDlRzWOA8ywyQNv3t9EokHVx.jpg
+06-15 11:46:46.825 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg
+06-15 11:46:46.825 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/zrnUnV0PFWnJ1G6wDvzkQL2HL9d.jpg
+06-15 11:46:46.826 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg
+06-15 11:46:46.826 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/vgUQaunqSLmTtU38VmRntz8aVsN.jpg
+06-15 11:46:46.826 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/1TfdgQbZXuEswjqLYlsVvhHw0Py.jpg
+06-15 11:46:46.826 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:46.827 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg
+06-15 11:46:46.828 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg
+06-15 11:46:46.828 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg
+06-15 11:46:46.856 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/1228564_poster_1781044325.jpg
+06-15 11:46:46.859 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/hoppers.jpg
+06-15 11:46:46.862 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2023-01/135934_poster_1673456930.jpg
+06-15 11:46:46.865 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2022-09/60625_poster_1662758497.jpg
+06-15 11:46:46.868 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1206167_poster_1780239639.jpg
+06-15 11:46:46.887 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2025-12/991494_poster_1766375789.jpg
+06-15 11:46:46.888 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-04/1226863_poster_1775102605.jpg
+06-15 11:46:46.888 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-02/1297842_poster_1771263905.jpg
+06-15 11:46:46.888 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-05/290295_poster_1779556417.jpg
+06-15 11:46:46.889 I/RealImageLoader(  819): ≡ƒÅù Cancelled - https://allmovieland.you/uploads/posts/2026-01/1276521_poster_1768724706.jpg
+06-15 11:46:46.969 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/n8tBDlRzWOA8ywyQNv3t9EokHVx.jpg
+06-15 11:46:46.975 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:46.979 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg
+06-15 11:46:46.981 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/zrnUnV0PFWnJ1G6wDvzkQL2HL9d.jpg
+06-15 11:46:46.983 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/vgUQaunqSLmTtU38VmRntz8aVsN.jpg
+06-15 11:46:47.116 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:47.116 D/AutofillManager(  819): view not autofillable - not passing ime action check
+06-15 11:46:47.942 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/09/Renegade-Immortal-Xian-Ni-Σ╗ÖΘÇå-1-1.jpg
+06-15 11:46:47.945 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/05/Battle-Through-the-Heavens-Season-5-btth-Season-5-µûùτá┤Φïìτ⌐╣-τ¼¼5σ¡ú-dou-po-cangqiong-season-5-1.jpg
+06-15 11:46:47.949 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/10/Tales-of-herding-gods0AτëºτÑ₧Φ«░-Mu-shen-ji-Tale-of-herding-gods.jpg
+06-15 11:46:47.954 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2025/12/Beyond-Times-Gaze-Guangyin-Zhi-Wai-σàëΘÿ┤Σ╣ïσñû.jpeg
+06-15 11:46:47.956 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2026/06/A-Record-Of-Mortals-Journey-To-Immortality-Season-5-σçíΣ║║Σ┐«Σ╗ÖΣ╝á-τ¼¼τ¼¼Σ║öσ¡ú-Fanren-Xiu-Xian-Chuan-5th-Season-13-jun-2026.jpeg
+06-15 11:46:47.961 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg
+06-15 11:46:48.013 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/iv0cXt6uJGlTryWZNQMGyum4Pme.jpg
+06-15 11:46:48.014 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/12ybD4BvgSpmhSjknFPvf1Nu7CC.jpg
+06-15 11:46:48.033 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg
+06-15 11:46:48.044 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/tgKYnJlze79IUKkPmtsW2nSUeeB.jpg
+06-15 11:46:48.675 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/08/A-moment-but-forever-Anime-A-moment-but-forever-σ┐╡µùáσÅî-Nian-Wushuang-σñ⌐Σ╕ïµùáσÅî.jpeg
+06-15 11:46:48.676 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/08/A-Record-Of-Mortals-Journey-To-Immortality-Season-3-.webp
+06-15 11:46:48.678 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/05/A-Will-Eternal-Season-2.jpg
+06-15 11:46:48.679 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/09/Against-the-Gods-2023-Nitian-Xie-Shen-2023-ΘÇåσñ⌐Θé¬τÑ₧3D-.jpeg
+06-15 11:46:48.680 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/10/All-Female-Spies-Are-In-My-Sect-Spy-x-Sect-σ«ùΘù¿ΘçîΘÖñΣ║åµêæΘâ╜µÿ»σìºσ║ò.jpg
+06-15 11:46:48.685 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/09/Renegade-Immortal-Xian-Ni-Σ╗ÖΘÇå-1-1.jpg
+06-15 11:46:48.688 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/05/Battle-Through-the-Heavens-Season-5-btth-Season-5-µûùτá┤Φïìτ⌐╣-τ¼¼5σ¡ú-dou-po-cangqiong-season-5-1.jpg
+06-15 11:46:48.693 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/10/Tales-of-herding-gods0AτëºτÑ₧Φ«░-Mu-shen-ji-Tale-of-herding-gods.jpg
+06-15 11:46:48.697 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2025/12/Beyond-Times-Gaze-Guangyin-Zhi-Wai-σàëΘÿ┤Σ╣ïσñû.jpeg
+06-15 11:46:48.701 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2026/06/A-Record-Of-Mortals-Journey-To-Immortality-Season-5-σçíΣ║║Σ┐«Σ╗ÖΣ╝á-τ¼¼τ¼¼Σ║öσ¡ú-Fanren-Xiu-Xian-Chuan-5th-Season-13-jun-2026.jpeg
+06-15 11:46:48.958 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/08/A-moment-but-forever-Anime-A-moment-but-forever-σ┐╡µùáσÅî-Nian-Wushuang-σñ⌐Σ╕ïµùáσÅî.jpeg
+06-15 11:46:48.958 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/08/A-Record-Of-Mortals-Journey-To-Immortality-Season-3-.webp
+06-15 11:46:48.959 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/05/A-Will-Eternal-Season-2.jpg
+06-15 11:46:48.959 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2023/09/Against-the-Gods-2023-Nitian-Xie-Shen-2023-ΘÇåσñ⌐Θé¬τÑ₧3D-.jpeg
+06-15 11:46:48.960 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuastream.org/wp-content/uploads/2024/10/All-Female-Spies-Are-In-My-Sect-Spy-x-Sect-σ«ùΘù¿ΘçîΘÖñΣ║åµêæΘâ╜µÿ»σìºσ║ò.jpg
+06-15 11:46:49.135 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:49.135 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-15 11:46:49.135 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:49.135 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/-97096593, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+06-15 11:46:49.135 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/-97096593, valueType=class java.lang.Integer, json=null
+06-15 11:46:49.135 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+06-15 11:46:49.156 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/1TfdgQbZXuEswjqLYlsVvhHw0Py.jpg
+06-15 11:46:49.158 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:49.160 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg
+06-15 11:46:49.161 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg
+06-15 11:46:49.165 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg
+06-15 11:46:49.588 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/1228564_poster_1781044325.jpg
+06-15 11:46:49.589 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-06/hoppers.jpg
+06-15 11:46:49.591 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2023-01/135934_poster_1673456930.jpg
+06-15 11:46:49.593 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2022-09/60625_poster_1662758497.jpg
+06-15 11:46:49.594 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://allmovieland.you/uploads/posts/2026-05/1206167_poster_1780239639.jpg
+06-15 11:46:49.651 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2023/02/1677243712073-scaled-e1677244923248-768x1056.jpg
+06-15 11:46:49.654 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2023/02/1676802107699-01-e1678351839138-768x1041.jpeg
+06-15 11:46:49.656 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2023/04/image_search_1711892466602_071637-01-768x1152.webp
+06-15 11:46:49.658 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2023/03/1679763419460-01-e1679908332919-768x1049.jpg
+06-15 11:46:49.660 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2023/04/1681024666041-01.jpg
+06-15 11:46:49.679 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2024/01/1000068102-03.jpeg_121256-768x1069.webp
+06-15 11:46:49.680 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2022/11/PhotoStudio_1669379399408-e1677863368105-768x1042.jpeg
+06-15 11:46:49.690 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://donghuaworld.com/wp-content/uploads/2022/12/My-disciples-are-all-over-the-worldhhhh-e1673864389661.webp
+06-15 11:46:50.217 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/n8tBDlRzWOA8ywyQNv3t9EokHVx.jpg
+06-15 11:46:50.219 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg
+06-15 11:46:50.221 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg
+06-15 11:46:50.222 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/zrnUnV0PFWnJ1G6wDvzkQL2HL9d.jpg
+06-15 11:46:50.225 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/vgUQaunqSLmTtU38VmRntz8aVsN.jpg
+06-15 11:46:50.290 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuaworld.com/wp-content/uploads/2022/11/PhotoStudio_1669379399408-e1677863368105-768x1042.jpeg
+06-15 11:46:50.290 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuaworld.com/wp-content/uploads/2022/12/My-disciples-are-all-over-the-worldhhhh-e1673864389661.webp
+06-15 11:46:50.291 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://donghuaworld.com/wp-content/uploads/2024/01/1000068102-03.jpeg_121256-768x1069.webp
+06-15 11:46:50.360 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/1TfdgQbZXuEswjqLYlsVvhHw0Py.jpg
+06-15 11:46:50.363 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:50.366 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg
+06-15 11:46:50.367 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg
+06-15 11:46:50.370 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg
+06-15 11:46:50.416 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://media.themoviedb.org/t/p/w440_and_h660_face/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg
+06-15 11:46:50.420 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/ygzii2w2ln459CJFPbXigDAV3SE.jpg
+06-15 11:46:50.434 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/hM00JrQlrfI0wTSweYDMLUMcv8u.jpg
+06-15 11:46:50.452 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w500/jMhzjbRI1iL2ENtMnS3Zm3DBAJw.jpg
+06-15 11:46:50.480 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original/zbzbUDLO3iTAuXDmoqtpOsrtLPi.jpg
+06-15 11:46:50.971 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/n8tBDlRzWOA8ywyQNv3t9EokHVx.jpg
+06-15 11:46:50.974 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg
+06-15 11:46:50.976 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg
+06-15 11:46:50.980 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/zrnUnV0PFWnJ1G6wDvzkQL2HL9d.jpg
+06-15 11:46:50.982 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/vgUQaunqSLmTtU38VmRntz8aVsN.jpg
+06-15 11:46:51.023 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w185/lIsMeDbwntNXSUVHmWMMRXEZOVc.jpg
+06-15 11:46:51.032 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w185/z1dGYCdc8imuQ6LFkd9moc0zaBe.jpg
+06-15 11:46:51.034 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w185/pRtJagIxpfODzzb0T0NAvZSzErC.jpg
+06-15 11:46:51.036 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/w185/in1R2dDc421JxsoRWaIIAqVI2KE.jpg
+06-15 11:46:51.091 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://multimovies.makeup/wp-content/uploads/2026/06/ChatGPT-Image-Jun-11-2026-10_29_04-PM.png
+06-15 11:46:51.525 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg
+06-15 11:46:51.527 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/iv0cXt6uJGlTryWZNQMGyum4Pme.jpg
+06-15 11:46:51.528 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/12ybD4BvgSpmhSjknFPvf1Nu7CC.jpg
+06-15 11:46:51.529 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg
+06-15 11:46:51.531 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/tgKYnJlze79IUKkPmtsW2nSUeeB.jpg
+06-15 11:46:51.538 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://multimovies.makeup/wp-content/uploads/2026/06/ChatGPT-Image-Jun-11-2026-10_29_04-PM.png
+06-15 11:46:51.544 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/lIsMeDbwntNXSUVHmWMMRXEZOVc.jpg
+06-15 11:46:51.550 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/z1dGYCdc8imuQ6LFkd9moc0zaBe.jpg
+06-15 11:46:51.553 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/pRtJagIxpfODzzb0T0NAvZSzErC.jpg
+06-15 11:46:51.557 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/in1R2dDc421JxsoRWaIIAqVI2KE.jpg
+06-15 11:47:42.482 D/libMEOW (  819): meow delete tls: 0xb4000073f8b8ac00
+06-15 11:47:42.481 D/libMEOW (  819): meow delete tls: 0xb400007833773f80
+06-15 11:47:42.482 D/libMEOW (  819): meow delete tls: 0xb4000078488aab00
+06-15 11:47:42.485 D/libMEOW (  819): meow delete tls: 0xb4000073fc1c3c00
+06-15 11:47:42.487 D/libMEOW (  819): meow delete tls: 0xb40000784869eb80
+06-15 11:47:42.487 D/libMEOW (  819): meow delete tls: 0xb400007848670b40
+06-15 11:47:42.488 D/libMEOW (  819): meow delete tls: 0xb400007833392000
+06-15 11:47:42.489 D/libMEOW (  819): meow delete tls: 0xb4000078486bacc0
+06-15 11:47:42.492 D/libMEOW (  819): meow delete tls: 0xb4000073fa474d00
+06-15 11:47:44.469 D/libMEOW (  819): meow delete tls: 0xb40000783dd1dd40

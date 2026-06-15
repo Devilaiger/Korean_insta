@@ -6,6 +6,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.content.Intent
 import android.os.Build
+import android.os.Bundle
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
@@ -127,6 +128,58 @@ class SeoulEntertainmentApplication : Application(), SingletonImageLoader.Factor
                         android.util.Log.d("SeoulAppInit", "Successfully initialized on thread: ${Thread.currentThread().name} with Locale: $locale")
                     }
                 }
+            }
+        }
+
+        registerActivityLifecycleCallbacks(object : ActivityLifecycleCallbacks {
+            private var startedActivities = 0
+            
+            override fun onActivityStarted(activity: android.app.Activity) {
+                if (startedActivities == 0) {
+                    triggerBackgroundSync()
+                }
+                startedActivities++
+            }
+            
+            override fun onActivityStopped(activity: android.app.Activity) {
+                startedActivities--
+                if (startedActivities == 0) {
+                    triggerBackgroundSync()
+                }
+            }
+            
+            override fun onActivityCreated(activity: android.app.Activity, savedInstanceState: Bundle?) {}
+            override fun onActivityResumed(activity: android.app.Activity) {}
+            override fun onActivityPaused(activity: android.app.Activity) {}
+            override fun onActivitySaveInstanceState(activity: android.app.Activity, outState: Bundle) {}
+            override fun onActivityDestroyed(activity: android.app.Activity) {}
+        })
+    }
+
+    private fun triggerBackgroundSync() {
+        val ctx = applicationContext ?: return
+        val pm = ctx.getSystemService(Context.POWER_SERVICE) as? android.os.PowerManager
+        if (pm != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            if (pm.isIgnoringBatteryOptimizations(ctx.packageName)) {
+                try {
+                    val workRequest = androidx.work.OneTimeWorkRequestBuilder<com.seoulentertainment.app.ui.home.HomeSyncWorker>()
+                        .setConstraints(
+                            androidx.work.Constraints.Builder()
+                                .setRequiredNetworkType(androidx.work.NetworkType.CONNECTED)
+                                .build()
+                        )
+                        .build()
+                    androidx.work.WorkManager.getInstance(ctx).enqueueUniqueWork(
+                        "home_background_sync",
+                        androidx.work.ExistingWorkPolicy.REPLACE,
+                        workRequest
+                    )
+                    android.util.Log.d("SeoulAppInit", "Enqueued background sync worker successfully")
+                } catch (e: Exception) {
+                    android.util.Log.e("SeoulAppInit", "Failed to enqueue background sync: ", e)
+                }
+            } else {
+                android.util.Log.d("SeoulAppInit", "Background sync skipped: battery optimizations not ignored")
             }
         }
     }

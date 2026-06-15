@@ -148,26 +148,29 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
 
                     val currentStatus = VideoDownloadManager.downloadStatus[queueWrapper.id]
 
-                    when (currentStatus) {
-                        VideoDownloadManager.DownloadType.IsDownloading -> {
-                            actionList.add(
-                                Pair(
-                                    DOWNLOAD_ACTION_PAUSE_DOWNLOAD,
-                                    R.string.popup_pause_download
+                    val supportsPause = VideoDownloadManager.rangeSupportMap[queueWrapper.id] != false
+                    if (supportsPause) {
+                        when (currentStatus) {
+                            VideoDownloadManager.DownloadType.IsDownloading -> {
+                                actionList.add(
+                                    Pair(
+                                        DOWNLOAD_ACTION_PAUSE_DOWNLOAD,
+                                        R.string.popup_pause_download
+                                    )
                                 )
-                            )
-                        }
+                            }
 
-                        VideoDownloadManager.DownloadType.IsPaused -> {
-                            actionList.add(
-                                Pair(
-                                    DOWNLOAD_ACTION_RESUME_DOWNLOAD,
-                                    R.string.popup_resume_download
+                            VideoDownloadManager.DownloadType.IsPaused -> {
+                                actionList.add(
+                                    Pair(
+                                        DOWNLOAD_ACTION_RESUME_DOWNLOAD,
+                                        R.string.popup_resume_download
+                                    )
                                 )
-                            )
-                        }
+                            }
 
-                        else -> {}
+                            else -> {}
+                        }
                     }
 
                     view.popupMenuNoIcons(
