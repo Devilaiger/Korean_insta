@@ -319,13 +319,17 @@ object PluginManager {
         // Iterates over all offline plugins, compares to remote repo and returns the plugins which are outdated
         val savedPlugins = activity.getKey<Array<PluginData>>(PLUGINS_KEY) ?: emptyArray()
         val outdatedPlugins = savedPlugins.map { savedData ->
-            onlinePlugins
-                .filter { onlineData -> savedData.internalName == onlineData.second.internalName }
-                .map { onlineData ->
-                    OnlinePluginData(savedData, onlineData)
-                }.filter {
-                    it.validOnlineData(activity)
-                }
+            if (savedData.internalName == "SomeTV" || savedData.internalName == "SomeTVProvider") {
+                emptyList()
+            } else {
+                onlinePlugins
+                    .filter { onlineData -> savedData.internalName == onlineData.second.internalName }
+                    .map { onlineData ->
+                        OnlinePluginData(savedData, onlineData)
+                    }.filter {
+                        it.validOnlineData(activity)
+                    }
+            }
         }.flatten().distinctBy { it.onlineData.second.url }
 
         debugPrint {
@@ -400,6 +404,10 @@ object PluginManager {
         val notDownloadedPlugins = onlinePlugins.mapNotNull { onlineData ->
             val sitePlugin = onlineData.second
             val tvtypes = sitePlugin.tvTypes ?: listOf()
+
+            if (sitePlugin.internalName == "SomeTV" || sitePlugin.internalName == "SomeTVProvider") {
+                return@mapNotNull null
+            }
 
             //Don't include empty urls
             if (sitePlugin.url.isBlank()) {
@@ -751,7 +759,7 @@ object PluginManager {
         // Load all plugins as fast as possible!
         val onlinePlugins = context.getKey<Array<PluginData>>(PLUGINS_KEY) ?: emptyArray()
         onlinePlugins.toList().amap { pluginData ->
-            val success = try {
+            var success = try {
                 loadPlugin(
                     context,
                     File(pluginData.filePath),
@@ -762,6 +770,32 @@ object PluginManager {
                 loadErrors[pluginData.internalName] = t.message ?: t.toString()
                 false
             }
+
+            // Fallback mechanism: If the loaded plugin failed, and it is not already loading the prebuilt one,
+            // try to load the prebuilt version from Extensions/Prebuilt if it exists!
+            if (!success) {
+                val prebuiltFile = File(File(context.filesDir, "Extensions/Prebuilt"), File(pluginData.filePath).name)
+                if (prebuiltFile.exists() && prebuiltFile.absolutePath != pluginData.filePath) {
+                    Log.w(TAG, "Plugin ${pluginData.internalName} failed to load from ${pluginData.filePath}. Falling back to prebuilt version: ${prebuiltFile.absolutePath}")
+                    try {
+                        val prebuiltSuccess = loadPlugin(
+                            context,
+                            prebuiltFile,
+                            pluginData.copy(filePath = prebuiltFile.absolutePath)
+                        )
+                        if (prebuiltSuccess) {
+                            success = true
+                            // Clear the load error since fallback succeeded
+                            loadErrors.remove(pluginData.internalName)
+                            Log.i(TAG, "Successfully loaded prebuilt fallback for ${pluginData.internalName}")
+                        }
+                    } catch (t: Throwable) {
+                        Log.e(TAG, "Exception loading prebuilt fallback for ${pluginData.internalName}", t)
+                        loadErrors[pluginData.internalName] = "Fallback failed: " + (t.message ?: t.toString())
+                    }
+                }
+            }
+
             if (!success && !loadErrors.containsKey(pluginData.internalName)) {
                 loadErrors[pluginData.internalName] = "Failed to load manifest or initialize plugin class"
             }
@@ -790,6 +824,8 @@ object PluginManager {
                 Log.d(TAG, "Set default homepage to: ${defaultHome.name}")
             }
         }
+        loadedOnlinePlugins = true
+        afterPluginsLoadedEvent.invoke(false)
     }
 
     /**
@@ -831,6 +867,8 @@ object PluginManager {
             val res = dir.mkdirs()
             if (!res) {
                 Log.w(TAG, "Failed to create local directories")
+                loadedLocalPlugins = true
+                afterPluginsLoadedEvent.invoke(forceReload)
                 return
             }
         }
@@ -1265,11 +1303,15 @@ object PluginManager {
         }.flatten().distinctBy { it.second.url }
 
         val allPlugins = getPluginsOnline().flatMap { savedData ->
-            onlinePlugins
-                .filter { it.second.internalName == savedData.internalName }
-                .mapNotNull { onlineData ->
-                    OnlinePluginData(savedData, onlineData).takeIf { it.validOnlineData(activity) }
-                }
+            if (savedData.internalName == "SomeTV" || savedData.internalName == "SomeTVProvider") {
+                emptyList()
+            } else {
+                onlinePlugins
+                    .filter { it.second.internalName == savedData.internalName }
+                    .mapNotNull { onlineData ->
+                        OnlinePluginData(savedData, onlineData).takeIf { it.validOnlineData(activity) }
+                    }
+            }
         }.distinctBy { it.onlineData.second.url }
 
         val updatedPlugins = mutableListOf<String>()

@@ -77,25 +77,6 @@ class SettingsPlayer : BasePreferenceFragmentCompat() {
             return@setOnPreferenceClickListener true
         }
 
-        getPref(R.string.prefer_limit_title_key)?.setOnPreferenceClickListener {
-            val prefNames = resources.getStringArray(R.array.limit_title_pref_names)
-            val prefValues = resources.getIntArray(R.array.limit_title_pref_values)
-            val current = settingsManager.getInt(getString(R.string.prefer_limit_title_key), 0)
-
-            activity?.showBottomDialog(
-                prefNames.toList(),
-                prefValues.indexOf(current),
-                getString(R.string.limit_title),
-                true,
-                {}
-            ) {
-                settingsManager.edit {
-                    putInt(getString(R.string.prefer_limit_title_key), prefValues[it])
-                }
-            }
-            return@setOnPreferenceClickListener true
-        }
-
         getPref(R.string.software_decoding_key)?.setOnPreferenceClickListener {
             val prefNames = resources.getStringArray(R.array.software_decoding_switch)
             val prefValues = resources.getIntArray(R.array.software_decoding_switch_values)
@@ -110,95 +91,6 @@ class SettingsPlayer : BasePreferenceFragmentCompat() {
             ) {
                 settingsManager.edit {
                     putInt(getString(R.string.software_decoding_key), prefValues[it])
-                }
-            }
-            return@setOnPreferenceClickListener true
-        }
-
-        getPref(R.string.prefer_limit_show_player_info)?.setOnPreferenceClickListener {
-            val ctx = context ?: return@setOnPreferenceClickListener false
-
-            val prefNames = resources.getStringArray(R.array.title_info_pref_names)
-            val keys = resources.getStringArray(R.array.title_info_pref_values)
-
-            // Player defaults
-            val playerDefaults = mapOf(
-                ctx.getString(R.string.show_name_key) to true,
-                ctx.getString(R.string.show_resolution_key) to true,
-                ctx.getString(R.string.show_media_info_key) to false
-            )
-
-            val selectedIndices = keys.map { key ->
-                settingsManager.getBoolean(key, playerDefaults[key] ?: false)
-            }.mapIndexedNotNull { index, enabled ->
-                if (enabled) index else null
-            }
-
-            activity?.showMultiDialog(
-                prefNames.toList(),
-                selectedIndices,
-                getString(R.string.limit_title_rez),
-                {}
-            ) { selected ->
-                settingsManager.edit {
-                    for ((index, key) in keys.withIndex()) {
-                        putBoolean(key, selected.contains(index))
-                    }
-                }
-            }
-
-            true
-        }
-
-        getPref(R.string.hide_player_control_names_key)?.hideOn(TV)
-
-        getPref(R.string.quality_pref_key)?.setOnPreferenceClickListener {
-            val prefValues = Qualities.entries.map { it.value }.reversed().toMutableList()
-            prefValues.remove(Qualities.Unknown.value)
-
-            val prefNames = prefValues.map { Qualities.getStringByInt(it) }
-
-            val currentQuality =
-                settingsManager.getInt(
-                    getString(R.string.quality_pref_key),
-                    Qualities.entries.last().value
-                )
-
-            activity?.showBottomDialog(
-                prefNames.toList(),
-                prefValues.indexOf(currentQuality),
-                getString(R.string.watch_quality_pref),
-                true,
-                {}
-            ) {
-                settingsManager.edit {
-                    putInt(getString(R.string.quality_pref_key), prefValues[it])
-                }
-            }
-            return@setOnPreferenceClickListener true
-        }
-
-        getPref(R.string.quality_pref_mobile_data_key)?.setOnPreferenceClickListener {
-            val prefValues = Qualities.entries.map { it.value }.reversed().toMutableList()
-            prefValues.remove(Qualities.Unknown.value)
-
-            val prefNames = prefValues.map { Qualities.getStringByInt(it) }
-
-            val currentQuality =
-                settingsManager.getInt(
-                    getString(R.string.quality_pref_mobile_data_key),
-                    Qualities.entries.last().value
-                )
-
-            activity?.showBottomDialog(
-                prefNames.toList(),
-                prefValues.indexOf(currentQuality),
-                getString(R.string.watch_quality_pref_data),
-                true,
-                {}
-            ) {
-                settingsManager.edit {
-                    putInt(getString(R.string.quality_pref_mobile_data_key), prefValues[it])
                 }
             }
             return@setOnPreferenceClickListener true
@@ -238,21 +130,6 @@ class SettingsPlayer : BasePreferenceFragmentCompat() {
 
         getPref(R.string.subtitle_settings_chromecast_key)?.setOnPreferenceClickListener {
             ChromecastSubtitlesFragment.push(activity, false)
-            return@setOnPreferenceClickListener true
-        }
-
-        getPref(R.string.player_source_priority_key)?.setOnPreferenceClickListener {
-            ioSafe {
-                val defaultSources = QualityProfileDialog.getAllDefaultSources()
-                val activity = activity ?: return@ioSafe
-                activity.runOnUiThread {
-                    QualityProfileDialog(
-                        activity,
-                        R.style.DialogFullscreenPlayer,
-                        defaultSources,
-                    ).show()
-                }
-            }
             return@setOnPreferenceClickListener true
         }
 

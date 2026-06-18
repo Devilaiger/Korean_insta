@@ -33,7 +33,7 @@ class HomeSyncWorker(
         
         try {
             // Sequential tab loading
-            for (tabIndex in 0 until 4) { // Sync top 4 tabs (Korean, Asian, Anime, Hollywood)
+            for (tabIndex in 0 until 5) { // Sync top 5 tabs (Korean, Asian, Anime, Hollywood, KTV)
                 val targetApis = getApisForTab(tabIndex)
                 if (targetApis.isEmpty()) continue
 

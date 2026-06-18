@@ -1,9 +1,9 @@
 === KOREAN INSTA EXTENSION VERIFICATION SWEEP ===
 Total Extensions: 146
 
-Online/Reachable: 86
-Offline/Timeout: 46
-No Static URL: 14
+Online/Reachable: 89
+Offline/Timeout: 42
+No Static URL: 15
 
 Extension Name                 | Status               | URL                                                          | Details
 --------------------------------------------------------------------------------------------------------------------------------------------
@@ -22,9 +22,9 @@ Animenosub                     | Online               | https://animenosub.to   
 Animesalt                      | Online               | https://animesalt.ac                                         | HTTP 200
 Animexin                       | Online               | https://animexin.dev                                         | HTTP 200
 Aniworld                       | Online               | https://aniworld.to                                          | HTTP 200
-BanglaPlex                     | Offline              | https://iplayerhls.com                                       | Connection Refused
+BanglaPlex                     | Online               | https://iplayerhls.com                                       | HTTP 200
 BasketballReplays              | Online               | https://basketballreplays.net                                | HTTP 200
-BilibiliProvider               | Online               | https://www.bilibili.tv                                      | HTTP 200
+BilibiliProvider               | Offline              | https://www.bilibili.tv                                      | Connection Refused
 Bollyflix                      | Offline              | https://bollyflix.frl                                        | Connection Refused
 CNC Verse                      | Online (CF Protected) | https://net52.cc                                             | HTTP 403 (Cloudflare)
 CastleTvProvider               | Offline              | https://api.hlowb.com                                        | HTTP 404
@@ -34,17 +34,17 @@ Cinefreak                      | Online               | https://pixeldrain.dev  
 CinemaCity                     | Online (CF Protected) | https://cinemacity.cc                                        | HTTP 403 (Cloudflare)
 Coflix                         | Online               | https://coflix.wales                                         | HTTP 200
 CricifyProvider                | Offline              | https://cfyhljddgbkkufh82.top                                | Connection Refused
-DesiSerialsProvider            | Offline              | https://www.desi-serials.to                                  | Connection Refused
-Desicinemas                    | Offline              | https://www.bollyzone.to                                     | Connection Refused
+DesiSerialsProvider            | Online               | https://www.desi-serials.to                                  | HTTP 200
+Desicinemas                    | Offline              | https://www.bollyzone.to                                     | Timeout (5s)
 DoFlixProvider                 | Online (CF Protected) | https://panel.watchkaroabhi.com                              | HTTP 403 (Cloudflare)
 DocumentaryArea                | Online               | https://www.documentaryarea.com                              | HTTP 200
 Donghuastream                  | Online               | https://donghuastream.org                                    | HTTP 200
 DoraBash                       | Online (CF Protected) | https://dorabash.in                                          | HTTP 403 (Cloudflare)
-DoramasLatinoX                 | Offline              | https://doramafox.es                                         | Timeout (5s)
+DoramasLatinoX                 | Online               | https://doramafox.es                                         | HTTP 200
 Dramaizle                      | Online               | https://dramaflix.cc                                         | HTTP 200
 Dubbindo                       | Online               | https://www.dubbindo.site                                    | HTTP 200
 DudeFilms                      | Offline              | https://hubstream.*                                          | Connection Refused
-EinthusanProvider              | Online               | https://einthusan.tv                                         | HTTP 200
+EinthusanProvider              | Offline              | https://einthusan.tv                                         | Connection Refused
 Esheaq                         | Online               | https://esk.onl                                              | HTTP 200
 ExampleProvider                | Online               | https://example.com/                                         | HTTP 200
 F1FullRaces                    | Online               | https://f1fullraces.com                                      | HTTP 200
@@ -55,8 +55,8 @@ Fivemovierulz                  | Offline              | https://vidhidepro.com  
 Flixlatam                      | Online (CF Protected) | https://luluvid.com                                          | HTTP 403 (Cloudflare)
 Footballia                     | Online               | https://footballia.net                                       | HTTP 200
 FourKHDHub                     | Offline              | https://hdstream4u.*                                         | Connection Refused
-Full4kizle                     | Offline              | https://plusizle.com                                         | Timeout (5s)
-FullMatchShows                 | Online (CF Protected) | https://fullmatchshows.com                                   | HTTP 403 (Cloudflare)
+Full4kizle                     | Online               | https://plusizle.com                                         | HTTP 200
+FullMatchShows                 | Online               | https://fullmatchshows.com                                   | HTTP 200
 FullRaces                      | Online               | https://fullraces.com                                        | HTTP 200
 GDIndex                        | Online               | https://a.111477.xyz                                         | HTTP 200
 Gnulahd                        | Offline              | https://ww3.gnulahd.nu                                       | Connection Refused
@@ -74,12 +74,12 @@ JPFilms                        | Online               | https://jp-films.com    
 Jellyfin                       | N/A                  | N/A                                                          | No URL extracted
 KayiFamilyTv                   | Online               | https://wakeupummah.com                                      | HTTP 200
 Kickassanime                   | Offline              | https://                                                     | Error
-KissKH                         | Offline              | https://kisskh.id                                            | Connection Refused
+KissKH                         | Online               | https://kisskh.id                                            | HTTP 200
 KisskhProvider                 | Online               | https://kisskh.nl                                            | HTTP 200
 Krmzy                          | Online               | https://krmzy.org                                            | HTTP 200
 Latanime                       | Online               | https://latanime.org                                         | HTTP 200
-LayarKaca                      | Offline              | https://tv10.lk21official.cc                                 | HTTP 404
-LayarKacaProvider              | Online               | https://co4nxtrl.com                                         | HTTP 200
+LayarKaca                      | Offline              | https://tv10.lk21official.cc                                 | Connection Refused
+LayarKacaProvider              | Offline              | https://co4nxtrl.com                                         | Timeout (5s)
 LibriVoxAudiobook              | Online               | https://librivox.org                                         | HTTP 200
 MLSBDProvider                  | Online (CF Protected) | https://shikshakdaak.com                                     | HTTP 403 (Cloudflare)
 MPlayerProvider                | Online               | https://www.mxplayer.in                                      | HTTP 200
@@ -92,7 +92,7 @@ MovieBoxProviderIN             | Offline              | https://api3.aoneroom.co
 Movierulzhd                    | Offline              | https://fmhd.bar/                                            | Connection Refused
 Movies4u                       | Online (CF Protected) | https://shikshakdaak.com                                     | HTTP 403 (Cloudflare)
 MoviesDrive                    | Offline              | https://hubcloud.*                                           | Connection Refused
-Moviesmod                      | Offline              | https://moviesmod.blue                                       | Connection Refused
+Moviesmod                      | Online               | https://moviesmod.army                                       | HTTP 200
 MoviezwapProvider              | Offline              | https://www.moviezwap.surf                                   | Connection Refused
 Movix                          | Online               | https://vidaraa.cc                                           | HTTP 200
 MultiMoviesProvider            | Offline              | https://allinonedownloader.fun                               | Connection Refused
@@ -108,7 +108,7 @@ PikashowProvider               | Online               | https://manoda.co       
 Pinoymoviepedia                | Online               | https://bluray7.com                                          | HTTP 200
 Piratexplay                    | Offline              | https://pixdrive.cfd                                         | Connection Refused
 PlayZTVProvider                | Offline              | https://adsflw.xyz                                           | Connection Refused
-Pmsm                           | Offline              | https://dhtpre.com                                           | Connection Refused
+Pmsm                           | Online               | https://dhtpre.com                                           | HTTP 200
 PublicSportsIPTV               | N/A                  | N/A                                                          | No URL extracted
 QuickIPTV                      | N/A                  | N/A                                                          | No URL extracted
 RadioIndiaProvider             | Online               | https://www.radioindia.in                                    | HTTP 200
@@ -117,9 +117,9 @@ Rtally                         | Offline              | https://www.rtally.shop 
 SKTechProvider                 | N/A                  | N/A                                                          | No URL extracted
 ShowBox                        | N/A                  | N/A                                                          | No URL extracted
 ShowFlixProvider               | Online (CF Protected) | https://streamruby.com                                       | HTTP 403 (Cloudflare)
-SomeTVProvider                 | Online               | https://sometv127.top                                        | HTTP 200
+SomeTVProvider                 | N/A                  | N/A                                                          | No URL extracted
 StreamFlixProvider             | Online               | https://api.streamflix.app                                   | HTTP 200
-StreamPlay                     | Offline              | https://play9str.playm4u.xyz                                 | Connection Refused
+StreamPlay                     | Online               | https://play9str.playm4u.xyz                                 | HTTP 200
 Streamed                       | Offline              | https://embedsporty.top                                      | Connection Refused
 StremioAddon                   | Online               | https://example.com                                          | HTTP 200
 StremioX                       | N/A                  | N/A                                                          | No URL extracted
@@ -138,15 +138,15 @@ ToonHub                        | Offline              | https://allinonedownload
 ToonTales                      | Online               | https://www.toontales.net                                    | HTTP 200
 Toonstream                     | Online               | https://streamsb.net                                         | HTTP 200
 Topcartoons                    | Online               | https://www.topcartoons.tv                                   | HTTP 200
-Topstreamfilm                  | Online (CF Protected) | https://supervideo.tv                                        | HTTP 403 (Cloudflare)
+Topstreamfilm                  | Offline              | https://supervideo.tv                                        | Connection Refused
 TorraStream                    | Online               | https://torrentio.strem.fun                                  | HTTP 200
-UHDmoviesProvider              | Online               | https://driveleech.org                                       | HTTP 200
+UHDmoviesProvider              | Offline              | https://driveleech.org                                       | Connection Refused
 Ultima                         | Online               | https://anilist.co                                           | HTTP 200
 VegaMovies                     | Offline              | https://vcloud.*                                             | Connection Refused
 Watch32                        | Offline              | https://videostr.net                                         | Connection Refused
 WatchWrestling                 | Online               | https://punjabeducareapp.com                                 | HTTP 200
 Wcoflix                        | Online               | https://www.wcoforever.net                                   | HTTP 200
-WebCric                        | Offline              | https://go.webcric.com                                       | Connection Refused
+WebCric                        | Online               | https://go.webcric.com                                       | HTTP 200
 XonProvider                    | Online (CF Protected) | https://xon-avens.xyz/apis                                   | HTTP 401 (Cloudflare)
 YTS                            | Offline              | https://yts.bz                                               | Connection Refused
 Yablom                         | Online               | https://yablom.com                                           | HTTP 200

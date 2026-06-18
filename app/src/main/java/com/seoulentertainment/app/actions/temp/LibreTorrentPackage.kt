@@ -20,6 +20,8 @@ class LibreTorrentPackage : OpenInAppAction(
     override val sourceTypes: Set<ExtractorLinkType> =
         setOf(ExtractorLinkType.MAGNET, ExtractorLinkType.TORRENT)
 
+    override val isPlayer = false
+    override val isDownloader = true
     override val oneSource: Boolean = true
 
     override suspend fun putExtra(

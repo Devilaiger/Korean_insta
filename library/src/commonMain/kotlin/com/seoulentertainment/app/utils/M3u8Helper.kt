@@ -233,6 +233,9 @@ object M3u8Helper2 {
             val ts = allTsLinks[index]
 
             val tsResponse = app.get(ts.url, headers = headers, verify = false)
+            if (tsResponse.code !in 200..299) {
+                throw ErrorLoadingException("Server returned HTTP ${tsResponse.code} for HLS segment")
+            }
             val body = tsResponse.body
             val tsData = body.bytes()
             body.close()
@@ -261,12 +264,16 @@ object M3u8Helper2 {
             throw IllegalArgumentException()
         }
 
-        val playlistResponse =
+        val response =
             app.get(
                 playlistStream.streamUrl,
                 headers = playlistStream.headers,
                 verify = false
-            ).text
+            )
+        if (response.code !in 200..299) {
+            throw ErrorLoadingException("Server returned HTTP ${response.code} for HLS playlist")
+        }
+        val playlistResponse = response.text
 
         val parsed = HlsPlaylistParser.parse(playlistStream.streamUrl, playlistResponse)
         if (parsed != null) {

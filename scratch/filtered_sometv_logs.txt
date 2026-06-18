@@ -1,0 +1,1085 @@
+06-18 20:35:39.636  3148 19984 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:35:39.643  3148 19984 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:35:39.723  1866  4803 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:35:39.759  1866  3236 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:36:00.454  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:36:00.458  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:36:00.461  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:36:10.068  3148 20228 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:36:10.069  3148 20228 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:36:12.642  1866  1866 E DeviceConfig: Parsing int failed for location_mode
+06-18 20:36:18.913  1866  2011 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@e80263
+06-18 20:36:24.253  1866  1866 E PersistenceController: SettingNotFoundException: sv_face_enabled
+06-18 20:37:54.922  1866  1909 I ActivityManager: Start proc 20770:com.google.android.apps.maps:server_recovery_process_scheduled/u0a259 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.ScheduledRecoverySignalHandlerImpl}
+06-18 20:37:55.017  3148 20812 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:37:55.020  3148 20812 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:38:01.411  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:38:01.414  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:38:01.418  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:40:02.361  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:40:02.368  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:40:02.372  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:40:59.706  3148 21254 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:40:59.706  3148 21254 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:41:28.453  1866  2603 W WindowManager: Exception thrown during dispatchAppVisibility Window{43129b1 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity EXITING}
+06-18 20:41:28.453  1866  2603 W WindowManager: android.os.DeadObjectException
+06-18 20:41:28.662  1866  1893 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:41:34.032 21389 21389 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:41:34.039 21389 21389 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:41:35.120  1866  3942 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:41:35.167  1866  3942 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:42:03.305  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:42:03.308  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:42:03.313  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:42:11.152  1866  3191 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:42:11.197  1866  3191 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:00.681  1866  2635 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:00.745  1866  1893 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:03.549  1866  4634 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:03.564  1866  2011 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:08.115  1866  1893 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:08.168  1866  4384 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:11.017  1866  4305 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:11.046  1866  4305 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:12.859 22139 22139 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:43:12.861 22139 22139 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:43:13.744  1866  3191 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:13.816  1866  2630 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:32.662  1866  4464 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:32.723  1866  2759 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:34.184  1866  2759 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:43:34.223  1866  2759 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:44:04.257  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:44:04.261  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:44:04.264  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:45:25.884  1866  4634 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:45:25.937  1866  4305 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:45:26.738  1866  4286 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:45:29.318  1866  4286 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:45:29.358  1866  2011 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:45:37.048 23237 23276 E ActivityThread: Failed to find provider info for com.facebook.appmanager.nekodirect
+06-18 20:45:38.197  1866  2759 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:46:05.202  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:46:05.207  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:46:05.210  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:46:16.476  1866  1866 I TextToSpeechManagerPerUserService: Failed running callback method: android.os.DeadObjectException
+06-18 20:46:29.181  1866  2635 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:46:29.206  1866  3944 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:46:48.023  1866  1935 D PackageInstallerSession: Marking session 1551892394 as failed: INSTALL_FAILED_VERSION_DOWNGRADE: Downgrade detected: Update version code 29686304 is older than current 29696584
+06-18 20:46:48.024  1866  1935 I PackageInstallerSession: Session [1551892394] was destroyed because of [Session marked as failed: INSTALL_FAILED_VERSION_DOWNGRADE: Downgrade detected: Update version code 29686304 is older than current 29696584]
+06-18 20:46:48.072  1866  2000 E PackageInstallerSession: Failed to verify session 1551892394
+06-18 20:47:01.021  1866 23625 E PersistenceController: SettingNotFoundException: sv_block_apps_on_unsecure_networks
+06-18 20:47:01.101  1866  2367 W UsageStatsService: Failed to query usage stats for locked user 10
+06-18 20:47:01.353  1866  3944 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:01.462  1866  4299 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:01.505  1866 23682 E PersistenceController: SettingNotFoundException: sv_block_apps_on_unsecure_networks
+06-18 20:47:02.581  1866  3192 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@93251d0
+06-18 20:47:32.395  1866  3193 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:32.407  1866  1909 I ActivityManager: Start proc 23937:com.seoulentertainment.app.prerelease.debug/u0a403 for next-top-activity {com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity}
+06-18 20:47:34.073  1866  2361 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10403. pid: 23937
+06-18 20:47:34.968  1866  4464 I ActivityTaskManager: The Process com.seoulentertainment.app.prerelease.debug Already Exists in BG. So sending its PID: 23937
+06-18 20:47:35.098 23937 23937 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=9105547 mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/NavigationBarModeHideGestural/NavigationBarModeHideGesturalOverlay.apk,/product/overlay/IconShapePebble/IconShapePebbleOverlay.apk,/product/overlay/FontRobotoSlabRegular/FontRobotoSlabRegularOverlay.apk,/data/resource-cache/com.android.systemui-neutral-lQR1.frro,/data/resource-cache/com.android.systemui-accent-cKCG.frro,/data/resource-cache/com.android.systemui-dynamic-UgL4.frro] mLibDirs=[/data/app/~~YEh6CPW1eCAFDm78dI7vvQ==/com.google.android.webview-BWi4qh2hsUl_u_5krkCBsA==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v35 mCompatInfo={400dpi always-compat} mLoaders=[]}
+06-18 20:47:37.531 23937 23937 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:47:37.533 23937 23937 E ActivityThread: Failed to find provider info for android.media.tv
+06-18 20:47:38.978  1866  3193 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:39.021  1866  3193 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:42.963  3148 24364 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:47:42.965  3148 24364 E ActivityThread: Failed to find provider info for subscribedfeeds
+06-18 20:47:50.030  1866  3942 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:47:50.076  1866  4803 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:48:02.720  1866  4821 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@903ab40
+06-18 20:48:06.171  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:48:06.172  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:48:06.177  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:48:57.553  1866  3236 W WindowManager: Failed looking up window session=Session{678238a 23937:u0a10403} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6926 com.android.server.wm.Session.setOnBackInvokedCallbackInfo:1065 android.view.IWindowSession$Stub.onTransact:1258 
+06-18 20:48:57.574  1866  3236 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:48:57.592  1866  4284 E PersistenceController: SettingNotFoundException: sv_custom_ai_icon_enabled
+06-18 20:49:00.323 23618 23620 I artd    : GetBestInfo: /data/user/0/com.seoulentertainment.app.debug/files/Extensions/Prebuilt/SomeTVProvider.cs3 has no usable artifacts
+06-18 20:49:00.499  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adbd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:00.760  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.i18n' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:00.770  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:00.959  3148 24780 W FA-SVC  : Failed to get dsid. appId, exception type, exception: com.myairtelapp, java.util.concurrent.TimeoutException, java.util.concurrent.TimeoutException: Waited 1000 milliseconds (plus 254231 nanoseconds delay) for hmlp@c3b9f18[status=PENDING, setFuture=[hmpr@46c3d71[status=PENDING, info=[task=[running=[RUNNING ON highpool[20]], com.google.android.gms.ads.social.j@334c756]]]]]: hmln.u(:com.google.android.gms@262031035@26.20.31 (260400-919905943):366)
+06-18 20:49:00.977  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.002  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ipsec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.069  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ondevicepersonalization' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.122  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.healthfitness' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.193  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.195  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.extservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.219  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:01.229  1866  2635 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:01.257  3148 21075 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:01.257  3148 21075 E Ads     : dbie: Failed to process request
+06-18 20:49:01.257  3148 21075 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:01.257  3148 21075 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:01.257  3148 21075 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:01.290  3148 21075 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:01.290  3148 21075 E Ads     : dbie: Failed to process request
+06-18 20:49:01.290  3148 21075 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:01.290  3148 21075 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:01.290  3148 21075 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:01.306  2641  5581 I Auth    : (REDACTED) [AccountIdManager] Token response failed with status=%s
+06-18 20:49:01.350  2641  2814 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:01.351  2641  2814 W Auth    : [GetTokenOperation] exception while trying to fetch auth tokens for app=com.google.android.gms [CONTEXT service_id=343 ]
+06-18 20:49:01.351  2641  2814 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:01.360  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.360  2641  5581 I Auth    : (REDACTED) [AccountIdManager] Token response failed with status=%s
+06-18 20:49:01.363  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.371  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.379  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.os.statsd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:01.408  2641  2814 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:01.409  2641  2814 W Auth    : [GetTokenOperation] exception while trying to fetch auth tokens for app=com.google.android.gms [CONTEXT service_id=343 ]
+06-18 20:49:01.409  2641  2814 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:01.411  3148 21075 I Ads     : Immediate DSID task failed. Scheduling one-off
+06-18 20:49:01.445  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.rkpd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.458  5199  5199 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.scheduling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-18 20:49:01.572  3148 24901 W FA-SVC  : Gms url request failed, app: com.whereismytrain.android, CONFIG, m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:01.613  2641  4407 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:01.614  2641  4407 W Auth    : [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gsf, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+06-18 20:49:01.614  2641  4407 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:01.638  2641  4407 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:01.639  2641  4407 W Auth    : [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gsf, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+06-18 20:49:01.639  2641  4407 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:01.646  5199  5199 I Finsky  : [2] [ContentSync] Installation state replication failed, parameters=Id: 12-1, CT: 1781795895218, Constraints: [{ L: 40000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }].
+06-18 20:49:02.219  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:02.362  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.364  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.372  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:49:02.968 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:03.001 23937 23937 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up6a18b3c674a5b6341.jpg
+06-18 20:49:03.002 23937 23937 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up6a0244684b1161263.jpg
+06-18 20:49:03.219  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:90
+06-18 20:49:03.219  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:03.219  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:03.903 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:03.904 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:03.904 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:03.904 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187214, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:03.904 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187214, valueType=class java.lang.Integer, json=null
+06-18 20:49:03.904 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:04.219  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:04.220  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:04.220  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:04.251  1866  4286 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:04.364  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:04.372  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:04.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:04.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:04.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:05.220  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:05.366  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:05.371  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:05.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:05.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:05.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.220  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:06.368  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.372  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.396  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:06.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:07.220  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:90
+06-18 20:49:07.220  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:07.220  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:07.257  1866  4286 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:07.568  1276  2054 D SurfaceFlinger: [SF client] NEW(0xb40000754d8ff200) for (23937:com.seoulentertainment.app.prerelease.debug)
+06-18 20:49:07.605 23937 23937 D BufferQueueConsumer: [](id:5d8100000003,api:0,p:-1,c:23937) connect: controlledByApp=false
+06-18 20:49:07.605 23937 23937 D BLASTBufferQueue: [VRI[Tooltip]#3](f:0,a:0) constructor()
+06-18 20:49:07.605 23937 23937 D BLASTBufferQueue: [VRI[Tooltip]#3](f:0,a:0) update width=182 height=99 format=-3 mTransformHint=0
+06-18 20:49:07.617 23937 24048 D BLASTBufferQueue: [VRI[Tooltip]#3](f:0,a:1) acquireNextBufferLocked size=182x99 mFrameNumber=1 applyTransaction=true mTimestamp=1081952820910(auto) mPendingTransactions.size=0 graphicBufferId=102808632164506 transform=0
+06-18 20:49:08.220  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:08.220  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:08.222  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:08.223 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:08.223 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:08.223 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:08.224 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:08.224 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:49:08.224 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:08.237 23937 23937 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up6a0244684b1161263.jpg
+06-18 20:49:08.282 23937 23937 I RealImageLoader: 🏗 Cancelled - https://stv.filesbest.xyz/static/up6a121cdb60c41400.jpg
+06-18 20:49:08.851 23937 24048 D Surface : Surface::disconnect
+06-18 20:49:08.854 23937 23937 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@bcde19d
+06-18 20:49:08.854 23937 23937 D BLASTBufferQueue: [VRI[Tooltip]#3](f:0,a:1) destructor()
+06-18 20:49:08.854 23937 23937 D BufferQueueConsumer: [Tooltip#603(BLAST Consumer)pid:23937](id:5d8100000003,api:0,p:-1,c:23937) disconnect
+06-18 20:49:08.906 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:08.906 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:08.906 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:08.906 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:08.907 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:49:08.907 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:09.220  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:84
+06-18 20:49:09.220  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:09.221  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:10.221  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:10.221  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:10.222  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:10.280  1866  4286 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:10.374  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:10.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:10.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:10.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:10.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:10.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.221  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:11.376  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.389  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:11.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.221  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:12.378  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.380  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:12.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.222  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:13.303  1866  3942 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:13.379  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:13.478 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:13.478 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:13.478 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:13.478 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187210, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:13.479 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187210, valueType=class java.lang.Integer, json=null
+06-18 20:49:13.479 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:13.549 23937 23937 I RealImageLoader: 🏗 Cancelled - https://stv.filesbest.xyz/static/up6a1b52c4c5efb7216.jpg
+06-18 20:49:13.556 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a121cdb60c41400.jpg
+06-18 20:49:13.909 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:13.910 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:13.910 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:13.910 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:13.910 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:49:13.910 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:14.222  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:82
+06-18 20:49:14.222  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:14.224  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:15.222  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:15.223  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:15.223  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:15.384  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.389  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:15.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.223  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:16.328  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:16.386  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:16.421  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.223  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:17.388  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.398  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:17.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.224  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:18.391  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:18.733 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:18.733 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:18.733 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:18.734 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187245, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:18.734 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187245, valueType=class java.lang.Integer, json=null
+06-18 20:49:18.734 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:18.809 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a1b52c4c5efb7216.jpg
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187210, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187210, valueType=class java.lang.Integer, json=null
+06-18 20:49:18.936 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:19.224  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:84
+06-18 20:49:19.224  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:19.225  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:19.348  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:19.810 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:19.811 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:19.811 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:19.812 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187245, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:19.812 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187245, valueType=class java.lang.Integer, json=null
+06-18 20:49:19.812 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:20.224  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:78
+06-18 20:49:21.224  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:72
+06-18 20:49:22.225  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:22.225  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:22.226  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:22.370  1866  2361 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:22.395  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:22.397  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:22.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:22.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:22.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:22.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.148  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.155  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.163  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.172  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.180  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:23.225  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:23.940 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:23.941 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:23.941 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:23.942 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187214, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:23.942 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187214, valueType=class java.lang.Integer, json=null
+06-18 20:49:23.942 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:23.989 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:23.990 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:23.990 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:23.991 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187154, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:23.991 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187154, valueType=class java.lang.Integer, json=null
+06-18 20:49:23.992 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:24.225  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:86
+06-18 20:49:24.225  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:24.225  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:24.538 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a0b80d002fb49082.jpg
+06-18 20:49:25.082 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:25.082 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:25.082 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:25.083 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187154, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:25.083 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187154, valueType=class java.lang.Integer, json=null
+06-18 20:49:25.083 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:25.226  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:82
+06-18 20:49:25.389  1866  2361 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:26.060 23937 24272 D libMEOW : meow delete tls: 0xb4000078a13ccc80
+06-18 20:49:26.061 23937 24263 D libMEOW : meow delete tls: 0xb4000078a11d0ac0
+06-18 20:49:26.062 23937 24295 D libMEOW : meow delete tls: 0xb400007854e6c740
+06-18 20:49:26.062 23937 24293 D libMEOW : meow delete tls: 0xb400007898e0db80
+06-18 20:49:26.064 23937 24266 D libMEOW : meow delete tls: 0xb400007898de4000
+06-18 20:49:26.226  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:26.226  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:26.227  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:26.403  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:26.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:26.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:26.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:26.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:26.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.226  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:27.405  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.414  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:27.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.226  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:28.407  1866  2013 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:28.408  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.414  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:28.950 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:28.950 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:28.950 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:28.950 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:28.951 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:49:28.951 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:29.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:29.238 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:29.238 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:29.238 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:29.239 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187156, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:29.239 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187156, valueType=class java.lang.Integer, json=null
+06-18 20:49:29.239 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:29.241  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.247  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.255  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.263  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.271  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.280  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.288  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:29.426 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a0c6db8b06fd9841.jpg
+06-18 20:49:30.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:92
+06-18 20:49:30.227  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:30.227  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:30.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:30.826 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:30.827 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:30.827 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:30.827 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187156, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:30.828 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187156, valueType=class java.lang.Integer, json=null
+06-18 20:49:30.828 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:31.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:31.227  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:31.227  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:31.435  1866  2361 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:32.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:32.416  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:32.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:32.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:32.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:32.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:33.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:49:33.957 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:34.227  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:34.457  1866  2361 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:34.500 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:34.500 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:34.500 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:34.501 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186995, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:34.501 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186995, valueType=class java.lang.Integer, json=null
+06-18 20:49:34.501 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:34.770 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up69f523ad08a18387.jpg
+06-18 20:49:35.228  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:85
+06-18 20:49:35.228  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:35.229  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:36.112 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:36.112 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:36.112 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:36.112 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186995, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:36.113 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186995, valueType=class java.lang.Integer, json=null
+06-18 20:49:36.113 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:36.228  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:36.228  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:36.229  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:37.228  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:37.425  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:37.469  1866  2013 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:37.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.229  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:38.428  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:38.961 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:38.962 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:38.962 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:38.962 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187210, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:38.963 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187210, valueType=class java.lang.Integer, json=null
+06-18 20:49:38.963 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:39.229  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:39.429  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:39.749 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:39.749 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:39.749 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:39.749 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186098, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:39.750 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186098, valueType=class java.lang.Integer, json=null
+06-18 20:49:39.750 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:40.230  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:90
+06-18 20:49:40.230  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:40.230  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:40.490  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:40.621 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up69e40cca74aa52892.jpg
+06-18 20:49:40.698 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:40.699 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:40.699 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:40.699 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186098, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:40.699 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186098, valueType=class java.lang.Integer, json=null
+06-18 20:49:40.700 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:41.229  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:78
+06-18 20:49:42.230  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:42.230  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:42.231  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:42.433  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:42.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.230  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:43.435  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:43.512  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:43.969 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:43.969 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:43.969 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:43.969 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187214, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:43.970 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187214, valueType=class java.lang.Integer, json=null
+06-18 20:49:43.970 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:44.230  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:44.437  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.471  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:44.789  3148 23730 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:44.789  3148 23730 E Ads     : dbie: Failed to process request
+06-18 20:49:44.789  3148 23730 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:44.789  3148 23730 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:44.789  3148 23730 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:44.829  3148 23730 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:44.829  3148 23730 E Ads     : dbie: Failed to process request
+06-18 20:49:44.829  3148 23730 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:44.829  3148 23730 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:44.829  3148 23730 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:44.870  3148 23730 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:44.870  3148 23730 E Ads     : dbie: Failed to process request
+06-18 20:49:44.870  3148 23730 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:44.870  3148 23730 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:44.870  3148 23730 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:44.910  3148 23730 E Ads     : Failed to retrieve DSID: 
+06-18 20:49:44.910  3148 23730 E Ads     : dbie: Failed to process request
+06-18 20:49:44.910  3148 23730 E Ads     : 	at dbmz.onFailed(:com.google.android.gms@262031035@26.20.31 (260400-919905943):15)
+06-18 20:49:44.910  3148 23730 E Ads     : 	at m1.no.onFailed(:com.google.android.gms.dynamite_cronetdynamite@262031035@26.20.31 (260400-0):3)
+06-18 20:49:44.910  3148 23730 E Ads     : Caused by: m1.mx: Exception in CronetUrlRequest: net::ERR_CONNECTION_REFUSED, ErrorCode=7, InternalErrorCode=-102, Retryable=false
+06-18 20:49:44.923  2641  4407 I Auth    : (REDACTED) [AccountIdManager] Token response failed with status=%s
+06-18 20:49:44.977  2641  2814 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:44.978  2641  2814 W Auth    : [GetTokenOperation] exception while trying to fetch auth tokens for app=com.google.android.gms [CONTEXT service_id=343 ]
+06-18 20:49:44.978  2641  2814 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:44.993  2641  5581 I Auth    : (REDACTED) [AccountIdManager] Token response failed with status=%s
+06-18 20:49:45.004 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:45.004 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:45.005 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:45.005 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187219, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:45.005 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187219, valueType=class java.lang.Integer, json=null
+06-18 20:49:45.005 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:45.044  2641  2814 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+06-18 20:49:45.045  2641  2814 W Auth    : [GetTokenOperation] exception while trying to fetch auth tokens for app=com.google.android.gms [CONTEXT service_id=343 ]
+06-18 20:49:45.045  2641  2814 W Auth    : aicp: GetToken failed with status code and recovery intent: BadAuthentication
+06-18 20:49:45.051 23937 23937 I RealImageLoader: 💾 Successful (DISK) - https://stv.filesbest.xyz/static/up6a18b3f472bd22683.jpg
+06-18 20:49:45.230  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:85
+06-18 20:49:45.230  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:45.231  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:45.908 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:45.909 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:45.909 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:45.909 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187219, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:45.909 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187219, valueType=class java.lang.Integer, json=null
+06-18 20:49:45.909 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:46.231  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:118
+06-18 20:49:46.231  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => 120
+06-18 20:49:46.232  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:120
+06-18 20:49:46.535  1866  3942 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:47.231  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:47.231  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 120 => -1
+06-18 20:49:47.232  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:47.444  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:47.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:47.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:47.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:47.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:47.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.231  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:48.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:49:48.978 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:49.232  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:49.448  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.464  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.471  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:49.555  1866  3942 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:50.232  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:50.262 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:50.262 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:50.262 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:50.263 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187213, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:50.263 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187213, valueType=class java.lang.Integer, json=null
+06-18 20:49:50.263 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:50.444 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a1371998aac75768.jpg
+06-18 20:49:51.207 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:51.207 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:51.207 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:51.208 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187213, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:51.208 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187213, valueType=class java.lang.Integer, json=null
+06-18 20:49:51.208 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:51.232  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:88
+06-18 20:49:51.232  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:51.233  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:52.233  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:52.233  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:52.234  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:52.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.464  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:52.579  1866  2013 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:53.233  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:53.457  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.464  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.496  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:53.984 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:53.984 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:53.984 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:53.985 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:53.985 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:49:53.985 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:54.233  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:54.458  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.496  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:54.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:55.130  4490 25054 W IPCThreadState: Transaction failed because process frozen.
+06-18 20:49:55.130  4490 25054 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 256)
+06-18 20:49:55.131  4490 25054 E adservices: RemoteException: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died, but this could also be caused by running out of binder buffer space
+06-18 20:49:55.233  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:55.280  4490 25059 D libMEOW : applied 1 plugins for [com.google.android.googlequicksearchbox:googleapp]:
+06-18 20:49:55.280  4490 25059 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb400007bc6d46640
+06-18 20:49:55.524 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:55.525 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:55.525 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:55.526 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187060, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:55.526 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187060, valueType=class java.lang.Integer, json=null
+06-18 20:49:55.526 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:55.538 23937 23937 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up69dd5e4da699e7346.jpg
+06-18 20:49:55.602  1866  2222 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:56.234  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:86
+06-18 20:49:56.234  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:49:56.234  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187060, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187060, valueType=class java.lang.Integer, json=null
+06-18 20:49:57.129 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:57.234  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:57.234  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:49:57.235  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:49:58.234  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:58.466  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:58.614  1866  4299 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:49:58.989 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:58.990 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:49:58.990 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:58.990 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187210, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:49:58.990 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187210, valueType=class java.lang.Integer, json=null
+06-18 20:49:58.990 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:49:59.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:49:59.468  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:59.471  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:59.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:59.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:59.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:49:59.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:00.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:00.775 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:00.775 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:00.775 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:00.776 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186255, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:00.776 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186255, valueType=class java.lang.Integer, json=null
+06-18 20:50:00.776 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:00.977 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up69ed2ca9adddd8357.jpg
+06-18 20:50:01.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:76
+06-18 20:50:01.235  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:01.236  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:01.638  1866  4821 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:02.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:02.235  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:50:02.236  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:02.473  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:02.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:02.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:02.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:02.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:03.475  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:03.644 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:03.645 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:03.645 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:03.646 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186255, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:03.646 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186255, valueType=class java.lang.Integer, json=null
+06-18 20:50:03.646 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:03.994 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:03.995 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:03.995 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:03.995 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187214, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:03.996 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187214, valueType=class java.lang.Integer, json=null
+06-18 20:50:03.996 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:04.235  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:04.477  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:04.662  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:05.236  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:06.036 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:06.037 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:06.037 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:06.037 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186250, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:06.037 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186250, valueType=class java.lang.Integer, json=null
+06-18 20:50:06.037 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:06.048 23937 23937 I RealImageLoader: 🧠 Successful (MEMORY_CACHE) - https://stv.filesbest.xyz/static/up69dd5e4da699e7346.jpg
+06-18 20:50:06.236  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:78
+06-18 20:50:06.236  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:06.236  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:07.161  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:50:07.167  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:50:07.171  1542  1542 W wificond: Failed to get NL80211_ATTR_MAX_NUM_AKM_SUITES
+06-18 20:50:07.236  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:76
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454186250, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454186250, valueType=class java.lang.Integer, json=null
+06-18 20:50:07.423 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:07.424  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:07.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:07.439  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:07.447  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:07.455  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:07.670  1866  4634 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:08.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:08.237  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:50:08.237  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:08.484  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:08.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.000 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:09.000 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:09.000 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:09.001 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:09.001 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:50:09.001 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:09.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:09.486  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:09.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:10.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:10.690  1866  2222 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:11.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185102, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185102, valueType=class java.lang.Integer, json=null
+06-18 20:50:11.280 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:11.282  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.288  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.297  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.305  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.313  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.322  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.330  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:11.842 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up69dc5be1687ea8398.jpg
+06-18 20:50:12.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:77
+06-18 20:50:12.237  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:12.238  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:13.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:82
+06-18 20:50:13.710  1866  4821 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:14.004 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:14.006 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:14.006 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:14.006 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:14.007 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:50:14.007 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:14.237  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:92
+06-18 20:50:14.446 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:14.446 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:14.446 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:14.447 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185102, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:14.447 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185102, valueType=class java.lang.Integer, json=null
+06-18 20:50:14.447 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:15.238  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:64
+06-18 20:50:15.238  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => 60
+06-18 20:50:15.239  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:60
+06-18 20:50:15.496  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.539  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:15.930 16708 25156 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-18 20:50:15.947 16708 25156 I CCodecConfig: query failed after returning 15 values (BAD_INDEX)
+06-18 20:50:15.990  1276  1276 E Surface : Failed to getUniqueId()
+06-18 20:50:16.238  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:16.238  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 60 => -1
+06-18 20:50:16.239  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:16.534 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:16.535 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:16.536 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:16.536 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185133, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:16.537 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185133, valueType=class java.lang.Integer, json=null
+06-18 20:50:16.537 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:16.574 23937 23937 I RealImageLoader: 💾 Successful (DISK) - https://stv.filesbest.xyz/static/up69dc59ee91b913912.jpg
+06-18 20:50:16.718  1866  2361 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:16.726  1276  1276 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [studio.screen.sharing:0] with error: -19
+06-18 20:50:16.726  1276  1276 W CompositionEngine: Dequeuing buffer for display [studio.screen.sharing:0] failed, bailing out of client composition for this frame
+06-18 20:50:16.737  1276  1276 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [studio.screen.sharing:0] with error: -19
+06-18 20:50:16.737  1276  1276 W CompositionEngine: Dequeuing buffer for display [studio.screen.sharing:0] failed, bailing out of client composition for this frame
+06-18 20:50:16.800 16708 25167 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-18 20:50:16.810 16708 25167 I CCodecConfig: query failed after returning 15 values (BAD_INDEX)
+06-18 20:50:16.847  1276  1276 E Surface : Failed to getUniqueId()
+06-18 20:50:16.857  1276  1276 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [studio.screen.sharing:0] with error: -19
+06-18 20:50:16.857  1276  1276 W CompositionEngine: Dequeuing buffer for display [studio.screen.sharing:0] failed, bailing out of client composition for this frame
+06-18 20:50:16.871 23937 24310 E BLASTBufferQueue: [VRI[MainActivity]#0](f:0,a:2) Faking releaseBufferCallback from transactionCompleteCallback 2394
+06-18 20:50:16.911 16708 25176 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-18 20:50:16.922 16708 25176 I CCodecConfig: query failed after returning 15 values (BAD_INDEX)
+06-18 20:50:16.945  1276  1276 E Surface : Failed to getUniqueId()
+06-18 20:50:17.239  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:80
+06-18 20:50:17.239  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:17.240  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:17.574 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:17.575 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:17.575 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:17.575 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185133, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:17.576 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185133, valueType=class java.lang.Integer, json=null
+06-18 20:50:17.576 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:18.239  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:18.239  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:50:18.240  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:18.502  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:18.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:18.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:18.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:18.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:18.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187210, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187210, valueType=class java.lang.Integer, json=null
+06-18 20:50:19.012 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:19.239  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:19.739  1866  2759 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:20.240  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:20.409  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:20.413  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:20.422  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:20.430  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:20.438  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.240  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:21.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.514  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185111, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185111, valueType=class java.lang.Integer, json=null
+06-18 20:50:21.790 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:21.846 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up69dc5ada1302d8657.jpg
+06-18 20:50:21.885 25195 25195 W oid.apps.photos: Failed to find entry 'classes.dex': Entry not found
+06-18 20:50:21.887 25195 25195 W oid.apps.photos: Failed to find entry 'classes.dex': Entry not found
+06-18 20:50:21.888 25195 25195 W oid.apps.photos: Failed to find entry 'classes.dex': Entry not found
+06-18 20:50:21.890 25195 25195 W oid.apps.photos: Failed to find entry 'classes.dex': Entry not found
+06-18 20:50:22.240  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:82
+06-18 20:50:22.240  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:22.241  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:22.763  1866  3953 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454185111, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454185111, valueType=class java.lang.Integer, json=null
+06-18 20:50:23.045 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:23.241  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:23.241  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:50:23.242  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:24.016 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:24.017 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:24.017 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:24.017 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187214, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:24.017 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187214, valueType=class java.lang.Integer, json=null
+06-18 20:50:24.017 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:24.241  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:24.512  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:24.513  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:24.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:24.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:24.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:24.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.241  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:25.514  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.555  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.564  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:25.781  1866  2759 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:26.241  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:26.517  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:26.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:26.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:26.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:26.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:26.555  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187959, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187959, valueType=class java.lang.Integer, json=null
+06-18 20:50:27.045 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:27.232 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a3330b54f3656120.jpg
+06-18 20:50:27.242  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:95
+06-18 20:50:27.242  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:27.242  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:28.242  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:79
+06-18 20:50:28.519  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.522  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.555  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.563  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:28.741 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:28.742 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:28.742 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:28.742 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187959, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:28.743 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187959, valueType=class java.lang.Integer, json=null
+06-18 20:50:28.743 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:28.800  1866  3944 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:29.020 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:29.020 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:29.020 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:29.021 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187241, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:29.021 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187241, valueType=class java.lang.Integer, json=null
+06-18 20:50:29.021 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:29.242  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:29.242  1252  1320 I libPowerHal: [updateFPS] pid(23937) : 90 => -1
+06-18 20:50:29.243  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:-1
+06-18 20:50:29.521  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.555  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.563  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:29.572  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.242  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:30.523  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.530  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.538  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.547  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.555  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:30.563  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.242  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:31.458  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.463  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.472  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.480  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.488  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.497  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.505  1192  1582 I hwcomposer: [DRMDEV] (0) failed to waitNextVsync: -1  
+06-18 20:50:31.826  1866  3944 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:31.869  1866  1890 W System  : A resource failed to call Surface.release. 
+06-18 20:50:31.875  1866  1890 W System  : A resource failed to call Surface.release. 
+06-18 20:50:31.875  1866  1890 W System  : A resource failed to call Surface.release. 
+06-18 20:50:32.243  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:-1
+06-18 20:50:32.302 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:32.302 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:32.302 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:32.302 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187122, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:32.303 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187122, valueType=class java.lang.Integer, json=null
+06-18 20:50:32.303 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:32.983 23937 23937 I RealImageLoader: ☁️ Successful (NETWORK) - https://stv.filesbest.xyz/static/up6a0780c236b8a7271.jpg
+06-18 20:50:33.243  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:87
+06-18 20:50:33.243  1252  1320 I libPowerHal: [updateFPS] pid(23937) : -1 => 90
+06-18 20:50:33.243  1252  1347 I libPowerHal: [perfNotifyAppState] pack:com.seoulentertainment.app.prerelease.debug, act:com.seoulentertainment.app.MainActivity, state:5, pid:23937, uid:10403, fps:90
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187122, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187122, valueType=class java.lang.Integer, json=null
+06-18 20:50:33.979 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/454187090, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@1bf7ba4
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: getKey: path=0/result_watch_state/454187090, valueType=class java.lang.Integer, json=null
+06-18 20:50:34.022 23937 23937 D DataStoreDebug: Application.getKeyClass: result=null
+06-18 20:50:34.243  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:96
+06-18 20:50:34.846  1866  3953 W WifiService: Permission violation - getScanResults not allowed for uid=10375, packageName=com.whatsapp, reason=java.lang.SecurityException: UID 10375 has no location permission
+06-18 20:50:35.244  1252  1320 I libPerfCtl: xgfGetFPS pid:23937 fps:68

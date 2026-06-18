@@ -35,6 +35,9 @@ object DownloadObjects {
 
         @JsonProperty("parentId")
         val parentId = resumePackage?.item?.ep?.parentId ?: downloadItem!!.episode.parentId
+
+        val name: String?
+            get() = resumePackage?.item?.ep?.name ?: downloadItem?.episode?.name
     }
 
     /** General data about the episode and show to start a download from. */

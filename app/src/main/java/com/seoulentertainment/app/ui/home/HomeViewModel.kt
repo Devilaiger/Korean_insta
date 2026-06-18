@@ -170,7 +170,7 @@ class HomeViewModel : ViewModel() {
                 "kisskh" to listOf("popular movies")
             ),
             4 to mapOf( // KTV
-                "sometv" to listOf("Korean Drama")
+                "sometv" to listOf("*")
             ),
             5 to mapOf( // Adult
                 "dudefilms" to listOf("*"),
@@ -715,7 +715,7 @@ class HomeViewModel : ViewModel() {
                         async {
                             try {
                                 val apiRepo = APIRepository(api)
-                                val nameIndex = api.mainPage.indexOfFirst { it.name == originalName }
+                                val nameIndex = apiRepo.mainPage.indexOfFirst { it.name == originalName }
                                 when (val next = apiRepo.getMainPage(nextPage, if (nameIndex != -1) nameIndex else null)) {
                                     is Resource.Success -> {
                                         next.value.filterNotNull().flatMap { it.items }

@@ -146,31 +146,43 @@ class DownloadQueueService : Service() {
 
     @OptIn(ExperimentalCoroutinesApi::class, FlowPreview::class)
     override fun onCreate() {
-        isRunning = true
         val context: Context = this // To make code more readable
+        Log.e(TAG, "DownloadQueueService.onCreate() called! PID: ${android.os.Process.myPid()}")
+        try {
+            isRunning = true
 
-        Log.d(TAG, "Download queue service started.")
-        this.createNotificationChannel(
-            DOWNLOAD_QUEUE_CHANNEL_ID,
-            DOWNLOAD_QUEUE_CHANNEL_NAME,
-            DOWNLOAD_QUEUE_CHANNEL_DESCRIPTION
-        )
-        if (SDK_INT >= 29) {
-            startForeground(
-                DOWNLOAD_QUEUE_NOTIFICATION_ID,
-                baseNotification.build(),
-                FOREGROUND_SERVICE_TYPE_DATA_SYNC
+            Log.e(TAG, "Creating notification channel...")
+            this.createNotificationChannel(
+                DOWNLOAD_QUEUE_CHANNEL_ID,
+                DOWNLOAD_QUEUE_CHANNEL_NAME,
+                DOWNLOAD_QUEUE_CHANNEL_DESCRIPTION
             )
-        } else {
-            startForeground(DOWNLOAD_QUEUE_NOTIFICATION_ID, baseNotification.build())
-        }
+            Log.e(TAG, "Building notification...")
+            val notification = baseNotification.build()
+            Log.e(TAG, "Calling startForeground...")
+            if (SDK_INT >= 29) {
+                startForeground(
+                    DOWNLOAD_QUEUE_NOTIFICATION_ID,
+                    notification,
+                    FOREGROUND_SERVICE_TYPE_DATA_SYNC
+                )
+            } else {
+                startForeground(DOWNLOAD_QUEUE_NOTIFICATION_ID, notification)
+            }
+            Log.e(TAG, "startForeground completed successfully.")
 
-        downloadEvent += downloadEventListener
+            downloadEvent += downloadEventListener
+
+            Log.e(TAG, "Starting totalDownloadFlow collection loop...")
+        } catch (t: Throwable) {
+            Log.e(TAG, "CRITICAL ERROR in DownloadQueueService.onCreate()", t)
+        }
 
         val queueJob = ioSafe {
             // Ensure this is up to date to prevent race conditions with MainActivity launches
             setLastError(context)
             // Early return, to prevent waiting for plugins in safe mode
+            Log.e(TAG, "queueJob coroutine started. lastError: $lastError")
             if (lastError != null) return@ioSafe
 
             // Try to ensure all plugins are loaded before starting the downloader.
@@ -197,6 +209,8 @@ class DownloadQueueService : Service() {
                         Toast.LENGTH_LONG
                     )
                 }
+            } else {
+                Log.e(TAG, "Plugins loaded successfully in ${timeTaken}ms")
             }
 
             totalDownloadFlow
@@ -212,13 +226,16 @@ class DownloadQueueService : Service() {
                 }
                 .takeWhile { (instances, queue) ->
                     // Stop if destroyed
-                    isRunning
+                    val continueLoop = isRunning
                             // Run as long as there is a queue to process
                             && (instances.isNotEmpty() || queue.isNotEmpty())
                             // Run as long as there are no app crashes
                             && lastError == null
+                    Log.e(TAG, "takeWhile evaluation: continueLoop=$continueLoop (isRunning=$isRunning, instances=${instances.size}, queue=${queue.size}, lastError=$lastError)")
+                    continueLoop
                 }
                 .collect { (_, queue, currentDownloads) ->
+                    Log.e(TAG, "Flow collected. Queue size: ${queue.size}, currentDownloads size: ${currentDownloads.size}")
                     // Remove completed or failed
                     val newInstances = _downloadInstances.updateAndGet { currentInstances ->
                         currentInstances.filterNot { it.isCompleted || it.isFailed || it.isCancelled }
@@ -229,6 +246,7 @@ class DownloadQueueService : Service() {
                         val id = it.downloadQueueWrapper.id
                         VideoDownloadManager.downloadStatus[id] != VideoDownloadManager.DownloadType.IsPaused
                     }
+                    Log.e(TAG, "maxDownloads: $maxDownloads, currentInstanceCount: $currentInstanceCount")
 
                     val newDownloads = minOf(
                         // Cannot exceed the max downloads
@@ -236,15 +254,19 @@ class DownloadQueueService : Service() {
                         // Cannot start more downloads than the queue size
                         queue.size
                     )
+                    Log.e(TAG, "newDownloads to start: $newDownloads")
 
                     // Cant start multiple downloads at once. If this is rerun it may start too many downloads.
                     if (newDownloads > 0) {
                         _downloadInstances.update { instances ->
+                            Log.e(TAG, "Popping queue...")
                             val downloadInstance = DownloadQueueManager.popQueue(context)
                             if (downloadInstance != null) {
+                                Log.e(TAG, "Starting download for ${downloadInstance.downloadQueueWrapper.name} (ID: ${downloadInstance.downloadQueueWrapper.id})...")
                                 downloadInstance.startDownload()
                                 instances + downloadInstance
                             } else {
+                                Log.e(TAG, "popQueue returned null!")
                                 instances
                             }
                         }
@@ -268,6 +290,7 @@ class DownloadQueueService : Service() {
 
         // Stop self regardless of job outcome
         queueJob.invokeOnCompletion { throwable ->
+            Log.e(TAG, "queueJob finished. Throwable: $throwable")
             if (throwable != null) {
                 logError(throwable)
             }
@@ -278,7 +301,7 @@ class DownloadQueueService : Service() {
     }
 
     override fun onDestroy() {
-        Log.d(TAG, "Download queue service stopped.")
+        Log.e(TAG, "DownloadQueueService.onDestroy() called!")
         downloadEvent -= downloadEventListener
         isRunning = false
         super.onDestroy()

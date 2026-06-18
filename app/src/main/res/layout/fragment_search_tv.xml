@@ -50,7 +50,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="30dp"
                     android:layout_gravity="center_vertical"
-                    android:layout_marginEnd="30dp">
+                    android:layout_marginEnd="10dp">
 
                     <androidx.appcompat.widget.SearchView
                         android:id="@+id/main_search"
@@ -64,7 +64,6 @@
                         android:inputType="text"
                         android:nextFocusLeft="@id/navigation_search"
 
-                        android:nextFocusRight="@id/search_filter"
                         android:nextFocusUp="@id/navigation_search"
                         android:nextFocusDown="@id/search_autofit_results"
                         android:paddingStart="-10dp"
@@ -100,6 +99,7 @@
                     android:layout_width="25dp"
                     android:layout_height="25dp"
                     android:layout_gravity="end|center_vertical"
+                    android:visibility="gone"
 
                     android:layout_margin="10dp"
                     android:background="?selectableItemBackgroundBorderless"

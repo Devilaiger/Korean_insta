@@ -1,0 +1,50 @@
+563: 06-15 11:46:34.644 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg
+564: 06-15 11:46:34.646 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+565: 06-15 11:46:35.751 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/9FQ6dh021UJiBBZZQ6CUho4LfNE.jpg
+566: 06-15 11:46:35.753 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/o5EYVYCVtDUdajP4rWfv6q0BTmm.jpg
+567: 06-15 11:46:35.755 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/mDIJIDZflq4W2BeD1WJ7ypMcyVG.jpg
+568: 06-15 11:46:35.759 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/b1zh3YzVTHKLj5iCmUMR5jA1WWg.jpg
+569: 06-15 11:46:35.762 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://vegamovies.mq/wp-content/uploads/2026/04/Absolute-Value-of-Romance.jpg
+570: 06-15 11:46:36.602 D/ApiError(  819): -------------------------------------------------------------------
+571: 06-15 11:46:36.602 D/ApiError(  819): safeApiCall: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+572: 06-15 11:46:36.602 D/ApiError(  819): safeApiCall: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+573: 06-15 11:46:36.603 W/System.err(  819): java.lang.ClassCastException: com.lagradost.cloudstream3.MainPageData cannot be cast to com.seoulentertainment.app.MainPageData
+574: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invokeSuspend(APIRepository.kt:429)
+575: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invoke(APIRepository.kt:8)
+576: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3$1.invoke(APIRepository.kt:4)
+577: 06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+578: 06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturnIgnoreTimeout(Undispatched.kt:50)
+579: 06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.TimeoutKt.setupTimeout(Timeout.kt:233)
+580: 06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.TimeoutKt.withTimeout(Timeout.kt:29)
+581: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invokeSuspend(APIRepository.kt:333)
+582: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invoke(APIRepository.kt:8)
+583: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.ui.APIRepository$getMainPage$3.invoke(APIRepository.kt:2)
+584: 06-15 11:46:36.603 W/System.err(  819): 	at com.seoulentertainment.app.mvvm.ArchComponentExtKt$safeApiCall$2.invokeSuspend(ArchComponentExt.kt:240)
+585: 06-15 11:46:36.603 W/System.err(  819): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+586: 06-15 11:46:36.603 W/System.err(  819): 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+587: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+588: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+589: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+590: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+591: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+592: 06-15 11:46:36.604 W/System.err(  819): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+593: 06-15 11:46:36.604 D/ApiError(  819): -------------------------------------------------------------------
+594: 06-15 11:46:36.622 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fyOnmJ3yDoYPN9iWmlmaJgW0xGf.jpg
+595: 06-15 11:46:36.623 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/uXbb70chE530rzR7UKFtOCwAahG.jpg
+596: 06-15 11:46:36.625 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://wsrv.nl/?url=kocowa-img.imgix.net/images/fada9c86-d4ca-464d-877e-9165da917b51.jpg
+597: 06-15 11:46:36.824 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/uBp9d5J58yzjafKiWsz7cdctmIY.jpg
+598: 06-15 11:46:36.826 D/AutofillManager(  819): view not autofillable - not passing ime action check
+599: 06-15 11:46:36.829 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w185/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg
+600: 06-15 11:46:36.831 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://img1.bhcxy.com/image/8f54fdcb7b5cec62c828c34c753f70dd.jpg
+601: 06-15 11:46:36.836 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=
+602: 06-15 11:46:36.839 I/RealImageLoader(  819): ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/gBMouxOXSMyV7FIroOh9pfaB2JA.jpg
+603: 06-15 11:46:36.843 D/DataStoreDebug(  819): Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+604: 06-15 11:46:36.843 D/DataStoreDebug(  819): getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+605: 06-15 11:46:36.843 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+606: 06-15 11:46:36.844 D/DataStoreDebug(  819): Application.getKeyClass: path=0/result_watch_state/626072622, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@6da9be5
+607: 06-15 11:46:36.844 D/DataStoreDebug(  819): getKey: path=0/result_watch_state/626072622, valueType=class java.lang.Integer, json=null
+608: 06-15 11:46:36.844 D/DataStoreDebug(  819): Application.getKeyClass: result=null
+609: 06-15 11:46:36.875 I/Choreographer(  819): Skipped 31 frames!  The application may be doing too much work on its main thread.
+610: 06-15 11:46:36.892 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up6a1b52c4c5efb7216.jpg
+611: 06-15 11:46:36.909 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up6a10c4107544b4967.jpg
+612: 06-15 11:46:36.910 I/RealImageLoader(  819): ≡ƒÆ╛ Successful (DISK) - https://stv.filesbest.xyz/static/up69fe502dc484e1375.jpg

@@ -1,3 +1,16 @@
+# Checklist for Natively Fixing SomeTVProvider on New System
+
+- [x] Modify `patch_plugin_imports.py` and `unpatch_plugin_imports.py` to skip `SomeTVProvider`
+- [x] Keep `SomeTVProvider.kt` and `SomeTVPlugin.kt` natively on `com.seoulentertainment.app` (as ours is a new system plugin)
+- [x] Override `mainPageCompat` in `SomeTVProvider.kt` instead of overriding `mainPage` directly
+- [x] Make SomeTV's `search` function dynamic using `mainUrl`
+- [x] Implement generic fallback mapping in `APIRepository.kt`
+- [x] Update `HomeViewModel.kt` to use `apiRepo.mainPage` instead of raw `api.mainPage`
+- [x] Update `TestingUtils.kt` to safely query `APIRepository.mainPage`
+- [x] Build all local plugin extensions using `build_and_copy_all_plugins.py`
+- [x] Compile and assemble the prerelease APK
+- [x] Verify KTV tab loads SomeTV correctly and cache functions cleanly
+
 this app is the forked version of the cloudstream but with different updates and goals 
     -like we are optmizing for korean dramas and insta that will server to only korean content
     - we rearranged the many layouts and added the new features which on app level not extension level 

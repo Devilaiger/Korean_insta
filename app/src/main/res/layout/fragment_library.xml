@@ -76,7 +76,7 @@
                     android:inputType="text"
                     android:nextFocusLeft="@id/nav_rail_view"
 
-                    android:nextFocusRight="@id/search_filter"
+                    android:nextFocusRight="@id/list_selector"
                     android:paddingStart="-10dp"
                     app:closeIcon="@drawable/ic_baseline_close_24"
                     app:iconifiedByDefault="false"

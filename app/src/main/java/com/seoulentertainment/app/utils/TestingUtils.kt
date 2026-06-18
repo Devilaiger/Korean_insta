@@ -71,7 +71,8 @@ object TestingUtils {
     ): TestResult {
         if (api.hasMainPage) {
             try {
-                val f = api.mainPage.first()
+                val apiRepo = com.seoulentertainment.app.ui.APIRepository(api)
+                val f = apiRepo.mainPage.first()
                 val homepage =
                     api.getMainPage(1, MainPageRequest(f.name, f.data, f.horizontalImages))
                 when {

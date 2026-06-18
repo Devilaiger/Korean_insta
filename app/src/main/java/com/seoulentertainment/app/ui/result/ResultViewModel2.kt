@@ -52,6 +52,7 @@ import com.seoulentertainment.app.TvType
 import com.seoulentertainment.app.VPNStatus
 import com.seoulentertainment.app.actions.AlwaysAskAction
 import com.seoulentertainment.app.actions.VideoClickActionHolder
+import com.seoulentertainment.app.actions.OpenInAppAction
 import com.seoulentertainment.app.amap
 import com.seoulentertainment.app.isEpisodeBased
 import com.seoulentertainment.app.isLiveStream
@@ -1227,16 +1228,15 @@ class ResultViewModel2 : ViewModel() {
     ) {
         // TODO Add skip loading here
         loadLinks(result, isVisible = true, sourceTypes, isCasting = isCasting) { links ->
-            // Could not find a better way to do this
-            //val context = SeoulEntertainmentApp.context
-            postPopup(
-                text,
-                links.links.map { txt("${it.name} ${Qualities.getStringByInt(it.quality)}") }
-                /*.amap {
-                val size =
-                    it.getVideoSize()?.let { size -> " " + formatFileSize(context, size) } ?: ""
-                txt("${it.name} ${Qualities.getStringByInt(it.quality)}$size")
-                }*/) {
+            val options = links.links.map { link ->
+                val suffix = when (link.type) {
+                    ExtractorLinkType.DASH -> " [Stream Only]"
+                    ExtractorLinkType.TORRENT, ExtractorLinkType.MAGNET -> " [Torrent - Unsupported]"
+                    else -> ""
+                }
+                txt("${link.name} ${Qualities.getStringByInt(link.quality)}$suffix")
+            }
+            postPopup(text, options) {
                 callback.invoke(links to (it ?: return@postPopup))
             }
         }
@@ -1489,9 +1489,47 @@ class ResultViewModel2 : ViewModel() {
                 val response = currentResponse ?: return
                 acquireSingleLink(
                     click.data,
-                    LOADTYPE_INAPP_DOWNLOAD,
+                    LOADTYPE_INAPP,
                     txt(R.string.episode_action_download_mirror)
                 ) { (result, index) ->
+                    val selectedLink = result.links[index]
+                    if (selectedLink.type == ExtractorLinkType.DASH ||
+                        selectedLink.type == ExtractorLinkType.MAGNET ||
+                        selectedLink.type == ExtractorLinkType.TORRENT
+                    ) {
+                        val availableActions = VideoClickActionHolder.allVideoClickActions.filter { action ->
+                            action.isDownloader &&
+                                    action.sourceTypes.contains(selectedLink.type) &&
+                                    action.shouldShowSafe(activity, null)
+                        }.map { it as OpenInAppAction }
+
+                        if (availableActions.isNotEmpty()) {
+                            val optionsText = availableActions.map { it.appName }
+                            postPopup(
+                                txt("Download not supported in-app. Select external downloader:"),
+                                optionsText
+                            ) { selectedAppIndex ->
+                                if (selectedAppIndex != null) {
+                                    val chosenAction = availableActions[selectedAppIndex]
+                                    chosenAction.runActionSafe(
+                                        activity,
+                                        click.data,
+                                        result,
+                                        index
+                                    )
+                                }
+                            }
+                        } else {
+                            val errorMsg = if (selectedLink.type == ExtractorLinkType.DASH) {
+                                "Direct download is not supported. Please install 1DM or 1DM+ to download DASH streams."
+                            } else {
+                                "Torrent download is not supported. Please install Flud or LibreTorrent to download torrents."
+                            }
+                            showToast(errorMsg, Toast.LENGTH_LONG)
+                        }
+                        return@acquireSingleLink
+                    }
+
                     DownloadQueueManager.addToQueue(
                         DownloadObjects.DownloadQueueItem(
                             click.data,
@@ -1502,7 +1540,7 @@ class ResultViewModel2 : ViewModel() {
                             response.apiName,
                             response.getId(),
                             response.url,
-                            listOf(result.links[index]),
+                            listOf(selectedLink),
                             result.subs,
                         ).toWrapper()
                     )

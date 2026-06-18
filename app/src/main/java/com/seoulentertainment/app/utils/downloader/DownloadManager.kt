@@ -822,6 +822,9 @@ object VideoDownloadManager {
                 referer = referer,
                 verify = false
             )
+            if (request.code !in 200..299) {
+                throw java.io.IOException("Server returned HTTP ${request.code}")
+            }
             val requestStream = request.body.byteStream()
 
             var read: Int
@@ -1326,6 +1329,10 @@ object VideoDownloadManager {
             )
 
             val items = M3u8Helper2.hslLazy(m3u8, selectBest = true, requireAudio = true)
+            if (items.size == 0) {
+                Log.e(TAG, "M3U8 playlist contains no segments! Link: ${link.url}")
+                return@withContext DOWNLOAD_FAILED
+            }
 
             metadata.hlsTotal = items.size
             metadata.type = DownloadType.IsDownloading

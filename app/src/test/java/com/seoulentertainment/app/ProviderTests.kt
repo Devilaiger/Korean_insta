@@ -207,7 +207,7 @@ class ProviderTests {
             .followRedirects(true)
             .followSslRedirects(true)
             .build()
-        val url = "https://sometv128.top/view/690"
+        val url = "https://sometv129.top/view/690"
         val request = Request.Builder()
             .url(url)
             .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
@@ -217,11 +217,43 @@ class ProviderTests {
                 println("SomeTV GET code: ${response.code}")
                 val html = response.body?.string() ?: ""
                 println("SomeTV GET HTML length: ${html.length}")
-                val doc = org.jsoup.Jsoup.parse(html, "https://sometv128.top/")
+                val doc = org.jsoup.Jsoup.parse(html, "https://sometv129.top/")
                 val iframe = doc.selectFirst("iframe")
                 println("SomeTV Iframe: ${iframe?.outerHtml()}")
                 val iframeSrc = iframe?.absUrl("src")
                 println("SomeTV Iframe Src: $iframeSrc")
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+
+    @Test
+    fun testSomeTVSearch() {
+        val client = OkHttpClient.Builder()
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .build()
+        val query = "붉은"
+        val url = "https://sometv129.top/search?q=${java.net.URLEncoder.encode(query, "UTF-8")}"
+        println("Requesting search URL: $url")
+        val request = Request.Builder()
+            .url(url)
+            .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+            .build()
+        try {
+            client.newCall(request).execute().use { response ->
+                println("Search Response Code: ${response.code}")
+                val html = response.body?.string() ?: ""
+                val doc = org.jsoup.Jsoup.parse(html, "https://sometv129.top/")
+                val items = doc.select("div.video-card a[href*=\"/view/\"]")
+                println("Found matching elements: ${items.size}")
+                items.forEach { el ->
+                    val href = el.absUrl("href")
+                    val title = el.selectFirst("h4")?.text()
+                    val poster = el.selectFirst("img")?.attr("src")
+                    println("Parsed item: title=$title, href=$href, poster=$poster")
+                }
             }
         } catch (e: Exception) {
             e.printStackTrace()
@@ -234,7 +266,7 @@ class ProviderTests {
             .followRedirects(true)
             .followSslRedirects(true)
             .build()
-        val url = "https://sometv128.top/view/690?source=0&vid=1"
+        val url = "https://sometv129.top/view/690?source=0&vid=1"
         try {
             val baseUrl = url.split("?")[0]
             val req1 = Request.Builder()
@@ -242,7 +274,7 @@ class ProviderTests {
                 .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
                 .build()
             val html1 = client.newCall(req1).execute().use { it.body!!.string() }
-            val doc = org.jsoup.Jsoup.parse(html1, "https://sometv128.top/")
+            val doc = org.jsoup.Jsoup.parse(html1, "https://sometv129.top/")
             val iframeSrc = doc.selectFirst("iframe")?.absUrl("src")
             println("Iframe Src: $iframeSrc")
             if (iframeSrc == null) return
@@ -250,7 +282,7 @@ class ProviderTests {
             val req2 = Request.Builder()
                 .url(iframeSrc)
                 .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0")
-                .addHeader("Referer", "https://sometv128.top/")
+                .addHeader("Referer", "https://sometv129.top/")
                 .build()
             val html2 = client.newCall(req2).execute().use { it.body!!.string() }
 

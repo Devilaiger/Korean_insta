@@ -15,6 +15,8 @@ class Aria2Package : OpenInAppAction(
     packageName = "com.gianlu.aria2android",
     intentClass = "com.gianlu.aria2android.MainActivity"
 ) {
+    override val isPlayer = false
+    override val isDownloader = true
     override val oneSource: Boolean = true
     override suspend fun putExtra(
         context: Context,

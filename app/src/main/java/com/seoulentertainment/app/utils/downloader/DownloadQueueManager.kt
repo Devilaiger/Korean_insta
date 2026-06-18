@@ -171,15 +171,18 @@ object DownloadQueueManager {
     }
 
     private fun startQueueService(context: Context?) {
+        Log.e(TAG, "startQueueService called! Context: $context, DownloadQueueService.isRunning: ${DownloadQueueService.isRunning}")
         if (context == null) {
-            Log.d(TAG, "Cannot start download queue service, null context.")
+            Log.e(TAG, "Cannot start download queue service, null context.")
             return
         }
         // Do not restart the download queue service
         if (DownloadQueueService.isRunning) {
+            Log.e(TAG, "DownloadQueueService is already running. Skipping start.")
             return
         }
         ioSafe {
+            Log.e(TAG, "Calling ContextCompat.startForegroundService...")
             val intent = DownloadQueueService.getIntent(context)
             ContextCompat.startForegroundService(context, intent)
         }
@@ -223,6 +226,7 @@ object DownloadQueueManager {
 
     /** Add a new object to the queue. Will not queue completed downloads or current downloads. */
     fun addToQueue(downloadQueueWrapper: DownloadQueueWrapper) = safe {
+        Log.e(TAG, "addToQueue called! Episode ID: ${downloadQueueWrapper.id}, title: ${downloadQueueWrapper.name}")
         val context = SeoulEntertainmentApp.context ?: return@safe
         val fileInfo = getDownloadFileInfo(context, downloadQueueWrapper.id)
         val isComplete = fileInfo != null &&
@@ -231,11 +235,16 @@ object DownloadQueueManager {
                 // If more than 98% downloaded then do not add to queue
                 (fileInfo.fileLength.toFloat() / fileInfo.totalBytes.toFloat()) > 0.98f
         // Do not queue completed files!
-        if (isComplete) return@safe
+        if (isComplete) {
+            Log.e(TAG, "Episode is already completed. Skipping add to queue.")
+            return@safe
+        }
 
         if (add(downloadQueueWrapper)) {
             setQueueStatus(downloadQueueWrapper.id, VideoDownloadManager.DownloadType.IsPending)
             startQueueService(context)
+        } else {
+            Log.e(TAG, "Failed to add to queue (might be duplicate). Queue size: ${queue.value.size}")
         }
     }
 

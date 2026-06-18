@@ -155,7 +155,33 @@ class APIRepository(val api: MainAPI) {
                         com.seoulentertainment.app.MainPageData("Japanese Shows", "${api.mainUrl}/discover/tv?api_key=98ae14df2b8d8f8f8136499daf79f0e0&with_original_language=ja")
                     )
                 }
-                else -> api.mainPage
+                else -> {
+                    try {
+                        val rawList = api.mainPage as List<*>
+                        rawList.map { item ->
+                            if (item is com.seoulentertainment.app.MainPageData) {
+                                item
+                            } else if (item != null) {
+                                val name = item.javaClass.getMethod("getName").invoke(item) as String
+                                val data = item.javaClass.getMethod("getData").invoke(item) as String
+                                val horizontalImages = try {
+                                    item.javaClass.getMethod("getHorizontalImages").invoke(item) as Boolean
+                                } catch (e1: Exception) {
+                                    try {
+                                        item.javaClass.getMethod("isHorizontalImages").invoke(item) as Boolean
+                                    } catch (e2: Exception) {
+                                        false
+                                    }
+                                }
+                                com.seoulentertainment.app.MainPageData(name, data, horizontalImages)
+                            } else {
+                                com.seoulentertainment.app.MainPageData("", "", false)
+                            }
+                        }
+                    } catch (e: Exception) {
+                        emptyList()
+                    }
+                }
             }
         }
     val hasQuickSearch = api.hasQuickSearch

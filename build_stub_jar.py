@@ -19,14 +19,34 @@ if os.path.exists(target_jar):
     except Exception as e:
         print(f"Could not remove target jar: {e}")
 
+print("Scanning compiled classes to overwrite...")
+override_paths = set()
+for class_dir, prefix in class_dirs:
+    if os.path.exists(class_dir):
+        for root, dirs, files in os.walk(class_dir):
+            for file in files:
+                if file.endswith(".class") or file.endswith(".kotlin_module"):
+                    full_path = os.path.join(root, file)
+                    rel_path = os.path.relpath(full_path, class_dir)
+                    zip_path = os.path.join(prefix, rel_path).replace(os.path.sep, "/")
+                    if zip_path.startswith("com/lagradost/cloudstream3/"):
+                        continue
+                    override_paths.add(zip_path)
+
+print(f"Found {len(override_paths)} classes to overwrite.")
+
 print("Creating merged stub jar...")
 with zipfile.ZipFile(target_jar, "w", zipfile.ZIP_DEFLATED) as out_zip:
-    # 1. Copy everything from original base jar
+    # 1. Copy everything from original base jar except overridden ones
     print(f"Copying base classes from: {base_jar}")
+    skipped_count = 0
     with zipfile.ZipFile(base_jar, "r") as in_zip:
         for info in in_zip.infolist():
-            # Skip manifest/kotlin module files from base if we want to overwrite, but copying is generally fine
+            if info.filename in override_paths:
+                skipped_count += 1
+                continue
             out_zip.writestr(info, in_zip.read(info.filename))
+    print(f"Skipped {skipped_count} overridden base classes.")
             
     # 2. Walk through our compiled class directories and insert them
     for class_dir, prefix in class_dirs:
@@ -40,8 +60,9 @@ with zipfile.ZipFile(target_jar, "w", zipfile.ZIP_DEFLATED) as out_zip:
                     full_path = os.path.join(root, file)
                     rel_path = os.path.relpath(full_path, class_dir)
                     zip_path = os.path.join(prefix, rel_path).replace(os.path.sep, "/")
-                    # Read class bytes and write to zip (overwriting if already exists)
+                    if zip_path.startswith("com/lagradost/cloudstream3/"):
+                        continue
                     with open(full_path, "rb") as f:
                         out_zip.writestr(zip_path, f.read())
 
-print("Successfully built merged stub jar!")
+print("Successfully built merged stub jar without duplicates!")

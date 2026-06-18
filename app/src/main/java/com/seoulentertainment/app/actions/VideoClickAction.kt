@@ -14,6 +14,9 @@ import com.seoulentertainment.app.MainActivity
 import com.seoulentertainment.app.R
 import com.seoulentertainment.app.actions.temp.BiglyBTPackage
 import com.seoulentertainment.app.actions.temp.CopyClipboardAction
+import com.seoulentertainment.app.actions.temp.FludPackage
+import com.seoulentertainment.app.actions.temp.IDMPackage
+import com.seoulentertainment.app.actions.temp.IDMPlusPackage
 import com.seoulentertainment.app.actions.temp.JustPlayerPackage
 import com.seoulentertainment.app.actions.temp.LibreTorrentPackage
 import com.seoulentertainment.app.actions.temp.MpvExPackage
@@ -58,6 +61,9 @@ object VideoClickActionHolder {
         FcastAction(),
         LibreTorrentPackage(),
         BiglyBTPackage(),
+        FludPackage(),
+        IDMPackage(),
+        IDMPlusPackage(),
         // forks/backup apps
         VlcNightlyPackage(),
         WebVideoCastPackage(),
@@ -106,6 +112,9 @@ abstract class VideoClickAction {
 
     /** if true, this action could be selected as default player (one press action) in settings */
     open val isPlayer: Boolean = false
+
+    /** if true, this action is a downloader (e.g. 1DM, Flud, LibreTorrent) */
+    open val isDownloader: Boolean = false
 
     /** Which type of sources this action can handle. */
     open val sourceTypes: Set<ExtractorLinkType> = ExtractorLinkType.entries.toSet()

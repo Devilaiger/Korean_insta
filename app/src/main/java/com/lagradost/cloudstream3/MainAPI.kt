@@ -16,6 +16,8 @@ import com.seoulentertainment.app.SearchQuality as HostSearchQuality
 import com.seoulentertainment.app.utils.AppUtils.toJson
 import com.seoulentertainment.app.fixUrl
 import com.seoulentertainment.app.fixUrlNull
+import com.lagradost.cloudstream3.SubtitleFile
+import com.lagradost.cloudstream3.utils.ExtractorLink
 
 data class MainPageData(
     val name: String,
@@ -94,6 +96,16 @@ abstract class MainAPI : com.seoulentertainment.app.MainAPI() {
 
     override suspend fun load(url: String): LoadResponse? {
         throw NotImplementedError()
+    }
+
+    open suspend fun loadLinks(
+        data: String,
+        isCasting: Boolean,
+        subtitleCallback: (SubtitleFile) -> Unit,
+        callback: (ExtractorLink) -> Unit,
+        compatibilityDummy: Boolean
+    ): Boolean {
+        return false
     }
 
     override suspend fun loadLinks(
