@@ -9,7 +9,6 @@ import androidx.preference.PreferenceManager
 import com.seoulentertainment.app.R
 
 object Globals {
-    var beneneCount = 0
 
     const val PHONE : Int = 0b001
     const val TV : Int = 0b010
@@ -17,9 +16,27 @@ object Globals {
     private const val INVALID = -1
     private var layoutId = INVALID
 
-    private fun Context.getLayoutInt(): Int {
-        val settingsManager = PreferenceManager.getDefaultSharedPreferences(this)
-        return settingsManager.getInt(this.getString(R.string.app_layout_key), -1)
+    private fun isEmulator(): Boolean {
+        val fingerprint = Build.FINGERPRINT ?: ""
+        val model = Build.MODEL ?: ""
+        val manufacturer = Build.MANUFACTURER ?: ""
+        val hardware = Build.HARDWARE ?: ""
+        val product = Build.PRODUCT ?: ""
+        val brand = Build.BRAND ?: ""
+        val device = Build.DEVICE ?: ""
+        return fingerprint.startsWith("generic")
+                || fingerprint.startsWith("unknown")
+                || model.contains("google_sdk")
+                || model.contains("Emulator")
+                || model.contains("Android SDK built for x86")
+                || manufacturer.contains("Genymotion")
+                || (brand.startsWith("generic") && device.startsWith("generic"))
+                || "google_sdk" == product
+                || hardware.contains("goldfish")
+                || hardware.contains("ranchu")
+                || product.contains("sdk_gphone64_arm64")
+                || product.contains("emulator")
+                || product.contains("simulator")
     }
 
     private fun Context.isAutoTv(): Boolean {
@@ -32,12 +49,19 @@ object Globals {
     }
 
     private fun Context.layoutIntCorrected(): Int {
-        return when(getLayoutInt()) {
-            -1 -> if (isAutoTv()) TV else PHONE
-            0 -> PHONE
-            1 -> TV
-            2 -> EMULATOR
-            else -> PHONE
+        return if (isAutoTv()) {
+            TV
+        } else if (isEmulator()) {
+            val config = resources.configuration
+            val isLandscape = config.orientation == Configuration.ORIENTATION_LANDSCAPE
+            val isTablet = config.smallestScreenWidthDp >= 600
+            if (isLandscape || isTablet) {
+                EMULATOR
+            } else {
+                PHONE
+            }
+        } else {
+            PHONE
         }
     }
 

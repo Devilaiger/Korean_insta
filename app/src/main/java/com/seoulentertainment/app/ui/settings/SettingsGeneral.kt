@@ -2,6 +2,7 @@ package com.seoulentertainment.app.ui.settings
 
 import android.content.Context
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
@@ -9,6 +10,8 @@ import androidx.appcompat.app.AlertDialog
 import androidx.core.content.edit
 import androidx.core.os.ConfigurationCompat
 import androidx.fragment.app.Fragment
+import androidx.preference.Preference
+import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceManager
 import com.fasterxml.jackson.annotation.JsonProperty
 import com.seoulentertainment.app.APIHolder.allProviders
@@ -28,7 +31,6 @@ import com.seoulentertainment.app.network.initClient
 import com.seoulentertainment.app.ui.BasePreferenceFragmentCompat
 import com.seoulentertainment.app.ui.settings.Globals.EMULATOR
 import com.seoulentertainment.app.ui.settings.Globals.TV
-import com.seoulentertainment.app.ui.settings.Globals.beneneCount
 import com.seoulentertainment.app.ui.settings.SettingsFragment.Companion.getPref
 import com.seoulentertainment.app.ui.settings.SettingsFragment.Companion.hideOn
 import com.seoulentertainment.app.ui.settings.SettingsFragment.Companion.setPaddingBottom
@@ -206,6 +208,88 @@ class SettingsGeneral : BasePreferenceFragmentCompat() {
             return@setOnPreferenceClickListener true
         }
 
+        getPref(R.string.app_theme_key)?.setOnPreferenceClickListener {
+            val prefNames = resources.getStringArray(R.array.themes_names).toMutableList()
+            val prefValues = resources.getStringArray(R.array.themes_names_values).toMutableList()
+            val removeIncompatible = { text: String ->
+                val toRemove = prefValues
+                    .mapIndexed { idx, s -> if (s.startsWith(text)) idx else null }
+                    .filterNotNull()
+                var offset = 0
+                toRemove.forEach { idx ->
+                    prefNames.removeAt(idx - offset)
+                    prefValues.removeAt(idx - offset)
+                    offset += 1
+                }
+            }
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) { // remove monet on android 11 and less
+                removeIncompatible("Monet")
+            }
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) { // Remove system on android 9 and less
+                removeIncompatible("System")
+            }
+
+            val currentLayout =
+                settingsManager.getString(getString(R.string.app_theme_key), prefValues.first())
+
+            activity?.showBottomDialog(
+                prefNames.toList(),
+                prefValues.indexOf(currentLayout),
+                getString(R.string.app_theme_settings),
+                true,
+                {}
+            ) {
+                try {
+                    settingsManager.edit {
+                        putString(getString(R.string.app_theme_key), prefValues[it])
+                    }
+                    activity?.recreate()
+                } catch (e: Exception) {
+                    logError(e)
+                }
+            }
+            return@setOnPreferenceClickListener true
+        }
+
+        getPref(R.string.primary_color_key)?.setOnPreferenceClickListener {
+            val prefNames = resources.getStringArray(R.array.themes_overlay_names).toMutableList()
+            val prefValues =
+                resources.getStringArray(R.array.themes_overlay_names_values).toMutableList()
+
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) { // remove monet on android 11 and less
+                val toRemove = prefValues
+                    .mapIndexed { idx, s -> if (s.startsWith("Monet")) idx else null }
+                    .filterNotNull()
+                var offset = 0
+                toRemove.forEach { idx ->
+                    prefNames.removeAt(idx - offset)
+                    prefValues.removeAt(idx - offset)
+                    offset += 1
+                }
+            }
+
+            val currentLayout =
+                settingsManager.getString(getString(R.string.primary_color_key), prefValues.first())
+
+            activity?.showDialog(
+                prefNames.toList(),
+                prefValues.indexOf(currentLayout),
+                getString(R.string.primary_color_settings),
+                true,
+                {}
+            ) {
+                try {
+                    settingsManager.edit {
+                        putString(getString(R.string.primary_color_key), prefValues[it])
+                    }
+                    activity?.recreate()
+                } catch (e: Exception) {
+                    logError(e)
+                }
+            }
+            return@setOnPreferenceClickListener true
+        }
+
         getPref(R.string.battery_optimisation_key)?.hideOn(TV or EMULATOR)?.setOnPreferenceClickListener {
             val ctx = context ?: return@setOnPreferenceClickListener false
 
@@ -359,12 +443,6 @@ class SettingsGeneral : BasePreferenceFragmentCompat() {
             return@setOnPreferenceChangeListener true
         }
 
-        getPref(R.string.download_parallel_key)?.setOnPreferenceChangeListener { _, _ ->
-            // Notify that the queue logic has been changed
-            DownloadQueueManager.forceRefreshQueue()
-            return@setOnPreferenceChangeListener true
-        }
-
         getPref(R.string.download_path_key)?.setOnPreferenceClickListener {
             val dirs = getDownloadDirs()
 
@@ -399,35 +477,55 @@ class SettingsGeneral : BasePreferenceFragmentCompat() {
         }
 
         try {
-            beneneCount =
-                settingsManager.getInt(getString(R.string.benene_count), 0)
-            getPref(R.string.benene_count)?.let { pref ->
-                pref.summary =
-                    if (beneneCount <= 0) getString(R.string.benene_count_text_none) else getString(
-                        R.string.benene_count_text
-                    ).format(
-                        beneneCount
-                    )
+            val advancedCategory = findPreference<PreferenceCategory>("pref_category_bypass")
+            val advancedPref = findPreference<Preference>("pref_advanced_key")
 
-                pref.setOnPreferenceClickListener {
-                    try {
-                        beneneCount++
-                        if (beneneCount%20 == 0) {
-                            activity?.navigate(R.id.action_navigation_settings_general_to_easterEggMonkeFragment)
+            var isUnlocked = settingsManager.getBoolean("pref_advanced_unlocked_key", false)
+            advancedCategory?.isVisible = isUnlocked
+            advancedPref?.summary = if (isUnlocked) "Unlocked" else "Locked"
+
+            advancedPref?.setOnPreferenceClickListener {
+                val ctx = context ?: return@setOnPreferenceClickListener false
+                val currentlyUnlocked = settingsManager.getBoolean("pref_advanced_unlocked_key", false)
+                if (currentlyUnlocked) {
+                    AlertDialog.Builder(ctx, R.style.AlertDialogCustom)
+                        .setTitle("Lock Advanced Options")
+                        .setMessage("Do you want to lock the advanced options again?")
+                        .setPositiveButton("Lock") { _, _ ->
+                            settingsManager.edit {
+                                putBoolean("pref_advanced_unlocked_key", false)
+                            }
+                            advancedCategory?.isVisible = false
+                            advancedPref.summary = "Locked"
+                            showToast("Advanced options locked")
                         }
-                        settingsManager.edit {
-                            putInt(
-                                getString(R.string.benene_count),
-                                beneneCount
-                            )
-                        }
-                        it.summary = getString(R.string.benene_count_text).format(beneneCount)
-                    } catch (e: Exception) {
-                        logError(e)
+                        .setNegativeButton("Cancel", null)
+                        .show()
+                } else {
+                    val input = android.widget.EditText(ctx).apply {
+                        inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
                     }
-
-                    return@setOnPreferenceClickListener true
+                    AlertDialog.Builder(ctx, R.style.AlertDialogCustom)
+                        .setTitle("Unlock Advanced Options")
+                        .setMessage("Enter developer password to unlock:")
+                        .setView(input)
+                        .setPositiveButton("Unlock") { _, _ ->
+                            val password = input.text.toString()
+                            if (password == "2026" || password == "SeoulDKD2026") {
+                                settingsManager.edit {
+                                    putBoolean("pref_advanced_unlocked_key", true)
+                                }
+                                advancedCategory?.isVisible = true
+                                advancedPref.summary = "Unlocked"
+                                showToast("Advanced options unlocked!")
+                            } else {
+                                showToast("Incorrect password!")
+                            }
+                        }
+                        .setNegativeButton("Cancel", null)
+                        .show()
                 }
+                true
             }
         } catch (e: Exception) {
             e.printStackTrace()

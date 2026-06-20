@@ -76,8 +76,7 @@ import com.seoulentertainment.app.ui.WebviewFragment
 import com.seoulentertainment.app.ui.player.SubtitleData
 import com.seoulentertainment.app.ui.result.ResultFragment
 import com.seoulentertainment.app.ui.settings.Globals
-import com.seoulentertainment.app.ui.settings.extensions.PluginsFragment
-import com.seoulentertainment.app.ui.settings.extensions.RepositoryData
+import com.seoulentertainment.app.plugins.RepositoryData
 import com.seoulentertainment.app.utils.Coroutines.ioSafe
 import com.seoulentertainment.app.utils.Coroutines.main
 import com.seoulentertainment.app.utils.DataStoreHelper.getAllResumeStateIds
@@ -561,16 +560,6 @@ object AppContextUtils {
 
         // navigate to newly added repository on pressing Open Repository
         fun openAddedRepo() {
-            if (repos.isNotEmpty()) {
-                navigate(
-                    R.id.global_to_navigation_settings_plugins,
-                    PluginsFragment.newInstance(
-                        repositoryName,
-                        repositoryURL,
-                        false,
-                    )
-                )
-            }
         }
 
         runOnUiThread {

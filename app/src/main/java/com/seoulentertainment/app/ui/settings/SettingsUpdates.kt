@@ -104,8 +104,7 @@ class SettingsUpdates : BasePreferenceFragmentCompat() {
 
         getPref(R.string.redo_setup_key)?.setOnPreferenceClickListener {
             findNavController().navigate(
-                R.id.navigation_setup_extensions,
-                com.seoulentertainment.app.ui.setup.SetupFragmentExtensions.newInstance(true)
+                R.id.navigation_setup_language
             )
             return@setOnPreferenceClickListener true
         }

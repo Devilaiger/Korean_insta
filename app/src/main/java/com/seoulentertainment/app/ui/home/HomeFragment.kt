@@ -53,6 +53,9 @@ import com.seoulentertainment.app.ui.APIRepository.Companion.noneApi
 import com.seoulentertainment.app.ui.APIRepository.Companion.randomApi
 import com.seoulentertainment.app.ui.BaseFragment
 import com.seoulentertainment.app.ui.account.AccountHelper.showAccountSelectLinear
+import com.seoulentertainment.app.ui.account.AccountHelper.showAccountEditDialog
+import com.seoulentertainment.app.utils.ImageLoader.loadImage
+import com.seoulentertainment.app.utils.UIHelper.colorFromAttribute
 import com.seoulentertainment.app.ui.account.AccountViewModel
 import com.seoulentertainment.app.ui.search.SEARCH_ACTION_LOAD
 import com.seoulentertainment.app.ui.search.SEARCH_ACTION_PLAY_FILE
@@ -779,8 +782,27 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
             //homeChangeApiLoading.setOnClickListener(apiChangeClickListener)
             //homeChangeApiLoading.setOnClickListener(apiChangeClickListener)
             homeChangeApi.setOnClickListener(apiChangeClickListener)
+            homeSearchIcon.setOnClickListener {
+                activity?.navigate(R.id.navigation_search)
+            }
             homeSwitchAccount.setOnClickListener {
                 activity?.showAccountSelectLinear()
+            }
+            homeSwitchAccount.setOnLongClickListener { view ->
+                val context = view.context ?: return@setOnLongClickListener false
+                val currentAccount = DataStoreHelper.getCurrentAccount()
+                if (currentAccount != null) {
+                    showAccountEditDialog(
+                        context = context,
+                        account = currentAccount,
+                        isNewAccount = false,
+                        accountEditCallback = { accountViewModel.handleAccountUpdate(it, context) },
+                        accountDeleteCallback = {
+                            accountViewModel.handleAccountDelete(it, context)
+                        }
+                    )
+                    true
+                } else false
             }
 
             homeMasterAdapter = HomeParentItemAdapterPreview(
@@ -1069,6 +1091,18 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                 break
             }
         }*/
+
+        observe(homeViewModel.currentAccount) { currentAccount ->
+            if (currentAccount != null) {
+                binding.homeSwitchAccount.imageTintList = null
+                binding.homeSwitchAccount.loadImage(currentAccount.image)
+            } else {
+                binding.homeSwitchAccount.imageTintList = context?.let { ctx ->
+                    android.content.res.ColorStateList.valueOf(ctx.colorFromAttribute(R.attr.textColor))
+                }
+                binding.homeSwitchAccount.setImageResource(R.drawable.ic_outline_account_circle_24)
+            }
+        }
     }
 
     private fun handleTvBackPress(helper: BackPressedCallbackHelper.CallbackHelper) {

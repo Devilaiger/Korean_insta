@@ -119,17 +119,23 @@
 
     <FrameLayout
         android:id="@+id/watch_progress_container"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center">
+        android:layout_gravity="bottom">
 
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/search_item_download_play"
-            style="@style/HomePlayUnderlayProgress"
-            />
-        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+
+        <ProgressBar
             android:id="@+id/watchProgress"
-            style="@style/HomeCircularProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:progressTint="#E50914"
+            android:progressBackgroundTint="#33FFFFFF"
             tools:progress="50" />
 
     </FrameLayout>

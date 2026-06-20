@@ -47,8 +47,6 @@ import com.seoulentertainment.app.plugins.RepositoryManager.PREBUILT_REPOSITORIE
 import com.seoulentertainment.app.plugins.RepositoryManager.downloadPluginToFile
 import com.seoulentertainment.app.plugins.RepositoryManager.getRepoPlugins
 import com.seoulentertainment.app.plugins.RepositoryManager.sha256
-import com.seoulentertainment.app.ui.settings.extensions.REPOSITORIES_KEY
-import com.seoulentertainment.app.ui.settings.extensions.RepositoryData
 import com.seoulentertainment.app.utils.AppContextUtils.getApiProviderLangSettings
 import com.seoulentertainment.app.utils.AppUtils.parseJson
 import com.seoulentertainment.app.utils.Coroutines.main

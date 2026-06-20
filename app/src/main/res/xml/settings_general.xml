@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_category_looks">
+        <Preference
+            android:icon="@drawable/ic_baseline_color_lens_24"
+            android:key="@string/primary_color_key"
+            android:title="@string/primary_color_settings" />
+        <Preference
+            android:icon="@drawable/ic_baseline_color_lens_24"
+            android:key="@string/app_theme_key"
+            android:title="@string/app_theme_settings" />
+    </PreferenceCategory>
+
     <Preference
         android:icon="@drawable/ic_baseline_language_24"
         android:key="@string/locale_key"
@@ -12,10 +24,9 @@
         android:title="@string/legal_notice" />
 
     <Preference
-        android:icon="@drawable/benene"
-        android:key="@string/benene_count"
-        android:title="@string/benene"
-        app:summary="@string/benene_des" />
+        android:icon="@drawable/ic_baseline_construction_24"
+        android:key="pref_advanced_key"
+        android:title="Advanced options" />
 
     <PreferenceCategory android:title="@string/title_downloads">
 
@@ -24,30 +35,6 @@
             android:key="@string/download_path_key"
             android:title="@string/download_path_pref" />
 
-        <SeekBarPreference
-            android:defaultValue="3"
-            android:icon="@drawable/arrow_or_edge_24px"
-            android:key="@string/download_parallel_key"
-            android:max="10"
-            android:summary="@string/download_parallel_settings_des"
-            android:title="@string/parallel_downloads"
-            app:adjustable="true"
-            app:min="1"
-            app:seekBarIncrement="1"
-            app:showSeekBarValue="true" />
-
-        <SeekBarPreference
-            android:defaultValue="3"
-            android:icon="@drawable/arrow_and_edge_24px"
-            android:key="@string/download_concurrent_key"
-            android:max="10"
-            android:summary="@string/concurrent_connections_settings_des"
-            android:title="@string/concurrent_connections"
-            app:adjustable="true"
-            app:min="1"
-            app:seekBarIncrement="1"
-            app:showSeekBarValue="true" />
-
         <Preference
             android:icon="@drawable/ic_battery"
             android:key="@string/battery_optimisation_key"
@@ -55,7 +42,9 @@
 
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/pref_category_bypass">
+    <PreferenceCategory
+        android:key="pref_category_bypass"
+        android:title="@string/pref_category_bypass">
 
         <Preference
             android:icon="@drawable/ic_baseline_add_24"
@@ -81,37 +70,12 @@
     <PreferenceCategory android:title="@string/pref_category_links">
 
         <Preference
-            android:icon="@drawable/ic_github_logo"
-            android:title="@string/github"
-            app:summary="https://github.com/seoulentertainment/seoulentertainment">
+            android:icon="@drawable/ic_telegram"
+            android:title="Join Telegram"
+            app:summary="https://t.me/Seoul_Entertainment_DKD">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://github.com/seoulentertainment/seoulentertainment" />
-        </Preference>
-
-        <Preference
-            android:icon="@drawable/quick_novel_icon"
-            android:title="@string/lightnovel"
-            app:summary="https://github.com/LagradOst/QuickNovel">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://github.com/LagradOst/QuickNovel" />
-        </Preference>
-        <Preference
-            android:icon="@drawable/ic_baseline_discord_24"
-            android:title="@string/discord"
-            app:summary="https://discord.gg/5Hus6fM">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://discord.gg/5Hus6fM" />
-        </Preference>
-        <Preference
-            android:icon="@drawable/baseline_description_24"
-            android:title="@string/cs3wiki"
-            app:summary="https://seoulentertainment.miraheze.org/">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://seoulentertainment.miraheze.org/" />
+                android:data="https://t.me/Seoul_Entertainment_DKD" />
         </Preference>
 
     </PreferenceCategory>

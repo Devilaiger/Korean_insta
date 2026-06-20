@@ -261,13 +261,23 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
             val sStyle = CustomDecoder.style
             val binding = playerBinding ?: return@post
 
-            val move = if (isShowing) minOf(
-                // We do not want to drag down subtitles if the subtitle elevation is large
-                -sStyle.elevation.toPx,
-                // The lib uses Invisible instead of Gone for no reason
-                binding.previewFrameLayout.height - binding.bottomPlayerBar.height
-            ) else -sStyle.elevation.toPx
-            ObjectAnimator.ofFloat(sView, "translationY", move.toFloat()).apply {
+            val move = if (isShowing) {
+                val baseElevation = sStyle.elevation.toPx
+                val bottomBarHeight = binding.bottomPlayerBar.height
+                -maxOf(baseElevation, bottomBarHeight)
+            } else {
+                -sStyle.elevation.toPx
+            }
+
+            var targetMove = move.toFloat()
+            val parentHeight = (sView.parent as? View)?.height ?: 0
+            if (parentHeight > 0) {
+                val padding = (60 * sView.resources.displayMetrics.density).toInt()
+                val maxUpward = (parentHeight - padding).toFloat().coerceAtLeast(0f)
+                targetMove = -minOf(Math.abs(targetMove), maxUpward)
+            }
+
+            ObjectAnimator.ofFloat(sView, "translationY", targetMove).apply {
                 duration = 200
                 start()
             }
@@ -769,6 +779,7 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
             playerPausePlayHolderHolder.isGone =
                 isGone || currentPlayerStatus == CSPlayerLoading.IsBuffering
             playerTopHolder.isGone = isGone
+            playerQuickSettingsButton.isClickable = !isGone
             val showPlayerEpisodes = !isGone && isThereEpisodes()
             playerEpisodesButtonRoot.isVisible = showPlayerEpisodes
             playerEpisodesButton.isVisible = showPlayerEpisodes
@@ -1247,6 +1258,20 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
 
             playerSubtitleOffsetBtt.setOnClickListener {
                 showSubtitleOffsetDialog()
+            }
+
+            playerQuickSettingsButton.setOnClickListener {
+                if (!isShowing) return@setOnClickListener
+                activity?.let { act ->
+                    playerHostView?.let { phv ->
+                        val dialog = PlayerQuickSettingsDialog(act, phv)
+                        phv.cancelAutoHide()
+                        dialog.setOnDismissListener {
+                            phv.scheduleAutoHide()
+                        }
+                        dialog.show()
+                    }
+                }
             }
 
             playerGoBack.setOnClickListener {

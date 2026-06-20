@@ -322,6 +322,11 @@ class PlayerView @JvmOverloads constructor(
                 })
                 progressBar.attachPreviewView(previewFrameLayout)
                 progressBar.setPreviewLoader { currentPosition, max ->
+                    val sm = PreferenceManager.getDefaultSharedPreferences(context)
+                    if (!sm.getBoolean(context.getString(R.string.preview_seekbar_key), true)) {
+                        previewImageView.isGone = true
+                        return@setPreviewLoader
+                    }
                     val cs3 = player as? SeoulEntertainmentIPlayer ?: return@setPreviewLoader
                     val bitmap = cs3.getPreview(currentPosition.toFloat().div(max.toFloat()))
                     previewImageView.isGone = bitmap == null

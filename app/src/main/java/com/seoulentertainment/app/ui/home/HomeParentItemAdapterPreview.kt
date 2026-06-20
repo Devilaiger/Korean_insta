@@ -156,11 +156,7 @@ class HomeParentItemAdapterPreview(
             }
         }
 
-        val previewAdapter = HomeScrollAdapter { view, position, item ->
-            viewModel.click(
-                LoadClickCallback(0, view, position, item)
-            )
-        }
+        private val previewAdapter: HomeScrollAdapter
 
         private val resumeAdapter = ResumeItemAdapter(
             nextFocusUp = itemView.nextFocusUpId,
@@ -539,9 +535,40 @@ class HomeParentItemAdapterPreview(
         fun bind() = Unit
 
         init {
+            previewAdapter = HomeScrollAdapter { view, position, item, action ->
+                if (action == 3) {
+                    val id = item.getId()
+                    view.context.getActivity()?.showBottomDialog(
+                        WatchType.entries
+                            .map { view.context.getString(it.stringRes) }
+                            .toList(),
+                        DataStoreHelper.getResultWatchState(id).ordinal,
+                        view.context.getString(R.string.action_add_to_bookmarks),
+                        showApply = false,
+                        {}) { index ->
+                        val newValue = WatchType.entries[index]
+
+                        ResultViewModel2().updateWatchStatus(
+                            newValue,
+                            view.context,
+                            item
+                        ) { statusChanged: Boolean ->
+                            if (!statusChanged) return@updateWatchStatus
+
+                            previewAdapter.notifyItemChanged(position)
+                        }
+                    }
+                } else {
+                    viewModel.click(
+                        LoadClickCallback(action, view, position, item)
+                    )
+                }
+            }
+
             previewViewpager.setPageTransformer(HomeScrollTransformer())
 
             previewViewpager.adapter = previewAdapter
+            resumeAdapter.isHorizontal = true
             resumeRecyclerView.adapter = resumeAdapter
             bookmarkRecyclerView.setRecycledViewPool(HomeChildItemAdapter.sharedPool)
             bookmarkRecyclerView.adapter = bookmarkAdapter
@@ -731,7 +758,7 @@ class HomeParentItemAdapterPreview(
                     previewViewpager.setCurrentItem(0, false)
                     previewViewpager.isVisible = false
                     previewViewpagerText.isVisible = false
-                    alternativeAccountPadding?.isVisible = true
+                    alternativeAccountPadding?.isVisible = false
                     (binding as? FragmentHomeHeadTvBinding)?.apply {
                         homePreviewInfoBtt.isVisible = false
                     }

@@ -114,59 +114,7 @@
             app:argType="boolean" />
     </action>
 
-    <action
-        android:id="@+id/global_to_navigation_settings_plugins"
-        app:destination="@id/navigation_settings_plugins"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim">
-        <argument
-            android:name="name"
-            android:defaultValue="@null"
-            app:argType="string" />
-        <argument
-            android:name="url"
-            android:defaultValue="@null"
-            app:argType="string" />
-        <argument
-            android:name="isLocal"
-            android:defaultValue="false"
-            app:argType="boolean" />
-    </action>
 
-    <fragment
-        android:id="@+id/navigation_settings_player"
-        android:name="com.seoulentertainment.app.ui.settings.SettingsPlayer"
-        android:label="@string/title_settings"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim">
-        <action
-            android:id="@+id/action_navigation_settings_player_to_navigation_subtitles"
-            app:destination="@id/navigation_subtitles"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim" />
-        <action
-            android:id="@+id/action_navigation_settings_player_to_navigation_chrome_subtitles"
-            app:destination="@id/navigation_chrome_subtitles"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim" />
-    </fragment>
-
-    <fragment
-        android:id="@+id/navigation_settings_ui"
-        android:name="com.seoulentertainment.app.ui.settings.SettingsUI"
-        android:label="@string/title_settings"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
 
     <fragment
         android:id="@+id/navigation_library"
@@ -185,55 +133,9 @@
         app:exitAnim="@anim/exit_anim"
         app:popEnterAnim="@anim/enter_anim"
         app:popExitAnim="@anim/exit_anim">
-        <action
-            android:id="@+id/action_navigation_settings_general_to_easterEggMonkeFragment"
-            app:destination="@id/easterEggMonkeFragment"
-            app:enterAnim="@anim/go_right"
-            app:exitAnim="@anim/go_left"
-            app:popEnterAnim="@anim/go_right"
-            app:popExitAnim="@anim/go_left" />
     </fragment>
 
-    <fragment
-        android:id="@+id/navigation_settings_extensions"
-        android:name="com.seoulentertainment.app.ui.settings.extensions.ExtensionsFragment"
-        android:label="@string/title_settings"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim"
-        tools:layout="@layout/fragment_extensions">
-        <action
-            android:id="@+id/navigation_settings_extensions_to_navigation_settings_plugins"
-            app:destination="@id/navigation_settings_plugins"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim">
-            <argument
-                android:name="name"
-                android:defaultValue="@null"
-                app:argType="string" />
-            <argument
-                android:name="url"
-                android:defaultValue="@null"
-                app:argType="string" />
-            <argument
-                android:name="isLocal"
-                android:defaultValue="false"
-                app:argType="boolean" />
-        </action>
-    </fragment>
 
-    <fragment
-        android:id="@+id/navigation_settings_plugins"
-        android:name="com.seoulentertainment.app.ui.settings.extensions.PluginsFragment"
-        android:label="@string/title_settings"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim"
-        tools:layout="@layout/fragment_plugins" />
 
     <fragment
         android:id="@+id/navigation_webview"
@@ -244,15 +146,6 @@
         app:popEnterAnim="@anim/enter_anim"
         app:popExitAnim="@anim/exit_anim"
         tools:layout="@layout/fragment_webview" />
-
-    <fragment
-        android:id="@+id/navigation_settings_providers"
-        android:name="com.seoulentertainment.app.ui.settings.SettingsProviders"
-        android:label="@string/title_settings"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
 
     <fragment
         android:id="@+id/navigation_settings_updates"
@@ -365,27 +258,6 @@
         app:popExitAnim="@anim/exit_anim"
         tools:layout="@layout/main_settings" />
     <action
-        android:id="@+id/action_navigation_global_to_navigation_settings_ui"
-        app:destination="@id/navigation_settings_ui"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
-    <action
-        android:id="@+id/action_navigation_global_to_navigation_settings_providers"
-        app:destination="@id/navigation_settings_providers"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
-    <action
-        android:id="@+id/action_navigation_global_to_navigation_settings_player"
-        app:destination="@id/navigation_settings_player"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
-    <action
         android:id="@+id/action_navigation_global_to_navigation_settings_updates"
         app:destination="@id/navigation_settings_updates"
         app:enterAnim="@anim/enter_anim"
@@ -402,13 +274,6 @@
     <action
         android:id="@+id/action_navigation_global_to_navigation_settings_general"
         app:destination="@id/navigation_settings_general"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim" />
-    <action
-        android:id="@+id/action_navigation_global_to_navigation_settings_extensions"
-        app:destination="@id/navigation_settings_extensions"
         app:enterAnim="@anim/enter_anim"
         app:exitAnim="@anim/exit_anim"
         app:popEnterAnim="@anim/enter_anim"
@@ -605,43 +470,6 @@
             app:popExitAnim="@anim/exit_anim" />
     </fragment>
 
-    <action
-        android:id="@+id/action_navigation_global_to_navigation_setup_extensions"
-        app:destination="@id/navigation_setup_extensions"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim">
-        <argument
-            android:name="isSetup"
-            android:defaultValue="false"
-            app:argType="boolean" />
-    </action>
-
-    <fragment
-        android:id="@+id/navigation_setup_extensions"
-        android:name="com.seoulentertainment.app.ui.setup.SetupFragmentExtensions"
-        android:layout_height="match_parent"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim"
-        tools:layout="@layout/fragment_setup_extensions">
-        <action
-            android:id="@+id/action_navigation_setup_extensions_to_navigation_setup_provider_languages"
-            app:destination="@id/navigation_setup_provider_languages"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim" />
-        <action
-            android:id="@+id/action_navigation_setup_extensions_to_navigation_setup_media"
-            app:destination="@id/navigation_setup_media"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim" />
-    </fragment>
 
     <fragment
         android:id="@+id/navigation_setup_provider_languages"
@@ -670,24 +498,7 @@
         app:popEnterAnim="@anim/enter_anim"
         app:popExitAnim="@anim/exit_anim"
         tools:layout="@layout/fragment_setup_media">
-        <action
-            android:id="@+id/navigation_setup_media_to_navigation_setup_layout"
-            app:destination="@id/navigation_setup_layout"
-            app:enterAnim="@anim/enter_anim"
-            app:exitAnim="@anim/exit_anim"
-            app:popEnterAnim="@anim/enter_anim"
-            app:popExitAnim="@anim/exit_anim" />
     </fragment>
-
-    <fragment
-        android:id="@+id/navigation_setup_layout"
-        android:name="com.seoulentertainment.app.ui.setup.SetupFragmentLayout"
-        android:layout_height="match_parent"
-        app:enterAnim="@anim/enter_anim"
-        app:exitAnim="@anim/exit_anim"
-        app:popEnterAnim="@anim/enter_anim"
-        app:popExitAnim="@anim/exit_anim"
-        tools:layout="@layout/fragment_setup_media" />
 
     <activity
         android:id="@+id/accountSelectActivity"
@@ -695,9 +506,5 @@
         android:label="AccountSelectActivity"
         tools:layout="@layout/activity_account_select" />
 
-    <fragment
-        android:id="@+id/easterEggMonkeFragment"
-        android:name="com.seoulentertainment.app.ui.EasterEggMonkeFragment"
-        android:label="EasterEggMonkeFragment"
-        tools:layout="@layout/fragment_easter_egg_monke" />
+
 </navigation>

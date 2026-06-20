@@ -2,6 +2,8 @@ package com.seoulentertainment.app.ui.player
 
 import android.util.Log
 import android.util.TypedValue
+import android.content.res.Resources
+import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
 import androidx.annotation.OptIn
@@ -128,8 +130,33 @@ class PlayerSubtitleHelper {
 
     fun setSubStyle(style: SaveCaptionStyle) {
         Log.i(TAG, "SET STYLE = $style")
-        subtitleView?.translationY = -style.elevation.toPx.toFloat()
-        setSubtitleViewStyle(subtitleView, style, true)
+        val sView = subtitleView
+        if (sView != null) {
+            val translationX = style.horizontalOffset.toPx.toFloat()
+            sView.translationX = translationX
+            
+            // Apply cap to vertical elevation translation
+            val translationY = -style.elevation.toPx.toFloat()
+            applyTranslation(sView, translationY)
+            
+            sView.post {
+                applyTranslation(sView, translationY)
+            }
+        }
+        setSubtitleViewStyle(subtitleView, style, false)
+    }
+
+    private fun applyTranslation(view: View, translationY: Float) {
+        val parent = view.parent as? View
+        val parentHeight = parent?.height ?: 0
+        if (parentHeight > 0) {
+            // Keep at least 60dp padding from the top edge (enough for subtitle height and top margin)
+            val padding = (60 * Resources.getSystem().displayMetrics.density).toInt()
+            val maxUpward = (parentHeight - padding).toFloat().coerceAtLeast(0f)
+            view.translationY = -minOf(Math.abs(translationY), maxUpward)
+        } else {
+            view.translationY = translationY
+        }
     }
 
     fun initSubtitles(subView: SubtitleView?, subHolder: FrameLayout?, style: SaveCaptionStyle?) {

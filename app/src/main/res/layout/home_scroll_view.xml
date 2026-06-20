@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:background="?attr/primaryGrayBackground"
@@ -33,7 +34,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal|bottom"
-        android:layout_marginBottom="100dp"
+        android:layout_marginBottom="40dp"
         android:orientation="vertical">
 
         <ImageView
@@ -52,32 +53,151 @@
             android:layout_gravity="center_horizontal"
             android:gravity="center"
             android:paddingHorizontal="30dp"
-            android:paddingBottom="10dp"
+            android:paddingBottom="8dp"
             android:textColor="?attr/white"
             android:textSize="17sp"
             android:textStyle="bold"
             tools:text="The Perfect Run" />
-        <!--<TextView
-            android:paddingStart="30dp"
-            android:paddingEnd="30dp"
-            android:id="@+id/home_season_tags"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center"
-            android:textColor="@color/white"
-            android:textSize="14sp"
-            tools:text="5 seasons 50 episodes" />-->
+
         <TextView
             android:id="@+id/home_scroll_preview_tags"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center_horizontal"
             android:gravity="center"
-            android:paddingStart="30dp"
-            android:paddingEnd="30dp"
+            android:paddingHorizontal="30dp"
             android:textColor="?attr/white"
-            android:textSize="14sp"
+            android:textSize="13sp"
             tools:text="Hello • World • Tags" />
+
+        <!-- Metadata and Badges Row -->
+        <LinearLayout
+            android:id="@+id/home_scroll_preview_metadata_holder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:paddingHorizontal="30dp">
+
+            <TextView
+                android:id="@+id/home_scroll_preview_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rating_bg_color"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:layout_marginEnd="8dp"
+                android:textSize="11sp"
+                tools:text="8.5" />
+
+            <TextView
+                android:id="@+id/home_scroll_preview_year"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray_200"
+                android:layout_marginEnd="8dp"
+                android:textSize="12sp"
+                tools:text="2021" />
+
+            <TextView
+                android:id="@+id/home_scroll_preview_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray_200"
+                android:layout_marginEnd="8dp"
+                android:textSize="12sp"
+                tools:text="120m" />
+
+            <TextView
+                android:id="@+id/home_scroll_preview_dub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_color_both"
+                android:text="DUB"
+                android:textColor="?attr/textColor"
+                android:textStyle="bold"
+                android:textSize="10sp"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="1dp"
+                android:layout_marginEnd="4dp"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/home_scroll_preview_uhd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_color_both"
+                android:text="4K UHD"
+                android:textColor="?attr/textColor"
+                android:textStyle="bold"
+                android:textSize="10sp"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="1dp"
+                android:layout_marginEnd="4dp"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/home_scroll_preview_hdr"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_color_both"
+                android:text="HDR"
+                android:textColor="?attr/textColor"
+                android:textStyle="bold"
+                android:textSize="10sp"
+                android:paddingHorizontal="4dp"
+                android:paddingVertical="1dp"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+        </LinearLayout>
+
+        <!-- Play Now and Watch Later Action Buttons Row -->
+        <LinearLayout
+            android:id="@+id/home_scroll_preview_buttons_holder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:paddingHorizontal="30dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/home_scroll_play_button"
+                style="@style/NiceButton"
+                android:layout_width="140dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="12dp"
+                android:text="@string/home_play"
+                android:textColor="@color/white"
+                app:backgroundTint="#E50914"
+                app:icon="@drawable/ic_baseline_play_arrow_24"
+                app:iconTint="@color/white"
+                app:iconGravity="textStart"
+                app:cornerRadius="6dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/home_scroll_bookmark_button"
+                style="@style/NiceButton"
+                android:layout_width="140dp"
+                android:layout_height="44dp"
+                android:text="@string/type_none"
+                android:textColor="@color/white"
+                app:backgroundTint="#201F1F"
+                app:icon="@drawable/ic_baseline_add_24"
+                app:iconTint="@color/white"
+                app:iconGravity="textStart"
+                app:cornerRadius="6dp" />
+
+        </LinearLayout>
+
     </LinearLayout>
 
 </FrameLayout>

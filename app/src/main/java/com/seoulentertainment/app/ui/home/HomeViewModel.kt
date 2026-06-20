@@ -502,13 +502,162 @@ class HomeViewModel : ViewModel() {
         )
     }
 
+    private val CACHE_VERSION = 100
+
+    private fun writeSearchResponse(dos: java.io.DataOutputStream, item: SearchResponse) {
+        dos.writeUTF(item.name)
+        dos.writeUTF(item.url)
+        dos.writeUTF(item.apiName)
+        
+        val typeName = getCardTypeName(item)
+        dos.writeBoolean(typeName != null)
+        if (typeName != null) dos.writeUTF(typeName)
+        
+        val posterUrl = item.posterUrl
+        dos.writeBoolean(posterUrl != null)
+        if (posterUrl != null) dos.writeUTF(posterUrl)
+        
+        val id = item.id
+        dos.writeBoolean(id != null)
+        if (id != null) dos.writeInt(id)
+        
+        val qualName = getCardQualityName(item)
+        dos.writeBoolean(qualName != null)
+        if (qualName != null) dos.writeUTF(qualName)
+        
+        val scoreVal = getCardScoreValue(item)
+        dos.writeBoolean(scoreVal != null)
+        if (scoreVal != null) dos.writeDouble(scoreVal)
+    }
+
+    private fun readSearchResponse(dis: java.io.DataInputStream): SearchResponse {
+        val itemName = dis.readUTF()
+        val itemUrl = dis.readUTF()
+        val itemApiName = dis.readUTF()
+        
+        val hasTypeName = dis.readBoolean()
+        val typeName = if (hasTypeName) dis.readUTF() else null
+        
+        val hasPosterUrl = dis.readBoolean()
+        val posterUrl = if (hasPosterUrl) dis.readUTF() else null
+        
+        val hasId = dis.readBoolean()
+        val id = if (hasId) dis.readInt() else null
+        
+        val hasQualName = dis.readBoolean()
+        val qualName = if (hasQualName) dis.readUTF() else null
+        
+        val hasScoreVal = dis.readBoolean()
+        val scoreVal = if (hasScoreVal) dis.readDouble() else null
+        
+        return toSearchResponse(
+            name = itemName,
+            url = itemUrl,
+            apiName = itemApiName,
+            typeName = typeName,
+            posterUrl = posterUrl,
+            id = id,
+            qualityName = qualName,
+            scoreValue = scoreVal
+        )
+    }
+
+    private fun writeLoadResponse(dos: java.io.DataOutputStream, item: LoadResponse) {
+        dos.writeUTF(item.name)
+        dos.writeUTF(item.url)
+        dos.writeUTF(item.apiName)
+        dos.writeUTF(item.type.name)
+        
+        val posterUrl = item.posterUrl
+        dos.writeBoolean(posterUrl != null)
+        if (posterUrl != null) dos.writeUTF(posterUrl)
+        
+        val year = item.year
+        dos.writeBoolean(year != null)
+        if (year != null) dos.writeInt(year)
+        
+        val plot = item.plot
+        dos.writeBoolean(plot != null)
+        if (plot != null) dos.writeUTF(plot)
+        
+        val scoreVal = item.score?.toDouble()
+        dos.writeBoolean(scoreVal != null)
+        if (scoreVal != null) dos.writeDouble(scoreVal)
+        
+        val tags = item.tags
+        dos.writeBoolean(tags != null)
+        if (tags != null) {
+            dos.writeInt(tags.size)
+            for (t in tags) {
+                dos.writeUTF(t)
+            }
+        }
+        
+        val duration = item.duration
+        dos.writeBoolean(duration != null)
+        if (duration != null) dos.writeInt(duration)
+        
+        val backgroundPosterUrl = item.backgroundPosterUrl
+        dos.writeBoolean(backgroundPosterUrl != null)
+        if (backgroundPosterUrl != null) dos.writeUTF(backgroundPosterUrl)
+        
+        val logoUrl = item.logoUrl
+        dos.writeBoolean(logoUrl != null)
+        if (logoUrl != null) dos.writeUTF(logoUrl)
+    }
+
+    private fun readLoadResponse(dis: java.io.DataInputStream): LoadResponse {
+        val name = dis.readUTF()
+        val url = dis.readUTF()
+        val apiName = dis.readUTF()
+        val typeStr = dis.readUTF()
+        val type = try { com.seoulentertainment.app.TvType.valueOf(typeStr) } catch(e: Exception) { com.seoulentertainment.app.TvType.Movie }
+        
+        val posterUrl = if (dis.readBoolean()) dis.readUTF() else null
+        val year = if (dis.readBoolean()) dis.readInt() else null
+        val plot = if (dis.readBoolean()) dis.readUTF() else null
+        val scoreVal = if (dis.readBoolean()) dis.readDouble() else null
+        val scoreObj = scoreVal?.let { Score.from(it, 10) }
+        
+        val tags = if (dis.readBoolean()) {
+            val size = dis.readInt()
+            val list = ArrayList<String>(size)
+            for (i in 0 until size) {
+                list.add(dis.readUTF())
+            }
+            list
+        } else null
+        
+        val duration = if (dis.readBoolean()) dis.readInt() else null
+        val backgroundPosterUrl = if (dis.readBoolean()) dis.readUTF() else null
+        val logoUrl = if (dis.readBoolean()) dis.readUTF() else null
+        
+        return com.lagradost.cloudstream3.MovieLoadResponse(
+            name = name,
+            url = url,
+            apiName = apiName,
+            type = type,
+            dataUrl = url,
+            posterUrl = posterUrl,
+            year = year,
+            plot = plot,
+            score = scoreObj,
+            tags = tags,
+            duration = duration,
+            backgroundPosterUrl = backgroundPosterUrl,
+            logoUrl = logoUrl
+        )
+    }
+
     private fun saveTabCache(tabIndex: Int, expandable: Map<String, ExpandableHomepageList>) {
         val ctx = context ?: return
-        val file = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin")
+        val tempFile = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin.tmp")
+        val targetFile = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin")
         try {
-            java.io.FileOutputStream(file).use { fos ->
+            java.io.FileOutputStream(tempFile).use { fos ->
                 java.io.BufferedOutputStream(fos).use { bos ->
                     java.io.DataOutputStream(bos).use { dos ->
+                        dos.writeInt(CACHE_VERSION)
                         dos.writeInt(tabIndex)
                         dos.writeInt(expandable.size)
                         for ((key, value) in expandable) {
@@ -521,47 +670,43 @@ class HomeViewModel : ViewModel() {
                             dos.writeBoolean(list.isHorizontalImages)
                             dos.writeInt(list.list.size)
                             for (item in list.list) {
-                                dos.writeUTF(item.name)
-                                dos.writeUTF(item.url)
-                                dos.writeUTF(item.apiName)
-                                
-                                val typeName = getCardTypeName(item)
-                                dos.writeBoolean(typeName != null)
-                                if (typeName != null) dos.writeUTF(typeName)
-                                
-                                val posterUrl = item.posterUrl
-                                dos.writeBoolean(posterUrl != null)
-                                if (posterUrl != null) dos.writeUTF(posterUrl)
-                                
-                                val id = item.id
-                                dos.writeBoolean(id != null)
-                                if (id != null) dos.writeInt(id)
-                                
-                                val qualName = getCardQualityName(item)
-                                dos.writeBoolean(qualName != null)
-                                if (qualName != null) dos.writeUTF(qualName)
-                                
-                                val scoreVal = getCardScoreValue(item)
-                                dos.writeBoolean(scoreVal != null)
-                                if (scoreVal != null) dos.writeDouble(scoreVal)
+                                writeSearchResponse(dos, item)
                             }
+                        }
+                        
+                        val state = tabStates.getOrNull(tabIndex)
+                        val previews = state?.previewResponses ?: emptyList()
+                        dos.writeInt(previews.size)
+                        for (item in previews) {
+                            writeLoadResponse(dos, item)
+                        }
+                        
+                        val shuffled = state?.currentShuffledList ?: emptyList()
+                        dos.writeInt(shuffled.size)
+                        for (item in shuffled) {
+                            writeSearchResponse(dos, item)
                         }
                     }
                 }
             }
+            tempFile.renameTo(targetFile)
         } catch (e: Exception) {
             logError(e)
+            try { tempFile.delete() } catch (_: Exception) {}
         }
     }
 
     private fun loadTabCache(tabIndex: Int): Map<String, ExpandableHomepageList>? {
         val ctx = context ?: return null
+        val state = tabStates.getOrNull(tabIndex) ?: return null
         val file = ctx.filesDir.resolve("home_tab_cache_$tabIndex.bin")
         if (!file.exists()) return null
         return try {
             java.io.FileInputStream(file).use { fis ->
                 java.io.BufferedInputStream(fis).use { bis ->
                     java.io.DataInputStream(bis).use { dis ->
+                        val readVersion = dis.readInt()
+                        if (readVersion != CACHE_VERSION) return null
                         val readTabIdx = dis.readInt()
                         if (readTabIdx != tabIndex) return null
                         val mapSize = dis.readInt()
@@ -576,35 +721,7 @@ class HomeViewModel : ViewModel() {
                             val listSize = dis.readInt()
                             val list = java.util.concurrent.CopyOnWriteArrayList<SearchResponse>()
                             for (j in 0 until listSize) {
-                                val itemName = dis.readUTF()
-                                val itemUrl = dis.readUTF()
-                                val itemApiName = dis.readUTF()
-                                
-                                val hasTypeName = dis.readBoolean()
-                                val typeName = if (hasTypeName) dis.readUTF() else null
-                                
-                                val hasPosterUrl = dis.readBoolean()
-                                val posterUrl = if (hasPosterUrl) dis.readUTF() else null
-                                
-                                val hasId = dis.readBoolean()
-                                val id = if (hasId) dis.readInt() else null
-                                
-                                val hasQualName = dis.readBoolean()
-                                val qualName = if (hasQualName) dis.readUTF() else null
-                                
-                                val hasScoreVal = dis.readBoolean()
-                                val scoreVal = if (hasScoreVal) dis.readDouble() else null
-                                
-                                val searchResponse = toSearchResponse(
-                                    name = itemName,
-                                    url = itemUrl,
-                                    apiName = itemApiName,
-                                    typeName = typeName,
-                                    posterUrl = posterUrl,
-                                    id = id,
-                                    qualityName = qualName,
-                                    scoreValue = scoreVal
-                                )
+                                val searchResponse = readSearchResponse(dis)
                                 list.add(searchResponse)
                             }
                             map[key] = ExpandableHomepageList(
@@ -613,6 +730,24 @@ class HomeViewModel : ViewModel() {
                                 hasNext = hasNext
                             )
                         }
+                        
+                        val previewsSize = dis.readInt()
+                        val previews = ArrayList<LoadResponse>(previewsSize)
+                        for (i in 0 until previewsSize) {
+                            previews.add(readLoadResponse(dis))
+                        }
+                        state.previewResponses.clear()
+                        state.previewResponses.addAll(previews)
+                        state.previewResponsesAdded.clear()
+                        state.previewResponsesAdded.addAll(previews.map { it.url })
+                        
+                        val shuffledSize = dis.readInt()
+                        val shuffled = ArrayList<SearchResponse>(shuffledSize)
+                        for (i in 0 until shuffledSize) {
+                            shuffled.add(readSearchResponse(dis))
+                        }
+                        state.currentShuffledList = shuffled
+                        
                         map
                     }
                 }
@@ -657,6 +792,10 @@ class HomeViewModel : ViewModel() {
                         state.expandable.clear()
                         state.expandable.putAll(cachedData)
                         _page.postValue(Resource.Success(state.expandable))
+                        if (state.previewResponses.isNotEmpty()) {
+                            _preview.postValue(Resource.Success((state.previewResponsesAdded.size < state.currentShuffledList.size) to state.previewResponses))
+                        }
+                        _randomItems.postValue(state.currentShuffledList)
                     } else {
                         _page.postValue(Resource.Loading())
                         _preview.postValue(Resource.Loading())
@@ -664,8 +803,8 @@ class HomeViewModel : ViewModel() {
                 }
             }
 
-            // Always fetch latest from network in the background to update the cache/UI if TTL has expired or banner is empty
-            val shouldRefresh = (System.currentTimeMillis() - state.lastRefreshTime > 300000L || state.expandable.isEmpty() || state.previewResponses.isEmpty()) && !state.isLoading
+            // Always fetch latest from network in the background to update the cache/UI if TTL has expired
+            val shouldRefresh = (System.currentTimeMillis() - state.lastRefreshTime > 300000L || state.expandable.isEmpty()) && !state.isLoading
             if (shouldRefresh && position == _currentTab.value) {
                 tabLoadJobs[position]?.cancel()
                 tabLoadJobs[position] = viewModelScope.launchSafe {

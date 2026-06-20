@@ -13,6 +13,7 @@ import com.seoulentertainment.app.databinding.FragmentSetupMediaBinding
 import com.seoulentertainment.app.mvvm.safe
 import com.seoulentertainment.app.ui.BaseFragment
 import com.seoulentertainment.app.utils.DataStoreHelper
+import com.seoulentertainment.app.SeoulEntertainmentApp.Companion.setKey
 import com.seoulentertainment.app.utils.UIHelper.fixSystemBarsPadding
 
 class SetupFragmentMedia : BaseFragment<FragmentSetupMediaBinding>(
@@ -64,7 +65,8 @@ class SetupFragmentMedia : BaseFragment<FragmentSetupMediaBinding>(
                 }
 
                 nextBtt.setOnClickListener {
-                    findNavController().navigate(R.id.navigation_setup_media_to_navigation_setup_layout)
+                    setKey(HAS_DONE_SETUP_KEY, true)
+                    findNavController().navigate(R.id.navigation_home)
                 }
 
                 prevBtt.setOnClickListener {

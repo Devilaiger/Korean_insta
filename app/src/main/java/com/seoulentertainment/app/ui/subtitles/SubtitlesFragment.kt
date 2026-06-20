@@ -88,6 +88,7 @@ data class SaveCaptionStyle(
     @JsonProperty("backgroundRadius") var backgroundRadius: Float? = null,
     /** The SSA_ALIGNMENT */
     @JsonProperty("alignment") var alignment: Int? = null,
+    @JsonProperty("horizontalOffset") var horizontalOffset: Int = 0,
 )
 
 const val DEF_SUBS_ELEVATION = 20
@@ -302,30 +303,6 @@ class SubtitlesFragment : BaseDialogFragment<SubtitleSettingsBinding>(
         }
     }
 
-    private fun onColorSelected(stuff: Pair<Int, Int>) {
-        context?.setColor(stuff.first, stuff.second)
-        if (hide)
-            activity?.hideSystemUI()
-    }
-
-    private fun onDialogDismissed(@Suppress("UNUSED_PARAMETER") id: Int) {
-        if (hide)
-            activity?.hideSystemUI()
-    }
-
-    private fun Context.setColor(id: Int, color: Int?) {
-        val realColor = color ?: getDefColor(id)
-        when (id) {
-            0 -> state.foregroundColor = realColor
-            1 -> state.edgeColor = realColor
-            2 -> state.backgroundColor = realColor
-            3 -> state.windowColor = realColor
-
-            else -> Unit
-        }
-        updateState()
-    }
-
     private fun Context.updateState() {
         val text = getString(R.string.subtitles_example_text)
         val fixedText = SpannableString.valueOf(if (state.upperCase) text.uppercase() else text)
@@ -341,26 +318,8 @@ class SubtitlesFragment : BaseDialogFragment<SubtitleSettingsBinding>(
         )
     }
 
-    private fun getColor(id: Int): Int {
-        val color = when (id) {
-            0 -> state.foregroundColor
-            1 -> state.edgeColor
-            2 -> state.backgroundColor
-            3 -> state.windowColor
-
-            else -> Color.TRANSPARENT
-        }
-
-        return if (color == Color.TRANSPARENT) Color.BLACK else color
-    }
-
     private lateinit var state: SaveCaptionStyle
     private var hide: Boolean = true
-
-    override fun onDestroy() {
-        super.onDestroy()
-        onColorSelectedEvent -= ::onColorSelected
-    }
 
     override fun onStart() {
         super.onStart()
@@ -383,8 +342,6 @@ class SubtitlesFragment : BaseDialogFragment<SubtitleSettingsBinding>(
     override fun onBindingCreated(binding: SubtitleSettingsBinding) {
         hide = arguments?.getBoolean("hide") ?: true
         val popFragment = arguments?.getBoolean("popFragment") ?: false
-        onColorSelectedEvent += ::onColorSelected
-        onDialogDismissedEvent += ::onDialogDismissed
         binding.subsImportText.text = getString(R.string.subs_import_text).format(
             context?.getExternalFilesDir(null)?.absolutePath.toString() + "/Fonts"
         )
@@ -397,251 +354,10 @@ class SubtitlesFragment : BaseDialogFragment<SubtitleSettingsBinding>(
             this.isFocusableInTouchMode = isTvTrueSettings
         }
 
-        fun View.setup(id: Int) {
-            setFocusableInTv()
-
-            this.setOnClickListener {
-                activity?.let {
-                    ColorPickerDialog.newBuilder()
-                        .setDialogId(id)
-                        .setShowAlphaSlider(true)
-                        .setColor(getColor(id))
-                        .show(it)
-                }
-            }
-
-            this.setOnLongClickListener {
-                it.context.setColor(id, null)
-                showToast(R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-        }
         binding.apply {
-            subsTextColor.setup(0)
-            subsOutlineColor.setup(1)
-            subsBackgroundColor.setup(2)
-            subsWindowColor.setup(3)
-
             val dismissCallback = {
                 if (hide)
                     activity?.hideSystemUI()
-            }
-
-            subsSubtitleElevation.setFocusableInTv()
-            subsSubtitleElevation.setOnClickListener { textView ->
-                // tbh this should not be a dialog if it has so many values
-                val elevationTypes = listOf(
-                    0 to textView.context.getString(R.string.none)
-                ) + (1..40).map { x ->
-                    val i = x * 10
-                    i to "${i}dp"
-                }
-
-                //showBottomDialog
-                activity?.showDialog(
-                    elevationTypes.map { it.second },
-                    elevationTypes.map { it.first }.indexOf(state.elevation),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.elevation = elevationTypes.map { it.first }[index]
-                    textView.context.updateState()
-                    if (hide)
-                        activity?.hideSystemUI()
-                }
-            }
-
-            subsSubtitleElevation.setOnLongClickListener {
-                state.elevation = DEF_SUBS_ELEVATION
-                it.context.updateState()
-                showToast(R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-
-            subsBackgroundRadius.setFocusableInTv()
-            subsBackgroundRadius.setOnClickListener { textView ->
-                // tbh this should not be a dialog if it has so many values
-                val radiusTypes = listOf(
-                    null to textView.context.getString(R.string.none)
-                ) + (1..10).map { x ->
-                    val i = x * 5
-                    i to "${i}px"
-                }
-
-                activity?.showDialog(
-                    radiusTypes.map { it.second },
-                    radiusTypes.map { it.first }.indexOf(state.backgroundRadius?.toInt()),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.backgroundRadius = radiusTypes.map { it.first }[index]?.toFloat()
-                    textView.context.updateState()
-                }
-            }
-
-            subsBackgroundRadius.setOnLongClickListener {
-                state.backgroundRadius = null
-                it.context.updateState()
-                showToast(R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-
-            subsSubtitleAlignment.setFocusableInTv()
-            subsSubtitleAlignment.setOnClickListener { textView ->
-                val alignmentTypes = listOf(
-                    null to R.string.automatic,
-                    CustomDecoder.SSA_ALIGNMENT_BOTTOM_LEFT to R.string.bottom_left,
-                    CustomDecoder.SSA_ALIGNMENT_BOTTOM_CENTER to R.string.bottom_center,
-                    CustomDecoder.SSA_ALIGNMENT_BOTTOM_RIGHT to R.string.bottom_right,
-                    CustomDecoder.SSA_ALIGNMENT_MIDDLE_LEFT to R.string.middle_left,
-                    CustomDecoder.SSA_ALIGNMENT_MIDDLE_CENTER to R.string.middle_center,
-                    CustomDecoder.SSA_ALIGNMENT_MIDDLE_RIGHT to R.string.middle_right,
-                    CustomDecoder.SSA_ALIGNMENT_TOP_LEFT to R.string.top_left,
-                    CustomDecoder.SSA_ALIGNMENT_TOP_CENTER to R.string.top_center,
-                    CustomDecoder.SSA_ALIGNMENT_TOP_RIGHT to R.string.top_right,
-                )
-
-                activity?.showDialog(
-                    alignmentTypes.map { textView.context.getString(it.second) },
-                    alignmentTypes.map { it.first }.indexOf(state.alignment),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.alignment = alignmentTypes.map { it.first }[index]
-                    textView.context.updateState()
-                }
-            }
-
-            subsEdgeType.setFocusableInTv()
-            subsEdgeType.setOnClickListener { textView ->
-                val edgeTypes = listOf(
-                    CaptionStyleCompat.EDGE_TYPE_NONE to
-                            textView.context.getString(R.string.subtitles_none),
-                    CaptionStyleCompat.EDGE_TYPE_OUTLINE to
-                            textView.context.getString(R.string.subtitles_outline),
-                    CaptionStyleCompat.EDGE_TYPE_DEPRESSED to
-                            textView.context.getString(R.string.subtitles_depressed),
-                    CaptionStyleCompat.EDGE_TYPE_DROP_SHADOW to
-                            textView.context.getString(R.string.subtitles_shadow),
-                    CaptionStyleCompat.EDGE_TYPE_RAISED to
-                            textView.context.getString(R.string.subtitles_raised),
-                )
-
-                //showBottomDialog
-                activity?.showDialog(
-                    edgeTypes.map { it.second },
-                    edgeTypes.map { it.first }.indexOf(state.edgeType),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.edgeType = edgeTypes.map { it.first }[index]
-                    textView.context.updateState()
-                }
-            }
-
-            subsEdgeType.setOnLongClickListener {
-                state.edgeType = CaptionStyleCompat.EDGE_TYPE_OUTLINE
-                it.context.updateState()
-                showToast(R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-
-            subsFontSize.setFocusableInTv()
-            subsFontSize.setOnClickListener { textView ->
-                val fontSizes = listOf(
-                    null to textView.context.getString(R.string.normal),
-                ) + (6..60).map { i -> i.toFloat() to "${i}sp" }
-
-                //showBottomDialog
-                activity?.showDialog(
-                    fontSizes.map { it.second },
-                    fontSizes.map { it.first }.indexOf(state.fixedTextSize),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.fixedTextSize = fontSizes.map { it.first }[index]
-                    textView.context.updateState()
-                }
-            }
-
-            subsEdgeSize.setFocusableInTv()
-            subsEdgeSize.setOnClickListener { textView ->
-                val fontSizes = listOf(
-                    null to textView.context.getString(R.string.normal),
-                ) + (1..60).map { i -> i.toFloat() to "${i}px" }
-
-                //showBottomDialog
-                activity?.showDialog(
-                    fontSizes.map { it.second },
-                    fontSizes.map { it.first }.indexOf(state.edgeSize),
-                    (textView as TextView).text.toString(),
-                    false,
-                    dismissCallback
-                ) { index ->
-                    state.edgeSize = fontSizes.map { it.first }[index]
-                    textView.context.updateState()
-                }
-            }
-
-            subtitlesRemoveBloat.isChecked = state.removeBloat
-            subtitlesRemoveBloat.setOnCheckedChangeListener { _, b ->
-                state.removeBloat = b
-            }
-            subtitlesUppercase.isChecked = state.upperCase
-            subtitlesUppercase.setOnCheckedChangeListener { _, b ->
-                state.upperCase = b
-                context?.updateState()
-            }
-
-            subtitlesRemoveCaptions.isChecked = state.removeCaptions
-            subtitlesRemoveCaptions.setOnCheckedChangeListener { _, b ->
-                state.removeCaptions = b
-            }
-
-            subtitlesBold.isChecked = state.bold
-            subtitlesBold.setOnCheckedChangeListener { _, b ->
-                state.bold = b
-                context?.updateState()
-            }
-
-            subtitlesItalic.isChecked = state.italic
-            subtitlesItalic.setOnCheckedChangeListener { _, b ->
-                state.italic = b
-                context?.updateState()
-            }
-
-            subsFontSize.setOnLongClickListener { _ ->
-                state.fixedTextSize = null
-                context?.updateState()
-                showToast(activity, R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-
-            subsEdgeSize.setOnLongClickListener { _ ->
-                state.edgeSize = null
-                context?.updateState()
-                showToast(activity, R.string.subs_default_reset_toast, Toast.LENGTH_SHORT)
-                return@setOnLongClickListener true
-            }
-
-            //Fetch current value from preference
-            context?.let { ctx ->
-                subtitlesFilterSubLang.isChecked =
-                    PreferenceManager.getDefaultSharedPreferences(ctx)
-                        .getBoolean(getString(R.string.filter_sub_lang_key), false)
-            }
-
-            subtitlesFilterSubLang.setOnCheckedChangeListener { _, b ->
-                context?.let { ctx ->
-                    PreferenceManager.getDefaultSharedPreferences(ctx).edit {
-                        putBoolean(getString(R.string.filter_sub_lang_key), b)
-                    }
-                }
             }
 
             subsFont.setFocusableInTv()

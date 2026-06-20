@@ -5,12 +5,17 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import com.lagradost.api.Log
 import com.seoulentertainment.app.APIHolder.apis
+import com.seoulentertainment.app.APIHolder.getApiFromNameNull
 import com.seoulentertainment.app.HomePageList
+import com.seoulentertainment.app.LoadResponse
 import com.seoulentertainment.app.MainAPI
 import com.seoulentertainment.app.SearchResponse
+import com.seoulentertainment.app.Score
+import com.seoulentertainment.app.amap
 import com.seoulentertainment.app.mvvm.Resource
 import com.seoulentertainment.app.ui.APIRepository
 import com.seoulentertainment.app.utils.AppContextUtils.filterHomePageListByFilmQuality
+import com.seoulentertainment.app.utils.AppContextUtils.filterSearchResultByFilmQuality
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.delay
@@ -113,7 +118,34 @@ class HomeSyncWorker(
                         if (hasMovieMod) orderedMap[name] = value
                     }
 
-                    saveTabCache(tabIndex, orderedMap)
+                    var previewResponses: List<LoadResponse> = emptyList()
+                    var currentShuffledList: List<SearchResponse> = emptyList()
+                    
+                    val allItems = orderedMap.values.flatMap { it.list.list }
+                    if (allItems.isNotEmpty()) {
+                        val deduplicatedItems = deduplicateList(allItems)
+                        val shuffledList = deduplicatedItems.shuffled().distinctBy { it.url }
+                        if (shuffledList.isNotEmpty()) {
+                            val randomItems = context.filterSearchResultByFilmQuality(shuffledList)
+                            currentShuffledList = randomItems
+                            val addItems = randomItems.take(3)
+                            
+                            previewResponses = addItems.amap { item ->
+                                val providerApi = getApiFromNameNull(item.apiName)
+                                if (providerApi != null) {
+                                    try {
+                                        kotlinx.coroutines.withTimeoutOrNull(5000L) {
+                                            APIRepository(providerApi).load(item.url)
+                                        }
+                                    } catch (e: Exception) {
+                                        null
+                                    }
+                                } else null
+                            }.mapNotNull { if (it != null && it is Resource.Success) it.value else null }
+                        }
+                    }
+
+                    saveTabCache(tabIndex, orderedMap, previewResponses, currentShuffledList)
                     Log.i(TAG, "Successfully synced and cached tab $tabIndex")
                 }
             }
@@ -233,12 +265,91 @@ class HomeSyncWorker(
         }
     }
 
-    private fun saveTabCache(tabIndex: Int, expandable: Map<String, HomeViewModel.ExpandableHomepageList>) {
-        val file = context.filesDir.resolve("home_tab_cache_$tabIndex.bin")
+    private val CACHE_VERSION = 100
+
+    private fun writeSearchResponse(dos: java.io.DataOutputStream, item: SearchResponse) {
+        dos.writeUTF(item.name)
+        dos.writeUTF(item.url)
+        dos.writeUTF(item.apiName)
+        
+        val typeName = getCardTypeName(item)
+        dos.writeBoolean(typeName != null)
+        if (typeName != null) dos.writeUTF(typeName)
+        
+        val posterUrl = item.posterUrl
+        dos.writeBoolean(posterUrl != null)
+        if (posterUrl != null) dos.writeUTF(posterUrl)
+        
+        val id = item.id
+        dos.writeBoolean(id != null)
+        if (id != null) dos.writeInt(id)
+        
+        val qualName = getCardQualityName(item)
+        dos.writeBoolean(qualName != null)
+        if (qualName != null) dos.writeUTF(qualName)
+        
+        val scoreVal = getCardScoreValue(item)
+        dos.writeBoolean(scoreVal != null)
+        if (scoreVal != null) dos.writeDouble(scoreVal)
+    }
+
+    private fun writeLoadResponse(dos: java.io.DataOutputStream, item: LoadResponse) {
+        dos.writeUTF(item.name)
+        dos.writeUTF(item.url)
+        dos.writeUTF(item.apiName)
+        dos.writeUTF(item.type.name)
+        
+        val posterUrl = item.posterUrl
+        dos.writeBoolean(posterUrl != null)
+        if (posterUrl != null) dos.writeUTF(posterUrl)
+        
+        val year = item.year
+        dos.writeBoolean(year != null)
+        if (year != null) dos.writeInt(year)
+        
+        val plot = item.plot
+        dos.writeBoolean(plot != null)
+        if (plot != null) dos.writeUTF(plot)
+        
+        val scoreVal = item.score?.toDouble()
+        dos.writeBoolean(scoreVal != null)
+        if (scoreVal != null) dos.writeDouble(scoreVal)
+        
+        val tags = item.tags
+        dos.writeBoolean(tags != null)
+        if (tags != null) {
+            dos.writeInt(tags.size)
+            for (t in tags) {
+                dos.writeUTF(t)
+            }
+        }
+        
+        val duration = item.duration
+        dos.writeBoolean(duration != null)
+        if (duration != null) dos.writeInt(duration)
+        
+        val backgroundPosterUrl = item.backgroundPosterUrl
+        dos.writeBoolean(backgroundPosterUrl != null)
+        if (backgroundPosterUrl != null) dos.writeUTF(backgroundPosterUrl)
+        
+        val logoUrl = item.logoUrl
+        dos.writeBoolean(logoUrl != null)
+        if (logoUrl != null) dos.writeUTF(logoUrl)
+    }
+
+    private fun saveTabCache(
+        tabIndex: Int,
+        expandable: Map<String, HomeViewModel.ExpandableHomepageList>,
+        previewResponses: List<LoadResponse>,
+        currentShuffledList: List<SearchResponse>
+    ) {
+        val tempFile = context.filesDir.resolve("home_tab_cache_$tabIndex.bin.tmp")
+        val targetFile = context.filesDir.resolve("home_tab_cache_$tabIndex.bin")
         try {
-            FileOutputStream(file).use { fos ->
+            FileOutputStream(tempFile).use { fos ->
                 BufferedOutputStream(fos).use { bos ->
-                    DataOutputStream(bos).use { dos ->
+                    java.io.DataOutputStream(bos).use { dos ->
+                        dos.writeInt(CACHE_VERSION)
                         dos.writeInt(tabIndex)
                         dos.writeInt(expandable.size)
                         for ((key, value) in expandable) {
@@ -251,36 +362,26 @@ class HomeSyncWorker(
                             dos.writeBoolean(list.isHorizontalImages)
                             dos.writeInt(list.list.size)
                             for (item in list.list) {
-                                dos.writeUTF(item.name)
-                                dos.writeUTF(item.url)
-                                dos.writeUTF(item.apiName)
-                                
-                                val typeName = getCardTypeName(item)
-                                dos.writeBoolean(typeName != null)
-                                if (typeName != null) dos.writeUTF(typeName)
-                                
-                                val posterUrl = item.posterUrl
-                                dos.writeBoolean(posterUrl != null)
-                                if (posterUrl != null) dos.writeUTF(posterUrl)
-                                
-                                val id = item.id
-                                dos.writeBoolean(id != null)
-                                if (id != null) dos.writeInt(id)
-                                
-                                val qualName = getCardQualityName(item)
-                                dos.writeBoolean(qualName != null)
-                                if (qualName != null) dos.writeUTF(qualName)
-                                
-                                val scoreVal = getCardScoreValue(item)
-                                dos.writeBoolean(scoreVal != null)
-                                if (scoreVal != null) dos.writeDouble(scoreVal)
+                                writeSearchResponse(dos, item)
                             }
+                        }
+                        
+                        dos.writeInt(previewResponses.size)
+                        for (item in previewResponses) {
+                            writeLoadResponse(dos, item)
+                        }
+                        
+                        dos.writeInt(currentShuffledList.size)
+                        for (item in currentShuffledList) {
+                            writeSearchResponse(dos, item)
                         }
                     }
                 }
             }
+            tempFile.renameTo(targetFile)
         } catch (e: Exception) {
             Log.e(TAG, "saveTabCache failed: $e")
+            try { tempFile.delete() } catch (_: Exception) {}
         }
     }
 }

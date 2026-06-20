@@ -14,8 +14,6 @@ import com.seoulentertainment.app.mvvm.safe
 import com.seoulentertainment.app.mvvm.safeAsync
 import com.seoulentertainment.app.plugins.PluginManager.getPluginSanitizedFileName
 import com.seoulentertainment.app.plugins.PluginManager.unloadPlugin
-import com.seoulentertainment.app.ui.settings.extensions.REPOSITORIES_KEY
-import com.seoulentertainment.app.ui.settings.extensions.RepositoryData
 import com.seoulentertainment.app.utils.AppUtils.tryParseJson
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -25,6 +23,16 @@ import java.nio.file.Files
 import java.nio.file.StandardCopyOption
 import java.security.MessageDigest
 import java.util.concurrent.atomic.AtomicInteger
+
+const val REPOSITORIES_KEY = "REPOSITORIES_KEY"
+
+data class RepositoryData(
+    @JsonProperty("iconUrl") val iconUrl: String?,
+    @JsonProperty("name") val name: String,
+    @JsonProperty("url") val url: String
+){
+    constructor(name: String,url: String):this(null,name,url)
+}
 
 /**
  * Comes with the app, always available in the app, non removable.

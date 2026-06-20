@@ -124,7 +124,6 @@ import com.seoulentertainment.app.ui.settings.Globals.isLayout
 import com.seoulentertainment.app.ui.settings.Globals.updateTv
 import com.seoulentertainment.app.ui.settings.SettingsGeneral
 import com.seoulentertainment.app.ui.setup.HAS_DONE_SETUP_KEY
-import com.seoulentertainment.app.ui.setup.SetupFragmentExtensions
 import com.seoulentertainment.app.utils.ApkInstaller
 import com.seoulentertainment.app.utils.AppContextUtils.getApiDubstatusSettings
 import com.seoulentertainment.app.utils.AppContextUtils.html
@@ -363,10 +362,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                             }
                         // Use both navigation views to support both layouts.
                         // It might be better to use the QuickSearch.
-                        activity?.findViewById<BottomNavigationView>(R.id.nav_view)?.selectedItemId =
-                            R.id.navigation_search
-                        activity?.findViewById<NavigationRailView>(R.id.nav_rail_view)?.selectedItemId =
-                            R.id.navigation_search
+                        activity?.navigate(R.id.navigation_search)
                     } else if (safeURI(normalizedStr)?.scheme == APP_STRING_PLAYER) {
                         val uri = normalizedStr.toUri()
                         val name = uri.getQueryParameter("name")
@@ -523,14 +519,9 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             R.id.navigation_download_queue,
             R.id.navigation_subtitles,
             R.id.navigation_chrome_subtitles,
-            R.id.navigation_settings_player,
             R.id.navigation_settings_updates,
-            R.id.navigation_settings_ui,
             R.id.navigation_settings_account,
-            R.id.navigation_settings_providers,
             R.id.navigation_settings_general,
-            R.id.navigation_settings_extensions,
-            R.id.navigation_settings_plugins,
             R.id.navigation_test_providers,
         ).contains(destination.id)
 
@@ -599,14 +590,9 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                     R.id.navigation_settings,
                     R.id.navigation_subtitles,
                     R.id.navigation_chrome_subtitles,
-                    R.id.navigation_settings_player,
                     R.id.navigation_settings_updates,
-                    R.id.navigation_settings_ui,
                     R.id.navigation_settings_account,
-                    R.id.navigation_settings_providers,
                     R.id.navigation_settings_general,
-                    R.id.navigation_settings_extensions,
-                    R.id.navigation_settings_plugins,
                     R.id.navigation_test_providers
                 ) -> {
                     navRailView.menu.findItem(R.id.navigation_settings).isChecked = true

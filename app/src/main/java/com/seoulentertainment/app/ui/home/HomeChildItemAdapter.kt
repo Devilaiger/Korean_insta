@@ -13,6 +13,7 @@ import com.seoulentertainment.app.databinding.HomeRemoveGridBinding
 import com.seoulentertainment.app.databinding.HomeRemoveGridExpandedBinding
 import com.seoulentertainment.app.databinding.HomeResultGridBinding
 import com.seoulentertainment.app.databinding.HomeResultGridExpandedBinding
+import com.seoulentertainment.app.databinding.HomeResultGridLandscapeBinding
 import com.seoulentertainment.app.ui.BaseAdapter
 import com.seoulentertainment.app.ui.BaseDiffCallback
 import com.seoulentertainment.app.ui.ViewHolderState
@@ -148,13 +149,17 @@ open class HomeChildItemAdapter(
     protected var setHeight = 0
 
     override fun onCreateContent(parent: ViewGroup): ViewHolderState<Boolean> {
-        val expanded = parent.context.isBottomLayout()
         val inflater = LayoutInflater.from(parent.context)
-        val binding = if (expanded) HomeResultGridExpandedBinding.inflate(
-            inflater,
-            parent,
-            false
-        ) else HomeResultGridBinding.inflate(inflater, parent, false)
+        val binding = if (this is ResumeItemAdapter) {
+            HomeResultGridLandscapeBinding.inflate(inflater, parent, false)
+        } else {
+            val expanded = parent.context.isBottomLayout()
+            if (expanded) {
+                HomeResultGridExpandedBinding.inflate(inflater, parent, false)
+            } else {
+                HomeResultGridBinding.inflate(inflater, parent, false)
+            }
+        }
         return HomeScrollViewHolderState(binding)
     }
 
@@ -204,6 +209,14 @@ open class HomeChildItemAdapter(
 
                 if (isFirstItem) { // to fix tv
                     binding.backgroundCard.nextFocusLeftId = R.id.nav_rail_view
+                }
+            }
+
+            is HomeResultGridLandscapeBinding -> {
+                updateLayoutParms(binding.backgroundCard, setWidth, setHeight)
+
+                if (isFirstItem) { // to fix tv
+                    binding.root.nextFocusLeftId = R.id.nav_rail_view
                 }
             }
         }

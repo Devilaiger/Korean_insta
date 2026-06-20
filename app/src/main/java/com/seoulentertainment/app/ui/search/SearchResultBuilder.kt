@@ -187,6 +187,8 @@ object SearchResultBuilder {
         val bar: ProgressBar? = itemView.findViewById(R.id.watchProgress)
         val playImg: ImageView? = itemView.findViewById(R.id.search_item_download_play)
         val episodeText: TextView? = itemView.findViewById(R.id.episode_text)
+        val watchRemainingText: TextView? = itemView.findViewById(R.id.watch_remaining_text)
+        val episodeNameText: TextView? = itemView.findViewById(R.id.episode_name_text)
 
         // Do logic
 
@@ -197,6 +199,8 @@ object SearchResultBuilder {
         textFlag?.isVisible = false
         rating?.isVisible = false
         episodeText?.isVisible = false
+        watchRemainingText?.isVisible = false
+        episodeNameText?.isVisible = false
 
         val context = itemView.context
         val showSub = showCache[context.getString(R.string.show_sub_key)] ?: true
@@ -387,8 +391,28 @@ object SearchResultBuilder {
                     bar?.max = (pos.duration / 1000).toInt()
                     bar?.progress = (pos.position / 1000).toInt()
                     bar?.visibility = View.VISIBLE
+
+                    if (watchRemainingText != null) {
+                        val remainingMs = maxOf(0L, pos.duration - pos.position)
+                        val remainingMin = remainingMs / 60000L
+                        val hours = remainingMin / 60
+                        val mins = remainingMin % 60
+                        val remainingText = if (hours > 0) {
+                            if (mins > 0) "${hours}h ${mins}min left" else "${hours}h left"
+                        } else {
+                            "${mins}min left"
+                        }
+                        watchRemainingText.text = remainingText
+                        watchRemainingText.isVisible = true
+                    }
                 }
                 playImg?.visibility = View.VISIBLE
+
+                if (episodeNameText != null) {
+                    episodeNameText.text = if (card.episode != null) "Episode ${card.episode}" else "Movie"
+                    episodeNameText.isVisible = true
+                }
+
                 if (isMovieType(getCardTypeName(card)) == false && showEpisodeText) {
                     episodeText?.context?.getShortSeasonText(card.episode, card.season)?.let {text->
                         episodeText.text = text
@@ -455,6 +479,14 @@ object SearchResultBuilder {
         }
         textIsDub?.apply {
             backgroundTintList = ColorStateList.valueOf(context.colorFromAttribute(R.attr.textColor))
+        }
+
+        if (card is DataStoreHelper.ResumeWatchingResult) {
+            textQuality?.isVisible = false
+            textIsDub?.isVisible = false
+            textIsSub?.isVisible = false
+            rating?.isVisible = false
+            textFlag?.isVisible = false
         }
     }
 }

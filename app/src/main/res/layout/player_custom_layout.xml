@@ -265,17 +265,19 @@
                     </LinearLayout>
                 </LinearLayout>
 
-                <!-- Removed as it has no use anymore-->
-                <!--<androidx.mediarouter.app.MediaRouteButton
-                        android:id="@+id/player_media_route_button"
-                        android:layout_width="70dp"
-                        android:layout_height="70dp"
-                        android:layout_gravity="end"
-                        android:layout_margin="5dp"
-                        android:mediaRouteTypes="user"
-                        android:visibility="visible"
-                        app:layout_constraintRight_toRightOf="parent"
-                        app:layout_constraintTop_toTopOf="parent" />-->
+                <ImageView
+                    android:id="@+id/player_quick_settings_button"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:layout_gravity="end"
+                    android:layout_margin="5dp"
+                    android:padding="20dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="@drawable/video_tap_button_always_white"
+                    android:src="@drawable/ic_outline_settings_24"
+                    app:tint="@android:color/white"
+                    android:contentDescription="@string/title_settings" />
 
 
 

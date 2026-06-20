@@ -375,7 +375,7 @@ open class ResultFragmentPhone : BaseFragment<FragmentResultSwipeBinding>(
         val valid = url.startsWith("http")
 
         binding?.resultOpenInBrowser?.apply {
-            isVisible = valid
+            isVisible = false
             setOnClickListener {
                 context?.openBrowser(url)
             }
