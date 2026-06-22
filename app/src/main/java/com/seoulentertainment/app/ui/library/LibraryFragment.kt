@@ -50,6 +50,7 @@ import com.seoulentertainment.app.utils.AppContextUtils.loadSearchResult
 import com.seoulentertainment.app.utils.AppContextUtils.reduceDragSensitivity
 import com.seoulentertainment.app.utils.DataStoreHelper.currentAccount
 import com.seoulentertainment.app.utils.SingleSelectionHelper.showBottomDialog
+import com.seoulentertainment.app.utils.SingleSelectionHelper.showBottomDialogInstant
 import com.seoulentertainment.app.utils.UIHelper.fixSystemBarsPadding
 import com.seoulentertainment.app.utils.UIHelper.getSpanCount
 import java.util.concurrent.CopyOnWriteArrayList
@@ -133,6 +134,21 @@ class LibraryFragment : BaseFragment<FragmentLibraryBinding>(
         binding.sortFab.setOnClickListener(sortChangeClickListener)
         binding.librarySort.setOnClickListener(sortChangeClickListener)
 
+        val searchTextView = binding.mainSearch.findViewById<TextView>(androidx.appcompat.R.id.search_src_text)
+        val focusSearch = View.OnClickListener {
+            binding.mainSearch.isIconified = false
+            searchTextView?.requestFocus()
+            val imm = it.context.getSystemService(Context.INPUT_METHOD_SERVICE) as? android.view.inputmethod.InputMethodManager
+            imm?.showSoftInput(searchTextView ?: binding.mainSearch, android.view.inputmethod.InputMethodManager.SHOW_IMPLICIT)
+        }
+
+        binding.mainSearch.setOnClickListener(focusSearch)
+        binding.mainSearch.findViewById<View>(androidx.appcompat.R.id.search_plate)?.setOnClickListener(focusSearch)
+        binding.mainSearch.findViewById<View>(androidx.appcompat.R.id.search_edit_frame)?.setOnClickListener(focusSearch)
+        binding.searchCard.setOnClickListener(focusSearch)
+
+        binding.searchIconRight.isVisible = binding.mainSearch.query.isNullOrEmpty()
+
         binding.libraryRoot.findViewById<TextView>(androidx.appcompat.R.id.search_src_text)
             ?.apply {
                 tag = "tv_no_focus_tag"
@@ -158,6 +174,7 @@ class LibraryFragment : BaseFragment<FragmentLibraryBinding>(
             // Which we do not want
             var hasInitialized = false
             override fun onQueryTextChange(newText: String?): Boolean {
+                binding.searchIconRight.isVisible = newText.isNullOrEmpty()
                 if (!hasInitialized) {
                     hasInitialized = true
                     return true
@@ -175,20 +192,7 @@ class LibraryFragment : BaseFragment<FragmentLibraryBinding>(
 
         libraryViewModel.reloadPages(false)
 
-        binding.listSelector.setOnClickListener {
-            val items = libraryViewModel.availableApiNames
-            val currentItem = libraryViewModel.currentApiName.value
-
-            activity?.showBottomDialog(
-                items,
-                items.indexOf(currentItem),
-                txt(R.string.select_library).asString(it.context),
-                false,
-                {}) { index ->
-                val selectedItem = items.getOrNull(index) ?: return@showBottomDialog
-                libraryViewModel.switchList(selectedItem)
-            }
-        }
+        binding.listSelector.setOnClickListener(sortChangeClickListener)
 
         //Load value for toggling Random button. Hide at startup
         context?.let {
@@ -551,20 +555,43 @@ class LibraryFragment : BaseFragment<FragmentLibraryBinding>(
     }
 
     private val sortChangeClickListener = View.OnClickListener { view ->
-        val methods = libraryViewModel.sortingMethods.map {
-            txt(it.stringRes).asString(view.context)
+        val context = view.context
+        val methods = libraryViewModel.sortingMethods.map { method ->
+            when (method) {
+                ListSorting.RatingHigh -> "Rating High"
+                ListSorting.RatingLow -> "Rating Low"
+                ListSorting.UpdatedNew -> "Latest Update"
+                ListSorting.UpdatedOld -> "Oldest Update"
+                ListSorting.AlphabeticalA -> "Alphabetical A-Z"
+                ListSorting.AlphabeticalZ -> "Alphabetical Z-A"
+                ListSorting.ReleaseDateNew -> "New Release"
+                ListSorting.ReleaseDateOld -> "Old Release"
+                else -> txt(method.stringRes).asString(context)
+            }
         }
+        val originalItems = libraryViewModel.availableApiNames
+        val displayItems = originalItems.map { name ->
+            val cleanName = name.replace("Provider", "").trim()
+            "Library: $cleanName"
+        }
+        val combinedItems = methods + displayItems
+        val sortingMethodsCount = methods.size
 
-        activity?.showBottomDialog(
-            methods,
-            libraryViewModel.sortingMethods.indexOf(libraryViewModel.currentSortingMethod),
-            txt(R.string.sort_by).asString(view.context),
-            false,
-            {},
-            {
-                val method = libraryViewModel.sortingMethods[it]
+        activity?.showBottomDialogInstant(
+            combinedItems,
+            "Sort & Library",
+            {}
+        ) { index ->
+            if (index < sortingMethodsCount) {
+                val method = libraryViewModel.sortingMethods[index]
                 libraryViewModel.sort(method)
-            })
+            } else {
+                val selectedItem = originalItems.getOrNull(index - sortingMethodsCount)
+                if (selectedItem != null) {
+                    libraryViewModel.switchList(selectedItem)
+                }
+            }
+        }
     }
 }
 

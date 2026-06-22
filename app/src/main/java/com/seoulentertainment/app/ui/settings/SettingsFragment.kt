@@ -209,6 +209,7 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
                     PremiumManager.checkVersionAndFetchDashboard()
                     updateUiFromCache()
                     WatchHistorySyncManager.syncWatchHistory()
+                    com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
                 } catch (e: Exception) {
                     e.printStackTrace()
                 } finally {

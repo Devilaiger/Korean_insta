@@ -683,7 +683,6 @@ object DataStoreHelper {
                     var titleId: Int? = null
                     var titleName: String? = null
                     var tvType: TvType? = null
-                    var isEpisode1 = false
 
                     when (currentEpisode) {
                         is ResultEpisode -> {
@@ -692,12 +691,10 @@ object DataStoreHelper {
                                 titleId = currentEpisode.id
                                 titleName = currentEpisode.headerName
                                 tvType = currentEpisode.tvType
-                                isEpisode1 = true
                             } else {
                                 titleId = currentEpisode.parentId
                                 titleName = currentEpisode.headerName
                                 tvType = currentEpisode.tvType
-                                isEpisode1 = currentEpisode.episode == 1
                             }
                         }
                         is ExtractorUri -> {
@@ -706,20 +703,17 @@ object DataStoreHelper {
                                 titleId = currentEpisode.id
                                 titleName = currentEpisode.headerName ?: currentEpisode.displayName ?: ""
                                 tvType = currentEpisode.tvType ?: TvType.Movie
-                                isEpisode1 = true
                             } else {
                                 titleId = currentEpisode.parentId
                                 titleName = currentEpisode.headerName ?: ""
                                 tvType = currentEpisode.tvType ?: TvType.TvSeries
-                                isEpisode1 = currentEpisode.episode == 1
                             }
                         }
                     }
 
                     if (titleId != null && titleId != -1 && !titleName.isNullOrBlank() && tvType != null) {
                         val isLocked = !manager.isTitleUnlocked(titleId)
-                        val isMovie = tvType == TvType.Movie || tvType == TvType.AnimeMovie
-                        if (isLocked && (isMovie || isEpisode1)) {
+                        if (isLocked) {
                             ioSafe {
                                 val success = manager.unlockTitle(titleId, titleName, tvType)
                                 if (success) {

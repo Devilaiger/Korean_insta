@@ -2,6 +2,7 @@ package com.seoulentertainment.app.utils
 
 import android.app.Activity
 import android.app.Dialog
+import android.content.res.ColorStateList
 import android.text.Spanned
 import android.view.LayoutInflater
 import android.view.View
@@ -307,6 +308,20 @@ object SingleSelectionHelper {
             BottomSheetDialog(this)
         builder.setContentView(binding.root)
 
+        builder.findViewById<View>(com.google.android.material.R.id.design_bottom_sheet)?.apply {
+            backgroundTintList = ColorStateList.valueOf(android.graphics.Color.parseColor("#E60C0C0C"))
+        }
+
+        binding.root.alpha = 0f
+        binding.root.scaleY = 0.8f
+        binding.root.pivotY = 0f
+        binding.root.animate()
+            .alpha(1f)
+            .scaleY(1f)
+            .setDuration(250)
+            .setInterpolator(android.view.animation.DecelerateInterpolator())
+            .start()
+
         builder.show()
         showDialog(
             binding,
@@ -334,8 +349,22 @@ object SingleSelectionHelper {
             LayoutInflater.from(this)
         )
 
-        //builder.setContentView(R.layout.bottom_selection_dialog_direct)
         builder.setContentView(binding.root)
+
+        builder.findViewById<View>(com.google.android.material.R.id.design_bottom_sheet)?.apply {
+            backgroundTintList = ColorStateList.valueOf(android.graphics.Color.parseColor("#E60C0C0C"))
+        }
+
+        binding.root.alpha = 0f
+        binding.root.scaleY = 0.8f
+        binding.root.pivotY = 0f
+        binding.root.animate()
+            .alpha(1f)
+            .scaleY(1f)
+            .setDuration(250)
+            .setInterpolator(android.view.animation.DecelerateInterpolator())
+            .start()
+
         builder.show()
         showDialog(
             binding,

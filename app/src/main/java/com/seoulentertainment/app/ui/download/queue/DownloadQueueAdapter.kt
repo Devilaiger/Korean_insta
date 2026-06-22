@@ -4,6 +4,7 @@ package com.seoulentertainment.app.ui.download.queue
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.core.view.isGone
+import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.RecyclerView
@@ -46,6 +47,7 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
         })
 ) {
     var currentDownloads = 0
+    private val clickedProgressIds = mutableSetOf<Int>()
 
     companion object {
         val DOWNLOAD_SEPARATOR_TAG = "DOWNLOAD_SEPARATOR_TAG"
@@ -69,7 +71,7 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
                     bindSeparator(binding)
                 } else {
                     holder.itemView.tag = null
-                    bind(binding, item.item)
+                    bind(binding, item.item, position)
                 }
             }
         }
@@ -92,6 +94,23 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
         submitList(newList)
     }
 
+    fun submitFilteredQueue(
+        current: List<DownloadObjects.DownloadQueueWrapper>,
+        queue: List<DownloadObjects.DownloadQueueWrapper>,
+        showActive: Boolean,
+        showQueue: Boolean
+    ) {
+        currentDownloads = if (showActive) current.size else 0
+        val newList = mutableListOf<DownloadAdapterItem>()
+        if (showActive) {
+            newList.addAll(current.distinctBy { it.id }.map { DownloadAdapterItem(it) })
+        }
+        if (showQueue) {
+            newList.addAll(queue.distinctBy { it.id }.map { DownloadAdapterItem(it) })
+        }
+        submitList(newList)
+    }
+
     fun bindSeparator(binding: DownloadQueueItemBinding) {
         binding.apply {
             separatorHolder.isGone = false
@@ -102,8 +121,10 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
     fun bind(
         binding: DownloadQueueItemBinding,
         queueWrapper: DownloadQueueWrapper,
+        position: Int
     ) {
         val context = binding.root.context
+        val isCurrentlyDownloading = queueWrapper.isCurrentlyDownloading()
 
         binding.apply {
             separatorHolder.isGone = true
@@ -111,14 +132,36 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
 
             // Only set the child-text if child and parent are not the same
             // This prevents setting movie titles twice
-            if (queueWrapper.id != queueWrapper.parentId) {
-                val mainName = queueWrapper.downloadItem?.resultName ?: queueWrapper.resumePackage?.item?.ep?.mainName
-                downloadChildEpisodeTextExtra.text = mainName
+            if (isCurrentlyDownloading && clickedProgressIds.contains(queueWrapper.id)) {
+                downloadButton.progressText = downloadChildEpisodeTextExtra
+                downloadChildEpisodeTextExtra.isVisible = true
             } else {
-                downloadChildEpisodeTextExtra.text = null
+                downloadButton.progressText = null
+                if (queueWrapper.id != queueWrapper.parentId) {
+                    val mainName = queueWrapper.downloadItem?.resultName ?: queueWrapper.resumePackage?.item?.ep?.mainName
+                    downloadChildEpisodeTextExtra.text = mainName
+                } else {
+                    downloadChildEpisodeTextExtra.text = null
+                }
+                downloadChildEpisodeTextExtra.isGone = downloadChildEpisodeTextExtra.text.isNullOrBlank()
             }
 
-            downloadChildEpisodeTextExtra.isGone = downloadChildEpisodeTextExtra.text.isNullOrBlank()
+            if (isCurrentlyDownloading) {
+                downloadChildEpisodeHolder.setOnClickListener {
+                    val id = queueWrapper.id
+                    if (clickedProgressIds.contains(id)) {
+                        clickedProgressIds.remove(id)
+                    } else {
+                        clickedProgressIds.add(id)
+                    }
+                    notifyItemChanged(position)
+                }
+                downloadChildEpisodeHolder.isClickable = true
+                downloadChildEpisodeHolder.isFocusable = true
+            } else {
+                downloadChildEpisodeHolder.setOnClickListener(null)
+                downloadChildEpisodeHolder.isClickable = false
+            }
 
             val status = VideoDownloadManager.downloadStatus[queueWrapper.id]
 
@@ -133,8 +176,6 @@ class DownloadQueueAdapter(val fragment: Fragment) : BaseAdapter<DownloadAdapter
                     KEY_DOWNLOAD_INFO,
                     queueWrapper.id.toString()
                 )
-
-                val isCurrentlyDownloading = queueWrapper.isCurrentlyDownloading()
 
                 val actionList = arrayListOf<Pair<Int,Int>>()
 

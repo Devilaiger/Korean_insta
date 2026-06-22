@@ -1226,6 +1226,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                 com.seoulentertainment.app.utils.premium.PremiumManager.checkVersionAndFetchDashboard()
                 try {
                     com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
+                    com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
                     bookmarksUpdatedEvent.invoke(true)
                 } catch (e: Exception) {
                     e.printStackTrace()

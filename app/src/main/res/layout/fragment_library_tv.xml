@@ -78,6 +78,7 @@
                 app:tint="?attr/textColor" />
 
             <FrameLayout
+                android:id="@+id/search_card"
                 android:layout_width="0dp"
                 android:layout_height="40dp"
                 android:layout_margin="10dp"
@@ -108,6 +109,13 @@
                     tools:ignore="RtlSymmetry">
 
                 </androidx.appcompat.widget.SearchView>
+
+                <ImageView
+                    android:id="@+id/search_icon_right"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:visibility="gone"
+                    tools:ignore="ContentDescription" />
             </FrameLayout>
 
             <ImageView

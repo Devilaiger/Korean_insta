@@ -809,6 +809,16 @@ class ResultViewModel2 : ViewModel() {
             _watchStatus.postValue(status)
 
             statusChangedCallback?.invoke(true)
+
+            if (com.seoulentertainment.app.utils.premium.FirebaseManager.isUserLoggedIn()) {
+                ioSafe {
+                    try {
+                        com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+            }
         }
     }
 
@@ -1357,9 +1367,12 @@ class ResultViewModel2 : ViewModel() {
     private suspend fun showCreditConfirmDialog(ctx: android.content.Context): Boolean = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main) {
         kotlinx.coroutines.suspendCancellableCoroutine { continuation ->
             try {
+                @Suppress("DEPRECATION")
                 androidx.appcompat.app.AlertDialog.Builder(ctx, R.style.Theme_AlertDialog)
                     .setTitle("Consume Title Credit")
-                    .setMessage("Watching 25% or more of this title will consume 1 title credit. Once unlocked, this title will remain unlocked forever in your account.")
+                    .setMessage(android.text.Html.fromHtml(
+                        "Watching 25% or more of this title will consume 1 title credit. Once unlocked, this title will remain unlocked forever in your account.<br/><br/><small><font color='#777777'>This message will only be shown once.</font></small>"
+                    ))
                     .setPositiveButton("Continue Watching") { _, _ ->
                         if (continuation.isActive) continuation.resume(true)
                     }
@@ -1416,6 +1429,7 @@ class ResultViewModel2 : ViewModel() {
                     val ctx = activity ?: return
                     val confirmed = showCreditConfirmDialog(ctx)
                     if (!confirmed) return
+                    com.seoulentertainment.app.utils.premium.PremiumManager.setShownCreditWarning(true)
                 }
                 com.seoulentertainment.app.utils.premium.PlayCheckResult.ALLOW -> {
                     // Proceed normally

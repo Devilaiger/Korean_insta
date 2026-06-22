@@ -100,6 +100,7 @@ object PremiumManager {
     private var cachedDisplayName: String = ""
     private var cachedProfilePicUrl: String = ""
     private var cachedBio: String = ""
+    private var cachedHasShownCreditWarning: Boolean = false
 
     private const val PREFS_NAME = "premium_manager_prefs"
     private const val KEY_ROLE = "cached_role"
@@ -114,6 +115,7 @@ object PremiumManager {
     private const val KEY_DISPLAY_NAME = "cached_display_name"
     private const val KEY_PROFILE_PIC_URL = "cached_profile_pic_url"
     private const val KEY_BIO = "cached_bio"
+    private const val KEY_HAS_SHOWN_CREDIT_WARNING = "cached_has_shown_credit_warning"
 
     private val _profilePicLive = MutableLiveData<String>()
     val profilePicLive: LiveData<String> get() = _profilePicLive
@@ -138,6 +140,7 @@ object PremiumManager {
         cachedProfilePicUrl = prefs.getString(KEY_PROFILE_PIC_URL, "") ?: ""
         _profilePicLive.postValue(cachedProfilePicUrl)
         cachedBio = prefs.getString(KEY_BIO, "") ?: ""
+        cachedHasShownCreditWarning = prefs.getBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, false)
         val idsString = prefs.getString(KEY_UNLOCKED_IDS, null)
         if (!idsString.isNullOrBlank()) {
             try {
@@ -162,6 +165,7 @@ object PremiumManager {
         prefs.putString(KEY_DISPLAY_NAME, cachedDisplayName)
         prefs.putString(KEY_PROFILE_PIC_URL, cachedProfilePicUrl)
         prefs.putString(KEY_BIO, cachedBio)
+        prefs.putBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, cachedHasShownCreditWarning)
         prefs.putString(KEY_UNLOCKED_IDS, cachedUnlockedTitleIds.joinToString(","))
         prefs.apply()
     }
@@ -179,6 +183,7 @@ object PremiumManager {
         cachedDisplayName = ""
         cachedProfilePicUrl = ""
         cachedBio = ""
+        cachedHasShownCreditWarning = false
         saveToCache()
         _profilePicLive.postValue("")
 
@@ -326,35 +331,32 @@ object PremiumManager {
         false
     }
 
+    fun hasShownCreditWarning(): Boolean = cachedHasShownCreditWarning
+    fun setShownCreditWarning(shown: Boolean) {
+        cachedHasShownCreditWarning = shown
+        saveToCache()
+    }
+
     fun checkCanPlay(episode: ResultEpisode): PlayCheckResult {
         if (!FirebaseManager.isUserLoggedIn()) return PlayCheckResult.REQUIRE_LOGIN
         if (cachedRole == UserRole.PREMIUM) return PlayCheckResult.ALLOW
 
         val isMovie = episode.tvType == TvType.Movie || episode.tvType == TvType.AnimeMovie
-        val isFirstEpisode = episode.episode == 1
+        val titleId = if (isMovie) episode.id else episode.parentId
 
-        if (isMovie) {
-            if (isTitleUnlocked(episode.id)) {
-                return PlayCheckResult.ALLOW
-            }
-            if (cachedCreditsRemaining <= 0) {
-                return PlayCheckResult.REQUIRE_PREMIUM
-            }
-            return PlayCheckResult.SHOW_WARNING_POPUP
-        } else {
-            // Series / Drama
-            if (isTitleUnlocked(episode.parentId)) {
-                return PlayCheckResult.ALLOW
-            }
-            if (isFirstEpisode) {
-                if (cachedCreditsRemaining <= 0) {
-                    return PlayCheckResult.REQUIRE_PREMIUM
-                }
-                return PlayCheckResult.SHOW_WARNING_POPUP
-            } else {
-                return PlayCheckResult.BLOCKED_EPISODE
-            }
+        if (isTitleUnlocked(titleId)) {
+            return PlayCheckResult.ALLOW
         }
+
+        if (cachedCreditsRemaining <= 0) {
+            return PlayCheckResult.REQUIRE_PREMIUM
+        }
+
+        if (!cachedHasShownCreditWarning) {
+            return PlayCheckResult.SHOW_WARNING_POPUP
+        }
+
+        return PlayCheckResult.ALLOW
     }
 
     fun mockUnlockAll() {

@@ -56,6 +56,7 @@ import com.seoulentertainment.app.utils.DataStoreHelper
 import com.seoulentertainment.app.utils.ImageLoader.loadImage
 import com.seoulentertainment.app.utils.SingleSelectionHelper.showBottomDialog
 import com.seoulentertainment.app.utils.SingleSelectionHelper.showOptionSelectStringRes
+import com.seoulentertainment.app.utils.UIHelper.getStatusBarHeight
 import com.seoulentertainment.app.utils.UIHelper.fixPaddingStatusbarMargin
 import com.seoulentertainment.app.utils.UIHelper.fixPaddingStatusbarView
 import com.seoulentertainment.app.utils.UIHelper.populateChips
@@ -535,6 +536,16 @@ class HomeParentItemAdapterPreview(
         fun bind() = Unit
 
         init {
+            val context = itemView.context
+            if (!isLayout(TV or EMULATOR)) {
+                val statusBarHeight = context.getStatusBarHeight()
+                val headerContentHeight = (96 * context.resources.displayMetrics.density).toInt()
+                val expandedHeight = (500 * context.resources.displayMetrics.density).toInt() + statusBarHeight + headerContentHeight
+                val params = previewViewpagerText.layoutParams
+                params.height = expandedHeight
+                previewViewpagerText.layoutParams = params
+            }
+
             previewAdapter = HomeScrollAdapter { view, position, item, action ->
                 if (action == 3) {
                     val id = item.getId()
@@ -815,7 +826,7 @@ class HomeParentItemAdapterPreview(
 
         private fun updateBookmarks(data: Pair<Boolean, List<SearchResponse>>) {
             val (visible, list) = data
-            bookmarkHolder.isVisible = visible
+            bookmarkHolder.isVisible = false
             bookmarkAdapter.submitList(list)
 
             if (

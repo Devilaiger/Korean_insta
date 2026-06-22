@@ -34,6 +34,8 @@ import com.seoulentertainment.app.ui.player.BasicLink
 import com.seoulentertainment.app.ui.player.GeneratorPlayer
 import com.seoulentertainment.app.ui.player.LinkGenerator
 import com.seoulentertainment.app.ui.player.OfflinePlaybackHelper.playUri
+import com.seoulentertainment.app.ui.download.queue.DownloadQueueAdapter
+import com.seoulentertainment.app.ui.download.queue.DragAndDropTouchHelper
 import com.seoulentertainment.app.ui.result.FOCUS_SELF
 import com.seoulentertainment.app.ui.result.setLinearListLayout
 import com.seoulentertainment.app.ui.settings.Globals.EMULATOR
@@ -61,17 +63,12 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
     private val downloadViewModel: DownloadViewModel by activityViewModels()
     private val downloadQueueViewModel: DownloadQueueViewModel by activityViewModels()
 
-    private fun View.setLayoutWidth(weight: Long) {
-        val param = LinearLayout.LayoutParams(
-            0,
-            LinearLayout.LayoutParams.MATCH_PARENT,
-            maxOf((weight / 1000000000f), 0.1f) // 100mb
-        )
-        this.layoutParams = param
-    }
+    private var downloadingAdapter: DownloadQueueAdapter? = null
+    private var drawerQueueAdapter: DownloadQueueAdapter? = null
 
     override fun onDestroyView() {
         activity?.detachBackPressedCallback("Downloads")
+        activity?.detachBackPressedCallback("DownloadsQueueDrawer")
         super.onDestroyView()
     }
 
@@ -87,6 +84,35 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
         hideKeyboard()
         binding.downloadAppbar.setAppBarNoScrollFlagsOnTV()
         binding.downloadDeleteAppbar.setAppBarNoScrollFlagsOnTV()
+
+        // Hamburger Menu click listener
+        binding.downloadMenuHamburger.setOnClickListener {
+            toggleDropdown()
+        }
+
+        // Dropdown clicks
+        binding.dropdownOverlay.setOnClickListener {
+            hideDropdown()
+        }
+
+        binding.menuDownloadQueue.setOnClickListener {
+            hideDropdown()
+            openQueueDrawer()
+        }
+
+        binding.menuNetworkStream.setOnClickListener {
+            hideDropdown()
+            showStreamInputDialog(it.context)
+        }
+
+        // Drawer clicks
+        binding.queueDrawerBackBtn.setOnClickListener {
+            closeQueueDrawer()
+        }
+
+        binding.queueDrawerOverlay.setOnClickListener {
+            closeQueueDrawer()
+        }
 
         observe(downloadViewModel.headerCards) { cards ->
             when (cards) {
@@ -110,49 +136,36 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
         }
 
         observe(downloadViewModel.availableBytes) {
-            updateStorageInfo(
-                binding.root.context,
-                it,
-                R.string.free_storage,
-                binding.downloadFreeTxt,
-                binding.downloadFree
-            )
+            updateStorageInfoCombined()
         }
         observe(downloadViewModel.usedBytes) {
-            updateStorageInfo(
-                binding.root.context,
-                it,
-                R.string.used_storage,
-                binding.downloadUsedTxt,
-                binding.downloadUsed
-            )
-
-            val hasBytes = it > 0
-            if (hasBytes) {
-                binding.downloadLoadingBytes.stopShimmer()
-            } else binding.downloadLoadingBytes.startShimmer()
-
-            binding.downloadBytesBar.isVisible = hasBytes
-            binding.downloadLoadingBytes.isGone = hasBytes
+            updateStorageInfoCombined()
         }
         observe(downloadViewModel.downloadBytes) {
-            updateStorageInfo(
-                binding.root.context,
-                it,
-                R.string.app_storage,
-                binding.downloadAppTxt,
-                binding.downloadApp
-            )
+            updateStorageInfoCombined()
         }
+
         observe(downloadQueueViewModel.childCards) { cards ->
-            val size = cards.currentDownloads.size + cards.queue.size
-            val context = binding.root.context
-            val baseText = context.getString(R.string.download_queue)
-            binding.downloadQueueText.text = if (size > 0) {
-                "$baseText (${cards.currentDownloads.size}/$size)"
+            val size = cards.queue.size
+            val baseText = "Download Queue"
+            binding.queueDrawerTitle.text = if (size > 0) {
+                "$baseText ($size)"
             } else {
                 baseText
             }
+
+            // Bind to active downloading list
+            val hasActive = cards.currentDownloads.isNotEmpty()
+            binding.downloadingSectionLayout.isVisible = hasActive
+            if (hasActive) {
+                downloadingAdapter?.submitFilteredQueue(cards.currentDownloads, cards.queue, showActive = true, showQueue = false)
+            }
+
+            // Bind to queue drawer list
+            val hasQueue = cards.queue.isNotEmpty()
+            binding.queueDrawerList.isVisible = hasQueue
+            binding.textNoQueue.isVisible = !hasQueue
+            drawerQueueAdapter?.submitFilteredQueue(cards.currentDownloads, cards.queue, showActive = false, showQueue = true)
         }
 
         observe(downloadViewModel.selectedBytes) {
@@ -226,8 +239,33 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
             setLinearListLayout(
                 isHorizontal = false,
                 nextRight = FOCUS_SELF,
-                nextDown = R.id.download_queue_button,
             )
+        }
+
+        // Active Downloading List
+        val downloadingAdapter = DownloadQueueAdapter(this)
+        this.downloadingAdapter = downloadingAdapter
+        binding.downloadingList.apply {
+            setHasFixedSize(true)
+            this.adapter = downloadingAdapter
+            setLinearListLayout(
+                isHorizontal = false,
+                nextRight = FOCUS_SELF,
+            )
+        }
+
+        // Drawer Queue List
+        val drawerQueueAdapter = DownloadQueueAdapter(this)
+        this.drawerQueueAdapter = drawerQueueAdapter
+        binding.queueDrawerList.apply {
+            setHasFixedSize(true)
+            this.adapter = drawerQueueAdapter
+            setLinearListLayout(
+                isHorizontal = false,
+                nextRight = FOCUS_SELF,
+            )
+            val helper = DragAndDropTouchHelper(drawerQueueAdapter)
+            helper.attachToRecyclerView(this)
         }
 
         binding.apply {
@@ -235,29 +273,108 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
                 isGone = isLayout(TV)
                 setOnClickListener { openLocalVideo() }
             }
-            downloadStreamButton.apply {
-                isGone = isLayout(TV)
-                setOnClickListener { showStreamInputDialog(it.context) }
-            }
-
-            downloadQueueButton.setOnClickListener {
-                activity?.navigate(R.id.action_navigation_global_to_navigation_download_queue)
-            }
-
-            downloadStreamButtonTv.isFocusableInTouchMode = isLayout(TV)
-            downloadAppbar.isFocusableInTouchMode = isLayout(TV)
-
-            downloadStreamButtonTv.setOnClickListener { showStreamInputDialog(it.context) }
-            steamImageviewHolder.isVisible = isLayout(TV)
         }
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            binding.downloadList.setOnScrollChangeListener { _, _, scrollY, _, oldScrollY ->
+            binding.downloadNestedScrollView.setOnScrollChangeListener { _, _, scrollY, _, oldScrollY ->
                 handleScroll(scrollY - oldScrollY)
             }
         }
 
         context?.let { downloadViewModel.updateHeaderList(it) }
+    }
+
+    private fun toggleDropdown() {
+        val dropdown = binding?.dropdownOverlay ?: return
+        if (dropdown.isVisible) {
+            hideDropdown()
+        } else {
+            showDropdown()
+        }
+    }
+
+    private fun showDropdown() {
+        val dropdown = binding?.dropdownOverlay ?: return
+        val card = binding?.dropdownCard ?: return
+
+        dropdown.visibility = View.VISIBLE
+        card.alpha = 0f
+        card.translationY = -20f
+        card.animate()
+            .alpha(1f)
+            .translationY(0f)
+            .setDuration(200)
+            .start()
+    }
+
+    private fun hideDropdown() {
+        val dropdown = binding?.dropdownOverlay ?: return
+        val card = binding?.dropdownCard ?: return
+
+        card.animate()
+            .alpha(0f)
+            .translationY(-20f)
+            .setDuration(150)
+            .withEndAction {
+                dropdown.visibility = View.GONE
+            }
+            .start()
+    }
+
+    private fun openQueueDrawer() {
+        val drawer = binding?.queueDrawerContent ?: return
+        val overlay = binding?.queueDrawerOverlay ?: return
+
+        hideKeyboard()
+        overlay.visibility = View.VISIBLE
+        binding?.openLocalVideoButton?.isGone = true
+
+        val screenWidth = resources.displayMetrics.widthPixels
+        val drawerWidth = (screenWidth * 0.8f).toInt()
+        drawer.layoutParams.width = drawerWidth
+        drawer.requestLayout()
+
+        drawer.translationX = drawerWidth.toFloat()
+        drawer.animate()
+            .translationX(0f)
+            .setDuration(300)
+            .start()
+
+        activity?.attachBackPressedCallback("DownloadsQueueDrawer") {
+            closeQueueDrawer()
+        }
+    }
+
+    private fun closeQueueDrawer() {
+        val drawer = binding?.queueDrawerContent ?: return
+        val overlay = binding?.queueDrawerOverlay ?: return
+
+        val screenWidth = resources.displayMetrics.widthPixels
+        val drawerWidth = (screenWidth * 0.8f).toInt()
+
+        drawer.animate()
+            .translationX(drawerWidth.toFloat())
+            .setDuration(250)
+            .withEndAction {
+                overlay.visibility = View.GONE
+                binding?.openLocalVideoButton?.isGone = isLayout(TV)
+                activity?.detachBackPressedCallback("DownloadsQueueDrawer")
+            }
+            .start()
+    }
+
+    private fun updateStorageInfoCombined() {
+        val binding = binding ?: return
+        val context = binding.root.context
+        val used = downloadViewModel.usedBytes.value ?: 0L
+        val app = downloadViewModel.downloadBytes.value ?: 0L
+        val free = downloadViewModel.availableBytes.value ?: 0L
+
+        val usedStr = formatShortFileSize(context, used)
+        val appStr = formatShortFileSize(context, app)
+        val freeStr = formatShortFileSize(context, free)
+
+        binding.downloadStorageInfo.text = "Used $usedStr  •  App $appStr  •  Free $freeStr"
     }
 
     private fun handleItemClick(click: DownloadHeaderClickEvent) {
@@ -283,20 +400,6 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
         val formattedSize = formatShortFileSize(context, selectedBytes)
         binding?.btnDelete?.text =
             getString(R.string.delete_format).format(count, formattedSize)
-    }
-
-    private fun updateStorageInfo(
-        context: Context,
-        bytes: Long,
-        @StringRes stringRes: Int,
-        textView: TextView?,
-        view: View?
-    ) {
-        textView?.text = getString(R.string.storage_size_format).format(
-            getString(stringRes),
-            formatShortFileSize(context, bytes)
-        )
-        view?.setLayoutWidth(bytes)
     }
 
     private fun openLocalVideo() {
@@ -369,11 +472,7 @@ class DownloadFragment : BaseFragment<FragmentDownloadsBinding>(
     }
 
     private fun handleScroll(dy: Int) {
-        if (dy > 0) {
-            binding?.downloadStreamButton?.shrink()
-        } else if (dy < -5) {
-            binding?.downloadStreamButton?.extend()
-        }
+        // No stream button to shrink/extend anymore
     }
 
     // Open local video from files using content provider x safeFile

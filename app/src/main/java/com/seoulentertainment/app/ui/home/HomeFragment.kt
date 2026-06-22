@@ -630,36 +630,38 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
     }
 
     override fun fixLayout(view: View) {
+        val isTvOrEmulator = isLayout(TV or EMULATOR)
         val headerContainer = view.findViewById<View>(R.id.home_header_container)
         val masterRecycler = view.findViewById<androidx.recyclerview.widget.RecyclerView>(R.id.home_master_recycler)
 
         fixSystemBarsPadding(
             view,
-            padTop = false,
+            padTop = isTvOrEmulator,
             padBottom = isLandscape(),
-            padLeft = isLayout(TV or EMULATOR)
+            padLeft = isTvOrEmulator
         )
 
-        val statusBarHeight = context?.getStatusBarHeight() ?: 0
+        if (!isTvOrEmulator) {
+            val statusBarHeight = context?.getStatusBarHeight() ?: 0
 
-        if (headerContainer != null) {
-            headerContainer.setPadding(
-                headerContainer.paddingLeft,
-                statusBarHeight,
-                headerContainer.paddingRight,
-                headerContainer.paddingBottom
-            )
-        }
+            if (headerContainer != null) {
+                headerContainer.setPadding(
+                    headerContainer.paddingLeft,
+                    statusBarHeight,
+                    headerContainer.paddingRight,
+                    headerContainer.paddingBottom
+                )
+            }
 
-        if (masterRecycler != null) {
-            val headerContentHeight = (96 * resources.displayMetrics.density).toInt()
-            masterRecycler.setPadding(
-                masterRecycler.paddingLeft,
-                statusBarHeight + headerContentHeight,
-                masterRecycler.paddingRight,
-                masterRecycler.paddingBottom
-            )
-            masterRecycler.clipToPadding = false
+            if (masterRecycler != null) {
+                masterRecycler.setPadding(
+                    masterRecycler.paddingLeft,
+                    0,
+                    masterRecycler.paddingRight,
+                    masterRecycler.paddingBottom
+                )
+                masterRecycler.clipToPadding = false
+            }
         }
 
         // Fix grid
