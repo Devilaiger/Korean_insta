@@ -86,6 +86,7 @@ import com.seoulentertainment.app.utils.AppContextUtils.setDefaultFocus
 import com.seoulentertainment.app.utils.AppContextUtils.sortSubs
 import com.seoulentertainment.app.utils.AppUtils.toJson
 import com.seoulentertainment.app.utils.CastHelper.startCast
+import kotlin.coroutines.resume
 import com.seoulentertainment.app.utils.Coroutines.ioSafe
 import com.seoulentertainment.app.utils.Coroutines.ioWork
 import com.seoulentertainment.app.utils.Coroutines.ioWorkSafe
@@ -1353,8 +1354,94 @@ class ResultViewModel2 : ViewModel() {
         return result
     }
 
+    private suspend fun showCreditConfirmDialog(ctx: android.content.Context): Boolean = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Main) {
+        kotlinx.coroutines.suspendCancellableCoroutine { continuation ->
+            try {
+                androidx.appcompat.app.AlertDialog.Builder(ctx, R.style.Theme_AlertDialog)
+                    .setTitle("Consume Title Credit")
+                    .setMessage("Watching 25% or more of this title will consume 1 title credit. Once unlocked, this title will remain unlocked forever in your account.")
+                    .setPositiveButton("Continue Watching") { _, _ ->
+                        if (continuation.isActive) continuation.resume(true)
+                    }
+                    .setNegativeButton("Cancel") { dialog, _ ->
+                        dialog.dismiss()
+                        if (continuation.isActive) continuation.resume(false)
+                    }
+                    .setOnCancelListener {
+                        if (continuation.isActive) continuation.resume(false)
+                    }
+                    .show()
+            } catch (e: Exception) {
+                e.printStackTrace()
+                if (continuation.isActive) continuation.resume(true)
+            }
+        }
+    }
 
     private suspend fun handleEpisodeClickEvent(click: EpisodeClickEvent) {
+        val isDownloadAction = click.action in listOf(
+            ACTION_DOWNLOAD_EPISODE,
+            ACTION_DOWNLOAD_MIRROR,
+            ACTION_DOWNLOAD_EPISODE_SUBTITLE_MIRROR
+        )
+
+        val isUtilityAction = click.action in listOf(
+            ACTION_SHOW_OPTIONS,
+            ACTION_SHOW_DESCRIPTION,
+            ACTION_MARK_AS_WATCHED,
+            ACTION_MARK_WATCHED_UP_TO_THIS_EPISODE,
+            ACTION_SHOW_TOAST,
+            ACTION_RELOAD_EPISODE,
+            ACTION_CLICK_DEFAULT
+        )
+
+        val isPlaybackAction = !isDownloadAction && !isUtilityAction
+
+        if (isPlaybackAction) {
+            val checkResult = com.seoulentertainment.app.utils.premium.PremiumManager.checkCanPlay(click.data)
+            when (checkResult) {
+                com.seoulentertainment.app.utils.premium.PlayCheckResult.REQUIRE_LOGIN -> {
+                    showToast("Please login first")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.PlayCheckResult.REQUIRE_PREMIUM -> {
+                    showToast("Premium required to watch this title. Please upgrade in settings.")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.PlayCheckResult.BLOCKED_EPISODE -> {
+                    showToast("Please watch and unlock Episode 1 of this series to continue.")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.PlayCheckResult.SHOW_WARNING_POPUP -> {
+                    val ctx = activity ?: return
+                    val confirmed = showCreditConfirmDialog(ctx)
+                    if (!confirmed) return
+                }
+                com.seoulentertainment.app.utils.premium.PlayCheckResult.ALLOW -> {
+                    // Proceed normally
+                }
+            }
+        } else if (isDownloadAction) {
+            val downloadCheck = com.seoulentertainment.app.utils.premium.PremiumManager.checkCanDownload(click.data)
+            when (downloadCheck) {
+                com.seoulentertainment.app.utils.premium.DownloadCheckResult.REQUIRE_LOGIN -> {
+                    showToast("Please login first")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.DownloadCheckResult.REQUIRE_PREMIUM -> {
+                    showToast("Downloads are strictly premium features. Please upgrade.")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.DownloadCheckResult.LIMIT_EXCEEDED -> {
+                    showToast("Daily download limit of 15 episodes reached.")
+                    return
+                }
+                com.seoulentertainment.app.utils.premium.DownloadCheckResult.ALLOW -> {
+                    // Proceed normally
+                }
+            }
+        }
+
         when (click.action) {
             ACTION_SHOW_OPTIONS -> {
                 val options = mutableListOf<Pair<UiText, Int>>()

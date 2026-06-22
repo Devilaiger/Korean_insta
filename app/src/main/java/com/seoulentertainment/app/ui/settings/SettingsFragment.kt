@@ -1,10 +1,23 @@
 package com.seoulentertainment.app.ui.settings
 
+import android.content.Intent
+import android.graphics.Color
+import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
 import android.view.View
 import android.widget.ImageView
+import android.widget.Toast
 import androidx.annotation.StringRes
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
+import com.seoulentertainment.app.utils.premium.PremiumManager
+import com.seoulentertainment.app.utils.premium.WatchHistorySyncManager
+import com.seoulentertainment.app.ui.premium.PremiumSubscriptionActivity
+import com.seoulentertainment.app.ui.premium.ProfileEditActivity
+import com.seoulentertainment.app.ui.premium.LoginActivity
 import androidx.core.view.children
 import androidx.core.view.updateLayoutParams
 import androidx.fragment.app.Fragment
@@ -45,6 +58,9 @@ import java.util.TimeZone
 class SettingsFragment : BaseFragment<MainSettingsBinding>(
     BaseFragment.BindingCreator.Inflate(MainSettingsBinding::inflate)
 ) {
+    private var handler: Handler? = null
+    private var countdownRunnable: Runnable? = null
+    private var secondsRemaining = 0L
     companion object {
         fun PreferenceFragmentCompat?.getPref(id: Int): Preference? {
             if (this == null) return null
@@ -169,6 +185,7 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
         }
     }
 
+
     override fun fixLayout(view: View) {
         fixSystemBarsPadding(
             view,
@@ -182,64 +199,28 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
             activity?.navigate(id, Bundle())
         }
 
-        /** used to debug leaks
-        showToast(activity,"${VideoDownloadManager.downloadStatusEvent.size} :
-        ${VideoDownloadManager.downloadProgressEvent.size}") **/
+        setupClickListeners(binding)
+        updateUiFromCache()
+        refreshDashboardData()
 
-        fun hasProfilePictureFromAccountManagers(accountManagers: Array<AuthRepo>): Boolean {
-            for (syncApi in accountManagers) {
-                val login = syncApi.authUser()
-                val pic = login?.profilePicture ?: continue
-
-                binding.settingsProfilePic.let { imageView ->
-                    imageView.loadImage(pic) {
-                        // Fallback to random error drawable
-                        error { getImageFromDrawable(context ?: return@error null, errorProfilePic) }
-                    }
+        binding.swipeRefreshLayout.setOnRefreshListener {
+            lifecycleScope.launch {
+                try {
+                    PremiumManager.checkVersionAndFetchDashboard()
+                    updateUiFromCache()
+                    WatchHistorySyncManager.syncWatchHistory()
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                } finally {
+                    binding.swipeRefreshLayout.isRefreshing = false
                 }
-                binding.settingsProfileText.text = login.name
-                return true // sync profile exists
             }
-            return false // not syncing
-        }
-
-        // display local account information if not syncing
-        if (!hasProfilePictureFromAccountManagers(AccountManager.allApis)) {
-            val activity = activity ?: return
-            val currentAccount = try {
-                DataStoreHelper.accounts.firstOrNull {
-                    it.keyIndex == DataStoreHelper.selectedKeyIndex
-                } ?: activity.let { DataStoreHelper.getDefaultAccount(activity) }
-
-            } catch (t: IllegalStateException) {
-                Log.e("AccountManager", "Activity not found", t)
-                null
-            }
-
-            binding.settingsProfilePic.loadImage(currentAccount?.image)
-            binding.settingsProfileText.text = currentAccount?.name
         }
 
         binding.apply {
-            listOf(
-                settingsGeneral to R.id.action_navigation_global_to_navigation_settings_general,
-                settingsCredits to R.id.action_navigation_global_to_navigation_settings_account,
-                settingsUpdates to R.id.action_navigation_global_to_navigation_settings_updates,
-            ).forEach { (view, navigationId) ->
-                view.apply {
-                    setOnClickListener {
-                        navigate(navigationId)
-                    }
-                    if (isLayout(TV)) {
-                        isFocusable = true
-                        isFocusableInTouchMode = true
-                    }
-                }
-            }
-
             // Default focus on TV
             if (isLayout(TV)) {
-                settingsGeneral.requestFocus()
+                editProfileBtn.requestFocus()
             }
         }
 
@@ -257,5 +238,328 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
             clipboardHelper(txt(R.string.extension_version), "$appVersion $commitHash $buildTimestamp")
             true
         }
+    }
+
+    private fun setupClickListeners(binding: MainSettingsBinding) {
+        binding.apply {
+            editProfileBtn.setOnClickListener {
+                val intent = Intent(requireContext(), ProfileEditActivity::class.java)
+                startActivity(intent)
+            }
+
+            settingsMenuBtn.setOnClickListener { view ->
+                showSettingsMenu(view)
+            }
+
+            settingsProfilePic.setOnClickListener {
+                val dialog = android.app.Dialog(requireContext(), android.R.style.Theme_Translucent_NoTitleBar_Fullscreen)
+                dialog.setContentView(R.layout.dialog_profile_zoom)
+                
+                val zoomImage = dialog.findViewById<ImageView>(R.id.zoom_image)
+                val zoomRoot = dialog.findViewById<View>(R.id.zoom_root)
+                val zoomContainer = dialog.findViewById<View>(R.id.zoom_container)
+                val zoomEditBtn = dialog.findViewById<View>(R.id.zoom_edit_btn)
+                
+                val profilePicUrl = PremiumManager.getProfilePicUrl()
+                if (profilePicUrl.isNotEmpty()) {
+                    zoomImage.loadImage(profilePicUrl)
+                } else {
+                    val currentAccount = try {
+                        DataStoreHelper.accounts.firstOrNull {
+                            it.keyIndex == DataStoreHelper.selectedKeyIndex
+                        } ?: activity?.let { DataStoreHelper.getDefaultAccount(it) }
+                    } catch (t: IllegalStateException) {
+                        null
+                    }
+                    zoomImage.loadImage(currentAccount?.image)
+                }
+                
+                zoomContainer.setOnClickListener { }
+                
+                zoomRoot.setOnClickListener {
+                    zoomContainer.animate()
+                        .scaleX(0f)
+                        .scaleY(0f)
+                        .alpha(0f)
+                        .setDuration(250)
+                        .setInterpolator(android.view.animation.AccelerateInterpolator())
+                        .withEndAction {
+                            dialog.dismiss()
+                        }
+                        .start()
+                }
+                
+                zoomEditBtn.setOnClickListener {
+                    zoomContainer.animate()
+                        .scaleX(0f)
+                        .scaleY(0f)
+                        .alpha(0f)
+                        .setDuration(250)
+                        .setInterpolator(android.view.animation.AccelerateInterpolator())
+                        .withEndAction {
+                            dialog.dismiss()
+                            val intent = Intent(requireContext(), ProfileEditActivity::class.java)
+                            startActivity(intent)
+                        }
+                        .start()
+                }
+                
+                dialog.show()
+                
+                zoomContainer.scaleX = 0f
+                zoomContainer.scaleY = 0f
+                zoomContainer.alpha = 0f
+                zoomContainer.animate()
+                    .scaleX(1f)
+                    .scaleY(1f)
+                    .alpha(1f)
+                    .setDuration(300)
+                    .setInterpolator(android.view.animation.DecelerateInterpolator())
+                    .start()
+            }
+        }
+    }
+
+    private fun showSettingsMenu(anchor: View) {
+        val context = requireContext()
+        val inflater = android.view.LayoutInflater.from(context)
+        val popupView = inflater.inflate(R.layout.popup_settings_menu, null)
+        
+        val menuGeneral = popupView.findViewById<View>(R.id.menu_general)
+        val menuUpdates = popupView.findViewById<View>(R.id.menu_updates)
+        val menuUpgrade = popupView.findViewById<View>(R.id.menu_upgrade)
+        val menuUpgradeText = popupView.findViewById<android.widget.TextView>(R.id.menu_upgrade_text)
+        val menuLogout = popupView.findViewById<View>(R.id.menu_logout)
+        val menuDivider = popupView.findViewById<View>(R.id.menu_divider)
+
+        val role = PremiumManager.getUserRole()
+        val isPremium = role == PremiumManager.UserRole.PREMIUM || PremiumManager.isSupporter()
+
+        if (isPremium) {
+            menuUpgrade.visibility = View.GONE
+            menuDivider.visibility = View.GONE
+        } else {
+            menuUpgrade.visibility = View.VISIBLE
+            menuDivider.visibility = View.VISIBLE
+            menuUpgradeText.text = "Upgrade to Premium (₹99)"
+        }
+
+        val popupWindow = android.widget.PopupWindow(
+            popupView,
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+            true
+        )
+
+        popupWindow.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+        popupWindow.elevation = 8.toPx.toFloat()
+
+        menuGeneral.setOnClickListener {
+            popupWindow.dismiss()
+            activity?.navigate(R.id.action_navigation_global_to_navigation_settings_general)
+        }
+
+        menuUpdates.setOnClickListener {
+            popupWindow.dismiss()
+            activity?.navigate(R.id.action_navigation_global_to_navigation_settings_updates)
+        }
+
+        menuUpgrade.setOnClickListener {
+            popupWindow.dismiss()
+            val intent = Intent(context, PremiumSubscriptionActivity::class.java)
+            startActivity(intent)
+        }
+
+        menuLogout.setOnClickListener {
+            popupWindow.dismiss()
+            com.seoulentertainment.app.utils.premium.FirebaseManager.logout()
+            Toast.makeText(context, "Logged out successfully", Toast.LENGTH_SHORT).show()
+            val intent = Intent(context, LoginActivity::class.java)
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            startActivity(intent)
+            activity?.finish()
+        }
+
+        popupWindow.showAsDropDown(anchor, (-180).toPx, 8.toPx)
+    }
+
+    private fun updateUiFromCache() {
+        val binding = binding ?: return
+        val role = PremiumManager.getUserRole()
+        val email = com.seoulentertainment.app.utils.premium.FirebaseManager.currentUser?.email ?: "Not logged in"
+        
+        // The free tier box (statusCard) is always hidden/gone
+        binding.statusCard.visibility = View.GONE
+
+        if (role == PremiumManager.UserRole.PREMIUM || PremiumManager.isSupporter()) {
+            binding.creditsCard.visibility = View.GONE
+        } else {
+            binding.creditsCard.visibility = View.VISIBLE
+
+            val remaining = PremiumManager.getCreditsRemaining()
+            val consumed = PremiumManager.getCreditsConsumed()
+            val unlocked = PremiumManager.getUnlockedTitlesCount()
+
+            binding.creditsRemainingText.text = "$remaining / 5 Remaining"
+            binding.creditsProgress.progress = remaining
+            binding.creditsConsumedText.text = consumed.toString()
+            binding.unlockedTitlesText.text = unlocked.toString()
+
+            secondsRemaining = PremiumManager.getNextRefreshSeconds()
+            startCountdownTimer()
+        }
+
+        // Bind profile picture, display name, username from PremiumManager
+        val profilePicUrl = PremiumManager.getProfilePicUrl()
+        val displayName = PremiumManager.getDisplayName()
+        val username = PremiumManager.getUsername()
+
+        // 1. Top Header Title displays the @username (My Profile is gone)
+        if (username.isNotEmpty()) {
+            binding.settingsHeaderTitle.text = "@$username"
+        } else {
+            binding.settingsHeaderTitle.text = if (displayName.isNotEmpty()) "@$displayName" else "My Profile"
+        }
+
+        if (profilePicUrl.isNotEmpty()) {
+            binding.settingsProfilePic.loadImage(profilePicUrl) {
+                error { getImageFromDrawable(context ?: return@error null, errorProfilePic) }
+            }
+        } else {
+            // display local or account manager picture if empty
+            if (!hasProfilePictureFromAccountManagers(AccountManager.allApis)) {
+                val currentAccount = try {
+                    DataStoreHelper.accounts.firstOrNull {
+                        it.keyIndex == DataStoreHelper.selectedKeyIndex
+                    } ?: activity?.let { DataStoreHelper.getDefaultAccount(it) }
+                } catch (t: IllegalStateException) {
+                    null
+                }
+                binding.settingsProfilePic.loadImage(currentAccount?.image)
+            }
+        }
+
+        // 2. Profile name beside the badge
+        if (displayName.isNotEmpty()) {
+            binding.settingsProfileText.text = displayName
+        } else {
+            // fallback
+            if (!hasProfilePictureFromAccountManagers(AccountManager.allApis)) {
+                val currentAccount = try {
+                    DataStoreHelper.accounts.firstOrNull {
+                        it.keyIndex == DataStoreHelper.selectedKeyIndex
+                    } ?: activity?.let { DataStoreHelper.getDefaultAccount(it) }
+                } catch (t: IllegalStateException) {
+                    null
+                }
+                binding.settingsProfileText.text = currentAccount?.name
+            }
+        }
+
+        // 3. Show a shining badge beside the name for premium members or donators
+        if (role == PremiumManager.UserRole.PREMIUM) {
+            binding.settingsProfileBadge.visibility = View.VISIBLE
+            binding.settingsProfileBadge.text = "👑 PREMIUM"
+            binding.settingsProfileBadge.setBackgroundResource(R.drawable.bg_premium_badge)
+        } else if (PremiumManager.isSupporter()) {
+            binding.settingsProfileBadge.visibility = View.VISIBLE
+            binding.settingsProfileBadge.text = "⭐ DONATOR"
+            binding.settingsProfileBadge.setBackgroundResource(R.drawable.bg_donator_badge)
+        } else {
+            binding.settingsProfileBadge.visibility = View.GONE
+        }
+
+        // 4. Email address takes the username's place
+        if (email.isNotEmpty() && email != "Not logged in") {
+            binding.settingsProfileUsername.text = email
+            binding.settingsProfileUsername.visibility = View.VISIBLE
+        } else {
+            binding.settingsProfileUsername.visibility = View.GONE
+        }
+    }
+
+    private fun hasProfilePictureFromAccountManagers(accountManagers: Array<AuthRepo>): Boolean {
+        val binding = binding ?: return false
+        for (syncApi in accountManagers) {
+            val login = syncApi.authUser()
+            val pic = login?.profilePicture ?: continue
+
+            binding.settingsProfilePic.loadImage(pic) {
+                error { getImageFromDrawable(context ?: return@error null, errorProfilePic) }
+            }
+            binding.settingsProfileText.text = login.name
+            return true
+        }
+        return false
+    }
+
+    private fun setCardGradient(view: View, startColorHex: String, endColorHex: String) {
+        val gd = GradientDrawable(
+            GradientDrawable.Orientation.TL_BR,
+            intArrayOf(Color.parseColor(startColorHex), Color.parseColor(endColorHex))
+        )
+        gd.cornerRadius = 0f
+        view.background = gd
+    }
+
+    private fun refreshDashboardData() {
+        lifecycleScope.launch {
+            try {
+                PremiumManager.checkVersionAndFetchDashboard()
+                updateUiFromCache()
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+    }
+
+    private fun startCountdownTimer() {
+        stopCountdownTimer()
+        if (secondsRemaining <= 0) {
+            binding?.refreshTimerText?.text = "+1 Credit refresh is due!"
+            return
+        }
+
+        handler = Handler(Looper.getMainLooper())
+        countdownRunnable = object : Runnable {
+            override fun run() {
+                if (secondsRemaining <= 0) {
+                    binding?.refreshTimerText?.text = "Credit refreshing..."
+                    refreshDashboardData()
+                    return
+                }
+
+                val days = secondsRemaining / (24 * 3600)
+                val hours = (secondsRemaining % (24 * 3600)) / 3600
+                val minutes = (secondsRemaining % 3600) / 60
+                val seconds = secondsRemaining % 60
+
+                binding?.refreshTimerText?.text = String.format(
+                    "+1 Credit in %dd %02dh %02dm %02ds",
+                    days, hours, minutes, seconds
+                )
+
+                secondsRemaining--
+                handler?.postDelayed(this, 1000)
+            }
+        }
+        handler?.post(countdownRunnable!!)
+    }
+
+    private fun stopCountdownTimer() {
+        handler?.removeCallbacksAndMessages(null)
+        handler = null
+        countdownRunnable = null
+    }
+
+    override fun onResume() {
+        super.onResume()
+        updateUiFromCache()
+        refreshDashboardData()
+    }
+
+    override fun onDestroyView() {
+        stopCountdownTimer()
+        super.onDestroyView()
     }
 }

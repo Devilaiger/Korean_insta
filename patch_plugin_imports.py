@@ -17,6 +17,7 @@ for root, dirs, files in os.walk(plugins_dir):
                     content = f.read()
                 if old_str in content:
                     content = content.replace(old_str, new_str)
+                    content = content.replace("com.seoulentertainment.app.plugins", "com.lagradost.cloudstream3.plugins")
                     with open(filepath, "w", encoding="utf-8") as f:
                         f.write(content)
                     count += 1

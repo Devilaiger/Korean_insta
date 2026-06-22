@@ -158,7 +158,7 @@
 
     <fragment
         android:id="@+id/navigation_settings_account"
-        android:name="com.seoulentertainment.app.ui.settings.SettingsAccount"
+        android:name="com.seoulentertainment.app.ui.premium.DashboardFragment"
         android:label="@string/title_settings"
         app:enterAnim="@anim/enter_anim"
         app:exitAnim="@anim/exit_anim"

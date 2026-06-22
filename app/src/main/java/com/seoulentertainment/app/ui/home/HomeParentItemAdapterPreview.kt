@@ -602,8 +602,25 @@ class HomeParentItemAdapterPreview(
             alternateHeadProfilePicCard?.isGone = isLayout(TV or EMULATOR)
 
             (headProfilePic ?: alternateHeadProfilePic)?.observe(viewModel.currentAccount) { currentAccount ->
-                headProfilePic?.loadImage(currentAccount?.image)
-                alternateHeadProfilePic?.loadImage(currentAccount?.image)
+                val profilePicUrl = com.seoulentertainment.app.utils.premium.PremiumManager.getProfilePicUrl()
+                if (profilePicUrl.isNotEmpty()) {
+                    headProfilePic?.loadImage(profilePicUrl)
+                    alternateHeadProfilePic?.loadImage(profilePicUrl)
+                } else {
+                    headProfilePic?.loadImage(currentAccount?.image)
+                    alternateHeadProfilePic?.loadImage(currentAccount?.image)
+                }
+            }
+
+            (headProfilePic ?: alternateHeadProfilePic)?.observe(com.seoulentertainment.app.utils.premium.PremiumManager.profilePicLive) { profilePicUrl ->
+                if (profilePicUrl.isNotEmpty()) {
+                    headProfilePic?.loadImage(profilePicUrl)
+                    alternateHeadProfilePic?.loadImage(profilePicUrl)
+                } else {
+                    val currentAccount = viewModel.currentAccount.value
+                    headProfilePic?.loadImage(currentAccount?.image)
+                    alternateHeadProfilePic?.loadImage(currentAccount?.image)
+                }
             }
 
             headProfilePicCard?.setOnClickListener {

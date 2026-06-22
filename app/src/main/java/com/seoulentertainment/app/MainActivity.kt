@@ -39,6 +39,8 @@ import androidx.core.view.isVisible
 import androidx.core.view.marginStart
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import androidx.navigation.NavController
 import androidx.navigation.NavDestination
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -86,6 +88,15 @@ import com.seoulentertainment.app.mvvm.safe
 import com.seoulentertainment.app.mvvm.observe
 import com.seoulentertainment.app.mvvm.observeNullable
 import com.seoulentertainment.app.network.initClient
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.PorterDuff
+import android.graphics.drawable.Drawable
+import android.os.Build
+import coil3.request.transformations
+import coil3.request.target
+import coil3.transform.CircleCropTransformation
+import coil3.asDrawable
 import com.seoulentertainment.app.plugins.PluginManager
 import com.seoulentertainment.app.plugins.PluginManager.___DO_NOT_CALL_FROM_A_PLUGIN_loadAllOnlinePlugins
 import com.seoulentertainment.app.plugins.PluginManager.loadSinglePlugin
@@ -1199,6 +1210,40 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         setNavigationBarColorCompat(R.attr.primaryGrayBackground)
         updateLocale()
         super.onCreate(savedInstanceState)
+
+        // 1. Mandatory login check
+        if (!com.seoulentertainment.app.utils.premium.FirebaseManager.isUserLoggedIn()) {
+            val loginIntent = Intent(this, com.seoulentertainment.app.ui.premium.LoginActivity::class.java)
+            loginIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            startActivity(loginIntent)
+            finish()
+            return
+        }
+
+        // 2. Startup version & user dashboard verification
+        lifecycleScope.launch {
+            try {
+                com.seoulentertainment.app.utils.premium.PremiumManager.checkVersionAndFetchDashboard()
+                try {
+                    com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
+                    bookmarksUpdatedEvent.invoke(true)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+                val role = com.seoulentertainment.app.utils.premium.PremiumManager.getUserRole()
+                if (role == com.seoulentertainment.app.utils.premium.PremiumManager.UserRole.FREE) {
+                    showFreemiumStartupDialog()
+                }
+            } catch (e: com.seoulentertainment.app.utils.premium.VersionDeprecatedException) {
+                val updateIntent = Intent(this@MainActivity, com.seoulentertainment.app.ui.premium.ForceUpdateActivity::class.java).apply {
+                    putExtra(com.seoulentertainment.app.ui.premium.ForceUpdateActivity.EXTRA_UPDATE_URL, e.updateUrl)
+                }
+                startActivity(updateIntent)
+                finish()
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
         try {
             if (isCastApiAvailable()) {
                 CastContext.getSharedInstance(this) { it.run() }
@@ -1745,32 +1790,47 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             }
             //noFocus(this)
 
-            val navProfileRoot = findViewById<LinearLayout>(R.id.nav_footer_root)
-
             if (isLayout(TV or EMULATOR)) {
-                val navProfilePic = findViewById<ImageView>(R.id.nav_footer_profile_pic)
                 val navProfileCard = findViewById<CardView>(R.id.nav_footer_profile_card)
-
                 navProfileCard?.setOnClickListener {
                     showAccountSelectLinear()
                 }
-
-                val homeViewModel =
-                    ViewModelProvider(this@MainActivity)[HomeViewModel::class.java]
-
-                observe(homeViewModel.currentAccount) { currentAccount ->
-                    if (currentAccount != null) {
-                        navProfilePic?.loadImage(
-                            currentAccount.image
-                        )
-                        navProfileRoot.isVisible = true
-                    } else {
-                        navProfileRoot.isGone = true
-                    }
-                }
             } else {
-                navProfileRoot.isGone = true
+                val navProfileRoot = findViewById<LinearLayout>(R.id.nav_footer_root)
+                navProfileRoot?.isGone = true
             }
+        }
+
+        val homeViewModel =
+            ViewModelProvider(this@MainActivity)[HomeViewModel::class.java]
+
+        val updateNavProfilePic = { currentAccount: com.seoulentertainment.app.utils.DataStoreHelper.Account? ->
+            val profilePicUrl = com.seoulentertainment.app.utils.premium.PremiumManager.getProfilePicUrl()
+            if (isLayout(TV or EMULATOR)) {
+                val navProfilePic = binding?.navRailView?.findViewById<ImageView>(R.id.nav_footer_profile_pic)
+                if (profilePicUrl.isNotEmpty()) {
+                    navProfilePic?.loadImage(profilePicUrl)
+                } else {
+                    navProfilePic?.loadImage(currentAccount?.image)
+                }
+            }
+            updateNavSettingsIcon(currentAccount)
+        }
+
+        this@MainActivity.observeNullable(homeViewModel.currentAccount) { currentAccount ->
+            updateNavProfilePic(currentAccount)
+            if (isLayout(TV or EMULATOR)) {
+                val navProfileRoot = binding?.navRailView?.findViewById<LinearLayout>(R.id.nav_footer_root)
+                if (currentAccount != null) {
+                    navProfileRoot?.isVisible = true
+                } else {
+                    navProfileRoot?.isGone = true
+                }
+            }
+        }
+
+        this@MainActivity.observeNullable(com.seoulentertainment.app.utils.premium.PremiumManager.profilePicLive) {
+            updateNavProfilePic(homeViewModel.currentAccount.value)
         }
 
         val rail = binding?.navRailView
@@ -2178,5 +2238,145 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         return false
     }
 
+    private fun showFreemiumStartupDialog() {
+        if (isFinishing || isDestroyed) return
+        val dontShow = getKey<Boolean>("DONT_SHOW_FREEMIUM_DIALOG") ?: false
+        if (dontShow) return
 
+        val dialog = android.app.Dialog(this, android.R.style.Theme_Translucent_NoTitleBar_Fullscreen)
+        dialog.setContentView(R.layout.dialog_freemium_popup)
+        dialog.setCancelable(true)
+
+        val checkDontShow = dialog.findViewById<android.widget.CheckBox>(R.id.dialog_dont_show_again)
+        val cardFree = dialog.findViewById<View>(R.id.card_plan_free)
+        val btnFree = dialog.findViewById<View>(R.id.btn_card_free_action)
+        val cardPremium = dialog.findViewById<View>(R.id.card_plan_premium)
+        val btnPremium = dialog.findViewById<View>(R.id.btn_card_premium_action)
+        val cardDonation = dialog.findViewById<View>(R.id.card_plan_donation)
+        val btnDonation = dialog.findViewById<View>(R.id.btn_card_donation_action)
+
+        val handleFreeClick = View.OnClickListener {
+            if (checkDontShow.isChecked) {
+                setKey("DONT_SHOW_FREEMIUM_DIALOG", true)
+            }
+            dialog.dismiss()
+        }
+
+        val handlePremiumClick = View.OnClickListener {
+            if (checkDontShow.isChecked) {
+                setKey("DONT_SHOW_FREEMIUM_DIALOG", true)
+            }
+            dialog.dismiss()
+            val intent = Intent(this, com.seoulentertainment.app.ui.premium.PremiumSubscriptionActivity::class.java)
+            startActivity(intent)
+        }
+
+        cardFree.setOnClickListener(handleFreeClick)
+        btnFree.setOnClickListener(handleFreeClick)
+
+        cardPremium.setOnClickListener(handlePremiumClick)
+        btnPremium.setOnClickListener(handlePremiumClick)
+
+        cardDonation.setOnClickListener(handlePremiumClick)
+        btnDonation.setOnClickListener(handlePremiumClick)
+
+        dialog.show()
+    }
+
+    private fun loadSettingsIconWithCoil(data: Any, onErrorFallback: (() -> Unit)?) {
+        val request = coil3.request.ImageRequest.Builder(this)
+            .data(data)
+            .transformations(CircleCropTransformation())
+            .target(
+                onSuccess = { image ->
+                    val drawable = image.asDrawable(resources)
+                    listOf(binding?.navView, binding?.navRailView).forEach { nav ->
+                        val settingsItem = nav?.menu?.findItem(R.id.navigation_settings)
+                        if (settingsItem != null) {
+                            settingsItem.icon = NonTintedDrawable(drawable)
+                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                                settingsItem.iconTintList = null
+                            }
+                        }
+                    }
+                },
+                onError = {
+                    if (onErrorFallback != null) {
+                        onErrorFallback()
+                    } else {
+                        val defaultDrawable = androidx.core.content.ContextCompat.getDrawable(this, R.drawable.profile_bg_blue)
+                        listOf(binding?.navView, binding?.navRailView).forEach { nav ->
+                            val settingsItem = nav?.menu?.findItem(R.id.navigation_settings)
+                            if (settingsItem != null) {
+                                if (defaultDrawable != null) {
+                                    settingsItem.icon = NonTintedDrawable(defaultDrawable)
+                                }
+                                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                                    settingsItem.iconTintList = null
+                                }
+                            }
+                        }
+                    }
+                }
+            )
+            .build()
+        coil3.SingletonImageLoader.get(this).enqueue(request)
+    }
+
+    private fun updateNavSettingsIcon(currentAccount: com.seoulentertainment.app.utils.DataStoreHelper.Account?) {
+        val profilePicUrl = com.seoulentertainment.app.utils.premium.PremiumManager.getProfilePicUrl()
+        val localFallback: Any = when (val image = currentAccount?.image) {
+            is com.seoulentertainment.app.utils.UiImage.Image -> image.url
+            is com.seoulentertainment.app.utils.UiImage.Bitmap -> image.bitmap
+            is com.seoulentertainment.app.utils.UiImage.Drawable -> image.resId
+            else -> R.drawable.profile_bg_blue
+        }
+
+        if (profilePicUrl.isNotEmpty()) {
+            loadSettingsIconWithCoil(profilePicUrl) {
+                loadSettingsIconWithCoil(localFallback) {
+                    loadSettingsIconWithCoil(R.drawable.profile_bg_blue, null)
+                }
+            }
+        } else {
+            loadSettingsIconWithCoil(localFallback) {
+                loadSettingsIconWithCoil(R.drawable.profile_bg_blue, null)
+            }
+        }
+    }
+}
+
+class NonTintedDrawable(val delegate: Drawable) : Drawable() {
+    override fun draw(canvas: Canvas) {
+        delegate.draw(canvas)
+    }
+
+    override fun setAlpha(alpha: Int) {
+        delegate.alpha = alpha
+    }
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        // Ignore to prevent tinting
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity(): Int {
+        @Suppress("DEPRECATION")
+        return delegate.opacity
+    }
+
+    override fun setBounds(left: Int, top: Int, right: Int, bottom: Int) {
+        super.setBounds(left, top, right, bottom)
+        delegate.setBounds(left, top, right, bottom)
+    }
+
+    override fun getIntrinsicWidth(): Int = delegate.intrinsicWidth
+    override fun getIntrinsicHeight(): Int = delegate.intrinsicHeight
+
+    override fun isStateful(): Boolean = delegate.isStateful
+    override fun onStateChange(state: IntArray): Boolean = delegate.setState(state)
+
+    override fun setTint(tintColor: Int) {}
+    override fun setTintList(tint: android.content.res.ColorStateList?) {}
+    override fun setTintMode(tintMode: PorterDuff.Mode?) {}
 }

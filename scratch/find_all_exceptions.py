@@ -1,34 +1,37 @@
-import os
-import re
+import subprocess
+import sys
 
 def main():
-    scratch_dir = r"c:\Users\Anurag\Desktop\KoreanDrama\Korean_insta\scratch"
-    files = [f for f in os.listdir(scratch_dir) if f.endswith(".txt")]
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+    except AttributeError:
+        pass
+        
+    print("Fetching logcat...")
+    logcat = subprocess.run(["adb", "logcat", "-d", "-t", "8000"], capture_output=True, text=True, errors="replace").stdout
+    lines = logcat.splitlines()
     
-    unique_exceptions = set()
-    for filename in files:
-        filepath = os.path.join(scratch_dir, filename)
-        try:
-            with open(filepath, 'r', encoding='utf-8', errors='ignore') as f:
-                lines = f.readlines()
-        except Exception:
-            continue
+    pid = "4316"
+    print(f"Filtering logs for PID {pid} since 12:35:00 containing Exception, Error, Fail, or crash traces...")
+    
+    keywords = ["exception", "error", "failed", "crash", "nosuchmethod", "nullpointer"]
+    
+    start_filtering = False
+    for idx, line in enumerate(lines):
+        # We start checking from the time our loadLinks was called (12:35:00 onwards)
+        if "12:35:" in line:
+            start_filtering = True
             
-        print(f"Analyzing {filename}...")
-        for i, line in enumerate(lines):
-            if any(word in line for word in ["ClassCastException", "NoSuchMethodError", "AbstractMethodError", "No virtual method"]):
-                unique_exceptions.add(line.strip())
-                # Print context
-                print(f"Match in {filename} at line {i+1}:")
-                start = max(0, i - 2)
-                end = min(len(lines), i + 10)
+        if start_filtering and pid in line:
+            if any(kw in line.lower() for kw in keywords):
+                print(f"--- Line {idx} ---")
+                start = max(0, idx - 2)
+                end = min(len(lines), idx + 8)
                 for k in range(start, end):
-                    print(f"  {k+1}: {lines[k].strip()}")
-                print("-" * 50)
-            
-    print(f"\nFound {len(unique_exceptions)} unique exceptions/errors:")
-    for exc in sorted(list(unique_exceptions))[:100]:
-        print(f" - {exc}")
+                    # Print using safe encode/decode to avoid console crashes
+                    safe_line = lines[k].encode('utf-8', errors='replace').decode('utf-8')
+                    print(f"  {k}: {safe_line}")
+                print("-" * 40)
 
 if __name__ == "__main__":
     main()

@@ -1232,6 +1232,19 @@ class HomeViewModel : ViewModel() {
         val currentTabState = tabStates[currentIdx]
 
         if (currentTabState.expandable.isEmpty()) {
+            val cachedData = loadTabCache(currentIdx)
+            if (cachedData != null) {
+                currentTabState.expandable.putAll(cachedData)
+            }
+        }
+
+        if (currentTabState.expandable.isNotEmpty()) {
+            _page.postValue(Resource.Success(currentTabState.expandable))
+            if (currentTabState.previewResponses.isNotEmpty()) {
+                _preview.postValue(Resource.Success((currentTabState.previewResponsesAdded.size < currentTabState.currentShuffledList.size) to currentTabState.previewResponses))
+            }
+            _randomItems.postValue(currentTabState.currentShuffledList)
+        } else {
             _page.postValue(Resource.Loading())
             _preview.postValue(Resource.Loading())
         }

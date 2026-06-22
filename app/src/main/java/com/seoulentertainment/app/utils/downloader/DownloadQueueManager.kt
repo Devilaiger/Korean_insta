@@ -225,9 +225,24 @@ object DownloadQueueManager {
     }
 
     /** Add a new object to the queue. Will not queue completed downloads or current downloads. */
-    fun addToQueue(downloadQueueWrapper: DownloadQueueWrapper) = safe {
+    fun addToQueue(downloadQueueWrapper: DownloadQueueWrapper) = ioSafe {
         Log.e(TAG, "addToQueue called! Episode ID: ${downloadQueueWrapper.id}, title: ${downloadQueueWrapper.name}")
-        val context = SeoulEntertainmentApp.context ?: return@safe
+        val context = SeoulEntertainmentApp.context ?: return@ioSafe
+
+        // 1. Freemium check - block free users
+        val role = com.seoulentertainment.app.utils.premium.PremiumManager.getUserRole()
+        if (role != com.seoulentertainment.app.utils.premium.PremiumManager.UserRole.PREMIUM) {
+            com.seoulentertainment.app.CommonActivity.showToast("Downloads are strictly premium features. Please upgrade.")
+            return@ioSafe
+        }
+
+        // 2. Daily limit check - premium users are capped at 15 downloads/day
+        val allowed = com.seoulentertainment.app.utils.premium.PremiumManager.validateDownload(downloadQueueWrapper.id)
+        if (!allowed) {
+            com.seoulentertainment.app.CommonActivity.showToast("Daily download limit of 15 episodes reached.")
+            return@ioSafe
+        }
+
         val fileInfo = getDownloadFileInfo(context, downloadQueueWrapper.id)
         val isComplete = fileInfo != null &&
                 // Assure no division by 0
@@ -237,7 +252,7 @@ object DownloadQueueManager {
         // Do not queue completed files!
         if (isComplete) {
             Log.e(TAG, "Episode is already completed. Skipping add to queue.")
-            return@safe
+            return@ioSafe
         }
 
         if (add(downloadQueueWrapper)) {

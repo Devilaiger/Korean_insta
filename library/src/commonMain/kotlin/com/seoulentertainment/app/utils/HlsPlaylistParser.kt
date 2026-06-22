@@ -1318,7 +1318,9 @@ object HlsPlaylistParser {
         way to detect this from the m3u8 playlist
          */
         fun mustContainAudio(playlist: HlsMultivariantPlaylist): Boolean =
-            audioGroupId == null || (playlist.audios.firstOrNull { it.groupId == audioGroupId }?.url == null)
+            audioGroupId == null || 
+            (playlist.audios.firstOrNull { it.groupId == audioGroupId }?.url == null) ||
+            format.codecs?.split(",")?.any { MimeTypes.isAudio(MimeTypes.getMediaMimeType(it)) } == true
     }
 
     data class Rendition(

@@ -30,6 +30,7 @@ import com.seoulentertainment.app.ui.result.EpisodeSortType
 import com.seoulentertainment.app.ui.result.ResultEpisode
 import com.seoulentertainment.app.ui.result.VideoWatchState
 import com.seoulentertainment.app.utils.AppContextUtils.filterProviderByPreferredMedia
+import com.seoulentertainment.app.utils.Coroutines.ioSafe
 import com.seoulentertainment.app.utils.downloader.DownloadObjects
 import java.util.Calendar
 import java.util.Date
@@ -654,6 +655,15 @@ object DataStoreHelper {
      * */
     fun setViewPosAndResume(id: Int?, position: Long, duration: Long, currentEpisode: Any?, nextEpisode: Any?) {
         setViewPos(id, position, duration)
+        if (com.seoulentertainment.app.utils.premium.FirebaseManager.isUserLoggedIn()) {
+            ioSafe {
+                try {
+                    com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+        }
         if (id != null) {
             when (val meta = currentEpisode) {
                 is ResultEpisode -> {
@@ -665,6 +675,66 @@ object DataStoreHelper {
         }
 
         val percentage = position * 100L / duration
+
+        // Check if 25% watched and title needs to be unlocked for Free users
+        if (percentage >= 25L && duration > 0) {
+            com.seoulentertainment.app.utils.premium.PremiumManager.let { manager ->
+                if (manager.getUserRole() == com.seoulentertainment.app.utils.premium.PremiumManager.UserRole.FREE) {
+                    var titleId: Int? = null
+                    var titleName: String? = null
+                    var tvType: TvType? = null
+                    var isEpisode1 = false
+
+                    when (currentEpisode) {
+                        is ResultEpisode -> {
+                            val isMovie = currentEpisode.tvType == TvType.Movie || currentEpisode.tvType == TvType.AnimeMovie
+                            if (isMovie) {
+                                titleId = currentEpisode.id
+                                titleName = currentEpisode.headerName
+                                tvType = currentEpisode.tvType
+                                isEpisode1 = true
+                            } else {
+                                titleId = currentEpisode.parentId
+                                titleName = currentEpisode.headerName
+                                tvType = currentEpisode.tvType
+                                isEpisode1 = currentEpisode.episode == 1
+                            }
+                        }
+                        is ExtractorUri -> {
+                            val isMovie = currentEpisode.tvType == TvType.Movie || currentEpisode.tvType == TvType.AnimeMovie
+                            if (isMovie) {
+                                titleId = currentEpisode.id
+                                titleName = currentEpisode.headerName ?: currentEpisode.displayName ?: ""
+                                tvType = currentEpisode.tvType ?: TvType.Movie
+                                isEpisode1 = true
+                            } else {
+                                titleId = currentEpisode.parentId
+                                titleName = currentEpisode.headerName ?: ""
+                                tvType = currentEpisode.tvType ?: TvType.TvSeries
+                                isEpisode1 = currentEpisode.episode == 1
+                            }
+                        }
+                    }
+
+                    if (titleId != null && titleId != -1 && !titleName.isNullOrBlank() && tvType != null) {
+                        val isLocked = !manager.isTitleUnlocked(titleId)
+                        val isMovie = tvType == TvType.Movie || tvType == TvType.AnimeMovie
+                        if (isLocked && (isMovie || isEpisode1)) {
+                            ioSafe {
+                                val success = manager.unlockTitle(titleId, titleName, tvType)
+                                if (success) {
+                                    com.seoulentertainment.app.utils.Coroutines.runOnMainThread {
+                                        showToast("Title unlocked successfully! 1 credit consumed.")
+                                        MainActivity.bookmarksUpdatedEvent(true)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
         val nextEp = percentage >= NEXT_WATCH_EPISODE_PERCENTAGE
         val resumeMeta = if (nextEp) nextEpisode else currentEpisode
         if (resumeMeta == null && nextEp) {

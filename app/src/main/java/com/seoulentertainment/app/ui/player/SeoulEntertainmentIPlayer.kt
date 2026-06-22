@@ -31,6 +31,7 @@ import androidx.media3.common.TrackSelectionOverride
 import androidx.media3.common.Tracks
 import androidx.media3.common.VideoSize
 // import androidx.media3.common.util.ExperimentalApi
+import androidx.media3.common.text.Cue
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.database.StandaloneDatabaseProvider
 import androidx.media3.datasource.DataSource
@@ -340,6 +341,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
     }
 
     private var currentSubtitles: SubtitleData? = null
+    private var lastCues: List<Cue> = emptyList()
 
     private fun List<Tracks.Group>.getTrack(id: String?): Pair<TrackGroup, Int>? {
         if (id == null) return null
@@ -586,6 +588,65 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
     override fun updateSubtitleStyle(style: SaveCaptionStyle) {
         subtitleHelper.setSubStyle(style)
+        renderCues(lastCues, style)
+    }
+
+    private fun renderCues(cues: List<Cue>, style: SaveCaptionStyle) {
+        // Do not remove filterNotNull as Java typesystem is fucked
+        val (bitmapCues, textCues) = cues
+            .partition { it.bitmap != null }
+
+        val styledBitmapCues = bitmapCues.map { bitmapCue ->
+            bitmapCue
+                .buildUpon()
+                .fixSubtitleAlignment()
+                .applyStyle(style)
+                .build()
+        }
+
+        // Reuse memory, to avoid many allocations
+        val set = HashSet<CharSequence>()
+        val buffer = StringBuilder()
+
+        // Move cues into one single one
+        // This is to prevent text overlap in vtt (and potentially other) subtitle files
+        val styledTextCues = textCues.groupBy {
+            // Groups cues which share the same positon
+            it.lineAnchor to it.position.times(1000.0f).toInt()
+        }.mapNotNull { (_, entries) ->
+            set.clear()
+            buffer.clear()
+            var count = 0
+            for (x in entries) {
+                // Only allow non null text, otherwise we might have "a\n\nb"
+                val text = x.text ?: continue
+
+                // Prevent duplicate entries, this often happens when the subtitle file
+                // uses multiple text lines as outlines. Most commonly found in fansubs
+                // with fancy subtitle styling.
+                if (!set.add(text)) {
+                    continue
+                }
+                if (++count > 1) buffer.append('\n')
+
+                // Trim to avoid weird formatting if the last line ends with a newline
+                buffer.append(text.trim())
+            }
+
+            val combinedCueText = buffer.toString()
+
+            // Use the style of the first entry as the base
+            entries
+                .firstOrNull()
+                ?.buildUpon()
+                ?.setText(combinedCueText)
+                ?.fixSubtitleAlignment()
+                ?.applyStyle(style)
+                ?.build()
+        }
+
+        val combinedCues = styledBitmapCues + styledTextCues
+        subtitleHelper.subtitleView?.setCues(combinedCues)
     }
 
     override fun saveData() {
@@ -627,6 +688,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
 
         currentTextRenderer = null
         currentSubtitleDecoder = null
+        lastCues = emptyList()
 
         exoPlayer?.apply {
             playWhenReady = false
@@ -1174,65 +1236,11 @@ class SeoulEntertainmentIPlayer : IPlayer {
                         factory.forceDisableMediaCodecAsynchronousQueueing()
                     }
 
-                    val style = CustomDecoder.style
                     // Custom TextOutput to apply cue styling and rules to all subtitles
                     val customTextOutput = TextOutput { cue ->
-                        // Do not remove filterNotNull as Java typesystem is fucked
-                        val (bitmapCues, textCues) = cue.cues.toList()
-                            .partition { it.bitmap != null }
-
-                        val styledBitmapCues = bitmapCues.map { bitmapCue ->
-                            bitmapCue
-                                .buildUpon()
-                                .fixSubtitleAlignment()
-                                .applyStyle(style)
-                                .build()
-                        }
-
-                        // Reuse memory, to avoid many allocations
-                        val set = HashSet<CharSequence>()
-                        val buffer = StringBuilder()
-
-                        // Move cues into one single one
-                        // This is to prevent text overlap in vtt (and potentially other) subtitle files
-                        val styledTextCues = textCues.groupBy {
-                            // Groups cues which share the same positon
-                            it.lineAnchor to it.position.times(1000.0f).toInt()
-                        }.mapNotNull { (_, entries) ->
-                            set.clear()
-                            buffer.clear()
-                            var count = 0
-                            for (x in entries) {
-                                // Only allow non null text, otherwise we might have "a\n\nb"
-                                val text = x.text ?: continue
-
-                                // Prevent duplicate entries, this often happens when the subtitle file
-                                // uses multiple text lines as outlines. Most commonly found in fansubs
-                                // with fancy subtitle styling.
-                                if (!set.add(text)) {
-                                    continue
-                                }
-                                if (++count > 1) buffer.append('\n')
-
-                                // Trim to avoid weird formatting if the last line ends with a newline
-                                buffer.append(text.trim())
-                            }
-
-                            val combinedCueText = buffer.toString()
-
-                            // Use the style of the first entry as the base
-                            entries
-                                .firstOrNull()
-                                ?.buildUpon()
-                                ?.setText(combinedCueText)
-                                ?.fixSubtitleAlignment()
-                                ?.applyStyle(style)
-                                ?.build()
-                        }
-
-                        val combinedCues = styledBitmapCues + styledTextCues
-
-                        subtitleHelper.subtitleView?.setCues(combinedCues)
+                        val rawCues = cue.cues.toList()
+                        lastCues = rawCues
+                        renderCues(rawCues, CustomDecoder.style)
                     }
 
                     factory.createRenderers(
@@ -1799,10 +1807,14 @@ class SeoulEntertainmentIPlayer : IPlayer {
                 }
 
                 SubtitleOrigin.URL -> {
-                    val dataSourceFactory = createOnlineSource(sub.headers, interceptor)
-                    activeSubtitles.add(sub)
-                    SingleSampleMediaSource.Factory(dataSourceFactory)
-                        .createMediaSource(subConfig, TIME_UNSET)
+                    if (sub == currentSubtitles) {
+                        val dataSourceFactory = createOnlineSource(sub.headers, interceptor)
+                        activeSubtitles.add(sub)
+                        SingleSampleMediaSource.Factory(dataSourceFactory)
+                            .createMediaSource(subConfig, TIME_UNSET)
+                    } else {
+                        null
+                    }
                 }
             }
         }

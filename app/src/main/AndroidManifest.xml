@@ -275,6 +275,37 @@
             android:name=".ui.ControllerActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".ui.premium.LoginActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.premium.ForceUpdateActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.premium.PremiumSubscriptionActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.premium.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.premium.ProfileSetupActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.premium.ProfileEditActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+
         <service
             android:name=".services.PackageInstallerService"
             android:foregroundServiceType="dataSync"

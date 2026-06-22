@@ -57,6 +57,7 @@ import com.seoulentertainment.app.ui.account.AccountHelper.showAccountEditDialog
 import com.seoulentertainment.app.utils.ImageLoader.loadImage
 import com.seoulentertainment.app.utils.UIHelper.colorFromAttribute
 import com.seoulentertainment.app.ui.account.AccountViewModel
+import com.seoulentertainment.app.utils.premium.PremiumManager
 import com.seoulentertainment.app.ui.search.SEARCH_ACTION_LOAD
 import com.seoulentertainment.app.ui.search.SEARCH_ACTION_PLAY_FILE
 import com.seoulentertainment.app.ui.search.SearchAdapter
@@ -86,6 +87,7 @@ import com.seoulentertainment.app.utils.SubtitleHelper.getFlagFromIso
 import com.seoulentertainment.app.utils.TvChannelUtils
 import com.seoulentertainment.app.utils.UIHelper.dismissSafe
 import com.seoulentertainment.app.utils.UIHelper.fixSystemBarsPadding
+import com.seoulentertainment.app.utils.UIHelper.getStatusBarHeight
 import com.seoulentertainment.app.utils.UIHelper.getSpanCount
 import com.seoulentertainment.app.utils.UIHelper.navigate
 import com.seoulentertainment.app.utils.UIHelper.popupMenuNoIconsAndNoStringRes
@@ -628,12 +630,37 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
     }
 
     override fun fixLayout(view: View) {
+        val headerContainer = view.findViewById<View>(R.id.home_header_container)
+        val masterRecycler = view.findViewById<androidx.recyclerview.widget.RecyclerView>(R.id.home_master_recycler)
+
         fixSystemBarsPadding(
             view,
-            padTop = true,
+            padTop = false,
             padBottom = isLandscape(),
             padLeft = isLayout(TV or EMULATOR)
         )
+
+        val statusBarHeight = context?.getStatusBarHeight() ?: 0
+
+        if (headerContainer != null) {
+            headerContainer.setPadding(
+                headerContainer.paddingLeft,
+                statusBarHeight,
+                headerContainer.paddingRight,
+                headerContainer.paddingBottom
+            )
+        }
+
+        if (masterRecycler != null) {
+            val headerContentHeight = (96 * resources.displayMetrics.density).toInt()
+            masterRecycler.setPadding(
+                masterRecycler.paddingLeft,
+                statusBarHeight + headerContentHeight,
+                masterRecycler.paddingRight,
+                masterRecycler.paddingBottom
+            )
+            masterRecycler.clipToPadding = false
+        }
 
         // Fix grid
         configEvent.invoke()
@@ -1092,16 +1119,29 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
             }
         }*/
 
-        observe(homeViewModel.currentAccount) { currentAccount ->
+        val updateHomeProfilePic = { currentAccount: DataStoreHelper.Account? ->
             if (currentAccount != null) {
                 binding.homeSwitchAccount.imageTintList = null
-                binding.homeSwitchAccount.loadImage(currentAccount.image)
+                val profilePicUrl = PremiumManager.getProfilePicUrl()
+                if (profilePicUrl.isNotEmpty()) {
+                    binding.homeSwitchAccount.loadImage(profilePicUrl)
+                } else {
+                    binding.homeSwitchAccount.loadImage(currentAccount.image)
+                }
             } else {
                 binding.homeSwitchAccount.imageTintList = context?.let { ctx ->
                     android.content.res.ColorStateList.valueOf(ctx.colorFromAttribute(R.attr.textColor))
                 }
                 binding.homeSwitchAccount.setImageResource(R.drawable.ic_outline_account_circle_24)
             }
+        }
+
+        observe(homeViewModel.currentAccount) { currentAccount ->
+            updateHomeProfilePic(currentAccount)
+        }
+
+        observe(PremiumManager.profilePicLive) {
+            updateHomeProfilePic(homeViewModel.currentAccount.value)
         }
     }
 
