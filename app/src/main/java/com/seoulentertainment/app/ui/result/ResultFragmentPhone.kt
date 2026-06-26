@@ -103,6 +103,7 @@ import com.seoulentertainment.app.utils.downloader.VideoDownloadManager
 import com.seoulentertainment.app.utils.getImageFromDrawable
 import com.seoulentertainment.app.utils.setText
 import com.seoulentertainment.app.utils.setTextHtml
+import com.seoulentertainment.app.ui.insta.WatchTogetherManager
 import com.seoulentertainment.app.utils.txt
 import java.net.URLEncoder
 import java.util.concurrent.ConcurrentLinkedDeque
@@ -186,6 +187,8 @@ open class ResultFragmentPhone : BaseFragment<FragmentResultSwipeBinding>(
 
     protected lateinit var viewModel: ResultViewModel2
     protected lateinit var syncModel: SyncViewModel
+    private var playerStateListener: com.google.firebase.database.ValueEventListener? = null
+    private var pendingEpisodeIndex: Int? = null
 
     protected var resultBinding: FragmentResultBinding? = null
     protected var recommendationBinding: ResultRecommendationsBinding? = null
@@ -331,6 +334,12 @@ open class ResultFragmentPhone : BaseFragment<FragmentResultSwipeBinding>(
     }
 
     override fun onDestroyView() {
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null && playerStateListener != null) {
+            val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference
+            rtdb.child("watch_rooms").child(roomId).child("playerState").removeEventListener(playerStateListener!!)
+            playerStateListener = null
+        }
         PanelsChildGestureRegionObserver.Provider.get().let { obs ->
             resultBinding?.resultCastItems?.let {
                 obs.unregister(it)
@@ -490,6 +499,49 @@ open class ResultFragmentPhone : BaseFragment<FragmentResultSwipeBinding>(
         activity?.loadCache()
         context?.updateHasTrailers()
         hideKeyboard(binding.root)
+
+        // Watch Together Details Sync
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null) {
+            val isCreator = WatchTogetherManager.isCreator
+            resultBinding?.resultOpenInRoom?.isVisible = isCreator
+            if (isCreator) {
+                resultBinding?.resultOpenInRoom?.setOnClickListener {
+                    val storedData = getStoredData()
+                    if (storedData != null) {
+                        WatchTogetherManager.updateNavigation(storedData.url, storedData.apiName, storedData.name)
+                        Toast.makeText(context, "Opened page in Watch Room", Toast.LENGTH_SHORT).show()
+                    }
+                }
+            } else {
+                val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference
+                playerStateListener = rtdb.child("watch_rooms").child(roomId).child("playerState")
+                    .addValueEventListener(object : com.google.firebase.database.ValueEventListener {
+                        override fun onDataChange(snapshot: com.google.firebase.database.DataSnapshot) {
+                            if (WatchTogetherManager.isPlayerActive) return
+                            val isPlaying = snapshot.child("isPlaying").getValue(Boolean::class.java) ?: false
+                            if (isPlaying) {
+                                val index = snapshot.child("episodeIndex").getValue(Int::class.java) ?: return
+                                val gen = viewModel.generator
+                                if (gen != null) {
+                                    val episode = gen.videos.getOrNull(index)
+                                    if (episode != null) {
+                                        activity?.runOnUiThread {
+                                            viewModel.handleAction(
+                                                EpisodeClickEvent(ACTION_PLAY_EPISODE_IN_PLAYER, episode)
+                                            )
+                                        }
+                                    }
+                                } else {
+                                    pendingEpisodeIndex = index
+                                }
+                            }
+                        }
+                        override fun onCancelled(error: com.google.firebase.database.DatabaseError) {}
+                    })
+            }
+        }
+
         if (storedData.restart || !viewModel.hasLoaded())
             viewModel.load(
                 activity,
@@ -968,6 +1020,19 @@ open class ResultFragmentPhone : BaseFragment<FragmentResultSwipeBinding>(
                     register(resultCastItems)
                 }
                 (data as? Resource.Success)?.value?.let { d ->
+                    val index = pendingEpisodeIndex
+                    if (index != null) {
+                        pendingEpisodeIndex = null
+                        val gen = viewModel.generator
+                        val episode = gen?.videos?.getOrNull(index)
+                        if (episode != null) {
+                            activity?.runOnUiThread {
+                                viewModel.handleAction(
+                                    EpisodeClickEvent(ACTION_PLAY_EPISODE_IN_PLAYER, episode)
+                                )
+                            }
+                        }
+                    }
                     resultVpn.setText(d.vpnText)
                     resultInfo.setText(d.metaText)
                     resultNoEpisodes.setText(d.noEpisodesFoundText)

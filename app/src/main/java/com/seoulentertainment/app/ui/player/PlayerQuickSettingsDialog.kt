@@ -28,6 +28,10 @@ import com.seoulentertainment.app.utils.SingleSelectionHelper.showBottomDialog
 import com.seoulentertainment.app.utils.SingleSelectionHelper.showDialog
 import com.seoulentertainment.app.mvvm.logError
 import java.io.File
+import com.seoulentertainment.app.ui.insta.WatchTogetherManager
+import com.seoulentertainment.app.utils.premium.FirebaseManager
+import com.google.firebase.database.FirebaseDatabase
+import android.view.inputmethod.EditorInfo
 @OptIn(UnstableApi::class)
 class PlayerQuickSettingsDialog(
     private val activity: FragmentActivity,
@@ -63,6 +67,7 @@ class PlayerQuickSettingsDialog(
         setupSubtitlesPanel()
         setupAdvancedSubtitlesPanel()
         setupDisplayPanel()
+        setupWatchTogetherPanel()
 
         // Register for Color Picker selections
         onColorSelectedEvent += ::onColorSelected
@@ -103,6 +108,7 @@ class PlayerQuickSettingsDialog(
             binding.panelAdvancedSubtitles.isVisible -> binding.panelAdvancedSubtitles
             binding.panelAdvancedPlayback.isVisible -> binding.panelAdvancedPlayback
             binding.panelDisplay.isVisible -> binding.panelDisplay
+            binding.panelWatchTogether.isVisible -> binding.panelWatchTogether
             else -> null
         }
     }
@@ -114,6 +120,7 @@ class PlayerQuickSettingsDialog(
         binding.panelAdvancedSubtitles.isVisible = panel == binding.panelAdvancedSubtitles
         binding.panelAdvancedPlayback.isVisible = panel == binding.panelAdvancedPlayback
         binding.panelDisplay.isVisible = panel == binding.panelDisplay
+        binding.panelWatchTogether.isVisible = panel == binding.panelWatchTogether
 
         binding.quickSettingsTitle.text = title
         binding.quickSettingsBackButton.isVisible = panel != binding.panelMain
@@ -128,6 +135,14 @@ class PlayerQuickSettingsDialog(
         }
         binding.btnCategoryDisplay.setOnClickListener {
             showPanel(binding.panelDisplay, "Display Settings")
+        }
+        if (WatchTogetherManager.activeRoomId != null) {
+            binding.btnCategoryWatchTogether.isVisible = true
+            binding.btnCategoryWatchTogether.setOnClickListener {
+                showPanel(binding.panelWatchTogether, "Watch Together")
+            }
+        } else {
+            binding.btnCategoryWatchTogether.isVisible = false
         }
     }
 
@@ -720,5 +735,61 @@ class PlayerQuickSettingsDialog(
         val currentLen = settingsManager.getInt(activity.getString(R.string.video_buffer_length_key), 0)
         val indexLen = prefValuesLen.indexOf(currentLen).coerceAtLeast(0)
         binding.txtVideoBufferLengthVal.text = prefNamesLen.getOrElse(indexLen) { "Automatic" }
+    }
+
+    private fun setupWatchTogetherPanel() {
+        // Toggle chat overlay visibility in the player fragment based on switch state
+        val chatRecycler = activity.findViewById<View>(R.id.player_chat_recycler)
+            ?: playerView.rootView.findViewById<View>(R.id.player_chat_recycler)
+        if (chatRecycler != null) {
+            binding.switchShowChat.isChecked = chatRecycler.visibility == View.VISIBLE
+        }
+
+        binding.switchShowChat.setOnCheckedChangeListener { _, isChecked ->
+            val recycler = activity.findViewById<View>(R.id.player_chat_recycler)
+                ?: playerView.rootView.findViewById<View>(R.id.player_chat_recycler)
+            recycler?.visibility = if (isChecked) View.VISIBLE else View.GONE
+        }
+
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null) {
+            val sendMessageAction = {
+                val text = binding.quickSettingsChatInput.text?.toString()?.trim() ?: ""
+                if (text.isNotEmpty()) {
+                    val uid = FirebaseManager.currentUser?.uid ?: "guest"
+                    var username = FirebaseManager.currentUser?.displayName ?: "Guest User"
+                    if (username.isEmpty()) {
+                        username = "User_" + uid.takeLast(4)
+                    }
+                    val timestamp = System.currentTimeMillis()
+                    val messageData = mapOf(
+                        "senderName" to username,
+                        "messageText" to text,
+                        "timestamp" to timestamp,
+                        "senderUid" to uid
+                    )
+                    FirebaseDatabase.getInstance().reference
+                        .child("watch_rooms")
+                        .child(roomId)
+                        .child("chat")
+                        .push()
+                        .setValue(messageData)
+                    binding.quickSettingsChatInput.setText("")
+                }
+            }
+
+            binding.quickSettingsChatSend.setOnClickListener {
+                sendMessageAction()
+            }
+
+            binding.quickSettingsChatInput.setOnEditorActionListener { _, actionId, _ ->
+                if (actionId == EditorInfo.IME_ACTION_SEND || actionId == EditorInfo.IME_ACTION_DONE) {
+                    sendMessageAction()
+                    true
+                } else {
+                    false
+                }
+            }
+        }
     }
 }

@@ -695,6 +695,20 @@
 
                                 </com.google.android.material.button.MaterialButton>
                             </LinearLayout>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/result_open_in_room"
+                                style="@style/WhiteButton"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginVertical="5dp"
+                                android:layout_marginStart="0dp"
+                                android:layout_marginEnd="0dp"
+                                android:text="Open in Watch Room"
+                                android:visibility="gone"
+                                app:icon="@drawable/baseline_theaters_24"
+                                app:backgroundTint="#6c5ce7"
+                                tools:visibility="visible" />
                             <!--<com.google.android.material.button.MaterialButton
                                     android:nextFocusUp="@id/result_play_movie"
                                     android:nextFocusDown="@id/result_season_button"

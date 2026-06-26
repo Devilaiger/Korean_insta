@@ -97,6 +97,7 @@ import com.seoulentertainment.app.ui.settings.Globals.PHONE
 import com.seoulentertainment.app.ui.settings.Globals.TV
 import com.seoulentertainment.app.ui.settings.Globals.isLayout
 import com.seoulentertainment.app.ui.subtitles.SUBTITLE_AUTO_SELECT_KEY
+import com.seoulentertainment.app.ui.insta.WatchTogetherManager
 import com.seoulentertainment.app.ui.subtitles.SubtitlesFragment
 import com.seoulentertainment.app.ui.subtitles.SubtitlesFragment.Companion.getAutoSelectLanguageTagIETF
 import com.seoulentertainment.app.utils.AppContextUtils.getShortSeasonText
@@ -180,6 +181,11 @@ class GeneratorPlayer : FullScreenPlayer() {
 
     private var isPlayerActive: AtomicBoolean = AtomicBoolean(false)
     private var isNextEpisode: Boolean = false // this is used to reset the watch time
+    private var wtPlayerStateListener: com.google.firebase.database.ValueEventListener? = null
+    private var wtChatListener: com.google.firebase.database.ChildEventListener? = null
+    private val wtChatMessages = ArrayList<ChatMessage>()
+    private var wtChatAdapter: ChatAdapter? = null
+    private var lastDbUpdateTime = 0L
 
     private var preferredAutoSelectSubtitles: String? = null // null means do nothing, "" means none
     private val allMeta: List<ResultEpisode>?
@@ -230,6 +236,18 @@ class GeneratorPlayer : FullScreenPlayer() {
 
     override fun playerStatusChanged() {
         super.playerStatusChanged()
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null && WatchTogetherManager.isCreator) {
+            val now = System.currentTimeMillis()
+            val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference.child("watch_rooms").child(roomId)
+            val state = mapOf(
+                "episodeIndex" to viewModel.state.generatorState?.index,
+                "isPlaying" to player.getIsPlaying(),
+                "positionMs" to player.getPosition(),
+                "updatedAt" to now
+            )
+            rtdb.child("playerState").setValue(state)
+        }
         if (player.getIsPlaying()) {
             viewModel.forceClearCache = false
         }
@@ -1649,6 +1667,19 @@ class GeneratorPlayer : FullScreenPlayer() {
     }
 
     override fun onDestroy() {
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null) {
+            val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference.child("watch_rooms").child(roomId)
+            if (wtPlayerStateListener != null) {
+                rtdb.child("playerState").removeEventListener(wtPlayerStateListener!!)
+                wtPlayerStateListener = null
+            }
+            if (wtChatListener != null) {
+                rtdb.child("chat").removeEventListener(wtChatListener!!)
+                wtChatListener = null
+            }
+        }
+        WatchTogetherManager.isPlayerActive = false
         ResultFragment.updateUI()
         currentVerifyLink?.cancel()
         if (activity?.isChangingConfigurations == false) {
@@ -1672,6 +1703,21 @@ class GeneratorPlayer : FullScreenPlayer() {
     var maxEpisodeSet: Int? = null
     var hasRequestedStamps: Boolean = false
     override fun playerPositionChanged(position: Long, duration: Long) {
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null && WatchTogetherManager.isCreator) {
+            val now = System.currentTimeMillis()
+            if (now - lastDbUpdateTime > 2000L) {
+                lastDbUpdateTime = now
+                val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference.child("watch_rooms").child(roomId)
+                val state = mapOf(
+                    "episodeIndex" to viewModel.state.generatorState?.index,
+                    "isPlaying" to player.getIsPlaying(),
+                    "positionMs" to position,
+                    "updatedAt" to now
+                )
+                rtdb.child("playerState").setValue(state)
+            }
+        }
         // Don't save livestream data
         if ((currentMeta as? ResultEpisode)?.tvType?.isLiveStream() == true) return
 
@@ -2212,6 +2258,81 @@ class GeneratorPlayer : FullScreenPlayer() {
         }
         viewModel.attachGenerator(generator, index)
 
+        val roomId = WatchTogetherManager.activeRoomId
+        if (roomId != null) {
+            WatchTogetherManager.isPlayerActive = true
+            
+            val chatRecycler = binding.root.findViewById<androidx.recyclerview.widget.RecyclerView>(R.id.player_chat_recycler)
+            chatRecycler?.layoutManager = androidx.recyclerview.widget.LinearLayoutManager(context).apply {
+                stackFromEnd = true
+            }
+            wtChatAdapter = ChatAdapter(wtChatMessages)
+            chatRecycler?.adapter = wtChatAdapter
+            chatRecycler?.visibility = View.VISIBLE
+
+            val rtdb = com.google.firebase.database.FirebaseDatabase.getInstance().reference.child("watch_rooms").child(roomId)
+            
+            if (WatchTogetherManager.isCreator) {
+                val now = System.currentTimeMillis()
+                val initialState = mapOf(
+                    "episodeIndex" to viewModel.state.generatorState?.index,
+                    "isPlaying" to false,
+                    "positionMs" to 0L,
+                    "updatedAt" to now
+                )
+                rtdb.child("playerState").setValue(initialState)
+            } else {
+                wtPlayerStateListener = rtdb.child("playerState").addValueEventListener(object : com.google.firebase.database.ValueEventListener {
+                    override fun onDataChange(snapshot: com.google.firebase.database.DataSnapshot) {
+                        if (!snapshot.exists()) return
+                        val isPlayingFromDb = snapshot.child("isPlaying").getValue(Boolean::class.java) ?: false
+                        val positionMsFromDb = snapshot.child("positionMs").getValue(Long::class.java) ?: 0L
+                        val updatedAtFromDb = snapshot.child("updatedAt").getValue(Long::class.java) ?: 0L
+
+                        val expectedPosition = if (isPlayingFromDb) {
+                            val timeDiff = System.currentTimeMillis() - updatedAtFromDb
+                            positionMsFromDb + timeDiff
+                        } else {
+                            positionMsFromDb
+                        }
+
+                        val localPosition = player.getPosition() ?: 0L
+                        if (java.lang.Math.abs(localPosition - expectedPosition) > 3000L) {
+                            player.seekTo(expectedPosition)
+                        }
+
+                        val localIsPlaying = player.getIsPlaying()
+                        if (localIsPlaying != isPlayingFromDb) {
+                            if (isPlayingFromDb) {
+                                player.handleEvent(CSPlayerEvent.Play)
+                            } else {
+                                player.handleEvent(CSPlayerEvent.Pause)
+                            }
+                        }
+                    }
+
+                    override fun onCancelled(error: com.google.firebase.database.DatabaseError) {}
+                })
+            }
+
+            wtChatListener = rtdb.child("chat").addChildEventListener(object : com.google.firebase.database.ChildEventListener {
+                override fun onChildAdded(snapshot: com.google.firebase.database.DataSnapshot, previousChildName: String?) {
+                    val msg = snapshot.getValue(ChatMessage::class.java) ?: return
+                    wtChatMessages.add(msg)
+                    if (wtChatMessages.size > 50) {
+                        wtChatMessages.removeAt(0)
+                    }
+                    wtChatAdapter?.notifyDataSetChanged()
+                    chatRecycler?.scrollToPosition(wtChatMessages.size - 1)
+                }
+
+                override fun onChildChanged(snapshot: com.google.firebase.database.DataSnapshot, previousChildName: String?) {}
+                override fun onChildRemoved(snapshot: com.google.firebase.database.DataSnapshot) {}
+                override fun onChildMoved(snapshot: com.google.firebase.database.DataSnapshot, previousChildName: String?) {}
+                override fun onCancelled(error: com.google.firebase.database.DatabaseError) {}
+            })
+        }
+
         context?.let { ctx ->
             val settingsManager = PreferenceManager.getDefaultSharedPreferences(ctx)
             showName = settingsManager.getBoolean(ctx.getString(R.string.show_name_key), true)
@@ -2348,3 +2469,37 @@ inline fun <reified T : Serializable> Bundle.getSafeSerializable(key: String): T
         key,
         T::class.java
     )
+
+class ChatMessage(
+    val senderName: String = "",
+    val messageText: String = "",
+    val timestamp: Long = 0L,
+    val senderUid: String = ""
+)
+
+class ChatAdapter(private val messages: List<ChatMessage>) : androidx.recyclerview.widget.RecyclerView.Adapter<ChatAdapter.ChatViewHolder>() {
+    class ChatViewHolder(view: android.view.View) : androidx.recyclerview.widget.RecyclerView.ViewHolder(view) {
+        val sender: android.widget.TextView = view.findViewById(com.seoulentertainment.app.R.id.chat_item_sender)
+        val time: android.widget.TextView = view.findViewById(com.seoulentertainment.app.R.id.chat_item_time)
+        val message: android.widget.TextView = view.findViewById(com.seoulentertainment.app.R.id.chat_item_message)
+    }
+
+    override fun onCreateViewHolder(parent: android.view.ViewGroup, viewType: Int): ChatViewHolder {
+        val view = android.view.LayoutInflater.from(parent.context).inflate(com.seoulentertainment.app.R.layout.wtr_chat_item, parent, false)
+        return ChatViewHolder(view)
+    }
+
+    override fun onBindViewHolder(holder: ChatViewHolder, position: Int) {
+        val msg = messages[position]
+        holder.sender.text = msg.senderName
+        holder.message.text = msg.messageText
+        
+        holder.sender.setShadowLayer(1.5f, 1f, 1f, android.graphics.Color.BLACK)
+        holder.message.setShadowLayer(1.5f, 1f, 1f, android.graphics.Color.BLACK)
+
+        val sdf = java.text.SimpleDateFormat("HH:mm", java.util.Locale.getDefault())
+        holder.time.text = sdf.format(java.util.Date(msg.timestamp))
+    }
+
+    override fun getItemCount(): Int = messages.size
+}

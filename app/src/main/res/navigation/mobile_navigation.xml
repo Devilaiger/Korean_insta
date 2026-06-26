@@ -506,5 +506,45 @@
         android:label="AccountSelectActivity"
         tools:layout="@layout/activity_account_select" />
 
+    <fragment
+        android:id="@+id/navigation_watch_together"
+        android:name="com.seoulentertainment.app.ui.insta.WatchTogetherFragment"
+        android:label="Watch Together"
+        app:enterAnim="@anim/enter_anim"
+        app:exitAnim="@anim/exit_anim"
+        app:popEnterAnim="@anim/enter_anim"
+        app:popExitAnim="@anim/exit_anim"
+        tools:layout="@layout/fragment_watch_together">
+        <action
+            android:id="@+id/action_navigation_watch_together_to_navigation_watch_room"
+            app:destination="@id/navigation_watch_room" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_watch_room"
+        android:name="com.seoulentertainment.app.ui.insta.WatchRoomFragment"
+        android:label="Watch Together Room"
+        app:enterAnim="@anim/enter_anim"
+        app:exitAnim="@anim/exit_anim"
+        app:popEnterAnim="@anim/enter_anim"
+        app:popExitAnim="@anim/exit_anim"
+        tools:layout="@layout/fragment_watch_room">
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <argument
+            android:name="isCreator"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_insta"
+        android:name="com.seoulentertainment.app.ui.insta.InstaFragment"
+        android:label="@string/insta_tab_title"
+        app:enterAnim="@anim/enter_anim"
+        app:exitAnim="@anim/exit_anim"
+        app:popEnterAnim="@anim/enter_anim"
+        app:popExitAnim="@anim/exit_anim"
+        tools:layout="@layout/fragment_insta" />
 
 </navigation>

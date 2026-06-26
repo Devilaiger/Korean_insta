@@ -127,4 +127,17 @@
             app:layout_constraintTop_toBottomOf="@+id/player_video_title"
             tools:text="17 seeders" />
     </FrameLayout>-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/player_chat_recycler"
+        android:layout_width="320dp"
+        android:layout_height="240dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginBottom="80dp"
+        android:background="@android:color/transparent"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:listitem="@layout/wtr_chat_item"
+        tools:visibility="visible" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

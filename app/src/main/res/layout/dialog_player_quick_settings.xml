@@ -143,6 +143,25 @@
                 app:drawableEndCompat="@drawable/ic_baseline_keyboard_arrow_right_24"
                 app:drawableTint="@android:color/white" />
 
+            <TextView
+                android:id="@+id/btn_category_watch_together"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:gravity="center_vertical"
+                android:text="Watch Together"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/google_sans"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/outline_card"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone"
+                app:drawableEndCompat="@drawable/ic_baseline_keyboard_arrow_right_24"
+                app:drawableTint="@android:color/white"
+                tools:visibility="visible" />
+
         </LinearLayout>
 
         <!-- 2. Playback Sub-panel -->
@@ -896,6 +915,85 @@
                     android:textSize="15sp"
                     android:fontFamily="@font/google_sans"
                     app:trackTint="@color/toggle_selector" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Watch Together Sub-panel -->
+        <ScrollView
+            android:id="@+id/panel_watch_together"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_show_chat"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Show Chat Overlay"
+                    android:textColor="@android:color/white"
+                    android:textSize="15sp"
+                    android:fontFamily="@font/google_sans"
+                    android:checked="true"
+                    app:trackTint="@color/toggle_selector" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Send Chat Message"
+                    android:textColor="#B0B0B0"
+                    android:textSize="13sp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:fontFamily="@font/google_sans" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Type message..."
+                        app:hintTextColor="#6c5ce7"
+                        app:boxStrokeColor="#6c5ce7"
+                        app:boxBackgroundColor="#1f2235"
+                        app:boxCornerRadiusTopStart="8dp"
+                        app:boxCornerRadiusTopEnd="8dp"
+                        app:boxCornerRadiusBottomStart="8dp"
+                        app:boxCornerRadiusBottomEnd="8dp"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/quick_settings_chat_input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="#ffffff"
+                            android:maxLines="3"
+                            android:inputType="textShortMessage" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <ImageView
+                        android:id="@+id/quick_settings_chat_send"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="8dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:padding="12dp"
+                        android:src="@drawable/ic_baseline_arrow_forward_24"
+                        app:tint="#6c5ce7" />
+                </LinearLayout>
 
             </LinearLayout>
         </ScrollView>

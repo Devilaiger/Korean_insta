@@ -198,6 +198,7 @@ class RegisterActivity : AppCompatActivity() {
         }
         val imageBytes = byteBuffer.toByteArray()
 
+        val token = FirebaseManager.getJwtToken() ?: return@withContext ""
         val client = OkHttpClient()
         val fileBody = imageBytes.toRequestBody("image/*".toMediaTypeOrNull())
         val requestBody = MultipartBody.Builder()
@@ -207,6 +208,7 @@ class RegisterActivity : AppCompatActivity() {
 
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/upload/image?username=$username")
+            .header("Authorization", "Bearer $token")
             .post(requestBody)
             .build()
 

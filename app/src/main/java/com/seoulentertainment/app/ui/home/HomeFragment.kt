@@ -814,8 +814,27 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
             homeSearchIcon.setOnClickListener {
                 activity?.navigate(R.id.navigation_search)
             }
-            homeSwitchAccount.setOnClickListener {
-                activity?.showAccountSelectLinear()
+            homeSwitchAccount.setOnClickListener { view ->
+                val context = view.context ?: return@setOnClickListener
+                val inflater = context.getSystemService(Context.LAYOUT_INFLATER_SERVICE) as LayoutInflater
+                val menuView = inflater.inflate(R.layout.layout_profile_dropdown, null)
+                val popupWindow = android.widget.PopupWindow(
+                    menuView,
+                    ViewGroup.LayoutParams.WRAP_CONTENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT,
+                    true
+                )
+                popupWindow.elevation = 10f
+                popupWindow.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+                
+                menuView.findViewById<View>(R.id.menu_item_watch_together).setOnClickListener {
+                    popupWindow.dismiss()
+                    activity?.navigate(R.id.navigation_watch_together)
+                }
+                
+                val density = context.resources.displayMetrics.density
+                val xOffset = (-142 * density).toInt()
+                popupWindow.showAsDropDown(view, xOffset, (8 * density).toInt())
             }
             homeSwitchAccount.setOnLongClickListener { view ->
                 val context = view.context ?: return@setOnLongClickListener false

@@ -16,6 +16,10 @@ import com.seoulentertainment.app.ui.BaseFragment
 import com.seoulentertainment.app.utils.premium.FirebaseManager
 import com.seoulentertainment.app.utils.premium.PremiumManager
 import kotlinx.coroutines.launch
+import com.seoulentertainment.app.R
+import com.seoulentertainment.app.utils.ImageLoader.loadImage
+import com.seoulentertainment.app.utils.getImageFromDrawable
+import com.seoulentertainment.app.ui.home.HomeFragment.Companion.errorProfilePic
 
 class DashboardFragment : BaseFragment<FragmentPremiumDashboardBinding>(
     BindingCreator.Inflate(FragmentPremiumDashboardBinding::inflate)
@@ -62,12 +66,63 @@ class DashboardFragment : BaseFragment<FragmentPremiumDashboardBinding>(
         val email = FirebaseManager.currentUser?.email ?: "Not logged in"
         val badge = PremiumManager.getPremiumBadge()
 
-        val badgeText = when (badge) {
-            "gold_crown" -> " 👑 Premium Supporter"
-            "supporter_star" -> " ⭐ App Donator"
-            else -> ""
+        binding.userEmailText.text = email
+
+        // Bind profile picture, display name, username from PremiumManager
+        val profilePicUrl = PremiumManager.getProfilePicUrl()
+        val displayName = PremiumManager.getDisplayName()
+        val username = PremiumManager.getUsername()
+
+        if (displayName.isNotEmpty()) {
+            binding.dashboardProfileText.text = displayName
+            binding.dashboardProfileText.visibility = View.VISIBLE
+        } else {
+            binding.dashboardProfileText.visibility = View.GONE
         }
-        binding.userEmailText.text = "$email$badgeText"
+
+        if (username.isNotEmpty()) {
+            binding.dashboardProfileUsername.text = "@$username"
+            binding.dashboardProfileUsername.visibility = View.VISIBLE
+        } else {
+            binding.dashboardProfileUsername.visibility = View.GONE
+        }
+
+        if (profilePicUrl.isNotEmpty()) {
+            binding.dashboardProfilePic.loadImage(profilePicUrl) {
+                error { getImageFromDrawable(context ?: return@error null, errorProfilePic) }
+            }
+        } else {
+            binding.dashboardProfilePic.setImageResource(R.drawable.ic_outline_account_circle_24)
+        }
+
+        // Show custom badge and live emoji
+        val customBadgeEmoji = PremiumManager.getBadgeEmoji(badge)
+        if (customBadgeEmoji.isNotEmpty()) {
+            binding.dashboardProfileCustomBadge.text = customBadgeEmoji
+            binding.dashboardProfileCustomBadge.visibility = View.VISIBLE
+        } else {
+            binding.dashboardProfileCustomBadge.visibility = View.GONE
+        }
+
+        val profileEmoji = PremiumManager.getProfileEmoji()
+        val emojiChar = PremiumManager.getProfileEmojiCharacter(profileEmoji)
+        if (emojiChar.isNotEmpty()) {
+            binding.dashboardProfileEmoji.text = emojiChar
+            binding.dashboardProfileEmoji.visibility = View.VISIBLE
+            com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.startLiveAnimation(binding.dashboardProfileEmoji, profileEmoji)
+        } else {
+            com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.stopAnimation(binding.dashboardProfileEmoji)
+            binding.dashboardProfileEmoji.visibility = View.GONE
+        }
+
+        val triggerAction = View.OnClickListener {
+            if (profileEmoji != "none" && profileEmoji.isNotEmpty()) {
+                com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.playTappedAction(binding.dashboardProfileEmoji, profileEmoji)
+            }
+        }
+        binding.dashboardProfileEmoji.setOnClickListener(triggerAction)
+        binding.dashboardProfileText.setOnClickListener(triggerAction)
+        binding.roleBadgeText.setOnClickListener(triggerAction)
 
         if (role == PremiumManager.UserRole.PREMIUM || PremiumManager.isSupporter()) {
             binding.roleBadgeText.text = if (role == PremiumManager.UserRole.PREMIUM) "Premium Member" else "Donation Supporter"

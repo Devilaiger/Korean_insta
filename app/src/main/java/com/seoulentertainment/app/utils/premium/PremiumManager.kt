@@ -13,6 +13,10 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import com.seoulentertainment.app.utils.DataStoreHelper
 import com.seoulentertainment.app.MainActivity
+import com.google.firebase.database.FirebaseDatabase
+import com.google.firebase.database.ValueEventListener
+import com.google.firebase.database.DataSnapshot
+import com.google.firebase.database.DatabaseError
 
 object PremiumManager {
     private fun isEmulator(): Boolean {
@@ -41,16 +45,15 @@ object PremiumManager {
                 || product.contains("simulator")
     }
 
-    private val devPcIp = BuildConfig.DEVELOPER_PC_IP
-    var WORKER_BASE_URL = if (isEmulator()) {
-        "http://10.0.2.2:8787"
-    } else {
-        if (BuildConfig.DEBUG && devPcIp != "127.0.0.1") {
-            "http://$devPcIp:8787"
-        } else {
-            "https://seoul-insta-premium.workers.dev"
+    private var dynamicallyFetchedUrl: String? = null
+
+    val WORKER_BASE_URL: String
+        get() {
+            if (BuildConfig.DEBUG && isEmulator()) {
+                return "http://10.0.2.2:8787"
+            }
+            return dynamicallyFetchedUrl ?: "https://seoul-insta-premium.anuragchauhan00108.workers.dev"
         }
-    }
 
     enum class UserRole {
         GUEST, FREE, PREMIUM
@@ -68,7 +71,11 @@ object PremiumManager {
         val bio: String? = null,
         val profilePicUrl: String? = null,
         val isSupporter: Boolean? = false,
-        val premiumBadge: String? = null
+        val premiumBadge: String? = null,
+        val profileEmoji: String? = null,
+        val premiumBadgeChar: String? = null,
+        val profileEmojiChar: String? = null,
+        val profileEmojiAnim: String? = null
     )
 
     data class UnlockResponse(
@@ -96,6 +103,10 @@ object PremiumManager {
     private var cachedUnlockedTitleIds: HashSet<Int> = hashSetOf()
     private var cachedIsSupporter: Boolean = false
     private var cachedPremiumBadge: String = "none"
+    private var cachedProfileEmoji: String = "none"
+    private var cachedPremiumBadgeChar: String = ""
+    private var cachedProfileEmojiChar: String = ""
+    private var cachedProfileEmojiAnim: String = "none"
     private var cachedUsername: String = ""
     private var cachedDisplayName: String = ""
     private var cachedProfilePicUrl: String = ""
@@ -111,17 +122,46 @@ object PremiumManager {
     private const val KEY_UNLOCKED_IDS = "cached_unlocked_ids"
     private const val KEY_IS_SUPPORTER = "cached_is_supporter"
     private const val KEY_PREMIUM_BADGE = "cached_premium_badge"
+    private const val KEY_PROFILE_EMOJI = "cached_profile_emoji"
+    private const val KEY_PREMIUM_BADGE_CHAR = "cached_premium_badge_char"
+    private const val KEY_PROFILE_EMOJI_CHAR = "cached_profile_emoji_char"
+    private const val KEY_PROFILE_EMOJI_ANIM = "cached_profile_emoji_anim"
     private const val KEY_USERNAME = "cached_username"
     private const val KEY_DISPLAY_NAME = "cached_display_name"
     private const val KEY_PROFILE_PIC_URL = "cached_profile_pic_url"
     private const val KEY_BIO = "cached_bio"
     private const val KEY_HAS_SHOWN_CREDIT_WARNING = "cached_has_shown_credit_warning"
+    private const val KEY_DYNAMIC_WORKER_URL = "dynamic_worker_url"
 
     private val _profilePicLive = MutableLiveData<String>()
     val profilePicLive: LiveData<String> get() = _profilePicLive
 
     init {
         loadFromCache()
+        startListeningForWorkerUrl()
+    }
+
+    private fun startListeningForWorkerUrl() {
+        if (BuildConfig.DEBUG && isEmulator()) return
+        try {
+            val database = FirebaseDatabase.getInstance()
+            val ref = database.getReference("config/premium_worker_url")
+            ref.addValueEventListener(object : ValueEventListener {
+                override fun onDataChange(snapshot: DataSnapshot) {
+                    val url = snapshot.value as? String
+                    if (!url.isNullOrBlank() && url.startsWith("https://")) {
+                        dynamicallyFetchedUrl = url
+                        saveToCache()
+                    }
+                }
+
+                override fun onCancelled(error: DatabaseError) {
+                    // Fail silently
+                }
+            })
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
     }
 
     private fun getPrefs() = SeoulEntertainmentApplication.context?.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -135,12 +175,17 @@ object PremiumManager {
         cachedNextRefreshSeconds = prefs.getLong(KEY_NEXT_REFRESH_SECONDS, 0L)
         cachedIsSupporter = prefs.getBoolean(KEY_IS_SUPPORTER, false)
         cachedPremiumBadge = prefs.getString(KEY_PREMIUM_BADGE, "none") ?: "none"
+        cachedProfileEmoji = prefs.getString(KEY_PROFILE_EMOJI, "none") ?: "none"
+        cachedPremiumBadgeChar = prefs.getString(KEY_PREMIUM_BADGE_CHAR, "") ?: ""
+        cachedProfileEmojiChar = prefs.getString(KEY_PROFILE_EMOJI_CHAR, "") ?: ""
+        cachedProfileEmojiAnim = prefs.getString(KEY_PROFILE_EMOJI_ANIM, "none") ?: "none"
         cachedUsername = prefs.getString(KEY_USERNAME, "") ?: ""
         cachedDisplayName = prefs.getString(KEY_DISPLAY_NAME, "") ?: ""
         cachedProfilePicUrl = prefs.getString(KEY_PROFILE_PIC_URL, "") ?: ""
         _profilePicLive.postValue(cachedProfilePicUrl)
         cachedBio = prefs.getString(KEY_BIO, "") ?: ""
         cachedHasShownCreditWarning = prefs.getBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, false)
+        dynamicallyFetchedUrl = prefs.getString(KEY_DYNAMIC_WORKER_URL, null)
         val idsString = prefs.getString(KEY_UNLOCKED_IDS, null)
         if (!idsString.isNullOrBlank()) {
             try {
@@ -161,12 +206,17 @@ object PremiumManager {
         prefs.putLong(KEY_NEXT_REFRESH_SECONDS, cachedNextRefreshSeconds)
         prefs.putBoolean(KEY_IS_SUPPORTER, cachedIsSupporter)
         prefs.putString(KEY_PREMIUM_BADGE, cachedPremiumBadge)
+        prefs.putString(KEY_PROFILE_EMOJI, cachedProfileEmoji)
+        prefs.putString(KEY_PREMIUM_BADGE_CHAR, cachedPremiumBadgeChar)
+        prefs.putString(KEY_PROFILE_EMOJI_CHAR, cachedProfileEmojiChar)
+        prefs.putString(KEY_PROFILE_EMOJI_ANIM, cachedProfileEmojiAnim)
         prefs.putString(KEY_USERNAME, cachedUsername)
         prefs.putString(KEY_DISPLAY_NAME, cachedDisplayName)
         prefs.putString(KEY_PROFILE_PIC_URL, cachedProfilePicUrl)
         prefs.putString(KEY_BIO, cachedBio)
         prefs.putBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, cachedHasShownCreditWarning)
         prefs.putString(KEY_UNLOCKED_IDS, cachedUnlockedTitleIds.joinToString(","))
+        prefs.putString(KEY_DYNAMIC_WORKER_URL, dynamicallyFetchedUrl)
         prefs.apply()
     }
 
@@ -179,6 +229,10 @@ object PremiumManager {
         cachedUnlockedTitleIds.clear()
         cachedIsSupporter = false
         cachedPremiumBadge = "none"
+        cachedProfileEmoji = "none"
+        cachedPremiumBadgeChar = ""
+        cachedProfileEmojiChar = ""
+        cachedProfileEmojiAnim = "none"
         cachedUsername = ""
         cachedDisplayName = ""
         cachedProfilePicUrl = ""
@@ -210,10 +264,134 @@ object PremiumManager {
     fun isTitleUnlocked(titleId: Int): Boolean = cachedUnlockedTitleIds.contains(titleId)
     fun isSupporter(): Boolean = cachedIsSupporter
     fun getPremiumBadge(): String = cachedPremiumBadge
+    fun getProfileEmoji(): String = cachedProfileEmoji
+    fun getPremiumBadgeChar(): String = cachedPremiumBadgeChar
+    fun getProfileEmojiChar(): String = cachedProfileEmojiChar
+    fun getProfileEmojiAnim(): String = cachedProfileEmojiAnim
     fun getUsername(): String = cachedUsername
     fun getDisplayName(): String = cachedDisplayName
     fun getProfilePicUrl(): String = cachedProfilePicUrl
     fun getBio(): String = cachedBio
+
+    val ALL_BADGE_IDS = listOf(
+        "none", "gold_crown", "supporter_star", "verified_badge", "fire_badge",
+        "heart_badge", "rocket_badge", "developer_badge", "vip_badge",
+        "staff_badge", "partner_badge", "og_badge"
+    )
+
+    val ALL_EMOJI_IDS = listOf(
+        "none", "happy", "sad", "angry", "cool", "love", "laugh", "party",
+        "fire", "heart", "rocket"
+    )
+
+    fun getBadgeLabel(id: String): String {
+        return getOfflineDefaultOptions().badges.firstOrNull { it.id == id }?.label ?: "None"
+    }
+
+    fun getBadgeEmoji(id: String): String {
+        return getOfflineDefaultOptions().badges.firstOrNull { it.id == id }?.character ?: ""
+    }
+
+    fun getProfileEmojiLabel(id: String): String {
+        return getOfflineDefaultOptions().emojis.firstOrNull { it.id == id }?.label ?: "None"
+    }
+
+    fun getProfileEmojiCharacter(id: String): String {
+        return getOfflineDefaultOptions().emojis.firstOrNull { it.id == id }?.character ?: ""
+    }
+
+    data class ProfileBadgeOption(
+        val id: String,
+        val character: String,
+        val label: String
+    )
+
+    data class ProfileEmojiOption(
+        val id: String,
+        val character: String,
+        val label: String,
+        val animationType: String
+    )
+
+    data class ProfileOptionsResponse(
+        val badges: List<ProfileBadgeOption>,
+        val emojis: List<ProfileEmojiOption>
+    )
+
+    data class UnlockHistoryItem(
+        val titleId: Int,
+        val titleName: String,
+        val tvType: String,
+        val poster_url: String? = null,
+        val unlockedAt: String? = null
+    )
+
+    data class UnlockHistoryResponse(
+        val success: Boolean,
+        val history: List<UnlockHistoryItem>
+    )
+
+    private var cachedBadgeOptions: List<ProfileBadgeOption>? = null
+    private var cachedEmojiOptions: List<ProfileEmojiOption>? = null
+
+    suspend fun fetchProfileOptions(): ProfileOptionsResponse = withContext(Dispatchers.IO) {
+        val token = FirebaseManager.getJwtToken() ?: throw IllegalStateException("User not logged in")
+        val response = app.get(
+            url = "$WORKER_BASE_URL/user/profile/options",
+            headers = mapOf("Authorization" to "Bearer $token")
+        )
+        if (!response.isSuccessful) {
+            throw Exception("Failed to fetch profile options: ${response.code}")
+        }
+        val options = parseJson<ProfileOptionsResponse>(response.text)
+        cachedBadgeOptions = options.badges
+        cachedEmojiOptions = options.emojis
+        options
+    }
+
+    suspend fun fetchUnlockHistory(): List<UnlockHistoryItem> = withContext(Dispatchers.IO) {
+        val token = FirebaseManager.getJwtToken() ?: throw IllegalStateException("User not logged in")
+        val response = app.get(
+            url = "$WORKER_BASE_URL/user/unlock-history",
+            headers = mapOf("Authorization" to "Bearer $token")
+        )
+        if (!response.isSuccessful) {
+            throw Exception("Failed to fetch unlock history: ${response.code}")
+        }
+        val res = parseJson<UnlockHistoryResponse>(response.text)
+        res.history
+    }
+
+    fun getOfflineDefaultOptions(): ProfileOptionsResponse {
+        val defaultBadges = listOf(
+            ProfileBadgeOption("none", "", "None"),
+            ProfileBadgeOption("gold_crown", "👑", "👑 Premium Supporter"),
+            ProfileBadgeOption("supporter_star", "⭐", "⭐ App Donator"),
+            ProfileBadgeOption("verified_badge", "✔", "✔ Verified Account"),
+            ProfileBadgeOption("fire_badge", "🔥", "🔥 Hot / Active User"),
+            ProfileBadgeOption("heart_badge", "💖", "💖 Beloved Supporter"),
+            ProfileBadgeOption("rocket_badge", "🚀", "🚀 Early Supporter"),
+            ProfileBadgeOption("developer_badge", "💻", "💻 Developer/PC Geek"),
+            ProfileBadgeOption("vip_badge", "✨", "✨ VIP Member"),
+            ProfileBadgeOption("staff_badge", "🛡️", "🛡️ Staff Member"),
+            ProfileBadgeOption("partner_badge", "🤝", "🤝 Official Partner"),
+            ProfileBadgeOption("og_badge", "🥇", "🥇 OG Supporter")
+        )
+        val defaultEmojis = listOf(
+            ProfileEmojiOption("none", "", "None", "none"),
+            ProfileEmojiOption("happy", "😊", "😊 Happy", "happy"),
+            ProfileEmojiOption("sad", "😢", "😢 Sad", "sad"),
+            ProfileEmojiOption("angry", "😡", "😡 Angry", "angry"),
+            ProfileEmojiOption("cool", "😎", "😎 Cool", "cool"),
+            ProfileEmojiOption("love", "😍", "😍 In Love", "love"),
+            ProfileEmojiOption("laugh", "😄", "😄 Laughing", "laugh"),
+            ProfileEmojiOption("party", "🥳", "🥳 Party", "party"),
+            ProfileEmojiOption("fire", "🔥", "🔥 Fire", "fire"),
+            ProfileEmojiOption("heart", "💖", "💖 Heart", "love"),
+            ProfileEmojiOption("rocket", "🚀", "🚀 Rocket", "rocket")
+        )
+        return ProfileOptionsResponse(defaultBadges, defaultEmojis)
+    }
 
     suspend fun checkVersionAndFetchDashboard(): DashboardResult = withContext(Dispatchers.IO) {
         val token = FirebaseManager.getJwtToken() ?: throw IllegalStateException("User not logged in")
@@ -242,7 +420,6 @@ object PremiumManager {
         if (!response.isSuccessful) {
             throw Exception("Failed to fetch dashboard: ${response.code}")
         }
-
         val dashboard = parseJson<DashboardResult>(response.text)
         cachedRole = when (dashboard.role.lowercase()) {
             "premium" -> UserRole.PREMIUM
@@ -255,6 +432,10 @@ object PremiumManager {
         cachedNextRefreshSeconds = dashboard.nextRefreshSeconds
         cachedIsSupporter = dashboard.isSupporter ?: (cachedRole == UserRole.PREMIUM)
         cachedPremiumBadge = dashboard.premiumBadge ?: "none"
+        cachedProfileEmoji = dashboard.profileEmoji ?: "none"
+        cachedPremiumBadgeChar = dashboard.premiumBadgeChar ?: ""
+        cachedProfileEmojiChar = dashboard.profileEmojiChar ?: ""
+        cachedProfileEmojiAnim = dashboard.profileEmojiAnim ?: "none"
         cachedUsername = dashboard.username ?: ""
         cachedDisplayName = dashboard.displayName ?: ""
         cachedProfilePicUrl = dashboard.profilePicUrl ?: ""
@@ -290,7 +471,7 @@ object PremiumManager {
         dashboard
     }
 
-    suspend fun unlockTitle(titleId: Int, titleName: String, tvType: TvType): Boolean = withContext(Dispatchers.IO) {
+    suspend fun unlockTitle(titleId: Int, titleName: String, tvType: TvType, posterUrl: String? = null): Boolean = withContext(Dispatchers.IO) {
         val token = FirebaseManager.getJwtToken() ?: return@withContext false
         val response = app.post(
             url = "$WORKER_BASE_URL/title/unlock",
@@ -298,7 +479,8 @@ object PremiumManager {
             json = mapOf(
                 "titleId" to titleId,
                 "titleName" to titleName,
-                "tvType" to tvType.name
+                "tvType" to tvType.name,
+                "posterUrl" to (posterUrl ?: "")
             )
         )
 

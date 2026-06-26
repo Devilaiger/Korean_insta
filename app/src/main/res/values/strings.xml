@@ -32,6 +32,7 @@
     <string name="title_home">Home</string>
     <string name="title_search">Search</string>
     <string name="title_downloads">Downloads</string>
+    <string name="insta_tab_title">Insta</string>
     <string name="download_queue">Download queue</string>
     <string name="title_settings">Profile</string>
     <string name="search_hint">Search…</string>

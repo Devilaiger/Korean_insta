@@ -10,6 +10,10 @@
             android:icon="@drawable/library_icon_selector"
             android:title="@string/library" />
         <item
+            android:id="@+id/navigation_insta"
+            android:icon="@drawable/insta_icon_selector"
+            android:title="@string/insta_tab_title" />
+        <item
             android:id="@+id/navigation_downloads"
             android:icon="@drawable/netflix_download"
             android:title="@string/title_downloads" />

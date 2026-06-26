@@ -58,6 +58,7 @@ import com.seoulentertainment.app.utils.SingleSelectionHelper.showBottomDialog
 import com.seoulentertainment.app.utils.SingleSelectionHelper.showOptionSelectStringRes
 import com.seoulentertainment.app.utils.UIHelper.getStatusBarHeight
 import com.seoulentertainment.app.utils.UIHelper.fixPaddingStatusbarMargin
+import com.seoulentertainment.app.utils.UIHelper.navigate
 import com.seoulentertainment.app.utils.UIHelper.fixPaddingStatusbarView
 import com.seoulentertainment.app.utils.UIHelper.populateChips
 import androidx.core.graphics.toColorInt
@@ -634,8 +635,31 @@ class HomeParentItemAdapterPreview(
                 }
             }
 
-            headProfilePicCard?.setOnClickListener {
-                activity?.showAccountSelectLinear()
+            val showProfileOptions = { anchorView: View ->
+                val context = anchorView.context
+                val inflater = context.getSystemService(Context.LAYOUT_INFLATER_SERVICE) as LayoutInflater
+                val menuView = inflater.inflate(R.layout.layout_profile_dropdown, null)
+                val popupWindow = android.widget.PopupWindow(
+                    menuView,
+                    ViewGroup.LayoutParams.WRAP_CONTENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT,
+                    true
+                )
+                popupWindow.elevation = 10f
+                popupWindow.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+                
+                menuView.findViewById<View>(R.id.menu_item_watch_together).setOnClickListener {
+                    popupWindow.dismiss()
+                    activity?.navigate(R.id.navigation_watch_together)
+                }
+                
+                val density = context.resources.displayMetrics.density
+                val xOffset = (-142 * density).toInt()
+                popupWindow.showAsDropDown(anchorView, xOffset, (8 * density).toInt())
+            }
+
+            headProfilePicCard?.setOnClickListener { view ->
+                showProfileOptions(view)
             }
 
             fun showAccountEditBox(context: Context): Boolean {
@@ -664,8 +688,8 @@ class HomeParentItemAdapterPreview(
                 showAccountEditBox(it.context)
             }
 
-            alternateHeadProfilePicCard?.setOnClickListener {
-                activity?.showAccountSelectLinear()
+            alternateHeadProfilePicCard?.setOnClickListener { view ->
+                showProfileOptions(view)
             }
 
             (binding as? FragmentHomeHeadTvBinding)?.apply {

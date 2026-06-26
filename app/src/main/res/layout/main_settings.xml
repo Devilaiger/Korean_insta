@@ -82,7 +82,10 @@
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:padding="16dp"
-                    android:gravity="center_vertical">
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?android:attr/selectableItemBackground">
 
                     <androidx.cardview.widget.CardView
                         android:layout_width="64dp"
@@ -124,6 +127,26 @@
                                 android:textStyle="bold"
                                 android:fontFamily="@font/google_sans"
                                 tools:text="Quick Brown Fox" />
+
+                            <TextView
+                                android:id="@+id/settings_profile_emoji"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:textSize="18sp"
+                                android:visibility="gone"
+                                tools:visibility="visible"
+                                tools:text="😎" />
+
+                            <TextView
+                                android:id="@+id/settings_profile_custom_badge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:textSize="18sp"
+                                android:visibility="gone"
+                                tools:visibility="visible"
+                                tools:text="✨" />
 
                             <TextView
                                 android:id="@+id/settings_profile_badge"

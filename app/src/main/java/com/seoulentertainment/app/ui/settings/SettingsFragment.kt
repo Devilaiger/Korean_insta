@@ -248,6 +248,10 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
                 startActivity(intent)
             }
 
+            settingsProfile.setOnClickListener {
+                activity?.navigate(R.id.action_navigation_global_to_navigation_settings_account)
+            }
+
             settingsMenuBtn.setOnClickListener { view ->
                 showSettingsMenu(view)
             }
@@ -469,6 +473,35 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
         } else {
             binding.settingsProfileBadge.visibility = View.GONE
         }
+
+        // Show custom badge and live emoji
+        val badge = PremiumManager.getPremiumBadge()
+        val customBadgeEmoji = PremiumManager.getBadgeEmoji(badge)
+        if (customBadgeEmoji.isNotEmpty()) {
+            binding.settingsProfileCustomBadge.text = customBadgeEmoji
+            binding.settingsProfileCustomBadge.visibility = View.VISIBLE
+        } else {
+            binding.settingsProfileCustomBadge.visibility = View.GONE
+        }
+
+        val profileEmoji = PremiumManager.getProfileEmoji()
+        val emojiChar = PremiumManager.getProfileEmojiCharacter(profileEmoji)
+        if (emojiChar.isNotEmpty()) {
+            binding.settingsProfileEmoji.text = emojiChar
+            binding.settingsProfileEmoji.visibility = View.VISIBLE
+            com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.startLiveAnimation(binding.settingsProfileEmoji, profileEmoji)
+        } else {
+            com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.stopAnimation(binding.settingsProfileEmoji)
+            binding.settingsProfileEmoji.visibility = View.GONE
+        }
+
+        val triggerAction = View.OnClickListener {
+            if (profileEmoji != "none" && profileEmoji.isNotEmpty()) {
+                com.seoulentertainment.app.utils.premium.LiveEmojiAnimator.playTappedAction(binding.settingsProfileEmoji, profileEmoji)
+            }
+        }
+        binding.settingsProfileEmoji.setOnClickListener(triggerAction)
+        binding.settingsProfileText.setOnClickListener(triggerAction)
 
         // 4. Email address takes the username's place
         if (email.isNotEmpty() && email != "Not logged in") {

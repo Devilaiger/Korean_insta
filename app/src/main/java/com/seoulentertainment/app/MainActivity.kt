@@ -99,6 +99,7 @@ import coil3.transform.CircleCropTransformation
 import coil3.asDrawable
 import com.seoulentertainment.app.plugins.PluginManager
 import com.seoulentertainment.app.plugins.PluginManager.___DO_NOT_CALL_FROM_A_PLUGIN_loadAllOnlinePlugins
+import com.seoulentertainment.app.ui.insta.WatchTogetherManager
 import com.seoulentertainment.app.plugins.PluginManager.loadSinglePlugin
 import com.seoulentertainment.app.receivers.VideoDownloadRestartReceiver
 import com.seoulentertainment.app.services.SubscriptionWorkManager
@@ -534,6 +535,9 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             R.id.navigation_settings_account,
             R.id.navigation_settings_general,
             R.id.navigation_test_providers,
+            R.id.navigation_watch_together,
+            R.id.navigation_watch_room,
+            R.id.navigation_insta,
         ).contains(destination.id)
 
 
@@ -722,6 +726,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
     }
 
     override fun onDestroy() {
+        WatchTogetherManager.clearActivity()
         filesToDelete.forEach { path ->
             val result = File(path).deleteRecursively()
             if (result) {
@@ -790,6 +795,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                     R.id.navigation_home,
                     R.id.navigation_search,
                     R.id.navigation_library,
+                    R.id.navigation_insta,
                     R.id.navigation_settings,
                 )) {
                     fromView.findViewById<View?>(focusView)?.nextFocusRightId = targetView
@@ -1210,6 +1216,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         setNavigationBarColorCompat(R.attr.primaryGrayBackground)
         updateLocale()
         super.onCreate(savedInstanceState)
+        WatchTogetherManager.setActivity(this)
 
         // 1. Mandatory login check
         if (!com.seoulentertainment.app.utils.premium.FirebaseManager.isUserLoggedIn()) {
@@ -1851,6 +1858,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                 R.id.navigation_home,
                 R.id.navigation_search,
                 R.id.navigation_library,
+                R.id.navigation_insta,
                 R.id.navigation_downloads,
                 R.id.navigation_settings
             )) {

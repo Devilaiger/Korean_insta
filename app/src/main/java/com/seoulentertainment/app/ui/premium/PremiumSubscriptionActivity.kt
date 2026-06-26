@@ -11,6 +11,7 @@ import androidx.lifecycle.lifecycleScope
 import com.google.firebase.auth.FirebaseAuth
 import com.seoulentertainment.app.MainActivity
 import com.seoulentertainment.app.utils.premium.PremiumManager
+import com.seoulentertainment.app.utils.premium.FirebaseManager
 import kotlinx.coroutines.launch
 
 class PremiumSubscriptionActivity : AppCompatActivity() {
@@ -40,7 +41,15 @@ class PremiumSubscriptionActivity : AppCompatActivity() {
         val email = FirebaseAuth.getInstance().currentUser?.email ?: ""
         val checkoutUrl = "${PremiumManager.WORKER_BASE_URL}/payment/checkout?uid=$uid&email=$email"
 
-        webView.loadUrl(checkoutUrl)
+        lifecycleScope.launch {
+            val token = FirebaseManager.getJwtToken()
+            if (token == null) {
+                Toast.makeText(this@PremiumSubscriptionActivity, "Please sign in again before upgrading.", Toast.LENGTH_LONG).show()
+                finish()
+                return@launch
+            }
+            webView.loadUrl(checkoutUrl, mapOf("Authorization" to "Bearer $token"))
+        }
     }
 
     inner class PaymentInterface {
