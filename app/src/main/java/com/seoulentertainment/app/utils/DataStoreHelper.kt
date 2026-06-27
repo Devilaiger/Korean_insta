@@ -507,7 +507,7 @@ object DataStoreHelper {
             getLastWatchedOld(id)?.let {
                 setLastWatched(
                     it.parentId,
-                    null,
+                    it.episodeId,
                     it.episode,
                     it.season,
                     it.isFromDownload,
@@ -702,11 +702,11 @@ object DataStoreHelper {
                             if (isMovie) {
                                 titleId = currentEpisode.id
                                 titleName = currentEpisode.headerName ?: currentEpisode.displayName ?: ""
-                                tvType = currentEpisode.tvType ?: TvType.Movie
+                                tvType = currentEpisode.tvType
                             } else {
                                 titleId = currentEpisode.parentId
                                 titleName = currentEpisode.headerName ?: ""
-                                tvType = currentEpisode.tvType ?: TvType.TvSeries
+                                tvType = currentEpisode.tvType
                             }
                         }
                     }

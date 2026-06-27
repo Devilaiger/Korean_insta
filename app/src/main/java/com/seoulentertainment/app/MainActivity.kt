@@ -532,7 +532,6 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             R.id.navigation_subtitles,
             R.id.navigation_chrome_subtitles,
             R.id.navigation_settings_updates,
-            R.id.navigation_settings_account,
             R.id.navigation_settings_general,
             R.id.navigation_test_providers,
             R.id.navigation_watch_together,
@@ -606,7 +605,6 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                     R.id.navigation_subtitles,
                     R.id.navigation_chrome_subtitles,
                     R.id.navigation_settings_updates,
-                    R.id.navigation_settings_account,
                     R.id.navigation_settings_general,
                     R.id.navigation_test_providers
                 ) -> {
@@ -662,6 +660,26 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             }
         } catch (e: Exception) {
             logError(e)
+        }
+
+        if (com.seoulentertainment.app.utils.premium.FirebaseManager.isUserLoggedIn()) {
+            lifecycleScope.launch {
+                launch {
+                    try {
+                        com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+                launch {
+                    try {
+                        com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
+                        bookmarksUpdatedEvent.invoke(true)
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+            }
         }
     }
 
@@ -1231,12 +1249,20 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         lifecycleScope.launch {
             try {
                 com.seoulentertainment.app.utils.premium.PremiumManager.checkVersionAndFetchDashboard()
-                try {
-                    com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
-                    com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
-                    bookmarksUpdatedEvent.invoke(true)
-                } catch (e: Exception) {
-                    e.printStackTrace()
+                launch {
+                    try {
+                        com.seoulentertainment.app.utils.premium.WatchHistorySyncManager.syncWatchHistory()
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+                launch {
+                    try {
+                        com.seoulentertainment.app.utils.premium.BookmarkSyncManager.syncBookmarks()
+                        bookmarksUpdatedEvent.invoke(true)
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
                 }
                 val role = com.seoulentertainment.app.utils.premium.PremiumManager.getUserRole()
                 if (role == com.seoulentertainment.app.utils.premium.PremiumManager.UserRole.FREE) {
@@ -2353,6 +2379,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
             }
         }
     }
+
 }
 
 class NonTintedDrawable(val delegate: Drawable) : Drawable() {

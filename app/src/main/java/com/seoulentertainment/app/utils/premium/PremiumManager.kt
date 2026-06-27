@@ -75,7 +75,9 @@ object PremiumManager {
         val profileEmoji: String? = null,
         val premiumBadgeChar: String? = null,
         val profileEmojiChar: String? = null,
-        val profileEmojiAnim: String? = null
+        val profileEmojiAnim: String? = null,
+        val followersCount: Int? = 0,
+        val followingCount: Int? = 0
     )
 
     data class UnlockResponse(
@@ -112,6 +114,8 @@ object PremiumManager {
     private var cachedProfilePicUrl: String = ""
     private var cachedBio: String = ""
     private var cachedHasShownCreditWarning: Boolean = false
+    private var cachedFollowersCount: Int = 0
+    private var cachedFollowingCount: Int = 0
 
     private const val PREFS_NAME = "premium_manager_prefs"
     private const val KEY_ROLE = "cached_role"
@@ -131,6 +135,8 @@ object PremiumManager {
     private const val KEY_PROFILE_PIC_URL = "cached_profile_pic_url"
     private const val KEY_BIO = "cached_bio"
     private const val KEY_HAS_SHOWN_CREDIT_WARNING = "cached_has_shown_credit_warning"
+    private const val KEY_FOLLOWERS_COUNT = "cached_followers_count"
+    private const val KEY_FOLLOWING_COUNT = "cached_following_count"
     private const val KEY_DYNAMIC_WORKER_URL = "dynamic_worker_url"
 
     private val _profilePicLive = MutableLiveData<String>()
@@ -185,6 +191,8 @@ object PremiumManager {
         _profilePicLive.postValue(cachedProfilePicUrl)
         cachedBio = prefs.getString(KEY_BIO, "") ?: ""
         cachedHasShownCreditWarning = prefs.getBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, false)
+        cachedFollowersCount = prefs.getInt(KEY_FOLLOWERS_COUNT, 0)
+        cachedFollowingCount = prefs.getInt(KEY_FOLLOWING_COUNT, 0)
         dynamicallyFetchedUrl = prefs.getString(KEY_DYNAMIC_WORKER_URL, null)
         val idsString = prefs.getString(KEY_UNLOCKED_IDS, null)
         if (!idsString.isNullOrBlank()) {
@@ -215,6 +223,8 @@ object PremiumManager {
         prefs.putString(KEY_PROFILE_PIC_URL, cachedProfilePicUrl)
         prefs.putString(KEY_BIO, cachedBio)
         prefs.putBoolean(KEY_HAS_SHOWN_CREDIT_WARNING, cachedHasShownCreditWarning)
+        prefs.putInt(KEY_FOLLOWERS_COUNT, cachedFollowersCount)
+        prefs.putInt(KEY_FOLLOWING_COUNT, cachedFollowingCount)
         prefs.putString(KEY_UNLOCKED_IDS, cachedUnlockedTitleIds.joinToString(","))
         prefs.putString(KEY_DYNAMIC_WORKER_URL, dynamicallyFetchedUrl)
         prefs.apply()
@@ -238,6 +248,8 @@ object PremiumManager {
         cachedProfilePicUrl = ""
         cachedBio = ""
         cachedHasShownCreditWarning = false
+        cachedFollowersCount = 0
+        cachedFollowingCount = 0
         saveToCache()
         _profilePicLive.postValue("")
 
@@ -272,6 +284,8 @@ object PremiumManager {
     fun getDisplayName(): String = cachedDisplayName
     fun getProfilePicUrl(): String = cachedProfilePicUrl
     fun getBio(): String = cachedBio
+    fun getFollowersCount(): Int = cachedFollowersCount
+    fun getFollowingCount(): Int = cachedFollowingCount
 
     val ALL_BADGE_IDS = listOf(
         "none", "gold_crown", "supporter_star", "verified_badge", "fire_badge",
@@ -441,6 +455,8 @@ object PremiumManager {
         cachedProfilePicUrl = dashboard.profilePicUrl ?: ""
         _profilePicLive.postValue(cachedProfilePicUrl)
         cachedBio = dashboard.bio ?: ""
+        cachedFollowersCount = dashboard.followersCount ?: 0
+        cachedFollowingCount = dashboard.followingCount ?: 0
         dashboard.unlockedTitleIds?.let { ids ->
             cachedUnlockedTitleIds = HashSet(ids)
         }

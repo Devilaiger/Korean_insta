@@ -7,8 +7,11 @@ import com.seoulentertainment.app.utils.DataStoreHelper
 import com.seoulentertainment.app.utils.downloader.DownloadObjects
 import com.seoulentertainment.app.utils.AppUtils.toJson
 import com.seoulentertainment.app.utils.AppUtils.parseJson
+import com.seoulentertainment.app.utils.AppUtils.tryParseJson
 import com.seoulentertainment.app.utils.DOWNLOAD_HEADER_CACHE
 import com.seoulentertainment.app.syncproviders.AccountManager
+import com.seoulentertainment.app.MainActivity
+import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
@@ -29,44 +32,44 @@ object WatchHistorySyncManager {
 
     suspend fun syncWatchHistory() = withContext(Dispatchers.IO) {
         val token = FirebaseManager.getJwtToken() ?: return@withContext
-        val parentIds = DataStoreHelper.getAllResumeStateIds() ?: emptyList()
-        val localRecords = parentIds.mapNotNull { parentId ->
-            val resumeWatching = DataStoreHelper.getLastWatched(parentId) ?: return@mapNotNull null
-            val headerCached = getKey<DownloadObjects.DownloadHeaderCached>(
-                DOWNLOAD_HEADER_CACHE,
-                parentId.toString()
-            )
-            val posDur = resumeWatching.episodeId?.let { DataStoreHelper.getViewPos(it) }
-            SyncRecord(parentId, resumeWatching, headerCached, posDur)
-        }
-
-        val client = OkHttpClient()
-        val jsonPayload = JSONObject().apply {
-            val localHistoryArray = JSONArray()
-            localRecords.forEach { record ->
-                localHistoryArray.put(JSONObject(record.toJson()))
-            }
-            put("localHistory", localHistoryArray)
-        }
-
-        val requestBody = jsonPayload.toString().toRequestBody("application/json".toMediaTypeOrNull())
-        val request = Request.Builder()
-            .url("${PremiumManager.WORKER_BASE_URL}/user/watch-history/sync")
-            .header("Authorization", "Bearer $token")
-            .post(requestBody)
-            .build()
-
         try {
+            val parentIds = DataStoreHelper.getAllResumeStateIds() ?: emptyList()
+            val localRecords = parentIds.mapNotNull { parentId ->
+                val resumeWatching = DataStoreHelper.getLastWatched(parentId) ?: return@mapNotNull null
+                val headerCached = getKey<DownloadObjects.DownloadHeaderCached>(
+                    DOWNLOAD_HEADER_CACHE,
+                    parentId.toString()
+                )
+                val posDur = resumeWatching.episodeId?.let { DataStoreHelper.getViewPos(it) }
+                SyncRecord(parentId, resumeWatching, headerCached, posDur)
+            }
+
+            val client = OkHttpClient()
+            val jsonPayload = JSONObject().apply {
+                val localHistoryArray = JSONArray()
+                localRecords.forEach { record ->
+                    localHistoryArray.put(JSONObject(record.toJson()))
+                }
+                put("localHistory", localHistoryArray)
+            }
+
+            val requestBody = jsonPayload.toString().toRequestBody("application/json".toMediaTypeOrNull())
+            val request = Request.Builder()
+                .url("${PremiumManager.WORKER_BASE_URL}/user/watch-history/sync")
+                .header("Authorization", "Bearer $token")
+                .post(requestBody)
+                .build()
+
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val jsonResponse = JSONObject(body)
                     val watchHistoryArray = jsonResponse.getJSONArray("watchHistory")
 
                     // Apply merged watch history locally
                     for (i in 0 until watchHistoryArray.length()) {
                         val recordObj = watchHistoryArray.getJSONObject(i)
-                        val record = parseJson<SyncRecord>(recordObj.toString()) ?: continue
+                        val record = tryParseJson<SyncRecord>(recordObj.toString()) ?: continue
 
                         // Save resume watching
                         DataStoreHelper.setLastWatched(
@@ -93,9 +96,16 @@ object WatchHistorySyncManager {
                         }
                     }
                     AccountManager.localListApi.requireLibraryRefresh = true
+
+                    withContext(Dispatchers.Main) {
+                        MainActivity.reloadHomeEvent.invoke(true)
+                    }
+                } else {
+                    Log.e("WatchHistorySync", "Sync failed: ${response.message}")
                 }
             }
         } catch (e: Exception) {
+            Log.e("WatchHistorySync", "Error during watch history sync", e)
             e.printStackTrace()
         }
     }

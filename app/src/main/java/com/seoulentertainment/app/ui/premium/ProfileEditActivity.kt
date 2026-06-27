@@ -83,31 +83,6 @@ class ProfileEditActivity : AppCompatActivity() {
                     binding.profilePicPreview.setImageResource(R.drawable.ic_outline_account_circle_24)
                 }
 
-                // Setup Badge Spinner
-                val badge = PremiumManager.getPremiumBadge()
-                val badgeIds = PremiumManager.ALL_BADGE_IDS
-                val badgeLabels = badgeIds.map { PremiumManager.getBadgeLabel(it) }
-                val badgeAdapter = object : android.widget.ArrayAdapter<String>(
-                    this@ProfileEditActivity,
-                    R.layout.item_premium_badge_selected,
-                    R.id.badgeText,
-                    badgeLabels
-                ) {
-                    override fun getDropDownView(
-                        position: Int,
-                        convertView: View?,
-                        parent: android.view.ViewGroup
-                    ): View {
-                        val view = convertView ?: layoutInflater.inflate(R.layout.item_premium_badge_spinner, parent, false)
-                        val textView = view.findViewById<android.widget.TextView>(R.id.badgeText)
-                        textView.text = badgeLabels[position]
-                        return view
-                    }
-                }
-                binding.badgeSpinner.adapter = badgeAdapter
-                val currentIndex = badgeIds.indexOf(badge).takeIf { it != -1 } ?: 0
-                binding.badgeSpinner.setSelection(currentIndex)
-
                 // Setup Emoji Spinner
                 val currentEmoji = PremiumManager.getProfileEmoji()
                 val emojiIds = PremiumManager.ALL_EMOJI_IDS
@@ -134,19 +109,6 @@ class ProfileEditActivity : AppCompatActivity() {
                 binding.emojiSpinner.setSelection(currentEmojiIndex)
 
                 // Live Preview Selection Listeners
-                binding.badgeSpinner.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
-                    override fun onItemSelected(parent: android.widget.AdapterView<*>?, view: View?, pos: Int, id: Long) {
-                        val bId = badgeIds[pos]
-                        val bEmoji = PremiumManager.getBadgeEmoji(bId)
-                        if (bEmoji.isNotEmpty()) {
-                            binding.usernamePremiumBadge.text = bEmoji
-                            binding.usernamePremiumBadge.visibility = View.VISIBLE
-                        } else {
-                            binding.usernamePremiumBadge.visibility = View.GONE
-                        }
-                    }
-                    override fun onNothingSelected(parent: android.widget.AdapterView<*>?) {}
-                }
 
                 binding.emojiSpinner.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
                     override fun onItemSelected(parent: android.widget.AdapterView<*>?, view: View?, pos: Int, id: Long) {
@@ -197,12 +159,7 @@ class ProfileEditActivity : AppCompatActivity() {
                 }
 
                 // 2. Read selections
-                val selectedIndex = binding.badgeSpinner.selectedItemPosition
-                val premiumBadge = if (selectedIndex >= 0 && selectedIndex < PremiumManager.ALL_BADGE_IDS.size) {
-                    PremiumManager.ALL_BADGE_IDS[selectedIndex]
-                } else {
-                    "none"
-                }
+                val premiumBadge = PremiumManager.getPremiumBadge()
 
                 val selectedEmojiIndex = binding.emojiSpinner.selectedItemPosition
                 val profileEmoji = if (selectedEmojiIndex >= 0 && selectedEmojiIndex < PremiumManager.ALL_EMOJI_IDS.size) {
@@ -261,7 +218,7 @@ class ProfileEditActivity : AppCompatActivity() {
         try {
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val json = JSONObject(body)
                     return@withContext json.getString("secure_url")
                 }

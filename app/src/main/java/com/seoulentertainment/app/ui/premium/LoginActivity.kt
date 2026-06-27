@@ -194,7 +194,7 @@ class LoginActivity : AppCompatActivity() {
         try {
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val json = JSONObject(body)
                     return@withContext json.getString("email")
                 }

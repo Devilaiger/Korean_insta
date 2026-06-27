@@ -129,16 +129,6 @@
                         android:visibility="gone"
                         tools:visibility="visible"
                         tools:text="😎" />
-
-                    <TextView
-                        android:id="@+id/username_premium_badge"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="6dp"
-                        android:textSize="18sp"
-                        android:visibility="gone"
-                        tools:visibility="visible"
-                        tools:text="👑" />
                 </LinearLayout>
 
                 <!-- Display Name -->
@@ -186,22 +176,7 @@
                     android:textColorHint="?attr/grayTextColor"
                     android:textSize="15sp" />
 
-                <!-- Premium Badge & Emoji Selection -->
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Premium Badge &amp; Emoji"
-                    android:textColor="?attr/grayTextColor"
-                    android:textSize="12sp"
-                    android:layout_marginTop="16dp"
-                    android:layout_marginBottom="4dp" />
 
-                <Spinner
-                    android:id="@+id/badgeSpinner"
-                    android:layout_width="match_parent"
-                    android:layout_height="52dp"
-                    android:background="@drawable/bg_color_both"
-                    android:spinnerMode="dropdown" />
 
                 <!-- Custom Profile Emoji Selection -->
                 <TextView

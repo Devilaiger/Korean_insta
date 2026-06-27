@@ -1,0 +1,1002 @@
+﻿--------- beginning of main
+06-27 01:38:17.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:38:17.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:38:17.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:38:17.950  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:38:17.951  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:38:17.952  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:38:17.953  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:38:17.954  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:17.955  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:38:17.956  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:38:17.957  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:17.958  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:38:17.959  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:38:17.959  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:38:17.960  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:38:17.960  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:38:18.089   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:19.021  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:38:19.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:38:19.022   813   901 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:38:21.094   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:23.491  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:38:24.102   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:27.110   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:27.824 13699 13699 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:38:27.936  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:38:27.938  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.939  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.940  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.941  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.942  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.943  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.944  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.944  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.945  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:27.946  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:38:27.947  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:38:27.947  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:38:27.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:38:27.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:38:27.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:38:27.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:38:27.950  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:38:27.950  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:38:27.952  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:27.952  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:38:27.953  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:38:27.954  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:27.955  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:38:27.956  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:38:27.957  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:38:27.958  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:38:27.959  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:38:29.027  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:38:29.027   813   901 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:38:29.027  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:38:29.033  1095  1099 W ndroid.systemui: Missing inline cache for java.lang.Object com.android.systemui.statusbar.pipeline.mobile.ui.binder.MobileIconBinder$bind$1$2$1$2$2.emit(java.lang.Object, kotlin.coroutines.Continuation)
+06-27 01:38:30.117   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:31.427  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:38:33.125   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:33.666  1209  1362 W AlarmManager: Unrecognized alarm listener com.android.networkstack.android.net.ip.IpClientLinkObserver$Dhcp6PdPreferredPrefixAlarmListener@3b907f1
+06-27 01:38:33.666  1209  1362 D ApfFilter: (wlan0): Adding RA fe80::2 -> ff02::1 1800s fec0::/64 86400s/14400s 
+06-27 01:38:36.130   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:37.819 13702 13702 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:38:37.898  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:38:37.899  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.900  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.902  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.903  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.905  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.906  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.907  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.908  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.909  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:37.910  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:38:37.911  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:38:37.912  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:38:37.913  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:38:37.913  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:38:37.914  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:38:37.915  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:38:37.915  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:38:37.916  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:38:37.917  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:37.918  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:38:37.919  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:38:37.920  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:37.921  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:38:37.922  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:38:37.923  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:38:37.923  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:38:37.924  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:38:39.021  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:38:39.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:38:39.022   813  1819 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:38:39.139   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:39.368  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:38:42.148   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:45.156   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:47.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:38:47.843 13705 13705 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:38:47.913  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:38:47.914  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.915  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.916  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.917  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.918  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.919  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.920  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.921  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.922  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:47.923  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:38:47.924  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:38:47.925  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:38:47.925  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:38:47.926  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:38:47.926  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:38:47.927  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:38:47.928  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:38:47.929  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:38:47.930  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:47.930  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:38:47.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:38:47.932  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:47.933  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:38:47.933  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:38:47.934  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:38:47.934  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:38:47.936  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:38:48.162   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:49.021  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:38:49.021   813  1819 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:38:49.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:38:51.169   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:54.175   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:55.491  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:38:57.182   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:38:57.827 13708 13708 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:38:57.929  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:38:57.930  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.931  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.932  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.933  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.934  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.935  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.936  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.937  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.938  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:38:57.939  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:38:57.940  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:38:57.941  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:38:57.942  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:38:57.942  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:38:57.942  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:38:57.943  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:38:57.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:38:57.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:38:57.945  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:57.946  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:38:57.946  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:38:57.947  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:38:57.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:38:57.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:38:57.950  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:38:57.950  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:38:57.951  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:38:59.021  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:38:59.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:38:59.022   813  1803 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:00.188   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:02.236  1226  1373 I bluetooth: system/gd/hci/le_address_manager.cc:581 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=8m53s, wake=13m38s
+06-27 01:39:02.239  1226  1373 I bluetooth: system/gd/hci/le_address_manager.cc:782 OnCommandComplete: Received command complete with op_code LE_SET_RANDOM_ADDRESS(0x2005)
+06-27 01:39:02.239  1226  1373 I bluetooth: system/gd/hci/le_address_manager.cc:802 OnCommandComplete: update random address : xx:xx:xx:xx:2f:d2
+06-27 01:39:02.239  1226  1373 I bluetooth: system/gd/hci/le_address_manager.cc:397 resume_registered_clients: Resuming registered clients
+06-27 01:39:02.239  1226  1373 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:623 stop_scan: Scanning already stopped, return!
+06-27 01:39:03.194   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:03.428  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:06.204   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:07.828 13711 13711 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:07.968  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:07.970  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.972  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.973  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.974  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.975  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.976  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.979  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.980  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.981  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:07.982  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:07.984  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:07.984  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:07.985  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:07.986  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:07.987  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:07.988  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:07.988  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:07.989  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:07.990  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:07.991  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:07.991  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:07.992  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:07.992  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:07.993  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:09.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:09.023   813  1803 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:09.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:09.208   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:11.363  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:11.856   813  1803 D WifiNl80211Manager: Scan result ready event
+06-27 01:39:11.856   813  1803 D WifiNative: Scan result ready event
+06-27 01:39:11.858  1411  7517 I WifiScanner: onFullResults
+06-27 01:39:11.858  1411  1661 I WifiScanner: onFullResults
+06-27 01:39:11.860   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:12.214   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:15.219   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:17.821 13714 13714 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:17.916  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:17.920  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.921  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.922  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.923  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.924  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.925  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.926  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.927  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.928  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:17.929  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:17.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:17.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:17.932  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:17.932  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:17.933  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:17.934  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:17.935  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:17.935  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:17.936  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:17.937  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:17.938  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:17.939  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:17.940  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:17.940  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:17.941  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:17.942  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:17.942  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:18.226   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:19.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:19.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:19.022   813   900 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:19.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:21.231   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:24.237   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+--------- beginning of system
+06-27 01:39:27.040   813  1819 W AppOps  : Noting op not finished: uid 10155 pkg com.google.android.gms code 113 startTime of in progress event=1782500411302
+06-27 01:39:27.049   813 11166 W AppOps  : Noting op not finished: uid 10155 pkg com.google.android.gms code 79 startTime of in progress event=1782500411302
+06-27 01:39:27.059  1411  1999 I ActivityScheduler: nextTriggerTime: 4429636, in 238100ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 80000
+06-27 01:39:27.246   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:27.492  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:27.828 13721 13721 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:27.898  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:27.899  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.900  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.900  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.901  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.903  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.905  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.906  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.907  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.907  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:27.909  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:27.910  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:27.910  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:27.911  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:27.911  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:27.912  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:27.913  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:27.913  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:27.914  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:27.915  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:27.916  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:27.916  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:27.917  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:27.918  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:27.919  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:27.919  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:27.920  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:27.921  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:28.042   813  7450 W AppOps  : Noting op not finished: uid 10155 pkg com.google.android.gms code 113 startTime of in progress event=1782500411302
+06-27 01:39:29.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:29.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:29.023   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:30.254   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:33.257   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:35.428  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:36.265   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:37.820 13724 13724 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:37.921  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:37.921  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.922  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.923  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.924  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.925  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.926  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.927  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.927  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.928  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:37.929  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:37.930  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:37.930  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:37.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:37.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:37.931  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:37.932  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:37.933  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:37.934  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:37.935  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:37.935  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:37.936  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:37.937  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:37.937  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:37.938  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:37.939  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:37.939  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:37.940  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:39.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:39.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:39.023   813  1807 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:39.269   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:42.274   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:43.367  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:45.281   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:47.828 13729 13729 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:47.922  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:47.926  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.927  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.928  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.929  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.930  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.931  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.931  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.932  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.933  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:47.934  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:47.935  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:47.935  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:47.936  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:47.937  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:47.937  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:47.938  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:47.939  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:47.939  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:47.940  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:47.941  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:47.942  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:47.943  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:47.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:47.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:47.945  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:47.945  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:47.945  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:48.289   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:49.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:49.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:49.023   813  1807 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:51.295   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:51.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:39:54.302   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:57.306   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:39:57.842 13733 13733 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:39:57.932  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:39:57.933  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.934  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.935  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.936  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.937  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.939  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.940  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.941  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.942  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:39:57.943  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:39:57.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:39:57.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:39:57.945  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:39:57.946  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:39:57.946  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:39:57.947  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:39:57.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:39:57.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:39:57.949  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:57.950  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:39:57.951  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:39:57.952  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:39:57.953  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:39:57.953  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:39:57.954  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:39:57.954  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:39:57.955  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:39:58.911  1095  1199 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+06-27 01:39:58.912  1095  1199 D ControlsListingControllerImpl: Unsubscribing callback
+06-27 01:39:59.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:39:59.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:39:59.022   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:39:59.091  1095  1199 I QuickAccessWalletTile: QAW service is unavailable, recreating the wallet client.
+06-27 01:39:59.491  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:00.313   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:03.317   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:06.323   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:07.428  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:07.827 13736 13736 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:07.948  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:07.949  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.951  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.952  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.954  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.955  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.956  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.957  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.958  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.959  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:07.960  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:07.960  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:07.961  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:07.961  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:07.962  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:07.962  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:07.963  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:07.963  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:07.964  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:07.965  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:07.965  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:07.966  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:07.967  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:07.967  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:07.968  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:07.968  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:07.969  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:07.970  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:09.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:09.023   813  1807 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:40:09.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:09.329   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:12.338   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:15.345   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:15.363  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:17.815 13740 13740 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:17.898  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:17.899  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.900  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.901  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.902  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.903  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.904  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.905  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.906  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.907  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:17.908  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:17.909  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:17.910  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:17.911  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:17.911  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:17.912  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:17.913  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:17.913  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:17.914  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:17.915  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:17.915  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:17.917  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:17.918  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:17.918  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:17.919  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:17.920  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:17.920  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:17.921  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:18.353   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:19.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:19.022  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:19.022   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:40:21.357   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:23.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:24.364   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:27.371   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:27.821 13743 13743 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:27.926  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:27.927  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.928  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.929  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.930  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.931  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.932  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.933  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.934  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.935  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:27.936  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:27.937  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:27.937  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:27.938  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:27.939  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:27.939  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:27.940  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:27.940  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:27.941  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:27.942  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:27.943  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:27.944  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:27.944  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:27.945  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:27.946  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:27.947  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:27.947  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:27.948  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:29.023   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:40:29.024  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:29.024  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:30.379   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:31.491  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:33.386   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:36.393   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:36.924  1411 13688 I CastDatabase: Saving the database
+06-27 01:40:36.925  1411 13688 I SQLiteCastStore: [CastNetworkInfo] saved: 0, skipped: 0, [CastDeviceInfo]: saved 0, skipped 0, [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 0, skipped: 0, [Network-Device pairs]: saved: 0
+06-27 01:40:37.818 13746 13746 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:37.922  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:37.923  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.925  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.926  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.927  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.928  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.929  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.930  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.931  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.932  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:37.933  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:37.933  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:37.934  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:37.934  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:37.934  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:37.934  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:37.935  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:37.936  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:37.937  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:37.938  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:37.938  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:37.939  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:37.940  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:37.940  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:37.941  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:37.942  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:37.942  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:37.943  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:39.022  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:39.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:39.023   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:40:39.398   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:39.427  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:42.405   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:45.171   813   901 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+06-27 01:40:45.171 13172 13172 I ImeTracker: com.seoulentertainment.app.prerelease.debug:99e65816: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+06-27 01:40:45.171 13172 13172 D InsetsController: hide(ime())
+06-27 01:40:45.171 13172 13172 I ImeTracker: com.seoulentertainment.app.prerelease.debug:99e65816: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+06-27 01:40:45.174   648   756 D AudioFlinger: mixer(0x7b00f39c0790) throttle end: throttle time(35)
+06-27 01:40:45.211 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.211 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.211 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.211 13172 13280 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.211 13172 13280 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.211 13172 13280 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.211 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/home_bookmarked_last_list, type=[I, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.211 13172 13172 D DataStoreDebug: getKey: path=0/home_bookmarked_last_list, valueType=class [I, json=[]
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: Application.getKeyClass: path=0/result_resume_watching_2/1468201318, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: getKey: path=0/result_resume_watching_2/1468201318, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$ResumeWatching, json={"parentId":1468201318,"episodeId":1468301320,"episode":1,"season":1,"updateTime":1782503598960,"isFromDownload":false}
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: Application.getKeyClass: result=[I@f362990
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/home_api_used, type=java.lang.String, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: getKey: path=0/home_api_used, valueType=class java.lang.String, json="AllMovieLand"
+06-27 01:40:45.212 13172 13280 D DataStoreDebug: Application.getKeyClass: result=ResumeWatching(parentId=1468201318, episodeId=1468301320, episode=1, season=1, updateTime=1782503598960, isFromDownload=false)
+06-27 01:40:45.212 13172 13172 D DataStoreDebug: Application.getKeyClass: result=AllMovieLand
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1895679375, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: getKey: path=0/result_watch_state/1895679375, valueType=class java.lang.Integer, json=0
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: result=0
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-1088972785, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: getKey: path=0/result_watch_state/-1088972785, valueType=class java.lang.Integer, json=4
+06-27 01:40:45.212 13172 13253 D DataStoreDebug: Application.getKeyClass: result=4
+06-27 01:40:45.213 13172 13253 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.214 13172 13253 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.214 13172 13253 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.214 13172 13253 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1087869836, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.214 13172 13253 D DataStoreDebug: getKey: path=0/result_watch_state/1087869836, valueType=class java.lang.Integer, json=1
+06-27 01:40:45.214 13172 13253 D DataStoreDebug: Application.getKeyClass: result=1
+06-27 01:40:45.215 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://res.cloudinary.com/dggfkqrv4/image/upload/v1782504418/korean_insta_officials/profile_pic/profile_pic_1782504415675.jpg
+06-27 01:40:45.219 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-27 01:40:45.219 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-27 01:40:45.220 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-27 01:40:45.220 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-27 01:40:45.233 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4b75dee1-be8e-4e92-b213-c43fd203fbaa.jpg
+06-27 01:40:45.233 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f1ef08dc-af38-474a-8c58-4fca8472bd8d.jpg
+06-27 01:40:45.233 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/d162175f-3419-47d6-be9a-8e85c878af41.jpg
+06-27 01:40:45.236 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BYTRhOWRkOTAtOTZiMC00NWU1LWI0OWItNDc3YzZmNjVjYTQ2XkEyXkFqcGc@._V1_SX500.jpg
+06-27 01:40:45.238 13172 13172 D MemoryCacheService: https://m.media-amazon.com/images/M/MV5BMzY4MDFmMjUtYWE3ZC00ZjhiLWI5MmItZWU1ZWEyYjhmYzg4XkEyXkFqcGc@._V1_SX500.jpg: Memory cached image's size (337, 472) is smaller than the target size (472, 299).
+06-27 01:40:45.241 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg
+06-27 01:40:45.242 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+06-27 01:40:45.243 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//5Sd01WeraL2oA3Vv6O4rcRxockn.jpg
+06-27 01:40:45.245 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//7rNWciOcHOH97XIeS1KFuMmjyky.jpg
+06-27 01:40:45.246 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://res.cloudinary.com/dggfkqrv4/image/upload/v1782504418/korean_insta_officials/profile_pic/profile_pic_1782504415675.jpg
+06-27 01:40:45.247 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg
+06-27 01:40:45.248 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/6UXlejas8P2hpFTyXNWTSrRvO9p.jpg
+06-27 01:40:45.248 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMDZkODgzNTktMDNjMC00ZjkxLWFhNDItMjkyZjMxNDA0MDI4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-27 01:40:45.249 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/8VCLKvxUpnsRH4ZjECM5e22KcIB.jpg
+06-27 01:40:45.249 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/geDp6b1qRXH5ZtetqRU1XLSqDv7.jpg
+06-27 01:40:45.250 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMzU5MWFjYzMtN2I5ZC00MTNkLTgwYjUtMjY3NjUyYjIzOGE0XkEyXkFqcGc@._V1_.jpg
+06-27 01:40:45.296 13172 13312 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+06-27 01:40:45.297 13172 13312 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-27 01:40:45.316 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.316 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.316 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.316 13172 13172 D DataStoreDebug: Application.setKeyClass: path=0/home_bookmarked_last_list, value=[I@956f044, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.316 13172 13261 D DataStoreDebug: Application.getKeyClass: path=download_header_cache/1468201318, type=com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.316 13172 13261 D DataStoreDebug: getKey: path=download_header_cache/1468201318, valueType=class com.seoulentertainment.app.utils.downloader.DownloadObjects$DownloadHeaderCached, json={"apiName":"StreamPlay","url":"{\"id\":276161,\"type\":\"tv\",\"aniId\":null,\"malId\":null}","type":"TvSeries","name":"Teach You a Lesson","poster":"https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg","cacheTime":1782503349130,"id":1468201318}
+06-27 01:40:45.317 13172 13172 D DataStoreDebug: setKey: path=0/home_bookmarked_last_list, value=[I@956f044, jsonVal=[]
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: Application.getKeyClass: result=DownloadHeaderCached(apiName=StreamPlay, url={"id":276161,"type":"tv","aniId":null,"malId":null}, type=TvSeries, name=Teach You a Lesson, poster=https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg, cacheTime=1782503349130, id=1468201318)
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: Application.getKeyClass: path=0/video_pos_dur/1468301320, type=com.seoulentertainment.app.utils.DataStoreHelper$PosDur, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: getKey: path=0/video_pos_dur/1468301320, valueType=class com.seoulentertainment.app.utils.DataStoreHelper$PosDur, json={"position":57170,"duration":3448069}
+06-27 01:40:45.317 13172 13261 D DataStoreDebug: Application.getKeyClass: result=PosDur(position=57170, duration=3448069)
+06-27 01:40:45.369 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://m.media-amazon.com/images/M/MV5BMzY4MDFmMjUtYWE3ZC00ZjhiLWI5MmItZWU1ZWEyYjhmYzg4XkEyXkFqcGc@._V1_SX500.jpg
+06-27 01:40:45.411   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:47.232 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/the-legend-of-kitchen-soldier-season-1-korean-with-hindi-subtitle-720p-1080p-1.jpg
+06-27 01:40:47.233 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-27 01:40:47.233 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/fifties-professionals-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-27 01:40:47.234 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/my-royal-nemesis-season-1-dual-audio-korean-english-with-hindi-subtitle-480p-720p-1080p.jpg
+06-27 01:40:47.270 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/05/20/41bb381fa6d70fa168bba59fc378a7c5.jpg
+06-27 01:40:47.304 13172 13172 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2025/07/31/2caa987f2c21f917d13a2d8a1805d1ed.jpg
+06-27 01:40:47.363  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:47.526 13172 13172 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/06/23/d3dcd472a03c699ebe18e1f79f5196d8.jpg
+06-27 01:40:47.561 13172 13172 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2026/01/27/76f7baea273cf6b3698ec0a242def53b.jpg
+06-27 01:40:47.822 13757 13757 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:47.931 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/05/08/22165eaca27bad04a4a30c774cb70a88.jpg
+06-27 01:40:47.932 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/04/07/bb5dc26065059722c6e6ffc695f23161.jpg
+06-27 01:40:47.946  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:47.947  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.948  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.949  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.950  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.951  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.951  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.952  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.953  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.953  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:47.954  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:47.954  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:47.954  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:47.955  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:47.955  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:47.955  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:47.956  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:47.956  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:47.957  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:47.958  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:47.958  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:47.959  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:47.960  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:47.961  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:47.962  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:47.963  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:47.963  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:47.964  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:47.978 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/9f440151ec122d47ab0cbc2643c4c6c5.jpg
+06-27 01:40:47.978 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2024/04/15/de79a6161b382df01d16fa679cc94da8.jpg
+06-27 01:40:47.978 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/03/03/bf62976799f044c58bc382cd19893b53.jpg
+06-27 01:40:47.978 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/11/02/d1ddc9712dc02df8d3a7b99b06fef259-s.jpg
+06-27 01:40:47.981 13172 13172 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://pbcdn.aoneroom.com/image/2023/08/10/0255a93444b4e44723999ec53387cf77.jpg
+06-27 01:40:48.013 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg
+06-27 01:40:48.013 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg
+06-27 01:40:48.014 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//5Sd01WeraL2oA3Vv6O4rcRxockn.jpg
+06-27 01:40:48.014 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//7rNWciOcHOH97XIeS1KFuMmjyky.jpg
+06-27 01:40:48.026 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/4b75dee1-be8e-4e92-b213-c43fd203fbaa.jpg
+06-27 01:40:48.026 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/f1ef08dc-af38-474a-8c58-4fca8472bd8d.jpg
+06-27 01:40:48.026 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/d162175f-3419-47d6-be9a-8e85c878af41.jpg
+06-27 01:40:48.029 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/geDp6b1qRXH5ZtetqRU1XLSqDv7.jpg
+06-27 01:40:48.030 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMzU5MWFjYzMtN2I5ZC00MTNkLTgwYjUtMjY3NjUyYjIzOGE0XkEyXkFqcGc@._V1_.jpg
+06-27 01:40:48.030 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BYTRhOWRkOTAtOTZiMC00NWU1LWI0OWItNDc3YzZmNjVjYTQ2XkEyXkFqcGc@._V1_SX500.jpg
+06-27 01:40:48.030 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMzY4MDFmMjUtYWE3ZC00ZjhiLWI5MmItZWU1ZWEyYjhmYzg4XkEyXkFqcGc@._V1_SX500.jpg
+06-27 01:40:48.072 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image-v1.pages.dev/d903f25b-a4e1-4bf5-8232-9adb3f4d9be2.jpg
+06-27 01:40:48.089 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/da18a98f-f0e6-44d6-a339-06904969ff26.jpg
+06-27 01:40:48.131 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://media.themoviedb.org/t/p/w1000_and_h563_face/fTxQwhj8f6AVLLy4wStNrSvphxf.jpg
+06-27 01:40:48.132 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/2f924dff-437f-434e-a312-00e64c7af449.jpg
+06-27 01:40:48.133 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg
+06-27 01:40:48.133 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w500/6UXlejas8P2hpFTyXNWTSrRvO9p.jpg
+06-27 01:40:48.134 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://m.media-amazon.com/images/M/MV5BMDZkODgzNTktMDNjMC00ZjkxLWFhNDItMjkyZjMxNDA0MDI4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg
+06-27 01:40:48.134 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/w780/8VCLKvxUpnsRH4ZjECM5e22KcIB.jpg
+06-27 01:40:48.136 13172 13172 D MemoryCacheService: https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443: Memory cached image's size (532, 299) is smaller than the target size (299, 472).
+06-27 01:40:48.137 13172 13172 D MemoryCacheService: https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920: Memory cached image's size (532, 299) is smaller than the target size (299, 472).
+06-27 01:40:48.138 13172 13172 D MemoryCacheService: https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg: Memory cached image's size (532, 299) is smaller than the target size (299, 472).
+06-27 01:40:48.159 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://media.themoviedb.org/t/p/w1066_and_h600_face/9auiAwo3ZVBoyGB6b41BPEXkzG7.jpg
+06-27 01:40:48.159 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://pbcdn.aoneroom.com/image/2026/01/27/c9c3d69252faa066f72ca406368dca0a.jpg
+06-27 01:40:48.161 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/the-legend-of-kitchen-soldier-season-1-korean-with-hindi-subtitle-720p-1080p-1.jpg
+06-27 01:40:48.161 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/doctor-on-the-edge-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-27 01:40:48.161 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/05/fifties-professionals-season-1-korean-with-hindi-subtitle-720p-1080p.jpg
+06-27 01:40:48.162 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://hindmovie.icu/wp-content/uploads/2026/06/my-royal-nemesis-season-1-dual-audio-korean-english-with-hindi-subtitle-480p-720p-1080p.jpg
+06-27 01:40:48.188 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/2ad43f31-7619-4a73-985d-01c494873f26.jpg
+06-27 01:40:48.190 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/01/27/76f7baea273cf6b3698ec0a242def53b.jpg
+06-27 01:40:48.190 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/05/20/41bb381fa6d70fa168bba59fc378a7c5.jpg
+06-27 01:40:48.191 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2025/07/31/2caa987f2c21f917d13a2d8a1805d1ed.jpg
+06-27 01:40:48.191 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://pbcdn.aoneroom.com/image/2026/06/23/d3dcd472a03c699ebe18e1f79f5196d8.jpg
+06-27 01:40:48.193 13172 13172 D MemoryCacheService: https://image-v1.pages.dev/4b75dee1-be8e-4e92-b213-c43fd203fbaa.jpg: Memory cached image's size (532, 299) is smaller than the target size (299, 472).
+06-27 01:40:48.197 13172 13172 D MemoryCacheService: https://image-v1.pages.dev/f1ef08dc-af38-474a-8c58-4fca8472bd8d.jpg: Memory cached image's size (529, 299) is smaller than the target size (299, 472).
+06-27 01:40:48.205 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://occ-0-1007-1360.1.nflxso.net/dnm/api/v6/0DW6CdE4gYtYx8iy3aj8gs9WtXE/AAAABbY7V3GT1g6F_giVqObtoKAMxJmjCz2BSnAaky3tMEakeCjg7JFvpRnukVWH_mz5Z32eXVsZCzS1bhjU5K9grBnLszfA9EsIIg.jpg?r=443
+06-27 01:40:48.206 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/n2SLnF3CyIcLQ5d7bfgWBXz1kY6.jpg
+06-27 01:40:48.207 13172 13172 D AutofillManager: view not autofillable - not passing ime action check
+06-27 01:40:48.207 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original//fMECSPrTmRClSViMsXFYmiYIcWP.jpg
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:40:48.208 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:48.224   593  5381 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 15242880
+06-27 01:40:48.224   593  5381 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-27 01:40:48.231   593 13750 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-27 01:40:48.231   593  5381 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+06-27 01:40:48.239 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://imagecdn.app/v1/images/https%3A%2F%2Fimage.heavenly.tv%2Fcontent%2F2954232882146885292-20241010041351.jpg
+06-27 01:40:48.239 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://wsrv.nl/?url=prod-images.viu.com/2959122663/dac1ea96b9cea037b67f137621b03b2ee4932894?im=Resize,width=1920
+06-27 01:40:48.317 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/4fde85f2-7231-4c0c-9678-885e90f05cc2.jpg
+06-27 01:40:48.318 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/97bd1091-5e46-4c13-a740-24dfa600f304.jpg
+06-27 01:40:48.322 13172 13172 I RealImageLoader: ≡ƒÆ╛ Successful (DISK) - https://image-v1.pages.dev/664d3409-de0b-4f8f-a134-5ab2e5a8ee7c.jpg
+06-27 01:40:48.387 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://media.themoviedb.org/t/p/w1000_and_h563_face/l5F7zrjACILbCwYAozRs74q3W18.jpg
+06-27 01:40:48.387 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://image-v1.pages.dev/f1ef08dc-af38-474a-8c58-4fca8472bd8d.jpg
+06-27 01:40:48.387 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://image-v1.pages.dev/4b75dee1-be8e-4e92-b213-c43fd203fbaa.jpg
+06-27 01:40:48.419   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:49.023  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:49.023   813 11166 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:40:49.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:51.425   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-319580742, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-319580742, valueType=class java.lang.Integer, json=null
+06-27 01:40:53.210 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:53.214 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/cquqSndWByjsbrFhiyc6sEas0EA.jpg
+06-27 01:40:53.674 13172 13314 W System  : A resource failed to call response.body().close(). 
+06-27 01:40:53.674 13172 13314 W System  : A resource failed to call response.body().close(). 
+06-27 01:40:54.432   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:55.190 13172 13261 D ApiError: -------------------------------------------------------------------
+06-27 01:40:55.190 13172 13261 D ApiError: safeApiCall: Failed to load data: {"code":441,"reason":"UNAUTHORIZED","message":"miss token","metadata":{}}
+06-27 01:40:55.190 13172 13261 D ApiError: safeApiCall: Failed to load data: {"code":441,"reason":"UNAUTHORIZED","message":"miss token","metadata":{}}
+06-27 01:40:55.190 13172 13261 W System.err: com.seoulentertainment.app.ErrorLoadingException: Failed to load data: {"code":441,"reason":"UNAUTHORIZED","message":"miss token","metadata":{}}
+06-27 01:40:55.190 13172 13261 W System.err: 	at com.cncverse.MovieBoxProvider.load(MovieBoxProvider.kt:389)
+06-27 01:40:55.190 13172 13261 W System.err: 	at com.cncverse.MovieBoxProvider$load$1.invokeSuspend(Unknown Source:15)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:798)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+06-27 01:40:55.191 13172 13261 W System.err: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+06-27 01:40:55.191 13172 13261 D ApiError: -------------------------------------------------------------------
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-319580742, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-319580742, valueType=class java.lang.Integer, json=null
+06-27 01:40:55.191 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:55.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:40:57.437   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:40:57.825 13774 13774 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:40:57.931  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:40:57.933  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.934  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.935  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.936  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.938  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.939  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.940  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.941  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.942  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:40:57.943  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:40:57.943  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:40:57.944  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:40:57.945  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:40:57.945  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:40:57.946  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:40:57.947  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:40:57.948  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:40:57.949  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:40:57.950  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:57.951  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:40:57.952  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:40:57.953  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:40:57.954  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:40:57.954  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:40:57.955  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:40:57.956  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:40:57.956  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:40:58.415 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:40:58.431 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/n2SLnF3CyIcLQ5d7bfgWBXz1kY6.jpg
+06-27 01:40:59.023  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:40:59.024  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:40:59.024   813 11166 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:41:00.444   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:03.451   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:03.491  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-319580742, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-319580742, valueType=class java.lang.Integer, json=null
+06-27 01:41:03.633 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:03.648 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/cquqSndWByjsbrFhiyc6sEas0EA.jpg
+06-27 01:41:06.457   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:07.837 13786 13786 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:41:07.969  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:41:07.970  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.972  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.973  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.974  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.975  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.976  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.977  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.978  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.979  3944  6233 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:07.980  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:41:07.981  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:41:07.982  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:41:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:41:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:41:07.983  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:41:07.984  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:41:07.984  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:41:07.985  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:41:07.986  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:07.987  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:41:07.987  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:41:07.988  3944  6233 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:07.990  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:41:07.991  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:41:07.991  3944  6233 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:41:07.992  3944  6233 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:41:07.993  3944  6233 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:41:08.849 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:08.865 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/n2SLnF3CyIcLQ5d7bfgWBXz1kY6.jpg
+06-27 01:41:09.023  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:41:09.023  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:41:09.024   813  7450 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:41:09.448 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:09.464   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:11.428  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:41:12.470   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-319580742, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-319580742, valueType=class java.lang.Integer, json=null
+06-27 01:41:14.063 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:14.081 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/cquqSndWByjsbrFhiyc6sEas0EA.jpg
+06-27 01:41:14.085 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:14.085 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:14.085 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:14.086 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-217786566, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:14.086 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-217786566, valueType=class java.lang.Integer, json=null
+06-27 01:41:14.086 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:14.098 13172 13172 I RealImageLoader: ≡ƒÅù Cancelled - https://image.tmdb.org/t/p/original/5VXfvo2i5ah9z2Du7DhhRXVtbod.jpg
+06-27 01:41:14.524 13172 13756 D DnsFallback: Request failed for image.tmdb.org: Canceled. Retrying with Cloudflare DoH...
+06-27 01:41:15.477   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:16.732 13172 13756 D DnsFallback: DoH retry succeeded for image.tmdb.org. Marked for subsequent requests.
+06-27 01:41:17.837 13796 13796 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:41:17.937  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:41:17.938  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.939  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.940  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.941  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.942  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.942  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.943  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.944  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.945  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:17.946  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:41:17.947  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:41:17.947  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:41:17.948  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:41:17.948  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:41:17.948  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:41:17.949  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:41:17.950  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:41:17.951  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:41:17.952  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:17.953  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:41:17.954  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:41:17.955  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:17.955  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:41:17.956  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:41:17.957  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:41:17.957  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:41:17.958  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:41:18.482   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:19.023  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:41:19.024  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:41:19.024   813 11166 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:41:19.281 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:19.282 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:19.282 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:19.282 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-217786566, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:19.282 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-217786566, valueType=class java.lang.Integer, json=null
+06-27 01:41:19.282 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:19.363  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:41:19.678 13172 13172 I RealImageLoader: Γÿü∩╕Å Successful (NETWORK) - https://image.tmdb.org/t/p/original/5VXfvo2i5ah9z2Du7DhhRXVtbod.jpg
+06-27 01:41:21.488   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:22.183 13172 13177 I rerelease.debug: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 150(4380KB) LOS objects, 28% free, 60MB/84MB, paused 1.384ms,2.006ms total 111.036ms
+06-27 01:41:24.496   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:41:24.498 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:24.514 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/cquqSndWByjsbrFhiyc6sEas0EA.jpg
+06-27 01:41:24.515 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/n2SLnF3CyIcLQ5d7bfgWBXz1kY6.jpg
+06-27 01:41:24.631 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/n2SLnF3CyIcLQ5d7bfgWBXz1kY6.jpg
+06-27 01:41:27.502   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:27.555  1077  1077 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+06-27 01:41:27.832 13810 13810 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+06-27 01:41:27.952  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-27 01:41:27.953  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.954  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.955  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.956  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.957  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.957  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.958  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.959  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.960  3944  3944 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~KlnS72KWnMmdXQrR16IHhw==/com.google.android.gms-kmEuu_NBa7SPKPbV1QaxZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+06-27 01:41:27.961  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+06-27 01:41:27.961  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+06-27 01:41:27.961  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-27 01:41:27.962  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261934100800.apk has no usable artifacts
+06-27 01:41:27.962  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-27 01:41:27.963  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-27 01:41:27.963  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+06-27 01:41:27.964  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261934100800.apk has no usable artifacts
+06-27 01:41:27.965  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitBarcodeUi.optional_261934100800.apk has no usable artifacts
+06-27 01:41:27.965  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/9BCBC14EE674B00B958D4B0C5B4BD883630AA39E/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:27.966  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/22DA9D7AD8ED7504E0CAC64C41ECDBD7068924E0/the.apk has no usable artifacts
+06-27 01:41:27.967  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-VisionOcr.optional_261934100000.apk has no usable artifacts
+06-27 01:41:27.968  3944  3944 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-27 01:41:27.969  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitOcrCommon.optional_261934100800.apk has no usable artifacts
+06-27 01:41:27.970  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+06-27 01:41:27.970  3944  3944 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/92659AEB0EFADECE4CBB22D1DF07B00702EAAC36/the.apk has no usable artifacts
+06-27 01:41:27.971  3944  3944 W artd    : Could not get dex checksums for location /data/app/~~pzr0xfTvfhEjOADscMOIdg==/com.android.vending-PhSdJfCz3UWs7f_mk_ejYA==/base.apk, fd=-1
+06-27 01:41:27.972  3944  3944 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-PlayCloudSearch.optional_261934100000.apk has no usable artifacts
+06-27 01:41:29.024  1262  1381 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-27 01:41:29.025  1262  1381 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-27 01:41:29.025   813 11166 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/1233480339, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/1233480339, valueType=class java.lang.Integer, json=null
+06-27 01:41:29.450 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:29.896 13172 13172 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:29.896 13172 13172 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+06-27 01:41:29.896 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:29.896 13172 13172 D DataStoreDebug: Application.getKeyClass: path=0/result_watch_state/-319580742, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@15bfddf
+06-27 01:41:29.896 13172 13172 D DataStoreDebug: getKey: path=0/result_watch_state/-319580742, valueType=class java.lang.Integer, json=null
+06-27 01:41:29.897 13172 13172 D DataStoreDebug: Application.getKeyClass: result=null
+06-27 01:41:29.898 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://media.themoviedb.org/t/p/w1000_and_h563_face/cquqSndWByjsbrFhiyc6sEas0EA.jpg
+06-27 01:41:29.899 13172 13172 I RealImageLoader: ≡ƒºá Successful (MEMORY_CACHE) - https://image.tmdb.org/t/p/original/5VXfvo2i5ah9z2Du7DhhRXVtbod.jpg
+06-27 01:41:30.509   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-27 01:41:33.515   813   993 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]

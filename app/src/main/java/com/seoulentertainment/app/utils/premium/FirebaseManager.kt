@@ -3,6 +3,7 @@ package com.seoulentertainment.app.utils.premium
 import com.google.android.gms.tasks.Task
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseUser
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
@@ -17,7 +18,14 @@ object FirebaseManager {
     }
 
     suspend fun getJwtToken(forceRefresh: Boolean = false): String? {
-        val user = currentUser ?: return null
+        var user = currentUser
+        var retries = 0
+        while (user == null && retries < 80) {
+            delay(100)
+            user = currentUser
+            retries++
+        }
+        if (user == null) return null
         return try {
             val tokenResult = user.getIdToken(forceRefresh).awaitTask()
             tokenResult.token

@@ -177,7 +177,7 @@ class RegisterActivity : AppCompatActivity() {
         try {
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val json = JSONObject(body)
                     return@withContext json.getBoolean("available")
                 }
@@ -215,7 +215,7 @@ class RegisterActivity : AppCompatActivity() {
         try {
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val json = JSONObject(body)
                     return@withContext json.getString("secure_url")
                 }

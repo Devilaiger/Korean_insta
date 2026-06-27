@@ -6,6 +6,7 @@ import com.seoulentertainment.app.SeoulEntertainmentApp.Companion.setKey
 import com.seoulentertainment.app.utils.DataStoreHelper
 import com.seoulentertainment.app.utils.AppUtils.toJson
 import com.seoulentertainment.app.utils.AppUtils.parseJson
+import com.seoulentertainment.app.utils.AppUtils.tryParseJson
 import com.seoulentertainment.app.syncproviders.AccountManager
 import com.seoulentertainment.app.ui.WatchType
 import com.seoulentertainment.app.MainActivity
@@ -55,14 +56,14 @@ object BookmarkSyncManager {
         try {
             client.newCall(request).execute().use { response ->
                 if (response.isSuccessful) {
-                    val body = response.body?.string() ?: ""
+                    val body = response.body.string()
                     val jsonResponse = JSONObject(body)
                     val bookmarksArray = jsonResponse.getJSONArray("bookmarks")
 
                     // Apply merged bookmarks locally
                     for (i in 0 until bookmarksArray.length()) {
                         val recordObj = bookmarksArray.getJSONObject(i)
-                        val record = parseJson<SyncRecord>(recordObj.toString()) ?: continue
+                        val record = tryParseJson<SyncRecord>(recordObj.toString()) ?: continue
 
                         // Save watch state
                         DataStoreHelper.setResultWatchState(record.id, record.watchState)

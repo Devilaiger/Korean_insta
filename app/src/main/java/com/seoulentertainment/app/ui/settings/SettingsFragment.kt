@@ -18,9 +18,21 @@ import com.seoulentertainment.app.utils.premium.WatchHistorySyncManager
 import com.seoulentertainment.app.ui.premium.PremiumSubscriptionActivity
 import com.seoulentertainment.app.ui.premium.ProfileEditActivity
 import com.seoulentertainment.app.ui.premium.LoginActivity
+import com.seoulentertainment.app.ui.premium.UnlockHistoryActivity
 import androidx.core.view.children
 import androidx.core.view.updateLayoutParams
+import android.view.LayoutInflater
+import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.bottomsheet.BottomSheetDialog
+import com.seoulentertainment.app.app
+import com.seoulentertainment.app.databinding.DialogFollowListBinding
+import com.seoulentertainment.app.databinding.ItemInstaUserBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
 import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
 import com.google.android.material.appbar.AppBarLayout
@@ -248,9 +260,6 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
                 startActivity(intent)
             }
 
-            settingsProfile.setOnClickListener {
-                activity?.navigate(R.id.action_navigation_global_to_navigation_settings_account)
-            }
 
             settingsMenuBtn.setOnClickListener { view ->
                 showSettingsMenu(view)
@@ -396,10 +405,23 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
         // The free tier box (statusCard) is always hidden/gone
         binding.statusCard.visibility = View.GONE
 
+        // Bind Followers and Following counts and click listeners
+        binding.profileFollowersCount.text = PremiumManager.getFollowersCount().toString()
+        binding.profileFollowingCount.text = PremiumManager.getFollowingCount().toString()
+
+        binding.profileFollowersLayout.setOnClickListener {
+            showFollowListBottomSheet(true)
+        }
+        binding.profileFollowingLayout.setOnClickListener {
+            showFollowListBottomSheet(false)
+        }
+
         if (role == PremiumManager.UserRole.PREMIUM || PremiumManager.isSupporter()) {
             binding.creditsCard.visibility = View.GONE
+            binding.statsLayout.visibility = View.GONE
         } else {
             binding.creditsCard.visibility = View.VISIBLE
+            binding.statsLayout.visibility = View.VISIBLE
 
             val remaining = PremiumManager.getCreditsRemaining()
             val consumed = PremiumManager.getCreditsConsumed()
@@ -410,6 +432,11 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
             binding.creditsConsumedText.text = consumed.toString()
             binding.unlockedTitlesText.text = unlocked.toString()
 
+            binding.unlockedTitlesCard.setOnClickListener {
+                val intent = Intent(requireContext(), UnlockHistoryActivity::class.java)
+                startActivity(intent)
+            }
+
             secondsRemaining = PremiumManager.getNextRefreshSeconds()
             startCountdownTimer()
         }
@@ -419,11 +446,11 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
         val displayName = PremiumManager.getDisplayName()
         val username = PremiumManager.getUsername()
 
-        // 1. Top Header Title displays the @username (My Profile is gone)
+        // 1. Top Header Title displays the username (no @ prefix, My Profile is gone)
         if (username.isNotEmpty()) {
-            binding.settingsHeaderTitle.text = "@$username"
+            binding.settingsHeaderTitle.text = username
         } else {
-            binding.settingsHeaderTitle.text = if (displayName.isNotEmpty()) "@$displayName" else "My Profile"
+            binding.settingsHeaderTitle.text = if (displayName.isNotEmpty()) displayName else "My Profile"
         }
 
         if (profilePicUrl.isNotEmpty()) {
@@ -474,15 +501,7 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
             binding.settingsProfileBadge.visibility = View.GONE
         }
 
-        // Show custom badge and live emoji
-        val badge = PremiumManager.getPremiumBadge()
-        val customBadgeEmoji = PremiumManager.getBadgeEmoji(badge)
-        if (customBadgeEmoji.isNotEmpty()) {
-            binding.settingsProfileCustomBadge.text = customBadgeEmoji
-            binding.settingsProfileCustomBadge.visibility = View.VISIBLE
-        } else {
-            binding.settingsProfileCustomBadge.visibility = View.GONE
-        }
+        // Show custom live emoji
 
         val profileEmoji = PremiumManager.getProfileEmoji()
         val emojiChar = PremiumManager.getProfileEmojiCharacter(profileEmoji)
@@ -595,5 +614,132 @@ class SettingsFragment : BaseFragment<MainSettingsBinding>(
     override fun onDestroyView() {
         stopCountdownTimer()
         super.onDestroyView()
+    }
+
+    private fun showFollowListBottomSheet(isFollowers: Boolean) {
+        val bottomSheet = BottomSheetDialog(requireContext())
+        val sheetBinding = DialogFollowListBinding.inflate(layoutInflater)
+        bottomSheet.setContentView(sheetBinding.root)
+
+        sheetBinding.followListTitle.text = if (isFollowers) "Followers" else "Following"
+
+        val followUsers = mutableListOf<FollowUserItem>()
+        val adapter = FollowListAdapter(followUsers) { user, pos ->
+            toggleFollowUser(user, pos)
+        }
+
+        sheetBinding.followListRecycler.layoutManager = LinearLayoutManager(context)
+        sheetBinding.followListRecycler.adapter = adapter
+
+        sheetBinding.followListBtnClose.setOnClickListener {
+            bottomSheet.dismiss()
+        }
+
+        lifecycleScope.launch {
+            try {
+                val token = com.seoulentertainment.app.utils.premium.FirebaseManager.getJwtToken() ?: return@launch
+                val path = if (isFollowers) "/user/followers" else "/user/following"
+                val response = withContext(Dispatchers.IO) {
+                    app.get(
+                        url = "${PremiumManager.WORKER_BASE_URL}$path",
+                        headers = mapOf("Authorization" to "Bearer $token")
+                    )
+                }
+
+                if (response.isSuccessful) {
+                    val jsonRes = JSONObject(response.text)
+                    val key = if (isFollowers) "followers" else "following"
+                    val array = jsonRes.optJSONArray(key)
+                    followUsers.clear()
+                    if (array != null) {
+                        for (i in 0 until array.length()) {
+                            val obj = array.getJSONObject(i)
+                            followUsers.add(
+                                FollowUserItem(
+                                    username = obj.getString("username"),
+                                    displayName = obj.optString("displayName", ""),
+                                    profilePicUrl = obj.optString("profilePicUrl", ""),
+                                    bio = obj.optString("bio", ""),
+                                    isFollowingByMe = obj.optBoolean("isFollowingByMe", false)
+                                )
+                            )
+                        }
+                    }
+                    adapter.notifyDataSetChanged()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+
+        bottomSheet.show()
+    }
+
+    private fun toggleFollowUser(user: FollowUserItem, position: Int) {
+        lifecycleScope.launch {
+            try {
+                val token = com.seoulentertainment.app.utils.premium.FirebaseManager.getJwtToken() ?: return@launch
+                val response = withContext(Dispatchers.IO) {
+                    app.post(
+                        url = "${PremiumManager.WORKER_BASE_URL}/user/follow-toggle",
+                        headers = mapOf("Authorization" to "Bearer $token"),
+                        json = mapOf("targetUsername" to user.username)
+                    )
+                }
+
+                if (response.isSuccessful) {
+                    val jsonRes = JSONObject(response.text)
+                    val following = jsonRes.optBoolean("following", false)
+                    user.isFollowingByMe = following
+                    refreshDashboardData()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+    }
+
+    data class FollowUserItem(
+        val username: String,
+        val displayName: String,
+        val profilePicUrl: String,
+        val bio: String,
+        var isFollowingByMe: Boolean
+    )
+
+    private inner class FollowListAdapter(
+        private val list: List<FollowUserItem>,
+        private val onFollowToggle: (FollowUserItem, Int) -> Unit
+    ) : RecyclerView.Adapter<FollowListAdapter.ViewHolder>() {
+
+        inner class ViewHolder(val binding: ItemInstaUserBinding) : RecyclerView.ViewHolder(binding.root)
+
+        override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+            val binding = ItemInstaUserBinding.inflate(LayoutInflater.from(parent.context), parent, false)
+            return ViewHolder(binding)
+        }
+
+        override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+            val item = list[position]
+            val binding = holder.binding
+
+            binding.userDisplayName.text = if (item.displayName.isNotEmpty()) item.displayName else item.username
+            binding.userUsername.text = "@${item.username}"
+            binding.userBio.text = item.bio
+            binding.userBio.visibility = if (item.bio.isNotEmpty()) View.VISIBLE else View.GONE
+
+            if (item.profilePicUrl.isNotEmpty()) {
+                binding.userProfilePic.loadImage(item.profilePicUrl)
+            } else {
+                binding.userProfilePic.setImageResource(R.drawable.ic_outline_account_circle_24)
+            }
+
+            binding.userBtnFollow.text = if (item.isFollowingByMe) "Following" else "Follow"
+            binding.userBtnFollow.setOnClickListener {
+                onFollowToggle(item, position)
+            }
+        }
+
+        override fun getItemCount(): Int = list.size
     }
 }
