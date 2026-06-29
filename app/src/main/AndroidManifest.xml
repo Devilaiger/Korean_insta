@@ -316,6 +316,11 @@
             android:theme="@style/AppTheme" />
 
         <activity
+            android:name=".ui.insta.MediaEditorActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
             android:name=".ui.insta.UserProfileActivity"
             android:exported="false"
             android:theme="@style/AppTheme" />

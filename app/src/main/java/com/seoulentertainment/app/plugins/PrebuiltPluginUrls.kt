@@ -82,6 +82,7 @@ val PREBUILT_PLUGIN_URLS = mapOf(
     "MovieBlast" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/MovieBlast.cs3",
     "MovieBoxProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/MovieBoxProvider.cs3",
     "MovieBoxProviderIN" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta3/builds/MovieBoxProviderIN.cs3",
+    "MovieLinkBDProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta3/builds/MovieLinkBDProvider.cs3",
     "Movierulzhd" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/Movierulzhd.cs3",
     "Movies4u" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/Movies4u.cs3",
     "MoviesDrive" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta2/builds/MoviesDrive.cs3",

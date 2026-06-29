@@ -2224,6 +2224,16 @@ class SeoulEntertainmentIPlayer : IPlayer {
             }
         }
 
+        // Support instagram story/post/reel webview fallback for goodstream and vidara embeds!
+        val url = link.url.trim()
+        if (url.contains("goodstream.one/e/", ignoreCase = true) || 
+            url.contains("goodstream.one/embed-", ignoreCase = true) ||
+            url.contains("vidaraa.cc/e/", ignoreCase = true) ||
+            url.contains("vidaraa.cc/embed-", ignoreCase = true)
+        ) {
+            return url
+        }
+
         if (!link.url.contains("goodstream.one", ignoreCase = true)) return null
         if (!link.source.equals("SomeTV", ignoreCase = true)) return null
 
@@ -2475,4 +2485,5 @@ class SeoulEntertainmentIPlayer : IPlayer {
         }
     }
 
+    fun getCurrentLink(): com.seoulentertainment.app.utils.ExtractorLink? = currentLink
 }

@@ -6,6 +6,7 @@ import android.app.Dialog
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
+import com.seoulentertainment.app.ui.insta.MediaEditorActivity
 import android.content.res.ColorStateList
 import android.content.res.Configuration
 import android.graphics.Rect
@@ -1688,6 +1689,30 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                             hidePreviewPopupDialog()
                             lastPopup?.let {
                                 loadSearchResult(it)
+                            }
+                        }
+
+                        val shareBtn = resultviewPreviewResult.findViewById<ImageView>(R.id.resultview_preview_share)
+                        shareBtn?.isVisible = isLayout(PHONE)
+                        shareBtn?.setOnClickListener {
+                            showBottomDialog(
+                                listOf("Share to Feed Post", "Share to Story"),
+                                -1,
+                                "Share Show",
+                                showApply = false,
+                                {}
+                            ) { selectedIndex ->
+                                val targetType = if (selectedIndex == 1) "story" else "post"
+                                val intent = Intent(this@MainActivity, MediaEditorActivity::class.java).apply {
+                                    putExtra("source_type", "poster")
+                                    putExtra("target_type", targetType)
+                                    putExtra("show_title", d.title)
+                                    putExtra("show_poster_url", d.posterImage ?: d.posterBackgroundImage)
+                                    putExtra("caption", "Watching ${d.title}! #Kdrama")
+                                }
+                                startActivity(intent)
+                                viewModel.clear()
+                                hidePreviewPopupDialog()
                             }
                         }
                     }

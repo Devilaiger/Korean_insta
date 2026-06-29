@@ -1,10 +1,13 @@
 package com.seoulentertainment.app.ui.insta
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import androidx.appcompat.app.AppCompatActivity
 import com.seoulentertainment.app.databinding.ActivityStoryViewerBinding
+import com.seoulentertainment.app.ui.player.DownloadedPlayerActivity
 import com.seoulentertainment.app.utils.ImageLoader.loadImage
 
 class StoryViewerActivity : AppCompatActivity() {
@@ -38,6 +41,29 @@ class StoryViewerActivity : AppCompatActivity() {
         val displayName = intent.getStringExtra("displayName") ?: ""
         val profilePicUrl = intent.getStringExtra("profilePicUrl") ?: ""
         val storyUrl = intent.getStringExtra("storyUrl") ?: ""
+        val storyType = intent.getStringExtra("storyType") ?: ""
+
+        val isVideo = storyType == "video" || storyUrl.contains(".mp4") || storyUrl.contains(".ts") ||
+                storyUrl.contains("goodstream.one") || storyUrl.contains("vidaraa.cc")
+
+        if (isVideo && storyUrl.isNotEmpty()) {
+            try {
+                val finalUrl = if (storyUrl.contains("?")) {
+                    "${storyUrl}&aspect_ratio=story"
+                } else {
+                    "${storyUrl}?aspect_ratio=story"
+                }
+                val playerIntent = Intent(this, DownloadedPlayerActivity::class.java).apply {
+                    action = Intent.ACTION_VIEW
+                    data = Uri.parse(finalUrl)
+                }
+                startActivity(playerIntent)
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+            finish()
+            return
+        }
 
         binding.storyViewerUsername.text = if (displayName.isNotEmpty()) displayName else username
         if (profilePicUrl.isNotEmpty()) {

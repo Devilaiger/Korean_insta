@@ -33,6 +33,7 @@ import java.util.Locale
 import java.util.TimeZone
 
 import com.seoulentertainment.app.utils.UIHelper.getStatusBarHeight
+import com.seoulentertainment.app.utils.premium.FeedCacheManager
 
 class InstaFragment : BaseFragment<FragmentInstaBinding>(
     BaseFragment.BindingCreator.Inflate(FragmentInstaBinding::inflate)
@@ -83,6 +84,10 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             startActivity(intent)
         }
 
+        binding.instaSwipeRefresh.setOnRefreshListener {
+            loadStories()
+            loadFeed()
+        }
 
         loadMyProfile()
         loadStories()
@@ -120,6 +125,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                 putExtra("displayName", group.displayName)
                 putExtra("profilePicUrl", group.profilePicUrl)
                 putExtra("storyUrl", firstStory.storyUrl)
+                putExtra("storyType", firstStory.storyType)
             }
             startActivity(intent)
         }
@@ -152,6 +158,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
     }
 
     private fun loadStories() {
+        updateStoriesAdapter()
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
@@ -210,6 +217,8 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
+            } finally {
+                updateStoriesAdapter()
             }
         }
     }
@@ -233,8 +242,26 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
     }
 
     private fun loadFeed() {
+        val ctx = context ?: return
+        
+        // 1. Instantly load cache
+        if (feedItems.isEmpty()) {
+            val cached = FeedCacheManager.getCachedFeed(ctx)
+            if (cached.isNotEmpty()) {
+                feedItems.clear()
+                feedItems.addAll(cached)
+                feedAdapter.notifyDataSetChanged()
+                updateEmptyViewVisibility()
+            }
+        }
+
         lifecycleScope.launch {
             try {
+                // Flush cache if expired
+                if (FeedCacheManager.isCacheExpired(ctx)) {
+                    FeedCacheManager.clearCache(ctx)
+                }
+
                 val token = FirebaseManager.getJwtToken()
                 if (token == null) {
                     binding?.instaEmptyView?.visibility = View.VISIBLE
@@ -251,12 +278,12 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                 if (response.isSuccessful) {
                     val jsonResponse = JSONObject(response.text)
                     val feedArray = jsonResponse.optJSONArray("feed")
-                    feedItems.clear()
+                    val newItems = mutableListOf<InstaFeedItem>()
 
                     if (feedArray != null) {
                         for (i in 0 until feedArray.length()) {
                             val obj = feedArray.getJSONObject(i)
-                            feedItems.add(
+                            newItems.add(
                                 InstaFeedItem(
                                     id = obj.getString("id"),
                                     username = obj.getString("username"),
@@ -281,15 +308,50 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                         }
                     }
 
+                    // Progressive cache merge
+                    val cached = FeedCacheManager.getCachedFeed(ctx).toMutableList()
+                    for (newItem in newItems) {
+                        val idx = cached.indexOfFirst { it.id == newItem.id }
+                        if (idx != -1) {
+                            cached[idx] = newItem
+                        } else {
+                            cached.add(0, newItem)
+                        }
+                    }
+                    val finalCached = cached.take(150)
+                    FeedCacheManager.saveFeed(ctx, finalCached)
+
+                    // Display merged feed
+                    feedItems.clear()
+                    feedItems.addAll(finalCached)
+
                     binding?.instaFeedRecycler?.adapter = feedAdapter
                     feedAdapter.notifyDataSetChanged()
                     updateEmptyViewVisibility()
                 } else {
-                    Toast.makeText(context, "Failed to load feed", Toast.LENGTH_SHORT).show()
+                    val serverMsg = try { JSONObject(response.text).optString("error") } catch(ex: Exception) { null }
+                    val finalMsg = if (!serverMsg.isNullOrBlank()) serverMsg else "Unable to load feed right now."
+                    Toast.makeText(context, finalMsg, Toast.LENGTH_LONG).show()
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
-                Toast.makeText(context, "Error loading feed: ${e.message}", Toast.LENGTH_SHORT).show()
+                val cached = FeedCacheManager.getCachedFeed(ctx)
+                if (cached.isNotEmpty()) {
+                    feedItems.clear()
+                    feedItems.addAll(cached)
+                    feedAdapter.notifyDataSetChanged()
+                    updateEmptyViewVisibility()
+                } else {
+                    val errorMsg = when (e) {
+                        is java.net.ConnectException,
+                        is java.net.UnknownHostException,
+                        is java.net.SocketTimeoutException -> "Network error. Please check your internet connection and try again."
+                        else -> "Unable to load feed right now. Please try again later."
+                    }
+                    Toast.makeText(context, errorMsg, Toast.LENGTH_LONG).show()
+                }
+            } finally {
+                binding?.instaSwipeRefresh?.isRefreshing = false
             }
         }
     }
@@ -389,9 +451,14 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
     private fun playMedia(item: InstaFeedItem) {
         if (item.postType == "video") {
             try {
+                val finalUrl = if (item.url.contains("?")) {
+                    "${item.url}&aspect_ratio=${item.itemType}"
+                } else {
+                    "${item.url}?aspect_ratio=${item.itemType}"
+                }
                 val intent = Intent(context, DownloadedPlayerActivity::class.java).apply {
                     action = Intent.ACTION_VIEW
-                    data = Uri.parse(item.url)
+                    data = Uri.parse(finalUrl)
                 }
                 context?.startActivity(intent)
             } catch (e: Exception) {
@@ -582,7 +649,10 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             // Follow button visibility and text
             val currentAccountObj = DataStoreHelper.accounts.firstOrNull { it.keyIndex == DataStoreHelper.selectedKeyIndex }
             val currentUsername = currentAccountObj?.name ?: ""
-            if (item.username == currentUsername) {
+            val myCachedUsername = PremiumManager.getUsername()
+            if (item.username.equals(currentUsername, ignoreCase = true) || 
+                item.username.equals(myCachedUsername, ignoreCase = true) || 
+                item.username.equals(myUsername, ignoreCase = true)) {
                 binding.postBtnFollow.visibility = View.GONE
             } else {
                 binding.postBtnFollow.visibility = View.VISIBLE
@@ -667,7 +737,10 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             if (item.stories.isNotEmpty()) {
                 binding.storyRingCard.setCardBackgroundColor(ContextCompat.getColor(holder.itemView.context, R.color.colorPrimary))
             } else {
-                binding.storyRingCard.setCardBackgroundColor(ContextCompat.getColor(holder.itemView.context, android.R.color.transparent))
+                val typedValue = android.util.TypedValue()
+                val context = holder.itemView.context
+                context.theme.resolveAttribute(R.attr.primaryBlackBackground, typedValue, true)
+                binding.storyRingCard.setCardBackgroundColor(typedValue.data)
             }
 
             binding.root.setOnClickListener {

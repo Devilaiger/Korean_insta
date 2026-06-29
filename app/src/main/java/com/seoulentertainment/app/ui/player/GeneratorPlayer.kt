@@ -2034,9 +2034,41 @@ class GeneratorPlayer : FullScreenPlayer() {
         }
     }
 
+    private fun applyAspectRatioOptimization() {
+        safe {
+            val linkUrl = viewModel.state.links.firstOrNull()?.first?.url ?: ""
+            val isStory = linkUrl.contains("aspect_ratio=story", ignoreCase = true)
+            val isReel = linkUrl.contains("aspect_ratio=reel", ignoreCase = true)
+            val isPost = linkUrl.contains("aspect_ratio=post", ignoreCase = true)
+
+            if (isStory || isReel) {
+                // Immersive portrait view for stories and reels: hide control bars & titles
+                playerBinding?.playerVideoTitle?.visibility = View.GONE
+                playerBinding?.playerMovieTitle?.visibility = View.GONE
+                playerBinding?.playerMovieMeta?.visibility = View.GONE
+                playerBinding?.playerMovieOverview?.visibility = View.GONE
+                playerBinding?.playerEpisodeOverlay?.visibility = View.GONE
+                playerBinding?.bottomPlayerBar?.visibility = View.GONE
+                playerBinding?.playerVideoTitleHolder?.visibility = View.GONE
+                playerBinding?.playerVideoInfo?.visibility = View.GONE
+                playerBinding?.playerMetadataScrim?.visibility = View.GONE
+
+                // Force portrait full screen (Zoom/Fill resize mode)
+                playerHostView?.resize(PlayerResize.Zoom, false)
+
+                // Loop playback for stories and reels
+                playerView?.player?.repeatMode = androidx.media3.common.Player.REPEAT_MODE_ONE
+            } else if (isPost) {
+                // Post fits default aspect ratio
+                playerHostView?.resize(PlayerResize.Fit, false)
+            }
+        }
+    }
+
     override fun playerDimensionsLoaded(width: Int, height: Int) {
         super.playerDimensionsLoaded(width, height)
         setPlayerDimen(width to height)
+        applyAspectRatioOptimization()
     }
 
     private fun unwrapBundle(savedInstanceState: Bundle?) {

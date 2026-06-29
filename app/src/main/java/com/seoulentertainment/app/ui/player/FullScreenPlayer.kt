@@ -65,6 +65,17 @@ import com.seoulentertainment.app.utils.UIHelper.popCurrentPage
 import com.seoulentertainment.app.utils.UIHelper.toPx
 import com.seoulentertainment.app.utils.setText
 import com.seoulentertainment.app.utils.txt
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import com.seoulentertainment.app.utils.premium.HlsClipper
+import com.seoulentertainment.app.utils.Coroutines.runOnMainThread
+import android.widget.Toast
+import android.widget.TextView
+import java.io.File
+import android.content.Intent
+import com.seoulentertainment.app.ui.insta.InstaUploadActivity
 import kotlin.math.roundToInt
 
 private const val SUBTITLE_DELAY_BUNDLE_KEY = "subtitle_delay"
@@ -780,6 +791,9 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
                 isGone || currentPlayerStatus == CSPlayerLoading.IsBuffering
             playerTopHolder.isGone = isGone
             playerQuickSettingsButton.isClickable = !isGone
+            val isHls = (player as? SeoulEntertainmentIPlayer)?.getCurrentLink()?.url?.contains(".m3u8") == true
+            playerShareClipButton.isVisible = !isGone && isHls
+            playerShareClipButton.isClickable = !isGone && isHls
             val showPlayerEpisodes = !isGone && isThereEpisodes()
             playerEpisodesButtonRoot.isVisible = showPlayerEpisodes
             playerEpisodesButton.isVisible = showPlayerEpisodes
@@ -1274,6 +1288,11 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
                 }
             }
 
+            playerShareClipButton.setOnClickListener {
+                if (!isShowing) return@setOnClickListener
+                showHlsClipperDialog()
+            }
+
             playerGoBack.setOnClickListener {
                 activity?.popCurrentPage("FullScreenPlayer")
             }
@@ -1388,5 +1407,117 @@ open class FullScreenPlayer : AbstractPlayerFragment<FragmentPlayerBinding>(
                 }
                 .start()
         }
+    }
+
+    private fun showHlsClipperDialog() {
+        val act = activity ?: return
+        val currentLink = (player as? SeoulEntertainmentIPlayer)?.getCurrentLink() ?: return
+        val m3u8Url = currentLink.url
+        
+        // Pause the player while configuring the clip
+        player.handleEvent(CSPlayerEvent.Pause)
+        
+        var startMs = player.getPosition() ?: 0L
+        var endMs = startMs + 15000L // default 15 seconds
+        val durationMs = player.getDuration() ?: 0L
+        if (endMs > durationMs) {
+            endMs = durationMs
+        }
+        
+        val dialogView = LayoutInflater.from(act).inflate(R.layout.dialog_hls_clipper, null)
+        val txtStart = dialogView.findViewById<TextView>(R.id.clipper_txt_start)
+        val txtEnd = dialogView.findViewById<TextView>(R.id.clipper_txt_end)
+        val txtDuration = dialogView.findViewById<TextView>(R.id.clipper_txt_duration)
+        val btnSetStart = dialogView.findViewById<View>(R.id.clipper_btn_set_start)
+        val btnSetEnd = dialogView.findViewById<View>(R.id.clipper_btn_set_end)
+        val btnExport = dialogView.findViewById<View>(R.id.clipper_btn_export)
+        
+        fun formatTime(ms: Long): String {
+            val totalSecs = ms / 1000
+            val mins = totalSecs / 60
+            val secs = totalSecs % 60
+            return String.format("%02d:%02d", mins, secs)
+        }
+        
+        fun updateText() {
+            txtStart.text = "Start: ${formatTime(startMs)}"
+            txtEnd.text = "End: ${formatTime(endMs)}"
+            val diffSecs = (endMs - startMs) / 1000.0
+            txtDuration.text = String.format("Duration: %.1f seconds", diffSecs)
+            
+            // Validate: max 30 seconds
+            val isValid = startMs < endMs && (endMs - startMs) <= 30000L
+            btnExport.isEnabled = isValid
+            if ((endMs - startMs) > 30000L) {
+                txtDuration.text = txtDuration.text.toString() + " (Max 30s)"
+            }
+        }
+        
+        btnSetStart.setOnClickListener {
+            startMs = player.getPosition() ?: 0L
+            updateText()
+        }
+        
+        btnSetEnd.setOnClickListener {
+            endMs = player.getPosition() ?: 0L
+            updateText()
+        }
+        
+        updateText()
+        
+        val dialog = AlertDialog.Builder(act)
+            .setTitle("Clip Show Section")
+            .setView(dialogView)
+            .setNegativeButton("Cancel") { d, _ -> 
+                d.dismiss()
+                player.handleEvent(CSPlayerEvent.Play)
+            }
+            .create()
+            
+        btnExport.setOnClickListener {
+            dialog.dismiss()
+            
+            // Show download progress dialog
+            val progressDialog = AlertDialog.Builder(act)
+                .setTitle("Downloading Clip...")
+                .setMessage("Please wait...")
+                .setCancelable(false)
+                .create()
+            progressDialog.show()
+            
+            lifecycleScope.launch {
+                val clipFile = File(act.cacheDir, "clip_${System.currentTimeMillis()}.mp4")
+                val success = withContext(Dispatchers.IO) {
+                    HlsClipper.clipHls(
+                        context = act,
+                        m3u8Url = m3u8Url,
+                        startTimeSec = startMs / 1000.0,
+                        endTimeSec = endMs / 1000.0,
+                        outputFile = clipFile,
+                        progressListener = { progress ->
+                            runOnMainThread {
+                                progressDialog.setMessage("Downloading: $progress%")
+                            }
+                        }
+                    )
+                }
+                
+                progressDialog.dismiss()
+                
+                if (success && clipFile.exists() && clipFile.length() > 0) {
+                    Toast.makeText(act, "Clip saved successfully!", Toast.LENGTH_SHORT).show()
+                    // Open upload screen
+                    val intent = Intent(act, InstaUploadActivity::class.java).apply {
+                        putExtra("clip_path", clipFile.absolutePath)
+                    }
+                    startActivity(intent)
+                } else {
+                    Toast.makeText(act, "Failed to download clip", Toast.LENGTH_SHORT).show()
+                    player.handleEvent(CSPlayerEvent.Play)
+                }
+            }
+        }
+        
+        dialog.show()
     }
 }

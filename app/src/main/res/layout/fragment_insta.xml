@@ -76,16 +76,22 @@
         app:layout_constraintEnd_toEndOf="parent"
         tools:listitem="@layout/item_insta_story" />
 
-    <!-- Feed RecyclerView -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/insta_feed_recycler"
+    <!-- Feed SwipeRefreshLayout -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/insta_swipe_refresh"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginTop="4dp"
         app:layout_constraintTop_toBottomOf="@id/insta_stories_recycler"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/insta_feed_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
     <!-- Empty/No Posts View -->
     <LinearLayout

@@ -34,180 +34,118 @@
                 app:tint="?attr/textColor" />
 
             <TextView
+                android:id="@+id/upload_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_toEndOf="@id/upload_btn_back"
                 android:layout_centerVertical="true"
                 android:layout_marginStart="16dp"
-                android:text="New Post or Reel"
+                android:text="New Post"
                 android:textColor="?attr/textColor"
                 android:textSize="18sp"
                 android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/upload_btn_next"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="Next"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="8dp"
+                android:background="?attr/selectableItemBackgroundBorderless" />
         </RelativeLayout>
     </LinearLayout>
 
-    <ScrollView
+    <!-- Preview Screen (Top half) -->
+    <FrameLayout
+        android:id="@+id/upload_preview_container"
         android:layout_width="match_parent"
         android:layout_height="0dp"
+        android:background="#050505"
         app:layout_constraintTop_toBottomOf="@id/upload_top_bar"
+        app:layout_constraintBottom_toTopOf="@id/upload_preview_divider"
+        app:layout_constraintHeight_percent="0.45">
+
+        <ImageView
+            android:id="@+id/upload_preview_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="visible" />
+
+        <VideoView
+            android:id="@+id/upload_preview_video"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/upload_preview_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?attr/iconGrayBackground"
+        app:layout_constraintTop_toBottomOf="@id/upload_preview_container"
+        app:layout_constraintBottom_toTopOf="@id/upload_gallery_recycler" />
+
+    <!-- Gallery Grid (Bottom half) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/upload_gallery_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="2dp"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/upload_preview_divider"
+        app:layout_constraintBottom_toTopOf="@id/upload_tabs_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom Tab Switcher -->
+    <LinearLayout
+        android:id="@+id/upload_tabs_container"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:background="?attr/primaryGrayBackground"
+        android:gravity="center"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="20dp">
+        <TextView
+            android:id="@+id/tab_post"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="POST"
+            android:gravity="center"
+            android:textColor="?attr/textColor"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
 
-            <!-- Card Container -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                app:cardBackgroundColor="?attr/primaryGrayBackground"
-                app:cardCornerRadius="12dp"
-                app:strokeColor="?attr/iconGrayBackground"
-                app:strokeWidth="1dp"
-                android:padding="16dp">
+        <TextView
+            android:id="@+id/tab_reel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="REEL"
+            android:gravity="center"
+            android:textColor="?attr/grayTextColor"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+    </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="16dp">
-
-                    <!-- Post Type Selector -->
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Post Type"
-                        android:textColor="?attr/textColor"
-                        android:textSize="14sp"
-                        android:textStyle="bold"
-                        android:layout_marginBottom="8dp" />
-
-                    <RadioGroup
-                        android:id="@+id/upload_type_group"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:layout_marginBottom="20dp">
-
-                        <RadioButton
-                            android:id="@+id/upload_radio_post"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="Image Post"
-                            android:textColor="?attr/textColor"
-                            android:checked="true"
-                            app:buttonTint="?attr/colorPrimary" />
-
-                        <RadioButton
-                            android:id="@+id/upload_radio_reel"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="Video Reel"
-                            android:textColor="?attr/textColor"
-                            app:buttonTint="?attr/colorPrimary" />
-
-                        <RadioButton
-                            android:id="@+id/upload_radio_story"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="Story"
-                            android:textColor="?attr/textColor"
-                            app:buttonTint="?attr/colorPrimary" />
-                    </RadioGroup>
-
-                    <!-- Caption Input -->
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:hint="Caption"
-                        app:hintTextColor="?attr/grayTextColor"
-                        app:boxStrokeColor="?attr/colorPrimary"
-                        app:boxBackgroundColor="?attr/primaryBlackBackground"
-                        app:boxCornerRadiusTopStart="8dp"
-                        app:boxCornerRadiusTopEnd="8dp"
-                        app:boxCornerRadiusBottomStart="8dp"
-                        app:boxCornerRadiusBottomEnd="8dp"
-                        android:layout_marginBottom="16dp"
-                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
-
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/upload_input_caption"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:textColor="?attr/textColor"
-                            android:inputType="textMultiLine"
-                            android:minLines="3"
-                            android:gravity="top" />
-                    </com.google.android.material.textfield.TextInputLayout>
-
-                    <!-- Media URL Input -->
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:hint="Media URL (Image or Video MP4)"
-                        app:hintTextColor="?attr/grayTextColor"
-                        app:boxStrokeColor="?attr/colorPrimary"
-                        app:boxBackgroundColor="?attr/primaryBlackBackground"
-                        app:boxCornerRadiusTopStart="8dp"
-                        app:boxCornerRadiusTopEnd="8dp"
-                        app:boxCornerRadiusBottomStart="8dp"
-                        app:boxCornerRadiusBottomEnd="8dp"
-                        android:layout_marginBottom="20dp"
-                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
-
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/upload_input_url"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:textColor="?attr/textColor"
-                            android:inputType="textUri" />
-                    </com.google.android.material.textfield.TextInputLayout>
-
-                    <!-- Premium Toggle Row -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:gravity="center_vertical"
-                        android:layout_marginBottom="24dp">
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_weight="1"
-                            android:layout_height="wrap_content"
-                            android:text="Premium Post (Subscribers Only)"
-                            android:textColor="?attr/textColor"
-                            android:textSize="14sp" />
-
-                        <com.google.android.material.switchmaterial.SwitchMaterial
-                            android:id="@+id/upload_switch_premium"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            app:thumbTint="?attr/colorPrimary"
-                            app:trackTint="?attr/grayTextColor" />
-                    </LinearLayout>
-
-                    <!-- Publish Button -->
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/upload_btn_publish"
-                        android:layout_width="match_parent"
-                        android:layout_height="52dp"
-                        android:text="Publish Post"
-                        android:textAllCaps="false"
-                        android:textColor="@color/whiteText"
-                        app:backgroundTint="?attr/colorPrimary"
-                        app:cornerRadius="10dp" />
-
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-        </LinearLayout>
-    </ScrollView>
 </androidx.constraintlayout.widget.ConstraintLayout>

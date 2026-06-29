@@ -189,9 +189,20 @@ class UserProfileActivity : AppCompatActivity() {
                     binding.userProfileEmoji.setOnClickListener(triggerAction)
                     binding.userProfileName.setOnClickListener(triggerAction)
 
+                } else {
+                    val serverMsg = try { JSONObject(response.text).optString("error") } catch(ex: Exception) { null }
+                    val finalMsg = if (!serverMsg.isNullOrBlank()) serverMsg else "Unable to load profile."
+                    Toast.makeText(this@UserProfileActivity, finalMsg, Toast.LENGTH_LONG).show()
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
+                val errorMsg = when (e) {
+                    is java.net.ConnectException,
+                    is java.net.UnknownHostException,
+                    is java.net.SocketTimeoutException -> "Network error. Please check your connection."
+                    else -> "Unable to load profile. Please try again later."
+                }
+                Toast.makeText(this@UserProfileActivity, errorMsg, Toast.LENGTH_LONG).show()
             }
         }
     }
@@ -242,9 +253,20 @@ class UserProfileActivity : AppCompatActivity() {
 
                     feedAdapter.notifyDataSetChanged()
                     binding.userProfileEmptyPosts.visibility = if (postsList.isEmpty()) View.VISIBLE else View.GONE
+                } else {
+                    val serverMsg = try { JSONObject(response.text).optString("error") } catch(ex: Exception) { null }
+                    val finalMsg = if (!serverMsg.isNullOrBlank()) serverMsg else "Unable to load feed."
+                    Toast.makeText(this@UserProfileActivity, finalMsg, Toast.LENGTH_LONG).show()
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
+                val errorMsg = when (e) {
+                    is java.net.ConnectException,
+                    is java.net.UnknownHostException,
+                    is java.net.SocketTimeoutException -> "Network error. Please check your connection."
+                    else -> "Unable to load feed. Please try again later."
+                }
+                Toast.makeText(this@UserProfileActivity, errorMsg, Toast.LENGTH_LONG).show()
             }
         }
     }

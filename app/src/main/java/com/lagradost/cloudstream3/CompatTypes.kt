@@ -375,6 +375,20 @@ class SearchResponseWrapper(val original: SearchResponse) : HostSearchResponse {
 }
 
 interface LoadResponse : HostLoadResponse {
+    companion object {
+        fun LoadResponse.addImdbId(id: String?) {
+            com.seoulentertainment.app.LoadResponse.Companion.run {
+                this@addImdbId.addImdbId(id)
+            }
+        }
+
+        fun LoadResponse.addTMDbId(id: String?) {
+            com.seoulentertainment.app.LoadResponse.Companion.run {
+                this@addTMDbId.addTMDbId(id)
+            }
+        }
+    }
+
     override var name: String
     override var url: String
     override var apiName: String

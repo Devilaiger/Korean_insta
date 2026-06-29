@@ -2,6 +2,7 @@
 package com.lagradost.cloudstream3
 
 import com.seoulentertainment.app.HomePageResponse as HostHomePageResponse
+import com.seoulentertainment.app.addDate
 import com.seoulentertainment.app.LoadResponse as HostLoadResponse
 import com.seoulentertainment.app.MainPageRequest as HostMainPageRequest
 import com.seoulentertainment.app.SearchResponse as HostSearchResponse
@@ -495,6 +496,10 @@ fun base64DecodeArray(string: String): ByteArray {
     return com.seoulentertainment.app.base64DecodeArray(string)
 }
 
+fun base64Encode(array: ByteArray): String {
+    return com.seoulentertainment.app.base64Encode(array)
+}
+
 suspend fun newSubtitleFile(
     lang: String,
     url: String,
@@ -523,5 +528,22 @@ suspend fun newSubtitleFile(
     )
     builder.initializer()
     return builder
+}
+
+class ErrorLoadingException(message: String? = null) : com.seoulentertainment.app.ErrorLoadingException(message)
+
+val mapper: com.fasterxml.jackson.databind.json.JsonMapper
+    get() = com.seoulentertainment.app.mapper
+
+fun Episode.addDate(date: String?, format: String = "yyyy-MM-dd") {
+    val hostEp = this.toHostEpisode()
+    hostEp.addDate(date, format)
+    this.date = hostEp.date
+}
+
+fun Episode.addDate(date: java.util.Date?) {
+    val hostEp = this.toHostEpisode()
+    hostEp.addDate(date)
+    this.date = hostEp.date
 }
 
