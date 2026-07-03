@@ -338,6 +338,21 @@
             android:exported="false"
             android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
 
+        <activity
+            android:name=".ui.insta.ChatInboxActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.insta.ChatActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".ui.insta.FollowListActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
 
         <service
             android:name=".services.PackageInstallerService"

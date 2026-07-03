@@ -95,7 +95,7 @@
         <item name="boxItemBackground">@color/amoledModeLight</item>
     </style>
 
-    <style name="ChipFilled" parent="@style/Widget.Material3.Chip.Filter">
+    <style name="ChipFilled" parent="@style/Widget.MaterialComponents.Chip.Filter">
         <item name="chipBackgroundColor">@color/chip_color</item>
         <item name="chipStrokeColor">@color/white_transparent_toggle</item>
         <!--        <item name="chipStrokeColor">@color/transparent</item>-->
@@ -475,6 +475,8 @@
     <style name="LoadedStyle">
         <item name="android:navigationBarColor">?attr/primaryGrayBackground</item>
         <item name="android:windowBackground">?attr/primaryBlackBackground</item>
+        <!-- Ensure MC Chip text appearance never resolves to null after overlay -->
+        <item name="textAppearanceBody2">@style/TextAppearance.MaterialComponents.Body2</item>
     </style>
 
     <style name="AndroidSearchView" parent="AppSearchViewStyle">
