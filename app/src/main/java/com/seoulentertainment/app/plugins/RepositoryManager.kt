@@ -155,12 +155,12 @@ object RepositoryManager {
             val list = tryParseJson<Array<SitePlugin>>(response.text)?.toList() ?: emptyList()
             list.map { plugin ->
                 val correctUrl = PREBUILT_PLUGIN_URLS[plugin.internalName]
-                    ?: PREBUILT_PLUGIN_URLS[plugin.name]
-                    ?: if (plugin.url.contains("SaurabhKaperwan/CSX", ignoreCase = true)) {
-                        plugin.url.replace("SaurabhKaperwan/CSX", "Devilaiger/Server_for_Korean_insta2", ignoreCase = true)
-                    } else {
-                        plugin.url
-                    }
+                        ?: PREBUILT_PLUGIN_URLS[plugin.name]
+                        ?: if (plugin.url.contains("SaurabhKaperwan/CSX", ignoreCase = true)) {
+                            plugin.url.replace("SaurabhKaperwan/CSX", "Devilaiger/Server_for_Korean_insta2", ignoreCase = true)
+                        } else {
+                            plugin.url
+                        }
                 if (correctUrl != plugin.url) {
                     plugin.copy(url = correctUrl)
                 } else {
@@ -177,7 +177,17 @@ object RepositoryManager {
      * Gets all plugins from repositories and pairs them with the repository url
      * */
     suspend fun getRepoPlugins(repositoryUrl: String): List<Pair<String, SitePlugin>>? {
-        val repo = parseRepository(repositoryUrl) ?: return null
+        val repo = parseRepository(repositoryUrl)
+        if (repo == null) {
+            // Fallback: Try to parse repositoryUrl directly as a plugin list (e.g. plugins.json array)
+            return try {
+                parsePlugins(repositoryUrl).map {
+                    repositoryUrl to it
+                }
+            } catch (t: Throwable) {
+                null
+            }
+        }
         return repo.pluginLists.amap { url ->
             parsePlugins(url).map {
                 repositoryUrl to it

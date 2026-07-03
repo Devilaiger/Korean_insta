@@ -139,46 +139,166 @@ class ChatInboxActivity : AppCompatActivity() {
     }
 
     private fun showNewChatDialog() {
-        val builder = AlertDialog.Builder(this)
-        builder.setTitle("New Conversation")
-        
-        val input = EditText(this)
-        input.hint = "Enter recipient username"
-        input.setSingleLine()
-        val padding = (16 * resources.displayMetrics.density).toInt()
-        val container = android.widget.FrameLayout(this)
-        val params = android.widget.FrameLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT,
-            ViewGroup.LayoutParams.WRAP_CONTENT
-        ).apply {
-            leftMargin = padding
-            rightMargin = padding
-            topMargin = padding
-            bottomMargin = padding
-        }
-        input.layoutParams = params
-        container.addView(input)
-        builder.setView(container)
+        val context = this
+        val dialog = AlertDialog.Builder(context).create()
 
-        builder.setPositiveButton("Chat") { dialog, _ ->
-            val username = input.text.toString().trim()
-            if (username.isNotEmpty()) {
-                // Open ChatActivity directly with this username
-                val intent = Intent(this, ChatActivity::class.java).apply {
-                    putExtra("contactUsername", username)
-                    putExtra("contactDisplayName", username)
-                    putExtra("contactProfilePicUrl", "")
-                }
-                startActivity(intent)
-            } else {
-                Toast.makeText(this, "Username cannot be empty", Toast.LENGTH_SHORT).show()
+        // Root Container matching popup/app theme
+        val root = LinearLayout(context).apply {
+            orientation = LinearLayout.VERTICAL
+            val p = (24 * resources.displayMetrics.density).toInt()
+            setPadding(p, p, p, p)
+            val drawable = GradientDrawable().apply {
+                setColor(Color.parseColor("#E6121212")) // Dark semi-transparent background
+                cornerRadius = 16 * resources.displayMetrics.density
+                setStroke((1 * resources.displayMetrics.density).toInt(), Color.parseColor("#33FFFFFF")) // Subtle border
             }
+            background = drawable
+        }
+
+        // Title
+        val titleView = TextView(context).apply {
+            text = "New Conversation"
+            setTextColor(Color.WHITE)
+            textSize = 18f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+            val margin = (16 * resources.displayMetrics.density).toInt()
+            setPadding(0, 0, 0, margin)
+        }
+        root.addView(titleView)
+
+        // Input field wrapper/styled container
+        val input = EditText(context).apply {
+            hint = "Enter recipient username"
+            setHintTextColor(Color.parseColor("#9BA0A4")) // Grey text
+            setTextColor(Color.WHITE)
+            textSize = 14f
+            setSingleLine()
+            background = GradientDrawable().apply {
+                setColor(Color.parseColor("#1C1C1F")) // Dark input background
+                cornerRadius = 8 * resources.displayMetrics.density
+                setStroke((1 * resources.displayMetrics.density).toInt(), Color.parseColor("#26FFFFFF"))
+            }
+            val pX = (12 * resources.displayMetrics.density).toInt()
+            val pY = (10 * resources.displayMetrics.density).toInt()
+            setPadding(pX, pY, pX, pY)
+        }
+        root.addView(input)
+
+        // Spacer
+        val spacer = View(context).apply {
+            layoutParams = LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                (20 * resources.displayMetrics.density).toInt()
+            )
+        }
+        root.addView(spacer)
+
+        // Buttons Layout
+        val buttonsLayout = LinearLayout(context).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = android.view.Gravity.END
+        }
+
+        // Helper to create themed text buttons
+        fun createThemedButton(textStr: String, textColorVal: Int, onClick: (TextView) -> Unit): TextView {
+            return TextView(context).apply {
+                text = textStr
+                setTextColor(textColorVal)
+                textSize = 14f
+                setTypeface(null, android.graphics.Typeface.BOLD)
+                setPadding(
+                    (16 * resources.displayMetrics.density).toInt(),
+                    (8 * resources.displayMetrics.density).toInt(),
+                    (16 * resources.displayMetrics.density).toInt(),
+                    (8 * resources.displayMetrics.density).toInt()
+                )
+                val typedValue = TypedValue()
+                context.theme.resolveAttribute(android.R.attr.selectableItemBackground, typedValue, true)
+                setBackgroundResource(typedValue.resourceId)
+                isClickable = true
+                isFocusable = true
+                setOnClickListener {
+                    onClick(this)
+                }
+            }
+        }
+
+        val btnCancel = createThemedButton("CANCEL", Color.parseColor("#9BA0A4")) { _ ->
             dialog.dismiss()
         }
-        builder.setNegativeButton("Cancel") { dialog, _ ->
-            dialog.cancel()
+
+        val btnChat = createThemedButton("CHAT", Color.parseColor("#E50914")) { btn ->
+            val username = input.text.toString().trim()
+            if (username.isEmpty()) {
+                Toast.makeText(context, "Username cannot be empty", Toast.LENGTH_SHORT).show()
+            } else {
+                // Disable buttons and input during validation to prevent double-clicks
+                btn.isEnabled = false
+                input.isEnabled = false
+
+                lifecycleScope.launch {
+                    try {
+                        val token = FirebaseManager.getJwtToken()
+                        if (token == null) {
+                            Toast.makeText(context, "Authentication error. Please try again.", Toast.LENGTH_SHORT).show()
+                            btn.isEnabled = true
+                            input.isEnabled = true
+                        } else {
+                            val (isSuccessful, responseCode, responseText) = withContext(Dispatchers.IO) {
+                                val resp = app.get(
+                                    url = "${PremiumManager.WORKER_BASE_URL}/user/info?username=${android.net.Uri.encode(username)}",
+                                    headers = mapOf("Authorization" to "Bearer $token")
+                                )
+                                Triple(resp.isSuccessful, resp.code, resp.text)
+                            }
+
+                            if (isSuccessful && responseText != null) {
+                                // User exists! Parse the correct username (casing) and profile pic from response
+                                val json = JSONObject(responseText)
+                                val actualUsername = json.optString("username", username)
+                                val displayName = json.optString("displayName", actualUsername)
+                                val profilePicUrl = json.optString("profilePicUrl", "")
+
+                                val intent = Intent(context, ChatActivity::class.java).apply {
+                                    putExtra("contactUsername", actualUsername)
+                                    putExtra("contactDisplayName", displayName)
+                                    putExtra("contactProfilePicUrl", profilePicUrl)
+                                }
+                                startActivity(intent)
+                                dialog.dismiss()
+                            } else {
+                                val errorMsg = if (responseCode == 404) "User not found" else "Failed to verify username"
+                                Toast.makeText(context, errorMsg, Toast.LENGTH_SHORT).show()
+                                btn.isEnabled = true
+                                input.isEnabled = true
+                            }
+                        }
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                        Toast.makeText(context, "Network error occurred", Toast.LENGTH_SHORT).show()
+                        btn.isEnabled = true
+                        input.isEnabled = true
+                    }
+                }
+            }
         }
-        builder.show()
+
+        buttonsLayout.addView(btnCancel)
+        // Add spacer between buttons
+        buttonsLayout.addView(View(context).apply {
+            layoutParams = LinearLayout.LayoutParams(
+                (8 * resources.displayMetrics.density).toInt(),
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        })
+        buttonsLayout.addView(btnChat)
+        root.addView(buttonsLayout)
+
+        dialog.setView(root)
+        dialog.show()
+
+        // Remove standard grey background and margins of AlertDialog
+        dialog.window?.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(Color.TRANSPARENT))
     }
 
     private fun showGlobalMenu(anchor: View) {

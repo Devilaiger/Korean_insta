@@ -261,6 +261,12 @@ object PluginManager {
             if (isPrebuilt) {
                 return true
             }
+            val mappedUrl = PREBUILT_PLUGIN_URLS[savedData.internalName]
+                ?: PREBUILT_PLUGIN_URLS[savedData.internalName + "Provider"]
+                ?: PREBUILT_PLUGIN_URLS[savedData.internalName.replace("Provider", "", ignoreCase = true)]
+            if (mappedUrl != null) {
+                return onlineData.second.url == mappedUrl
+            }
             return getPluginPath(
                 context,
                 savedData.internalName,
@@ -316,18 +322,27 @@ object PluginManager {
 
         // Iterates over all offline plugins, compares to remote repo and returns the plugins which are outdated
         val savedPlugins = activity.getKey<Array<PluginData>>(PLUGINS_KEY) ?: emptyArray()
-        val outdatedPlugins = savedPlugins.map { savedData ->
-            if (savedData.internalName == "SomeTV" || savedData.internalName == "SomeTVProvider") {
-                emptyList()
-            } else {
-                onlinePlugins
-                    .filter { onlineData -> savedData.internalName == onlineData.second.internalName }
-                    .map { onlineData ->
-                        OnlinePluginData(savedData, onlineData)
-                    }.filter {
-                        it.validOnlineData(activity)
-                    }
-            }
+        val excludedPlugins = setOf(
+            "CastleTvProvider", "CastleTv",
+            "MovieBoxProviderIN", "MovieBoxProviderIn", "MovieBoxIN", "MovieBoxIn",
+            "MovieBoxProvider", "MovieBox",
+            "TorraStream", "TorraStreamProvider",
+            "MPlayerProvider", "MPlayer",
+            "SomeTV", "SomeTVProvider",
+            "DramaFiles", "DramaFilesProvider"
+        )
+        val outdatedPlugins = savedPlugins.filter {
+            val name = it.internalName
+            !excludedPlugins.contains(name) && 
+            !excludedPlugins.contains(name.replace("Provider", "", ignoreCase = true))
+        }.map { savedData ->
+            onlinePlugins
+                .filter { onlineData -> savedData.internalName == onlineData.second.internalName }
+                .map { onlineData ->
+                    OnlinePluginData(savedData, onlineData)
+                }.filter {
+                    it.validOnlineData(activity)
+                }
         }.flatten().distinctBy { it.onlineData.second.url }
 
         debugPrint {
@@ -403,9 +418,7 @@ object PluginManager {
             val sitePlugin = onlineData.second
             val tvtypes = sitePlugin.tvTypes ?: listOf()
 
-            if (sitePlugin.internalName == "SomeTV" || sitePlugin.internalName == "SomeTVProvider") {
-                return@mapNotNull null
-            }
+
 
             //Don't include empty urls
             if (sitePlugin.url.isBlank()) {
