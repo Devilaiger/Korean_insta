@@ -1,5 +1,6 @@
 package com.seoulentertainment.app.ui.premium
 
+import com.seoulentertainment.app.BuildConfig
 import android.net.Uri
 import android.os.Bundle
 import android.view.View
@@ -212,6 +213,7 @@ class ProfileEditActivity : AppCompatActivity() {
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/upload/image?username=$username")
             .header("Authorization", "Bearer $token")
+            .header("X-App-Version", BuildConfig.VERSION_NAME)
             .post(requestBody)
             .build()
 
@@ -250,6 +252,7 @@ class ProfileEditActivity : AppCompatActivity() {
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/user/profile/update")
             .header("Authorization", "Bearer $token")
+            .header("X-App-Version", BuildConfig.VERSION_NAME)
             .post(requestBody)
             .build()
 

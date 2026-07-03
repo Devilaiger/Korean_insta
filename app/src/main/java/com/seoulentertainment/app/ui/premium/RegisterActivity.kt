@@ -1,5 +1,6 @@
 package com.seoulentertainment.app.ui.premium
 
+import com.seoulentertainment.app.BuildConfig
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -171,6 +172,7 @@ class RegisterActivity : AppCompatActivity() {
         val client = OkHttpClient()
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/user/check-username?username=$username")
+            .header("X-App-Version", BuildConfig.VERSION_NAME)
             .get()
             .build()
 
@@ -209,6 +211,7 @@ class RegisterActivity : AppCompatActivity() {
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/upload/image?username=$username")
             .header("Authorization", "Bearer $token")
+            .header("X-App-Version", BuildConfig.VERSION_NAME)
             .post(requestBody)
             .build()
 
@@ -249,6 +252,7 @@ class RegisterActivity : AppCompatActivity() {
         val request = Request.Builder()
             .url("${PremiumManager.WORKER_BASE_URL}/user/register")
             .header("Authorization", "Bearer $token")
+            .header("X-App-Version", BuildConfig.VERSION_NAME)
             .post(requestBody)
             .build()
 
