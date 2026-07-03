@@ -176,6 +176,22 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
     }
 
     private fun loadMyProfile() {
+        // Use cached data immediately so the avatar shows without waiting for network
+        val cachedUrl = com.seoulentertainment.app.utils.premium.PremiumManager.getProfilePicUrl()
+        val cachedUsername = com.seoulentertainment.app.utils.premium.PremiumManager.getUsername()
+        val cachedDisplayName = com.seoulentertainment.app.utils.premium.PremiumManager.getDisplayName()
+        if (cachedUrl.isNotEmpty() && myProfilePicUrl.isEmpty()) {
+            myProfilePicUrl = cachedUrl
+        }
+        if (cachedUsername.isNotEmpty() && myUsername.isEmpty()) {
+            myUsername = cachedUsername
+        }
+        if (cachedDisplayName.isNotEmpty() && myDisplayName.isEmpty()) {
+            myDisplayName = cachedDisplayName
+        }
+        // Refresh the adapter with cached data right away
+        updateStoriesAdapter()
+
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
