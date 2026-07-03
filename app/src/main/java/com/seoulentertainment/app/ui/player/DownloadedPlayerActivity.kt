@@ -95,7 +95,13 @@ class DownloadedPlayerActivity : AppCompatActivity() {
             when {
                 item?.uri != null -> playUri(this, item.uri)
                 url != null -> playLink(this, url)
-                data != null -> playUri(this, data)
+                data != null -> {
+                    if (data.scheme == "http" || data.scheme == "https") {
+                        playLink(this, data.toString())
+                    } else {
+                        playUri(this, data)
+                    }
+                }
                 extraText != null -> playLink(this, extraText)
                 else -> finishAndRemoveTask()
             }

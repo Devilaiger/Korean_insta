@@ -84,15 +84,16 @@ class InstaSearchActivity : AppCompatActivity() {
                 val token = FirebaseManager.getJwtToken()
                 if (token == null) return@launch
 
-                val response = withContext(Dispatchers.IO) {
-                    app.get(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.get(
                         url = "${PremiumManager.WORKER_BASE_URL}/user/search?query=${android.net.Uri.encode(query)}",
                         headers = mapOf("Authorization" to "Bearer $token")
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonResponse = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonResponse = JSONObject(responseText)
                     val usersArray = jsonResponse.optJSONArray("users")
                     searchedUsers.clear()
 
@@ -125,16 +126,17 @@ class InstaSearchActivity : AppCompatActivity() {
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.post(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.post(
                         url = "${PremiumManager.WORKER_BASE_URL}/user/follow-toggle",
                         headers = mapOf("Authorization" to "Bearer $token"),
                         json = mapOf("targetUsername" to user.username)
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonRes = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonRes = JSONObject(responseText)
                     val following = jsonRes.optBoolean("following", false)
                     user.isFollowingByMe = following
                     userAdapter.notifyItemChanged(position)

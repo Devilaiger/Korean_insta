@@ -238,18 +238,41 @@
 
                     </LinearLayout>
 
-                    <!-- Follow/Unfollow Button -->
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/user_profile_btn_follow"
+                    <!-- Buttons Container (Follow, Message) -->
+                    <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:orientation="horizontal"
                         android:layout_marginHorizontal="16dp"
                         android:layout_marginBottom="16dp"
-                        android:text="Follow"
-                        android:textAllCaps="false"
-                        android:textColor="@color/whiteText"
-                        app:backgroundTint="?attr/colorPrimary"
-                        app:cornerRadius="10dp" />
+                        android:gravity="center_vertical">
+
+                        <!-- Follow/Unfollow Button -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/user_profile_btn_follow"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Follow"
+                            android:textAllCaps="false"
+                            android:textColor="@color/whiteText"
+                            app:backgroundTint="?attr/colorPrimary"
+                            app:cornerRadius="10dp" />
+
+                        <!-- Message Button -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/user_profile_btn_message"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="8dp"
+                            android:text="Message"
+                            android:textAllCaps="false"
+                            android:textColor="?attr/textColor"
+                            app:backgroundTint="?attr/iconGrayBackground"
+                            app:cornerRadius="10dp" />
+
+                    </LinearLayout>
 
                 </LinearLayout>
             </androidx.cardview.widget.CardView>

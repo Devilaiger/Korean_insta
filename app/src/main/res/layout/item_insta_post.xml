@@ -39,7 +39,7 @@
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
                 android:layout_toEndOf="@id/post_profile_pic"
-                android:layout_toStartOf="@id/post_btn_follow"
+                android:layout_toStartOf="@+id/post_right_buttons_container"
                 android:layout_marginStart="12dp"
                 android:layout_centerVertical="true">
 
@@ -61,31 +61,50 @@
                     android:textSize="12sp" />
             </LinearLayout>
 
-            <!-- Follow / Unfollow text button -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/post_btn_follow"
+            <LinearLayout
+                android:id="@+id/post_right_buttons_container"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:minWidth="0dp"
-                android:minHeight="0dp"
-                android:paddingHorizontal="12dp"
-                android:paddingVertical="6dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
                 android:layout_alignParentEnd="true"
-                android:layout_centerVertical="true"
-                android:text="Follow"
-                android:textSize="12sp"
-                android:textAllCaps="false"
-                app:cornerRadius="8dp"
-                app:backgroundTint="?attr/colorPrimary"
-                android:textColor="@color/whiteText"
-                style="@style/Widget.MaterialComponents.Button.TextButton" />
+                android:layout_centerVertical="true">
+
+                <!-- Follow / Unfollow text button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/post_btn_follow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp"
+                    android:text="Follow"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    app:cornerRadius="8dp"
+                    app:backgroundTint="?attr/colorPrimary"
+                    android:textColor="@color/whiteText"
+                    style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+                <!-- 3 dots options menu -->
+                <ImageView
+                    android:id="@+id/post_btn_more"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="8dp"
+                    android:src="@drawable/ic_baseline_more_vert_24"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    app:tint="?attr/textColor"
+                    android:contentDescription="Post options" />
+            </LinearLayout>
         </RelativeLayout>
 
         <!-- Media Container -->
         <FrameLayout
             android:id="@+id/post_media_container"
             android:layout_width="match_parent"
-            android:layout_height="250dp"
+            android:layout_height="360dp"
             android:layout_marginTop="12dp"
             android:background="#000000">
 
@@ -190,6 +209,18 @@
                 android:textColor="?attr/textColor"
                 android:textSize="13sp"
                 android:textStyle="bold" />
+
+            <!-- Share Button -->
+            <ImageView
+                android:id="@+id/post_btn_share"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="24dp"
+                android:src="@drawable/ic_telegram"
+                app:tint="?attr/iconColor"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless" />
 
             <View
                 android:layout_width="0dp"

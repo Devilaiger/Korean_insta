@@ -303,6 +303,46 @@
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
+            <!-- Credits Toggle Header -->
+            <LinearLayout
+                android:id="@+id/creditsToggleHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackground">
+
+                <TextView
+                    android:id="@+id/creditsToggleTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Account Credits &amp; Stats"
+                    android:textColor="?attr/grayTextColor"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/google_sans"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/creditsToggleArrow"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_baseline_keyboard_arrow_down_24"
+                    app:tint="?attr/grayTextColor" />
+            </LinearLayout>
+
+            <!-- Credits Content Container wrapper -->
+            <LinearLayout
+                android:id="@+id/creditsContentLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
             <!-- Credits Card (Free Users only) -->
             <androidx.cardview.widget.CardView
                 android:id="@+id/creditsCard"
@@ -460,6 +500,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
             </LinearLayout>
+            </LinearLayout>
 
             <!-- Buttons Section -->
             <LinearLayout
@@ -467,7 +508,8 @@
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="16dp"
                 android:layout_marginBottom="24dp"
-                android:orientation="vertical">
+                android:orientation="vertical"
+                android:visibility="gone">
 
                 <!-- Edit Profile Button -->
                 <Button
@@ -477,6 +519,41 @@
                     android:layout_height="48dp"
                     android:text="Edit Profile" />
             </LinearLayout>
+
+            <!-- Posts Section -->
+            <TextView
+                android:id="@+id/settingsPostsHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:text="Posts"
+                android:textColor="?attr/textColor"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/google_sans" />
+
+            <!-- Empty State for posts -->
+            <TextView
+                android:id="@+id/settingsEmptyPostsText"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:gravity="center"
+                android:text="No posts yet"
+                android:textColor="?attr/grayTextColor"
+                android:textSize="14sp"
+                android:fontFamily="@font/google_sans"
+                android:visibility="gone" />
+
+            <!-- User Posts Recycler -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/settingsPostsRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginBottom="16dp" />
 
             <!-- App Version Footer Card -->
             <androidx.cardview.widget.CardView

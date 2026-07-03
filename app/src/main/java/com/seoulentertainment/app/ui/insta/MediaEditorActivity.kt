@@ -52,6 +52,7 @@ class MediaEditorActivity : AppCompatActivity() {
     private var showPosterUrl: String? = null
     private var caption: String = ""
     private var isPremium: Boolean = false
+    private var postLink: String? = null
 
     private var selectedMusicUrl: String? = null
     private var selectedMusicName: String? = null
@@ -91,6 +92,7 @@ class MediaEditorActivity : AppCompatActivity() {
         showPosterUrl = intent.getStringExtra("show_poster_url")
         caption = intent.getStringExtra("caption") ?: ""
         isPremium = intent.getBooleanExtra("is_premium", false)
+        postLink = intent.getStringExtra("post_link")
 
         setupCanvasBackground()
         binding.editorCaptionInput.setText(caption)
@@ -138,8 +140,9 @@ class MediaEditorActivity : AppCompatActivity() {
         when (sourceType) {
             "gallery", "clip" -> {
                 val file = File(mediaPath ?: "")
-                if (file.exists()) {
-                    val isVideo = mediaPath!!.endsWith(".mp4") || mediaPath!!.endsWith(".ts")
+                val hasMedia = file.exists() || (mediaPath?.startsWith("content://") == true)
+                if (hasMedia) {
+                    val isVideo = isVideoPath(mediaPath)
                     if (isVideo) {
                         binding.canvasBgVideo.visibility = View.VISIBLE
                         binding.canvasBgVideo.setVideoPath(mediaPath)
@@ -306,7 +309,7 @@ class MediaEditorActivity : AppCompatActivity() {
                 // 1. Upload local file if applicable
                 if (sourceType == "gallery" || sourceType == "clip") {
                     mediaPath?.let { path ->
-                        val isVideo = path.endsWith(".mp4") || path.endsWith(".ts")
+                        val isVideo = isVideoPath(path)
                         val mimeType = if (isVideo) "video/mp4" else "image/jpeg"
                         val file = File(path)
                         val uploadedUrl = uploadUri(Uri.fromFile(file), file.name, mimeType)
@@ -408,9 +411,9 @@ class MediaEditorActivity : AppCompatActivity() {
                     )
                     "story" -> mapOf(
                         "storyUrl" to finalMediaUrl,
-                        "storyLink" to "",
+                        "storyLink" to (postLink ?: ""),
                         "storyCaption" to caption,
-                        "storyType" to if (mediaPath?.endsWith(".mp4") == true || selectedMusicUrl != null) "video" else "image",
+                        "storyType" to if (isVideoPath(mediaPath) || selectedMusicUrl != null) "video" else "image",
                         "isPremium" to isPremium,
                         "layoutMetadata" to layoutJson.toString(),
                         "musicMetadata" to (musicJson?.toString() ?: "")
@@ -418,8 +421,9 @@ class MediaEditorActivity : AppCompatActivity() {
                     else -> mapOf(
                         "postUrl" to finalMediaUrl,
                         "postUrl1080p" to finalMediaUrl,
+                        "postLink" to (postLink ?: ""),
                         "postCaption" to caption,
-                        "postType" to if (mediaPath?.endsWith(".mp4") == true || selectedMusicUrl != null) "video" else "image",
+                        "postType" to if (isVideoPath(mediaPath) || selectedMusicUrl != null) "video" else "image",
                         "isPremium" to isPremium,
                         "layoutMetadata" to layoutJson.toString(),
                         "musicMetadata" to (musicJson?.toString() ?: "")
@@ -496,6 +500,15 @@ class MediaEditorActivity : AppCompatActivity() {
 
     private fun dpToPx(dp: Int): Int {
         return (dp * resources.displayMetrics.density).toInt()
+    }
+
+    private fun isVideoPath(path: String?): Boolean {
+        if (path == null) return false
+        val lower = path.lowercase()
+        return lower.endsWith(".mp4") || lower.endsWith(".mkv") || lower.endsWith(".webm") || 
+               lower.endsWith(".ts") || lower.endsWith(".mov") || lower.endsWith(".avi") || 
+               lower.endsWith(".3gp") || lower.endsWith(".m4v") ||
+               (path.startsWith("content://") && path.contains("/video"))
     }
 
     override fun onDestroy() {

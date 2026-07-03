@@ -1,6 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. Material3 -->
-    <style name="AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="fontFamily">@font/google_sans</item>
         <item name="android:fontFamily">@font/google_sans</item>
         <item name="android:windowBackground">@drawable/splash_background</item>
@@ -87,6 +89,8 @@
     </style>
 
     <style name="AmoledModeLight" parent="AmoledMode">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/amoledModeLight</item>
         <item name="boxItemBackground">@color/amoledModeLight</item>
     </style>
@@ -127,7 +131,9 @@
         <item name="textColor">?attr/textColor</item>
     </style>
 
-    <style name="AmoledMode">
+    <style name="AmoledMode" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/black</item>
         <item name="primaryBlackBackground">@color/black</item>
         <item name="iconGrayBackground">@color/primaryBlackBackground</item>
@@ -171,7 +177,9 @@
         <item name="android:text">@string/quality_hd</item>
     </style>
 
-    <style name="LightMode">
+    <style name="LightMode" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/lightPrimaryGrayBackground</item>
         <item name="primaryBlackBackground">@color/lightBitDarkerGrayBackground</item>
         <item name="iconGrayBackground">@color/lightGrayBackground</item>
@@ -185,7 +193,9 @@
         <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
     </style>
 
-    <style name="DraculaMode">
+    <style name="DraculaMode" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/DraculaPrimaryGrayBackground</item>
         <item name="primaryBlackBackground">@color/DraculaBitDarkerGrayBackground</item>
         <item name="iconGrayBackground">@color/DraculaGrayBackground</item>
@@ -198,7 +208,9 @@
     </style>
 
 
-    <style name="SilentBlueMode">
+    <style name="SilentBlueMode" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/SilentBluePrimaryGrayBackground</item>
         <item name="primaryBlackBackground">@color/SilentBlueBitDarkerGrayBackground</item>
         <item name="iconGrayBackground">@color/SilentBlueGrayBackground</item>
@@ -210,7 +222,9 @@
         <item name="colorOnPrimary">@color/SilentBlueTextColor</item>
     </style>
 
-    <style name="LavenderMode">
+    <style name="LavenderMode" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/LavenderPrimaryGrayBackground</item>
         <item name="primaryBlackBackground">@color/LavenderBitDarkerGrayBackground</item>
         <item name="iconGrayBackground">@color/LavenderGrayBackground</item>
@@ -224,7 +238,9 @@
         <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
     </style>
 
-    <style name="MonetMode">
+    <style name="MonetMode" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
         <item name="primaryGrayBackground">@color/material_dynamic_neutral20</item>
         <item name="primaryBlackBackground">@color/material_dynamic_neutral10</item>
         <item name="iconGrayBackground">@color/material_dynamic_neutral20</item>
@@ -494,7 +510,12 @@
 
     <style name="PreferenceTheme" parent="@style/AppTheme" />
 
-    <style name="Theme.AlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+    <style name="PremiumActivityTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="fontFamily">@font/google_sans</item>
+        <item name="android:fontFamily">@font/google_sans</item>
+    </style>
+
+    <style name="Theme.AlertDialog" parent="Theme.AppCompat.Dialog.Alert">
         <item name="android:windowMinWidthMajor">@dimen/abc_dialog_min_width_major</item>
         <item name="android:windowMinWidthMinor">@dimen/abc_dialog_min_width_minor</item>
         <item name="android:windowBackground">@drawable/dialog__window_background</item>
@@ -574,6 +595,10 @@
         <item name="android:windowMinWidthMajor">@dimen/abc_dialog_min_width_major</item>
         <item name="android:windowMinWidthMinor">@dimen/abc_dialog_min_width_minor</item>
         <item name="android:windowBackground">@drawable/dialog__window_background</item>
+    </style>
+
+    <style name="AlertDialogSquare" parent="AlertDialogCustom">
+        <item name="android:windowBackground">@drawable/dialog_background_square</item>
     </style>
 
     <style name="AlertDialogCustomTransparent" parent="Theme.AppCompat.Dialog.Alert">

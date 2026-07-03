@@ -4,6 +4,8 @@ package com.lagradost.cloudstream3.utils
 import com.seoulentertainment.app.utils.ExtractorLinkType as HostExtractorLinkType
 import com.seoulentertainment.app.AudioFile as HostAudioFile
 
+val INFER_TYPE: ExtractorLinkType? = null
+
 abstract class ExtractorApi : com.seoulentertainment.app.utils.ExtractorApi()
 
 enum class ExtractorLinkType {
@@ -22,6 +24,17 @@ fun HostExtractorLinkType.toLagradostExtractorLinkType(): ExtractorLinkType {
     return ExtractorLinkType.valueOf(this.name)
 }
 
+private fun inferTypeFromUrl(url: String): ExtractorLinkType {
+    val cleanUrl = url.substringBefore("?").substringBefore("#")
+    return when {
+        cleanUrl.endsWith(".m3u8") || cleanUrl.contains(".m3u8") -> ExtractorLinkType.M3U8
+        cleanUrl.endsWith(".mpd") || cleanUrl.contains(".mpd") -> ExtractorLinkType.DASH
+        cleanUrl.endsWith(".torrent") -> ExtractorLinkType.TORRENT
+        cleanUrl.startsWith("magnet:") -> ExtractorLinkType.MAGNET
+        else -> ExtractorLinkType.VIDEO
+    }
+}
+
 open class ExtractorLink(
     override val source: String,
     override val name: String,
@@ -30,7 +43,7 @@ open class ExtractorLink(
     override var quality: Int,
     override var headers: Map<String, String> = mapOf(),
     override var extractorData: String? = null,
-    type: ExtractorLinkType = ExtractorLinkType.VIDEO,
+    type: ExtractorLinkType? = null,
     override var audioTracks: List<HostAudioFile> = emptyList()
 ) : com.seoulentertainment.app.utils.ExtractorLink(
     source = source,
@@ -40,7 +53,7 @@ open class ExtractorLink(
     quality = quality,
     headers = headers,
     extractorData = extractorData,
-    type = type.toHostExtractorLinkType(),
+    type = (type ?: inferTypeFromUrl(url)).toHostExtractorLinkType(),
     audioTracks = audioTracks
 ) {
     var compatType: ExtractorLinkType
@@ -63,7 +76,7 @@ suspend fun newExtractorLink(
         quality = 0,
         headers = mapOf(),
         extractorData = null,
-        type = type ?: ExtractorLinkType.VIDEO
+        type = type ?: inferTypeFromUrl(url)
     )
     builder.initializer()
     return builder

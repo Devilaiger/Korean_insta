@@ -42,21 +42,35 @@
                 android:contentDescription="Upload Reel or Post"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackgroundBorderless"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                app:tint="?attr/textColor" />
+
+            <ImageView
+                android:id="@+id/insta_btn_chat"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_toStartOf="@id/insta_btn_upload"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/ic_telegram"
+                android:contentDescription="Chats"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
                 app:tint="?attr/textColor" />
 
             <ImageView
                 android:id="@+id/insta_btn_search_page"
                 android:layout_width="32dp"
                 android:layout_height="32dp"
-                android:layout_toStartOf="@id/insta_btn_upload"
+                android:layout_toStartOf="@id/insta_btn_chat"
                 android:layout_centerVertical="true"
                 android:layout_marginEnd="16dp"
                 android:src="@drawable/search_icon"
                 android:contentDescription="Search Profiles"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackgroundBorderless"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
                 app:tint="?attr/textColor" />
         </RelativeLayout>
     </LinearLayout>

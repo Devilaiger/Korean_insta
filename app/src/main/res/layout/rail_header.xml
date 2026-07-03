@@ -11,11 +11,10 @@
             android:id="@+id/nav_header_notification"
             android:layout_width="24dp"
             android:layout_height="24dp"
-            app:itemIconTint="@color/item_select_color"
             android:focusable="true"
             android:nextFocusRight="@id/home_preview_info_btt"
             android:src="@drawable/notifications_icon_selector"
             android:contentDescription="@string/account"
-            app:tint="@color/item_select_color" />
+            android:tint="@color/item_select_color" />
 
 </LinearLayout>

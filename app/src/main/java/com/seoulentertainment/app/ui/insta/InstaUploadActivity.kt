@@ -41,8 +41,16 @@ class InstaUploadActivity : AppCompatActivity() {
     private val requestPermissionsLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { results ->
-        val allGranted = results.values.all { it }
-        if (allGranted) {
+        val hasAccess = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            results[android.Manifest.permission.READ_MEDIA_IMAGES] == true && results[android.Manifest.permission.READ_MEDIA_VIDEO] == true ||
+            results[android.Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED] == true
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            results[android.Manifest.permission.READ_MEDIA_IMAGES] == true && results[android.Manifest.permission.READ_MEDIA_VIDEO] == true
+        } else {
+            results[android.Manifest.permission.READ_EXTERNAL_STORAGE] == true
+        }
+
+        if (hasAccess) {
             loadLocalMedia()
         } else {
             Toast.makeText(this, "Permissions are required to display gallery media.", Toast.LENGTH_LONG).show()
@@ -54,6 +62,8 @@ class InstaUploadActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityInstaUploadBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        targetType = intent.getStringExtra("target_type") ?: "post"
 
         // Status bar padding
         val topBar = binding.uploadTopBar
@@ -91,6 +101,11 @@ class InstaUploadActivity : AppCompatActivity() {
             binding.uploadTitle.text = "New Reel"
         }
 
+        if (targetType == "story") {
+            binding.uploadTabsContainer.visibility = View.GONE
+            binding.uploadTitle.text = "New Story"
+        }
+
         // Setup Gallery Recycler
         galleryAdapter = GalleryAdapter()
         binding.uploadGalleryRecycler.layoutManager = GridLayoutManager(this, 4)
@@ -106,7 +121,13 @@ class InstaUploadActivity : AppCompatActivity() {
     }
 
     private fun checkAndRequestPermissions() {
-        val permissions = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        val permissions = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            arrayOf(
+                android.Manifest.permission.READ_MEDIA_IMAGES,
+                android.Manifest.permission.READ_MEDIA_VIDEO,
+                android.Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED
+            )
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             arrayOf(
                 android.Manifest.permission.READ_MEDIA_IMAGES,
                 android.Manifest.permission.READ_MEDIA_VIDEO
@@ -115,16 +136,23 @@ class InstaUploadActivity : AppCompatActivity() {
             arrayOf(android.Manifest.permission.READ_EXTERNAL_STORAGE)
         }
 
-        val missingPermissions = permissions.filter {
-            ContextCompat.checkSelfPermission(this, it) != android.content.pm.PackageManager.PERMISSION_GRANTED
+        val hasAccess = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_MEDIA_IMAGES) == android.content.pm.PackageManager.PERMISSION_GRANTED &&
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_MEDIA_VIDEO) == android.content.pm.PackageManager.PERMISSION_GRANTED ||
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED) == android.content.pm.PackageManager.PERMISSION_GRANTED
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_MEDIA_IMAGES) == android.content.pm.PackageManager.PERMISSION_GRANTED &&
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_MEDIA_VIDEO) == android.content.pm.PackageManager.PERMISSION_GRANTED
+        } else {
+            ContextCompat.checkSelfPermission(this, android.Manifest.permission.READ_EXTERNAL_STORAGE) == android.content.pm.PackageManager.PERMISSION_GRANTED
         }
 
-        if (missingPermissions.isEmpty()) {
+        if (hasAccess) {
             loadLocalMedia()
         } else {
             AlertDialog.Builder(this, R.style.AlertDialogCustom)
                 .setTitle("Media Permission Required")
-                .setMessage("This app needs access to your photos and videos to allow selecting media for your posts and reels.")
+                .setMessage("This app needs access to your photos and videos to allow selecting media for your posts, stories, and reels.")
                 .setPositiveButton("Grant Access") { _, _ ->
                     requestPermissionsLauncher.launch(permissions)
                 }
@@ -155,49 +183,64 @@ class InstaUploadActivity : AppCompatActivity() {
 
     private fun queryLocalMedia(): List<LocalMediaItem> {
         val items = mutableListOf<LocalMediaItem>()
-        val projection = arrayOf(
-            MediaStore.Files.FileColumns._ID,
-            MediaStore.Files.FileColumns.MEDIA_TYPE,
-            MediaStore.Files.FileColumns.DISPLAY_NAME,
-            MediaStore.Files.FileColumns.SIZE,
-            MediaStore.Files.FileColumns.DATE_ADDED
+        
+        // 1. Query Images
+        val imageProjection = arrayOf(
+            MediaStore.Images.Media._ID,
+            MediaStore.Images.Media.DISPLAY_NAME,
+            MediaStore.Images.Media.SIZE,
+            MediaStore.Images.Media.DATE_ADDED
         )
-        val selection = "${MediaStore.Files.FileColumns.MEDIA_TYPE} = ? OR ${MediaStore.Files.FileColumns.MEDIA_TYPE} = ?"
-        val selectionArgs = arrayOf(
-            MediaStore.Files.FileColumns.MEDIA_TYPE_IMAGE.toString(),
-            MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO.toString()
-        )
-        val sortOrder = "${MediaStore.Files.FileColumns.DATE_ADDED} DESC"
-
-        val queryUri = MediaStore.Files.getContentUri("external")
+        val imageUri = MediaStore.Images.Media.EXTERNAL_CONTENT_URI
         try {
-            contentResolver.query(queryUri, projection, selection, selectionArgs, sortOrder)?.use { cursor ->
-                val idColumn = cursor.getColumnIndexOrThrow(MediaStore.Files.FileColumns._ID)
-                val typeColumn = cursor.getColumnIndexOrThrow(MediaStore.Files.FileColumns.MEDIA_TYPE)
-                val nameColumn = cursor.getColumnIndexOrThrow(MediaStore.Files.FileColumns.DISPLAY_NAME)
-                val sizeColumn = cursor.getColumnIndexOrThrow(MediaStore.Files.FileColumns.SIZE)
-                val dateColumn = cursor.getColumnIndexOrThrow(MediaStore.Files.FileColumns.DATE_ADDED)
-
+            contentResolver.query(imageUri, imageProjection, null, null, "${MediaStore.Images.Media.DATE_ADDED} DESC")?.use { cursor ->
+                val idCol = cursor.getColumnIndexOrThrow(MediaStore.Images.Media._ID)
+                val nameCol = cursor.getColumnIndexOrThrow(MediaStore.Images.Media.DISPLAY_NAME)
+                val sizeCol = cursor.getColumnIndexOrThrow(MediaStore.Images.Media.SIZE)
+                val dateCol = cursor.getColumnIndexOrThrow(MediaStore.Images.Media.DATE_ADDED)
                 while (cursor.moveToNext()) {
-                    val id = cursor.getLong(idColumn)
-                    val type = cursor.getInt(typeColumn)
-                    val name = cursor.getString(nameColumn)
-                    val size = cursor.getLong(sizeColumn)
-                    val date = cursor.getLong(dateColumn)
-
-                    val isVideo = type == MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO
-                    val contentUri = if (isVideo) {
-                        android.content.ContentUris.withAppendedId(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, id)
-                    } else {
-                        android.content.ContentUris.withAppendedId(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, id)
-                    }
-                    items.add(LocalMediaItem(contentUri, isVideo, name, size, date))
+                    val id = cursor.getLong(idCol)
+                    val name = cursor.getString(nameCol)
+                    val size = cursor.getLong(sizeCol)
+                    val date = cursor.getLong(dateCol)
+                    val uri = android.content.ContentUris.withAppendedId(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, id)
+                    items.add(LocalMediaItem(uri, isVideo = false, name = name, size = size, dateAdded = date))
                 }
             }
         } catch (e: Exception) {
             e.printStackTrace()
         }
-        return items
+
+        // 2. Query Videos (if not story)
+        if (targetType != "story") {
+            val videoProjection = arrayOf(
+                MediaStore.Video.Media._ID,
+                MediaStore.Video.Media.DISPLAY_NAME,
+                MediaStore.Video.Media.SIZE,
+                MediaStore.Video.Media.DATE_ADDED
+            )
+            val videoUri = MediaStore.Video.Media.EXTERNAL_CONTENT_URI
+            try {
+                contentResolver.query(videoUri, videoProjection, null, null, "${MediaStore.Video.Media.DATE_ADDED} DESC")?.use { cursor ->
+                    val idCol = cursor.getColumnIndexOrThrow(MediaStore.Video.Media._ID)
+                    val nameCol = cursor.getColumnIndexOrThrow(MediaStore.Video.Media.DISPLAY_NAME)
+                    val sizeCol = cursor.getColumnIndexOrThrow(MediaStore.Video.Media.SIZE)
+                    val dateCol = cursor.getColumnIndexOrThrow(MediaStore.Video.Media.DATE_ADDED)
+                    while (cursor.moveToNext()) {
+                        val id = cursor.getLong(idCol)
+                        val name = cursor.getString(nameCol)
+                        val size = cursor.getLong(sizeCol)
+                        val date = cursor.getLong(dateCol)
+                        val uri = android.content.ContentUris.withAppendedId(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, id)
+                        items.add(LocalMediaItem(uri, isVideo = true, name = name, size = size, dateAdded = date))
+                    }
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+
+        return items.sortedByDescending { it.dateAdded }
     }
 
     private fun selectMediaItem(item: LocalMediaItem) {

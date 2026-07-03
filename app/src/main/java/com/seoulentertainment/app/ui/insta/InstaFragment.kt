@@ -17,6 +17,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.seoulentertainment.app.R
 import com.seoulentertainment.app.app
+import com.seoulentertainment.app.MainActivity
 import com.seoulentertainment.app.databinding.*
 import com.seoulentertainment.app.ui.BaseFragment
 import com.seoulentertainment.app.ui.player.DownloadedPlayerActivity
@@ -34,6 +35,15 @@ import java.util.TimeZone
 
 import com.seoulentertainment.app.utils.UIHelper.getStatusBarHeight
 import com.seoulentertainment.app.utils.premium.FeedCacheManager
+import android.widget.LinearLayout
+import android.widget.EditText
+import android.widget.Button
+import android.widget.FrameLayout
+import android.widget.ScrollView
+import android.widget.TextView
+import android.graphics.Color
+import android.graphics.Typeface
+import com.google.android.material.imageview.ShapeableImageView
 
 class InstaFragment : BaseFragment<FragmentInstaBinding>(
     BaseFragment.BindingCreator.Inflate(FragmentInstaBinding::inflate)
@@ -61,7 +71,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
     override fun fixLayout(view: View) {
         val topBar = view.findViewById<View>(R.id.insta_top_bar)
         if (topBar != null) {
-            val statusBarHeight = context?.getStatusBarHeight() ?: 0
+            val statusBarHeight = view.context.getStatusBarHeight()
             topBar.setPadding(
                 topBar.paddingLeft,
                 statusBarHeight,
@@ -84,14 +94,38 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             startActivity(intent)
         }
 
+        binding.instaBtnChat.setOnClickListener {
+            val intent = Intent(requireContext(), ChatInboxActivity::class.java)
+            startActivity(intent)
+        }
+
         binding.instaSwipeRefresh.setOnRefreshListener {
             loadStories()
             loadFeed()
         }
+    }
 
+    override fun onResume() {
+        super.onResume()
         loadMyProfile()
         loadStories()
         loadFeed()
+        scrollToPendingFocus()
+    }
+
+    private fun scrollToPendingFocus() {
+        val focusId = com.seoulentertainment.app.utils.premium.FeedCacheManager.pendingFocusPostId ?: return
+        val pos = feedItems.indexOfFirst { it.id == focusId }
+        if (pos != -1) {
+            binding?.instaFeedRecycler?.post {
+                (binding?.instaFeedRecycler?.layoutManager as? LinearLayoutManager)?.scrollToPositionWithOffset(pos, 0)
+            }
+            binding?.instaFeedRecycler?.postDelayed({
+                if (com.seoulentertainment.app.utils.premium.FeedCacheManager.pendingFocusPostId == focusId) {
+                    com.seoulentertainment.app.utils.premium.FeedCacheManager.pendingFocusPostId = null
+                }
+            }, 1000)
+        }
     }
 
     private fun setupRecyclerViews() {
@@ -112,11 +146,14 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
 
         binding?.instaStoriesRecycler?.layoutManager = LinearLayoutManager(context, LinearLayoutManager.HORIZONTAL, false)
         binding?.instaStoriesRecycler?.adapter = storiesAdapter
+        updateStoriesAdapter()
     }
 
     private fun handleStoryClick(group: StoryGroup) {
         if (group.stories.isEmpty()) {
-            val intent = Intent(requireContext(), InstaUploadActivity::class.java)
+            val intent = Intent(requireContext(), InstaUploadActivity::class.java).apply {
+                putExtra("target_type", "story")
+            }
             startActivity(intent)
         } else {
             val firstStory = group.stories.first()
@@ -124,8 +161,15 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                 putExtra("username", group.username)
                 putExtra("displayName", group.displayName)
                 putExtra("profilePicUrl", group.profilePicUrl)
+                putExtra("storyId", firstStory.storyId)
                 putExtra("storyUrl", firstStory.storyUrl)
+                putExtra("storyCaption", firstStory.storyCaption)
                 putExtra("storyType", firstStory.storyType)
+                putExtra("likesCount", firstStory.storyLikes)
+                putExtra("commentsCount", firstStory.storyComments)
+                putExtra("viewsCount", firstStory.storyViews)
+                putExtra("myUsername", myUsername)
+                putExtra("isLiked", firstStory.isLiked)
             }
             startActivity(intent)
         }
@@ -135,15 +179,16 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.get(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.get(
                         url = "${PremiumManager.WORKER_BASE_URL}/user/dashboard",
                         headers = mapOf("Authorization" to "Bearer $token")
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val userObj = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val userObj = JSONObject(responseText)
                     myUsername = userObj.optString("username", "")
                     myDisplayName = userObj.optString("displayName", "")
                     myProfilePicUrl = userObj.optString("profilePicUrl", "")
@@ -162,15 +207,16 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.get(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.get(
                         url = "${PremiumManager.WORKER_BASE_URL}/story/active",
                         headers = mapOf("Authorization" to "Bearer $token")
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonResponse = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonResponse = JSONObject(responseText)
                     val storiesArray = jsonResponse.optJSONArray("stories")
                     val rawStories = mutableListOf<RawStoryItem>()
 
@@ -186,7 +232,11 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                                     storyUrl = obj.optString("storyUrl", ""),
                                     storyCaption = obj.optString("storyCaption", ""),
                                     storyType = obj.optString("storyType", "image"),
-                                    isPremium = obj.optBoolean("isPremium", false)
+                                    isPremium = obj.optBoolean("isPremium", false),
+                                    storyLikes = obj.optInt("storyLikes", 0),
+                                    storyComments = obj.optInt("storyComments", 0),
+                                    storyViews = obj.optInt("storyViews", 0),
+                                    isLiked = obj.optBoolean("liked", false)
                                 )
                             )
                         }
@@ -205,7 +255,11 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                                     storyUrl = it.storyUrl,
                                     storyCaption = it.storyCaption,
                                     storyType = it.storyType,
-                                    isPremium = it.isPremium
+                                    isPremium = it.isPremium,
+                                    storyLikes = it.storyLikes,
+                                    storyComments = it.storyComments,
+                                    storyViews = it.storyViews,
+                                    isLiked = it.isLiked
                                 )
                             }
                         )
@@ -252,6 +306,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                 feedItems.addAll(cached)
                 feedAdapter.notifyDataSetChanged()
                 updateEmptyViewVisibility()
+                scrollToPendingFocus()
             }
         }
 
@@ -268,15 +323,16 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                     return@launch
                 }
 
-                val response = withContext(Dispatchers.IO) {
-                    app.get(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.get(
                         url = "${PremiumManager.WORKER_BASE_URL}/feed",
                         headers = mapOf("Authorization" to "Bearer $token")
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonResponse = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonResponse = JSONObject(responseText)
                     val feedArray = jsonResponse.optJSONArray("feed")
                     val newItems = mutableListOf<InstaFeedItem>()
 
@@ -308,30 +364,23 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                         }
                     }
 
-                    // Progressive cache merge
-                    val cached = FeedCacheManager.getCachedFeed(ctx).toMutableList()
-                    for (newItem in newItems) {
-                        val idx = cached.indexOfFirst { it.id == newItem.id }
-                        if (idx != -1) {
-                            cached[idx] = newItem
-                        } else {
-                            cached.add(0, newItem)
-                        }
-                    }
-                    val finalCached = cached.take(150)
-                    FeedCacheManager.saveFeed(ctx, finalCached)
+                    // Overwrite cache with fresh global feed to prune deleted posts
+                    FeedCacheManager.saveFeed(ctx, newItems)
+                    val finalCached = newItems
 
                     // Display merged feed
                     feedItems.clear()
                     feedItems.addAll(finalCached)
 
-                    binding?.instaFeedRecycler?.adapter = feedAdapter
                     feedAdapter.notifyDataSetChanged()
                     updateEmptyViewVisibility()
+                    scrollToPendingFocus()
                 } else {
-                    val serverMsg = try { JSONObject(response.text).optString("error") } catch(ex: Exception) { null }
+                    val serverMsg = try { JSONObject(responseText ?: "{}").optString("error") } catch(ex: Exception) { null }
                     val finalMsg = if (!serverMsg.isNullOrBlank()) serverMsg else "Unable to load feed right now."
-                    Toast.makeText(context, finalMsg, Toast.LENGTH_LONG).show()
+                    context?.let { safeContext ->
+                        Toast.makeText(safeContext, finalMsg, Toast.LENGTH_LONG).show()
+                    }
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
@@ -348,7 +397,9 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                         is java.net.SocketTimeoutException -> "Network error. Please check your internet connection and try again."
                         else -> "Unable to load feed right now. Please try again later."
                     }
-                    Toast.makeText(context, errorMsg, Toast.LENGTH_LONG).show()
+                    context?.let { safeContext ->
+                        Toast.makeText(safeContext, errorMsg, Toast.LENGTH_LONG).show()
+                    }
                 }
             } finally {
                 binding?.instaSwipeRefresh?.isRefreshing = false
@@ -364,16 +415,17 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.post(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.post(
                         url = "${PremiumManager.WORKER_BASE_URL}/like/toggle",
                         headers = mapOf("Authorization" to "Bearer $token"),
                         json = mapOf("itemId" to item.id, "itemType" to item.itemType)
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonRes = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonRes = JSONObject(responseText)
                     val liked = jsonRes.optBoolean("liked", false)
                     item.isLiked = liked
                     if (liked) {
@@ -382,6 +434,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                         item.likes = maxOf(0, item.likes - 1)
                     }
                     feedAdapter.notifyItemChanged(position)
+                    context?.let { FeedCacheManager.saveFeed(it, feedItems) }
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
@@ -393,16 +446,17 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.post(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.post(
                         url = "${PremiumManager.WORKER_BASE_URL}/user/follow-toggle",
                         headers = mapOf("Authorization" to "Bearer $token"),
                         json = mapOf("targetUsername" to item.username)
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonRes = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonRes = JSONObject(responseText)
                     val following = jsonRes.optBoolean("following", false)
                     
                     // Update all posts from this user
@@ -412,6 +466,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                             feedAdapter.notifyItemChanged(idx)
                         }
                     }
+                    context?.let { FeedCacheManager.saveFeed(it, feedItems) }
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
@@ -423,16 +478,17 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         lifecycleScope.launch {
             try {
                 val token = FirebaseManager.getJwtToken() ?: return@launch
-                val response = withContext(Dispatchers.IO) {
-                    app.post(
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.post(
                         url = "${PremiumManager.WORKER_BASE_URL}/user/follow-toggle",
                         headers = mapOf("Authorization" to "Bearer $token"),
                         json = mapOf("targetUsername" to user.username)
                     )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                 }
 
-                if (response.isSuccessful) {
-                    val jsonRes = JSONObject(response.text)
+                if (isSuccessful && responseText != null) {
+                    val jsonRes = JSONObject(responseText)
                     val following = jsonRes.optBoolean("following", false)
                     user.isFollowingByMe = following
                     // Update feed if that user appears in feed items
@@ -441,6 +497,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
                         feedItems[feedIdx].isFollowingByMe = following
                         feedAdapter.notifyItemChanged(feedIdx)
                     }
+                    context?.let { FeedCacheManager.saveFeed(it, feedItems) }
                 }
             } catch (e: Exception) {
                 e.printStackTrace()
@@ -464,16 +521,29 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             } catch (e: Exception) {
                 Toast.makeText(context, "Could not open video player", Toast.LENGTH_SHORT).show()
             }
+        } else {
+            if (item.link.isNotEmpty() && item.link.startsWith("seshare:")) {
+                try {
+                    val intent = Intent(context, MainActivity::class.java).apply {
+                        data = Uri.parse(item.link)
+                        flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                    }
+                    context?.startActivity(intent)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
         }
     }
 
-    private fun showCommentsDialog(item: InstaFeedItem) {
+    private fun showCommentsDialog(parentPost: InstaFeedItem) {
         val bottomSheet = BottomSheetDialog(requireContext())
         val sheetBinding = DialogCommentsBottomSheetBinding.inflate(layoutInflater)
         bottomSheet.setContentView(sheetBinding.root)
+        bottomSheet.window?.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
 
         val commentsList = mutableListOf<InstaCommentItem>()
-        val adapter = CommentsAdapter(commentsList)
+        val adapter = CommentsAdapter(parentPost, commentsList)
 
         sheetBinding.commentsRecycler.layoutManager = LinearLayoutManager(context)
         sheetBinding.commentsRecycler.adapter = adapter
@@ -482,31 +552,30 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             lifecycleScope.launch {
                 try {
                     val token = FirebaseManager.getJwtToken() ?: return@launch
-                    val response = withContext(Dispatchers.IO) {
-                        app.get(
-                            url = "${PremiumManager.WORKER_BASE_URL}/comment/get?itemId=${item.id}",
+                    val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                        val resp = app.get(
+                            url = "${PremiumManager.WORKER_BASE_URL}/comment/get?itemId=${parentPost.id}",
                             headers = mapOf("Authorization" to "Bearer $token")
                         )
+                        resp.isSuccessful to if (resp.isSuccessful) resp.text else null
                     }
 
-                    if (response.isSuccessful) {
-                        val jsonRes = JSONObject(response.text)
-                        val array = jsonRes.optJSONArray("comments")
+                    if (isSuccessful && responseText != null) {
+                        val jsonRes = JSONObject(responseText)
+                        val results = jsonRes.getJSONArray("comments")
                         commentsList.clear()
-                        if (array != null) {
-                            for (i in 0 until array.length()) {
-                                val obj = array.getJSONObject(i)
-                                commentsList.add(
-                                    InstaCommentItem(
-                                        commentId = obj.getString("commentId"),
-                                        commentText = obj.getString("commentText"),
-                                        createdAt = obj.optString("createdAt", ""),
-                                        username = obj.getString("username"),
-                                        displayName = obj.optString("displayName", ""),
-                                        profilePicUrl = obj.optString("profilePicUrl", "")
-                                    )
+                        for (i in 0 until results.length()) {
+                            val obj = results.getJSONObject(i)
+                            commentsList.add(
+                                InstaCommentItem(
+                                    commentId = obj.getString("commentId"),
+                                    commentText = obj.getString("commentText"),
+                                    createdAt = obj.getString("createdAt"),
+                                    username = obj.getString("username"),
+                                    displayName = obj.optString("displayName", ""),
+                                    profilePicUrl = obj.optString("profilePicUrl", "")
                                 )
-                            }
+                            )
                         }
                         adapter.notifyDataSetChanged()
                     }
@@ -518,40 +587,40 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
 
         sheetBinding.commentBtnSend.setOnClickListener {
             val text = sheetBinding.commentInput.text?.toString()?.trim() ?: ""
-            if (text.isEmpty()) return@setOnClickListener
-
-            sheetBinding.commentBtnSend.isEnabled = false
-
-            lifecycleScope.launch {
-                try {
-                    val token = FirebaseManager.getJwtToken() ?: return@launch
-                    val response = withContext(Dispatchers.IO) {
-                        app.post(
-                            url = "${PremiumManager.WORKER_BASE_URL}/comment/create",
-                            headers = mapOf("Authorization" to "Bearer $token"),
-                            json = mapOf(
-                                "itemId" to item.id,
-                                "itemType" to item.itemType,
-                                "commentText" to text
+            if (text.isNotEmpty()) {
+                sheetBinding.commentBtnSend.isEnabled = false
+                lifecycleScope.launch {
+                    try {
+                        val token = FirebaseManager.getJwtToken() ?: return@launch
+                        val response = withContext(Dispatchers.IO) {
+                            app.post(
+                                url = "${PremiumManager.WORKER_BASE_URL}/comment/create",
+                                headers = mapOf("Authorization" to "Bearer $token"),
+                                json = mapOf(
+                                    "itemId" to parentPost.id,
+                                    "itemType" to parentPost.itemType,
+                                    "commentText" to text
+                                )
                             )
-                        )
-                    }
-
-                    if (response.isSuccessful) {
-                        sheetBinding.commentInput.text?.clear()
-                        loadComments()
-                        
-                        // Update comments count on post item
-                        item.comments += 1
-                        val feedPos = feedItems.indexOf(item)
-                        if (feedPos != -1) {
-                            feedAdapter.notifyItemChanged(feedPos)
                         }
+
+                        if (response.isSuccessful) {
+                            sheetBinding.commentInput.text?.clear()
+                            loadComments()
+                            
+                            // Update comments count on post item
+                            parentPost.comments += 1
+                            val feedPos = feedItems.indexOf(parentPost)
+                            if (feedPos != -1) {
+                                feedAdapter.notifyItemChanged(feedPos)
+                                context?.let { FeedCacheManager.saveFeed(it, feedItems) }
+                            }
+                        }
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    } finally {
+                        sheetBinding.commentBtnSend.isEnabled = true
                     }
-                } catch (e: Exception) {
-                    e.printStackTrace()
-                } finally {
-                    sheetBinding.commentBtnSend.isEnabled = true
                 }
             }
         }
@@ -620,6 +689,7 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         override fun onBindViewHolder(holder: ViewHolder, position: Int) {
             val item = list[position]
             val binding = holder.binding
+            incrementView(item.id, item.itemType)
 
             binding.postDisplayName.text = if (item.displayName.isNotEmpty()) item.displayName else item.username
             binding.postUsername.text = "@${item.username}"
@@ -664,6 +734,26 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             binding.postBtnLike.setImageResource(if (item.isLiked) R.drawable.ic_baseline_favorite_24 else R.drawable.ic_baseline_favorite_border_24)
             binding.postBtnLike.imageTintList = android.content.res.ColorStateList.valueOf(likeColor)
 
+            // Setup options menu (postBtnMore)
+            if (item.username.equals(currentUsername, ignoreCase = true) || 
+                item.username.equals(myCachedUsername, ignoreCase = true) || 
+                item.username.equals(myUsername, ignoreCase = true)) {
+                binding.postBtnMore.visibility = View.VISIBLE
+                binding.postBtnMore.setOnClickListener { view ->
+                    val popup = androidx.appcompat.widget.PopupMenu(binding.root.context, view)
+                    popup.menu.add("Delete")
+                    popup.setOnMenuItemClickListener { menuItem ->
+                        if (menuItem.title == "Delete") {
+                            showPostDeleteConfirmDialog(item, position)
+                        }
+                        true
+                    }
+                    popup.show()
+                }
+            } else {
+                binding.postBtnMore.visibility = View.GONE
+            }
+
             // Click listeners
             val openProfileClick = View.OnClickListener {
                 val intent = Intent(binding.root.context, UserProfileActivity::class.java).apply {
@@ -675,6 +765,17 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             binding.postUsername.setOnClickListener(openProfileClick)
             binding.postProfilePic.setOnClickListener(openProfileClick)
 
+            holder.itemView.setOnLongClickListener {
+                if (item.username.equals(currentUsername, ignoreCase = true) || 
+                    item.username.equals(myCachedUsername, ignoreCase = true) || 
+                    item.username.equals(myUsername, ignoreCase = true)) {
+                    showPostDeleteConfirmDialog(item, position)
+                    true
+                } else {
+                    false
+                }
+            }
+
             binding.postBtnLike.setOnClickListener {
                 onLikeClick(item, position)
             }
@@ -685,6 +786,10 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
 
             binding.postBtnFollow.setOnClickListener {
                 onFollowClick(item, position)
+            }
+
+            binding.postBtnShare.setOnClickListener {
+                showShareDialog(item)
             }
 
             // Double tap to like
@@ -763,7 +868,11 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         val storyUrl: String,
         val storyCaption: String,
         val storyType: String,
-        val isPremium: Boolean
+        val isPremium: Boolean,
+        val storyLikes: Int,
+        val storyComments: Int,
+        val storyViews: Int,
+        val isLiked: Boolean
     )
 
     data class RawStoryItem(
@@ -774,11 +883,16 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
         val storyUrl: String,
         val storyCaption: String,
         val storyType: String,
-        val isPremium: Boolean
+        val isPremium: Boolean,
+        val storyLikes: Int,
+        val storyComments: Int,
+        val storyViews: Int,
+        val isLiked: Boolean
     )
 
     private inner class CommentsAdapter(
-        private val list: List<InstaCommentItem>
+        val parentPost: InstaFeedItem,
+        val list: MutableList<InstaCommentItem>
     ) : RecyclerView.Adapter<CommentsAdapter.ViewHolder>() {
 
         inner class ViewHolder(val binding: ItemInstaCommentBinding) : RecyclerView.ViewHolder(binding.root)
@@ -802,9 +916,318 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             } else {
                 binding.commentProfilePic.setImageResource(R.drawable.ic_outline_account_circle_24)
             }
+
+            val currentAccountObj = DataStoreHelper.accounts.firstOrNull { it.keyIndex == DataStoreHelper.selectedKeyIndex }
+            val currentUsername = currentAccountObj?.name ?: ""
+            val myCachedUsername = PremiumManager.getUsername()
+
+            val isCommentAuthor = item.username.equals(currentUsername, ignoreCase = true) || 
+                                  item.username.equals(myCachedUsername, ignoreCase = true) ||
+                                  item.username.equals(myUsername, ignoreCase = true)
+
+            val isPostAuthor = parentPost.username.equals(currentUsername, ignoreCase = true) || 
+                               parentPost.username.equals(myCachedUsername, ignoreCase = true) ||
+                               parentPost.username.equals(myUsername, ignoreCase = true)
+
+            holder.itemView.setOnLongClickListener {
+                if (isCommentAuthor || isPostAuthor) {
+                    showCommentDeleteConfirmDialog(parentPost, item, position, this)
+                    true
+                } else {
+                    false
+                }
+            }
         }
 
         override fun getItemCount(): Int = list.size
+    }
+
+    private fun showShareDialog(item: InstaFeedItem) {
+        val bottomSheet = BottomSheetDialog(requireContext())
+        val density = resources.displayMetrics.density
+        val layout = LinearLayout(requireContext()).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding((16 * density).toInt(), (16 * density).toInt(), (16 * density).toInt(), (16 * density).toInt())
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            )
+        }
+
+        val titleView = TextView(requireContext()).apply {
+            text = "Share Post"
+            textSize = 18f
+            typeface = Typeface.DEFAULT_BOLD
+            val tv = android.util.TypedValue()
+            requireContext().theme.resolveAttribute(R.attr.textColor, tv, true)
+            setTextColor(tv.data)
+            setPadding(0, 0, 0, (12 * density).toInt())
+        }
+        layout.addView(titleView)
+
+        val customInput = EditText(requireContext()).apply {
+            hint = "Enter username to share directly..."
+            setSingleLine()
+            val tv = android.util.TypedValue()
+            requireContext().theme.resolveAttribute(R.attr.textColor, tv, true)
+            setTextColor(tv.data)
+            requireContext().theme.resolveAttribute(R.attr.grayTextColor, tv, true)
+            setHintTextColor(tv.data)
+            setPadding((12 * density).toInt(), (8 * density).toInt(), (12 * density).toInt(), (8 * density).toInt())
+        }
+        val inputContainer = FrameLayout(requireContext()).apply {
+            setPadding(0, 0, 0, (12 * density).toInt())
+        }
+        inputContainer.addView(customInput)
+        layout.addView(inputContainer)
+
+        val sendCustomBtn = Button(requireContext()).apply {
+            text = "Send to Username"
+            background = ContextCompat.getDrawable(requireContext(), R.drawable.bg_premium_badge)
+            setTextColor(Color.WHITE)
+        }
+        sendCustomBtn.setOnClickListener {
+            val targetUser = customInput.text.toString().trim()
+            if (targetUser.isNotEmpty()) {
+                sendDirectMessage(targetUser, item)
+                bottomSheet.dismiss()
+            } else {
+                Toast.makeText(context, "Please enter a username", Toast.LENGTH_SHORT).show()
+            }
+        }
+        layout.addView(sendCustomBtn)
+
+        val activeChatsLabel = TextView(requireContext()).apply {
+            text = "Active Chats"
+            textSize = 14f
+            typeface = Typeface.DEFAULT_BOLD
+            val tv = android.util.TypedValue()
+            requireContext().theme.resolveAttribute(R.attr.grayTextColor, tv, true)
+            setTextColor(tv.data)
+            setPadding(0, (16 * density).toInt(), 0, (8 * density).toInt())
+        }
+        layout.addView(activeChatsLabel)
+
+        val scrollView = ScrollView(requireContext()).apply {
+            layoutParams = LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                (250 * density).toInt()
+            )
+        }
+        val conversationsContainer = LinearLayout(requireContext()).apply {
+            orientation = LinearLayout.VERTICAL
+        }
+        scrollView.addView(conversationsContainer)
+        layout.addView(scrollView)
+
+        bottomSheet.setContentView(layout)
+        bottomSheet.window?.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
+
+        lifecycleScope.launch {
+            try {
+                val token = FirebaseManager.getJwtToken() ?: return@launch
+                val (isSuccessful, responseText) = withContext(Dispatchers.IO) {
+                    val resp = app.get(
+                        url = "${PremiumManager.WORKER_BASE_URL}/message/conversations",
+                        headers = mapOf("Authorization" to "Bearer $token")
+                    )
+                    resp.isSuccessful to if (resp.isSuccessful) resp.text else null
+                }
+
+                if (isSuccessful && responseText != null) {
+                    val jsonObj = JSONObject(responseText)
+                    val array = jsonObj.optJSONArray("conversations")
+                    if (array != null && array.length() > 0) {
+                        for (i in 0 until array.length()) {
+                            val obj = array.getJSONObject(i)
+                            val username = obj.getString("username")
+                            val displayName = obj.optString("displayName", "")
+                            val profilePicUrl = obj.optString("profilePicUrl", "")
+
+                            val itemView = LinearLayout(requireContext()).apply {
+                                orientation = LinearLayout.HORIZONTAL
+                                setPadding(0, (8 * density).toInt(), 0, (8 * density).toInt())
+                                gravity = android.view.Gravity.CENTER_VERTICAL
+                                isClickable = true
+                                isFocusable = true
+                                setBackgroundResource(android.R.drawable.list_selector_background)
+                            }
+
+                            val avatar = ShapeableImageView(requireContext()).apply {
+                                layoutParams = LinearLayout.LayoutParams(
+                                    (40 * density).toInt(),
+                                    (40 * density).toInt()
+                                ).apply {
+                                    rightMargin = (12 * density).toInt()
+                                }
+                                shapeAppearanceModel = shapeAppearanceModel.toBuilder()
+                                    .setAllCornerSizes(20 * density)
+                                    .build()
+                            }
+
+                            if (profilePicUrl.isNotEmpty()) {
+                                avatar.loadImage(profilePicUrl)
+                            } else {
+                                avatar.setImageResource(R.drawable.ic_outline_account_circle_24)
+                            }
+                            itemView.addView(avatar)
+
+                            val nameLayout = LinearLayout(requireContext()).apply {
+                                orientation = LinearLayout.VERTICAL
+                            }
+                            val nameText = TextView(requireContext()).apply {
+                                text = if (displayName.isNotEmpty()) displayName else username
+                                typeface = Typeface.DEFAULT_BOLD
+                                val tv = android.util.TypedValue()
+                                requireContext().theme.resolveAttribute(R.attr.textColor, tv, true)
+                                setTextColor(tv.data)
+                            }
+                            nameLayout.addView(nameText)
+                            itemView.addView(nameLayout)
+
+                            itemView.setOnClickListener {
+                                sendDirectMessage(username, item)
+                                bottomSheet.dismiss()
+                            }
+
+                            conversationsContainer.addView(itemView)
+                        }
+                    } else {
+                        val noChatsText = TextView(requireContext()).apply {
+                            text = "No active conversations yet"
+                            gravity = android.view.Gravity.CENTER
+                            val tv = android.util.TypedValue()
+                            requireContext().theme.resolveAttribute(R.attr.grayTextColor, tv, true)
+                            setTextColor(tv.data)
+                            setPadding(0, (24 * density).toInt(), 0, 0)
+                        }
+                        conversationsContainer.addView(noChatsText)
+                    }
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+        bottomSheet.show()
+    }
+
+    private fun sendDirectMessage(recipient: String, item: InstaFeedItem) {
+        val shareMsg = "[SharedPost] id=${android.net.Uri.encode(item.id)}&username=${android.net.Uri.encode(item.username)}&caption=${android.net.Uri.encode(item.caption)}&url=${android.net.Uri.encode(item.url)}&link=${android.net.Uri.encode(item.link)}"
+        lifecycleScope.launch {
+            try {
+                val token = FirebaseManager.getJwtToken() ?: return@launch
+                val isSuccessful = withContext(Dispatchers.IO) {
+                    val resp = app.post(
+                        url = "${PremiumManager.WORKER_BASE_URL}/message/send",
+                        json = mapOf(
+                            "receiverUsername" to recipient,
+                            "encryptedText" to shareMsg,
+                            "iv" to "plain",
+                            "keyVersion" to 1
+                        ),
+                        headers = mapOf("Authorization" to "Bearer $token")
+                    )
+                    resp.isSuccessful
+                }
+
+                if (isSuccessful) {
+                    Toast.makeText(context, "Post shared successfully to @$recipient", Toast.LENGTH_SHORT).show()
+                } else {
+                    Toast.makeText(context, "Failed to share post", Toast.LENGTH_SHORT).show()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                Toast.makeText(context, "Error sharing post", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
+    private fun showPostDeleteConfirmDialog(item: InstaFeedItem, position: Int) {
+        androidx.appcompat.app.AlertDialog.Builder(requireContext(), R.style.AlertDialogCustom)
+            .setTitle("Delete Post")
+            .setMessage("Are you sure you want to delete this post?")
+            .setPositiveButton("Delete") { dialog, _ ->
+                dialog.dismiss()
+                deletePost(item, position)
+            }
+            .setNegativeButton("Cancel") { dialog, _ ->
+                dialog.dismiss()
+            }
+            .show()
+    }
+
+    private fun deletePost(item: InstaFeedItem, position: Int) {
+        lifecycleScope.launch {
+            try {
+                val token = FirebaseManager.getJwtToken() ?: return@launch
+                val response = withContext(Dispatchers.IO) {
+                    app.post(
+                        url = "${PremiumManager.WORKER_BASE_URL}/post/delete",
+                        headers = mapOf("Authorization" to "Bearer $token"),
+                        json = mapOf("postId" to item.id)
+                    )
+                }
+
+                if (response.isSuccessful) {
+                    Toast.makeText(context, "Post deleted successfully", Toast.LENGTH_SHORT).show()
+                    feedItems.removeAt(position)
+                    feedAdapter.notifyItemRemoved(position)
+                    context?.let { FeedCacheManager.saveFeed(it, feedItems) }
+                } else {
+                    Toast.makeText(context, "Failed to delete post", Toast.LENGTH_SHORT).show()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                Toast.makeText(context, "Failed to delete post", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
+    private fun showCommentDeleteConfirmDialog(parentPost: InstaFeedItem, comment: InstaCommentItem, position: Int, adapter: CommentsAdapter) {
+        androidx.appcompat.app.AlertDialog.Builder(requireContext(), R.style.AlertDialogCustom)
+            .setTitle("Delete Comment")
+            .setMessage("Are you sure you want to delete this comment?")
+            .setPositiveButton("Delete") { dialog, _ ->
+                dialog.dismiss()
+                deleteComment(parentPost, comment, position, adapter)
+            }
+            .setNegativeButton("Cancel") { dialog, _ ->
+                dialog.dismiss()
+            }
+            .show()
+    }
+
+    private fun deleteComment(parentPost: InstaFeedItem, comment: InstaCommentItem, position: Int, adapter: CommentsAdapter) {
+        lifecycleScope.launch {
+            try {
+                val token = FirebaseManager.getJwtToken() ?: return@launch
+                val response = withContext(Dispatchers.IO) {
+                    app.post(
+                        url = "${PremiumManager.WORKER_BASE_URL}/comment/delete",
+                        headers = mapOf("Authorization" to "Bearer $token"),
+                        json = mapOf("commentId" to comment.commentId)
+                    )
+                }
+
+                if (response.isSuccessful) {
+                    Toast.makeText(context, "Comment deleted successfully", Toast.LENGTH_SHORT).show()
+                    adapter.list.removeAt(position)
+                    adapter.notifyItemRemoved(position)
+                    
+                    parentPost.comments = maxOf(0, parentPost.comments - 1)
+                    val feedPos = feedItems.indexOf(parentPost)
+                    if (feedPos != -1) {
+                        feedAdapter.notifyItemChanged(feedPos)
+                        context?.let { FeedCacheManager.saveFeed(it, feedItems) }
+                    }
+                } else {
+                    Toast.makeText(context, "Failed to delete comment", Toast.LENGTH_SHORT).show()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                Toast.makeText(context, "Failed to delete comment", Toast.LENGTH_SHORT).show()
+            }
+        }
     }
 
     // Relative Time Formatter helper
@@ -829,6 +1252,27 @@ class InstaFragment : BaseFragment<FragmentInstaBinding>(
             }
         } catch (e: Exception) {
             return "just now"
+        }
+    }
+
+    private fun incrementView(itemId: String, type: String) {
+        if (itemId.isEmpty()) return
+        lifecycleScope.launch {
+            try {
+                val token = FirebaseManager.getJwtToken() ?: return@launch
+                withContext(Dispatchers.IO) {
+                    app.post(
+                        url = "${PremiumManager.WORKER_BASE_URL}/view/increment",
+                        json = mapOf(
+                            "itemId" to itemId,
+                            "type" to type
+                        ),
+                        headers = mapOf("Authorization" to "Bearer $token")
+                    )
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
         }
     }
 }

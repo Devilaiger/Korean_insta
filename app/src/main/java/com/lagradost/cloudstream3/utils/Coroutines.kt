@@ -36,4 +36,16 @@ object Coroutines {
     fun runOnMainThread(work: (() -> Unit)) {
         com.seoulentertainment.app.utils.Coroutines.runOnMainThread(work)
     }
+
+    suspend fun <R> runAllAsync(vararg transforms: suspend () -> R): List<R?> {
+        return com.seoulentertainment.app.runAllAsync(*transforms)
+    }
+
+    suspend fun <R> runAllAsync(transforms: List<suspend () -> R>): List<R?> {
+        return com.seoulentertainment.app.runAllAsync(*transforms.toTypedArray())
+    }
+}
+
+fun getAndUnpack(string: String): String {
+    return com.seoulentertainment.app.utils.getAndUnpack(string)
 }

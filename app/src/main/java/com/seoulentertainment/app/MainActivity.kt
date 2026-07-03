@@ -212,6 +212,14 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         const val ANIMATED_OUTLINE: Boolean = false
         var lastError: String? = null
 
+        var mainActivityRef: java.lang.ref.WeakReference<MainActivity>? = null
+
+        fun navigateToTab(tabId: Int) {
+            val activity = mainActivityRef?.get() ?: return
+            val navHostFragment = activity.supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as? androidx.navigation.fragment.NavHostFragment
+            navHostFragment?.navController?.navigate(tabId)
+        }
+
         /** Update lastError variable based on error file, to check if app crashed.
          * Can be called multiple times without changing the lastError variable changing.
          **/
@@ -761,6 +769,9 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         this.sendBroadcast(broadcastIntent)
         afterPluginsLoadedEvent -= ::onAllPluginsLoaded
         detachBackPressedCallback("MainActivityDefault")
+        if (mainActivityRef?.get() == this) {
+            mainActivityRef = null
+        }
         super.onDestroy()
     }
 
@@ -1703,12 +1714,17 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                                 {}
                             ) { selectedIndex ->
                                 val targetType = if (selectedIndex == 1) "story" else "post"
+                                val apiNameStr = d.apiName.asString(this@MainActivity) ?: ""
+                                val nameBase64 = android.util.Base64.encodeToString(apiNameStr.toByteArray(), android.util.Base64.NO_WRAP)
+                                val urlBase64 = android.util.Base64.encodeToString(d.url.toByteArray(), android.util.Base64.NO_WRAP)
+                                val seshareUri = "$APP_STRING_SHARE:$nameBase64?$urlBase64"
                                 val intent = Intent(this@MainActivity, MediaEditorActivity::class.java).apply {
                                     putExtra("source_type", "poster")
                                     putExtra("target_type", targetType)
                                     putExtra("show_title", d.title)
                                     putExtra("show_poster_url", d.posterImage ?: d.posterBackgroundImage)
                                     putExtra("caption", "Watching ${d.title}! #Kdrama")
+                                    putExtra("post_link", seshareUri)
                                 }
                                 startActivity(intent)
                                 viewModel.clear()
@@ -1765,6 +1781,7 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         //  val navView: BottomNavigationView = findViewById(R.id.nav_view)
         setUpBackup()
 
+        mainActivityRef = java.lang.ref.WeakReference(this)
         CommonActivity.init(this)
         val navHostFragment =
             supportFragmentManager.findFragmentById(R.id.nav_host_fragment) as NavHostFragment

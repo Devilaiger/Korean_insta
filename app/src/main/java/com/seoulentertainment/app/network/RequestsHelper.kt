@@ -272,6 +272,185 @@ class MirrorRedirectInterceptor : Interceptor {
     }
 }
 
+class DynamicDomainRedirectInterceptor(private val context: Context) : Interceptor {
+    companion object {
+        private const val DYNAMIC_DOMAINS_URL = "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json"
+        private val cachedDomains = ConcurrentHashMap<String, String>()
+        private var lastFetchTime = 0L
+        private val FETCH_COOLDOWN_MS = 10_000L
+    }
+
+    private val prefs by lazy {
+        PreferenceManager.getDefaultSharedPreferences(context)
+    }
+
+    init {
+        try {
+            val keys = prefs.all.keys.filter { it.startsWith("dynamic_domain_") }
+            for (prefKey in keys) {
+                val domainKey = prefKey.substringAfter("dynamic_domain_")
+                prefs.getString(prefKey, null)?.let { value ->
+                    cachedDomains[domainKey] = value
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+
+    private fun getDomainKeyForHost(host: String): String? {
+        val lowerHost = host.lowercase()
+        return when {
+            lowerHost.contains("allmovieland") -> "allmovieland"
+            lowerHost.contains("hubcloud") -> "hubcloud"
+            lowerHost.contains("hdhub4u") || lowerHost.contains("hdstream4u") -> "HDHUB4u"
+            lowerHost.contains("tamilultra") -> "tamilultra"
+            lowerHost.contains("moviesmod") -> "moviesmod"
+            lowerHost.contains("vegamovies") || lowerHost.contains("vcloud") -> "vegamovies"
+            lowerHost.contains("uhdmovies") || lowerHost.contains("driveleech") -> "uhdmovies"
+            lowerHost.contains("moviesdrive") -> "moviesdrive"
+            lowerHost.contains("bollyflix") -> "bollyflix"
+            lowerHost.contains("multimovies") -> "multimovies"
+            lowerHost.contains("telugumv") -> "telugumv"
+            lowerHost.contains("extramovies") -> "extramovies"
+            lowerHost.contains("filmyfly") -> "filmyfly"
+            lowerHost.contains("filmycab") -> "filmycab"
+            lowerHost.contains("tellyhd") -> "tellyhd"
+            lowerHost.contains("banglaplex") -> "banglaplex"
+            lowerHost.contains("toonstream") -> "toonstream"
+            lowerHost.contains("hindmoviez") || lowerHost.contains("gdshine") -> "hindmoviez"
+            lowerHost.contains("tamilblasters") || lowerHost.contains("tryzendm") -> "tamilblasters"
+            else -> null
+        }
+    }
+
+    private fun rewriteUrl(originalUrl: okhttp3.HttpUrl, targetDomain: String): okhttp3.HttpUrl {
+        val cleanDomain = targetDomain.trim()
+            .replace("https://", "")
+            .replace("http://", "")
+            .removeSuffix("/")
+        return originalUrl.newBuilder()
+            .host(cleanDomain)
+            .build()
+    }
+
+    private fun rewriteRequest(request: Request, originalHost: String, targetDomain: String): Request {
+        val newUrl = rewriteUrl(request.url, targetDomain)
+        val newHost = newUrl.host
+        val newHeaders = request.headers.newBuilder()
+        request.header("Referer")?.let { referer ->
+            if (referer.contains(originalHost, ignoreCase = true)) {
+                newHeaders.set("Referer", referer.replace(originalHost, newHost, ignoreCase = true))
+            }
+        }
+        request.header("Origin")?.let { origin ->
+            if (origin.contains(originalHost, ignoreCase = true)) {
+                newHeaders.set("Origin", origin.replace(originalHost, newHost, ignoreCase = true))
+            }
+        }
+        return request.newBuilder()
+            .url(newUrl)
+            .headers(newHeaders.build())
+            .build()
+    }
+
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val originalUrl = request.url
+        val originalHost = originalUrl.host
+
+        if (request.url.toString().contains(DYNAMIC_DOMAINS_URL)) {
+            return chain.proceed(request)
+        }
+
+        val domainKey = getDomainKeyForHost(originalHost)
+        val cachedDomain = domainKey?.let { cachedDomains[it] }
+
+        var activeRequest = request
+        if (cachedDomain != null) {
+            activeRequest = rewriteRequest(request, originalHost, cachedDomain)
+        }
+
+        var response: Response? = null
+        var exception: IOException? = null
+
+        try {
+            response = chain.proceed(activeRequest)
+        } catch (e: IOException) {
+            exception = e
+        }
+
+        val isFailure = exception != null || response == null || response.code == 404 || response.code in 502..504
+        if (isFailure) {
+            val didUpdate = fetchLatestDomains()
+            if (didUpdate && domainKey != null) {
+                val newDomain = cachedDomains[domainKey]
+                if (newDomain != null && newDomain != cachedDomain) {
+                    response?.close()
+                    val retriedRequest = rewriteRequest(request, originalHost, newDomain)
+                    try {
+                        return chain.proceed(retriedRequest)
+                    } catch (e: IOException) {
+                        throw e
+                    }
+                }
+            }
+        }
+
+        if (exception != null) {
+            throw exception
+        }
+        return response!!
+    }
+
+    @Synchronized
+    private fun fetchLatestDomains(): Boolean {
+        val now = System.currentTimeMillis()
+        if (now - lastFetchTime < FETCH_COOLDOWN_MS) {
+            return false
+        }
+        lastFetchTime = now
+
+        try {
+            val cleanClient = OkHttpClient.Builder()
+                .connectTimeout(5, java.util.concurrent.TimeUnit.SECONDS)
+                .readTimeout(5, java.util.concurrent.TimeUnit.SECONDS)
+                .ignoreAllSSLErrors()
+                .build()
+
+            val req = Request.Builder()
+                .url(DYNAMIC_DOMAINS_URL)
+                .header("User-Agent", "Mozilla/5.0")
+                .build()
+
+            cleanClient.newCall(req).execute().use { res ->
+                if (res.isSuccessful) {
+                    val jsonStr = res.body?.string() ?: return false
+                    val json = org.json.JSONObject(jsonStr)
+                    var updated = false
+                    val editor = prefs.edit()
+                    for (key in json.keys()) {
+                        val value = json.optString(key)
+                        if (!value.isNullOrBlank()) {
+                            val oldValue = cachedDomains[key]
+                            if (oldValue != value) {
+                                cachedDomains[key] = value
+                                editor.putString("dynamic_domain_$key", value)
+                                updated = true
+                            }
+                        }
+                    }
+                    editor.apply()
+                    return updated
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+        return false
+    }
+}
+
 // Backwards compatible constructor, mark as deprecated later
 fun buildDefaultClient(context: Context): OkHttpClient {
     return buildDefaultClient(context, false)
@@ -283,6 +462,7 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
     safe { Security.insertProviderAt(Conscrypt.newProvider(), 1) }
     
     lateinit var client: OkHttpClient
+    val dynamicRedirectInterceptor = DynamicDomainRedirectInterceptor(context)
     val redirectInterceptor = MirrorRedirectInterceptor()
     val fallbackInterceptor = DnsFallbackInterceptor { client }
     val http11Interceptor = Http11ForcedInterceptor { client }
@@ -308,6 +488,7 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
                 maxSize = 50L * 1024L * 1024L // 50 MiB
             )
         )
+        .addInterceptor(dynamicRedirectInterceptor)
         .addInterceptor(embed69Interceptor)
         .addInterceptor(redirectInterceptor)
         .addInterceptor(http11Interceptor)

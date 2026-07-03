@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="4dp">
+
+    <!-- Incoming Message Layout -->
+    <LinearLayout
+        android:id="@+id/chat_msg_incoming_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="bottom"
+        android:layout_gravity="start"
+        android:maxWidth="280dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            android:layout_marginEnd="6dp"
+            android:layout_marginBottom="2dp">
+
+            <ImageView
+                android:id="@+id/chat_msg_incoming_avatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_outline_account_circle_24" />
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/comment_field_bg"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="8dp">
+
+            <!-- Reply Quote Layout -->
+            <LinearLayout
+                android:id="@+id/chat_msg_incoming_reply_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="?attr/primaryGrayBackground"
+                android:padding="6dp"
+                android:layout_marginBottom="4dp"
+                android:visibility="gone">
+                <TextView
+                    android:id="@+id/chat_msg_incoming_reply_user"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/textColor"
+                    tools:text="Replying to @user" />
+                <TextView
+                    android:id="@+id/chat_msg_incoming_reply_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="10sp"
+                    android:textColor="?attr/grayTextColor"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    tools:text="Original message snippet..." />
+            </LinearLayout>
+
+            <!-- Shared Post Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/chat_msg_incoming_post_card"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="4dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="?attr/primaryGrayBackground">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:padding="6dp">
+                        <TextView
+                            android:id="@+id/chat_msg_incoming_post_username"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textStyle="bold"
+                            android:textSize="11sp"
+                            android:textColor="?attr/textColor"
+                            tools:text="Shared post" />
+                    </LinearLayout>
+                    
+                    <ImageView
+                        android:id="@+id/chat_msg_incoming_post_image"
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/default_cover" />
+                        
+                    <TextView
+                        android:id="@+id/chat_msg_incoming_post_caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="6dp"
+                        android:textSize="10sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:textColor="?attr/textColor"
+                        tools:text="Check out this post!" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/chat_msg_incoming_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/textColor"
+                android:textSize="14sp"
+                tools:text="Hey! What's up?" />
+
+            <TextView
+                android:id="@+id/chat_msg_incoming_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/grayTextColor"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:layout_gravity="end"
+                tools:text="10:45 AM" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Outgoing Message Layout -->
+    <LinearLayout
+        android:id="@+id/chat_msg_outgoing_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="end"
+        android:maxWidth="280dp"
+        android:background="@drawable/comment_field_bg"
+        android:backgroundTint="?attr/colorPrimary"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp">
+
+        <!-- Reply Quote Layout -->
+        <LinearLayout
+            android:id="@+id/chat_msg_outgoing_reply_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="?attr/primaryBlackBackground"
+            android:padding="6dp"
+            android:layout_marginBottom="4dp"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/chat_msg_outgoing_reply_user"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnPrimary"
+                tools:text="Replying to @user" />
+            <TextView
+                android:id="@+id/chat_msg_outgoing_reply_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="10sp"
+                android:textColor="?attr/colorOnPrimary"
+                android:alpha="0.8"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Original message snippet..." />
+        </LinearLayout>
+
+        <!-- Shared Post Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/chat_msg_outgoing_post_card"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            android:layout_marginBottom="4dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="?attr/primaryGrayBackground">
+            
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="6dp">
+                    <TextView
+                        android:id="@+id/chat_msg_outgoing_post_username"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"
+                        android:textSize="11sp"
+                        android:textColor="?attr/textColor"
+                        tools:text="Shared post" />
+                </LinearLayout>
+                
+                <ImageView
+                    android:id="@+id/chat_msg_outgoing_post_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/default_cover" />
+                    
+                <TextView
+                    android:id="@+id/chat_msg_outgoing_post_caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="6dp"
+                    android:textSize="10sp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:textColor="?attr/textColor"
+                    tools:text="Check out this post!" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/chat_msg_outgoing_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnPrimary"
+            android:textSize="14sp"
+            tools:text="Nothing much, just studying." />
+
+        <TextView
+            android:id="@+id/chat_msg_outgoing_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnPrimary"
+            android:alpha="0.7"
+            android:textSize="10sp"
+            android:layout_marginTop="2dp"
+            android:layout_gravity="end"
+            tools:text="10:46 AM" />
+    </LinearLayout>
+</LinearLayout>

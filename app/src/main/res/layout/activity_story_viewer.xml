@@ -12,7 +12,27 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scaleType="fitCenter"
-        android:contentDescription="Story Media" />
+        android:contentDescription="Story Media"
+        android:visibility="visible" />
+
+    <!-- Full-screen Story Video -->
+    <VideoView
+        android:id="@+id/story_viewer_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- Loading Spinner -->
+    <ProgressBar
+        android:id="@+id/story_viewer_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="visible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <!-- Top Overlay Controls -->
     <LinearLayout
@@ -81,8 +101,148 @@
                 android:padding="4dp"
                 android:clickable="true"
                 android:focusable="true"
-                android:background="?attr/selectableItemBackgroundBorderless"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
                 android:contentDescription="Close" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom Overlay (Likes, Comments, Delete, Caption) -->
+    <LinearLayout
+        android:id="@+id/story_viewer_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#80000000"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Story Caption -->
+        <TextView
+            android:id="@+id/story_viewer_caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/whiteText"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            tools:text="This is a story caption..."
+            tools:visibility="visible" />
+
+        <!-- Actions Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Like Action -->
+            <LinearLayout
+                android:id="@+id/story_viewer_btn_like"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="8dp"
+                android:layout_marginEnd="16dp">
+
+                <ImageView
+                    android:id="@+id/story_viewer_ic_like"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_baseline_favorite_border_24"
+                    app:tint="@color/whiteText" />
+
+                <TextView
+                    android:id="@+id/story_viewer_txt_likes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/whiteText"
+                    android:textSize="14sp"
+                    android:layout_marginStart="6dp"
+                    android:text="0" />
+            </LinearLayout>
+
+            <!-- Comment Action -->
+            <LinearLayout
+                android:id="@+id/story_viewer_btn_comment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackground"
+                android:padding="8dp"
+                android:layout_marginEnd="16dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/baseline_description_24"
+                    app:tint="@color/whiteText" />
+
+                <TextView
+                    android:id="@+id/story_viewer_txt_comments"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/whiteText"
+                    android:textSize="14sp"
+                    android:layout_marginStart="6dp"
+                    android:text="0" />
+            </LinearLayout>
+
+            <!-- Views Action -->
+            <LinearLayout
+                android:id="@+id/story_viewer_btn_views"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="16dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_baseline_remove_red_eye_24"
+                    app:tint="@color/whiteText" />
+
+                <TextView
+                    android:id="@+id/story_viewer_txt_views"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/whiteText"
+                    android:textSize="14sp"
+                    android:layout_marginStart="6dp"
+                    android:text="0" />
+            </LinearLayout>
+
+            <!-- Space -->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <!-- Delete Action (Owner only) -->
+            <ImageView
+                android:id="@+id/story_viewer_btn_delete"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_baseline_delete_outline_24"
+                app:tint="#FF5252"
+                android:padding="6dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:contentDescription="Delete story" />
 
         </LinearLayout>
     </LinearLayout>
