@@ -55,6 +55,7 @@ class ChatActivity : AppCompatActivity() {
     private var activeReplyMessageId: String? = null
     private var activeReplyText: String? = null
     private var activeReplyUsername: String? = null
+    private var highlightedMessageId: String? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         loadThemes(this)
@@ -149,6 +150,26 @@ class ChatActivity : AppCompatActivity() {
         binding.chatReplyPreviewBar.visibility = View.GONE
     }
 
+    private fun jumpToMessage(replyToId: String) {
+        val pos = messagesList.indexOfFirst { it.messageId == replyToId }
+        if (pos != -1) {
+            binding.chatMessagesRecycler.scrollToPosition(pos)
+            highlightedMessageId = replyToId
+            chatAdapter.notifyDataSetChanged()
+
+            val targetId = replyToId
+            val resetRunnable = Runnable {
+                if (highlightedMessageId == targetId) {
+                    highlightedMessageId = null
+                    chatAdapter.notifyDataSetChanged()
+                }
+            }
+            handler.postDelayed(resetRunnable, 1500)
+        } else {
+            Toast.makeText(this, "Original message not found", Toast.LENGTH_SHORT).show()
+        }
+    }
+
     private fun setActiveReply(item: MessageItem) {
         activeReplyMessageId = item.messageId
         activeReplyText = if (item.encryptedText.startsWith("[SharedPost]")) "Shared post" else item.encryptedText
@@ -212,7 +233,8 @@ class ChatActivity : AppCompatActivity() {
                     } else {
                         val mySentCount = messagesList.count { it.senderUsername == myUsername }
                         val contactSentCount = messagesList.count { it.senderUsername == contactUsername }
-                        if (mySentCount > 0 && contactSentCount == 0) {
+                        val isOfficialSender = myUsername.equals("korean_insta_officials", ignoreCase = true) || myUsername.equals("korean_insta_official", ignoreCase = true)
+                        if (mySentCount > 0 && contactSentCount == 0 && !isOfficialSender) {
                             binding.chatInputText.isEnabled = false
                             binding.chatInputText.hint = "Waiting for response..."
                             binding.chatBtnSend.isEnabled = false
@@ -402,8 +424,24 @@ class ChatActivity : AppCompatActivity() {
                     b.chatMsgOutgoingReplyLayout.visibility = View.VISIBLE
                     b.chatMsgOutgoingReplyUser.text = "Replying to @${item.replyToUsername}"
                     b.chatMsgOutgoingReplyText.text = item.replyToText
+                    b.chatMsgOutgoingReplyLayout.setOnClickListener {
+                        jumpToMessage(item.replyToMessageId)
+                    }
                 } else {
                     b.chatMsgOutgoingReplyLayout.visibility = View.GONE
+                }
+
+                // Highlight/Flash background logic
+                if (item.messageId == highlightedMessageId) {
+                    b.chatMsgOutgoingLayout.setBackgroundResource(R.drawable.comment_field_bg)
+                    b.chatMsgOutgoingLayout.backgroundTintList = android.content.res.ColorStateList.valueOf(
+                        android.graphics.Color.parseColor("#4DE50914") // Translucent brand red highlight
+                    )
+                } else {
+                    b.chatMsgOutgoingLayout.setBackgroundResource(R.drawable.comment_field_bg)
+                    val typedValue = android.util.TypedValue()
+                    holder.itemView.context.theme.resolveAttribute(R.attr.colorPrimary, typedValue, true)
+                    b.chatMsgOutgoingLayout.backgroundTintList = android.content.res.ColorStateList.valueOf(typedValue.data)
                 }
 
                 // Shared post vs text message
@@ -467,8 +505,22 @@ class ChatActivity : AppCompatActivity() {
                     b.chatMsgIncomingReplyLayout.visibility = View.VISIBLE
                     b.chatMsgIncomingReplyUser.text = "Replying to @${item.replyToUsername}"
                     b.chatMsgIncomingReplyText.text = item.replyToText
+                    b.chatMsgIncomingReplyLayout.setOnClickListener {
+                        jumpToMessage(item.replyToMessageId)
+                    }
                 } else {
                     b.chatMsgIncomingReplyLayout.visibility = View.GONE
+                }
+
+                // Highlight/Flash background logic
+                if (item.messageId == highlightedMessageId) {
+                    b.chatMsgIncomingBubble.setBackgroundResource(R.drawable.comment_field_bg)
+                    b.chatMsgIncomingBubble.backgroundTintList = android.content.res.ColorStateList.valueOf(
+                        android.graphics.Color.parseColor("#4DE50914") // Translucent brand red highlight
+                    )
+                } else {
+                    b.chatMsgIncomingBubble.setBackgroundResource(R.drawable.comment_field_bg)
+                    b.chatMsgIncomingBubble.backgroundTintList = null // Reset to default background
                 }
 
                 // Shared post vs text message
