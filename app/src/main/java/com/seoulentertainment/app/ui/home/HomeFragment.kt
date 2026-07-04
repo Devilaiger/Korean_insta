@@ -683,7 +683,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                     val sp = PreferenceManager.getDefaultSharedPreferences(ctx)
                     val askedBattery = sp.getBoolean("asked_battery_optimization", false)
                     if (!askedBattery) {
-                        AlertDialog.Builder(ctx)
+                        AlertDialog.Builder(ctx, R.style.AlertDialogCustom)
                             .setTitle("Background Sync Exemption")
                             .setMessage("To allow background content preloading and prevent startup delays, we recommend exempting the app from battery optimizations. Would you like to enable it?")
                             .setPositiveButton("Enable") { _, _ ->
@@ -712,7 +712,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                     val sp = PreferenceManager.getDefaultSharedPreferences(act)
                     val askedStorage = sp.getBoolean("asked_storage_permission_home", false)
                     if (!askedStorage) {
-                        AlertDialog.Builder(act)
+                        AlertDialog.Builder(act, R.style.AlertDialogCustom)
                             .setTitle("Storage Permission Required")
                             .setMessage("This app requires storage permissions to download films and cache offline content reliably. Would you like to grant it?")
                             .setPositiveButton("Grant") { _, _ ->
@@ -731,7 +731,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(
                     val sp = PreferenceManager.getDefaultSharedPreferences(act)
                     val askedStorage = sp.getBoolean("asked_storage_permission_home", false)
                     if (!askedStorage) {
-                        AlertDialog.Builder(act)
+                        AlertDialog.Builder(act, R.style.AlertDialogCustom)
                             .setTitle("Media Permission Required")
                             .setMessage("This app requires permission to access media storage to play offline downloads. Would you like to grant it?")
                             .setPositiveButton("Grant") { _, _ ->

@@ -226,7 +226,7 @@ class MediaEditorActivity : AppCompatActivity() {
             "Custom Audio (Choose from Device)"
         )
 
-        AlertDialog.Builder(this)
+        AlertDialog.Builder(this, com.seoulentertainment.app.R.style.AlertDialogCustom)
             .setTitle("Select Background Music")
             .setItems(options) { dialog, which ->
                 when (which) {

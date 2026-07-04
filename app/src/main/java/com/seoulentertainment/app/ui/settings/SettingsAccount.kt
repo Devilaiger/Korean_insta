@@ -156,7 +156,7 @@ class SettingsAccount : BasePreferenceFragmentCompat(), BiometricCallback {
                 DeviceAuthBinding.inflate(activity.layoutInflater, null, false)
 
             val builder =
-                AlertDialog.Builder(activity)
+                AlertDialog.Builder(activity, com.seoulentertainment.app.R.style.AlertDialogCustom)
                     .setView(binding.root)
 
             builder.apply {

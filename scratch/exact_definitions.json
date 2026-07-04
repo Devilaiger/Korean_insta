@@ -1,0 +1,386 @@
+[
+  {
+    "file": "AnimeDekhoProvider\\src\\main\\kotlin\\com\\Phisher98\\Extractor.kt",
+    "line": 200,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.cloud\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "Animedubhindi\\src\\main\\kotlin\\com\\animedubhindi\\Extractor.kt",
+    "line": 22,
+    "type": "mainUrl",
+    "content": "override val mainUrl = \"https://hubcloud.foo\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "BanglaPlex\\src\\main\\kotlin\\com\\BanglaPlex\\BanglaPlexProvider.kt",
+    "line": 40,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"banglaplex\")",
+    "target": "banglaplex",
+    "new_url": "https://banglaplex.lat"
+  },
+  {
+    "file": "Bollyflix\\src\\main\\kotlin\\com\\megix\\BollyflixProvider.kt",
+    "line": 19,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://bollyflix.frl\"",
+    "target": "bollyflix",
+    "new_url": "https://new.bollyflix.med"
+  },
+  {
+    "file": "Cinefreak\\src\\main\\kotlin\\com\\cinefreak\\Extractors.kt",
+    "line": 22,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://hubcloud.one\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "CineStream\\src\\main\\kotlin\\com\\megix\\Extractors.kt",
+    "line": 640,
+    "type": "mainUrl",
+    "content": "override val mainUrl: String = \"https://hubcloud.*\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "DudeFilms\\src\\main\\kotlin\\com\\dudefilms\\Extractors.kt",
+    "line": 88,
+    "type": "mainUrl",
+    "content": "override val mainUrl = \"https://hubcloud.foo\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "Fibwatch\\src\\main\\kotlin\\com\\Fibwatch\\FibwatchPlugin.kt",
+    "line": 35,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"fibwatch\")",
+    "target": "fibwatch",
+    "new_url": "https://fibwatch.art"
+  },
+  {
+    "file": "Fibwatch\\src\\main\\kotlin\\com\\Fibwatch\\FibwatchPlugin.kt",
+    "line": 37,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"fibtoon\")",
+    "target": "fibtoon",
+    "new_url": "https://fibtoon.top"
+  },
+  {
+    "file": "Fibwatch\\src\\main\\kotlin\\com\\Fibwatch\\FibwatchPlugin.kt",
+    "line": 39,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"fibdrama\")",
+    "target": "fibdrama",
+    "new_url": "https://fibdrama.top"
+  },
+  {
+    "file": "Flixlatam\\src\\main\\kotlin\\com\\byayzen\\Extractors.kt",
+    "line": 310,
+    "type": "mainUrl",
+    "content": "override val mainUrl = \"https://multimovies.cloud\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "FourKHDHub\\src\\main\\kotlin\\com\\fourKHDHub\\FourKHDHubProvider.kt",
+    "line": 39,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"4khdhub\")",
+    "target": "4khdhub",
+    "new_url": "https://4khdhub.one"
+  },
+  {
+    "file": "FourKHDHub\\src\\main\\kotlin\\com\\fourKHDHub\\FourKHDHubProvider.kt",
+    "line": 41,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"hubcloud\")",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "HDhub4u\\src\\main\\kotlin\\com\\hdhub4u\\HDhub4uPlugin.kt",
+    "line": 44,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"hubcloud\")",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "HDhub4u\\src\\main\\kotlin\\com\\hdhub4u\\HDhub4uPlugin.kt",
+    "line": 46,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"HDHUB4u\")",
+    "target": "HDHUB4u",
+    "new_url": "https://new2.hdhub4u.cl"
+  },
+  {
+    "file": "Hindmoviez\\src\\main\\kotlin\\com\\hindmoviez\\hindmoviezPlugin.kt",
+    "line": 34,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"hindmoviez\")",
+    "target": "hindmoviez",
+    "new_url": "https://hindmovie.icu"
+  },
+  {
+    "file": "MLSBDProvider\\src\\main\\kotlin\\com\\cncverse\\Extractors.kt",
+    "line": 105,
+    "type": "mainUrl",
+    "content": "override val mainUrl = \"https://hubcloud.foo\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "Movierulzhd\\src\\main\\kotlin\\com\\phisher98\\MovierulzhdPlugin.kt",
+    "line": 46,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"movierulzhd\")",
+    "target": "movierulzhd",
+    "new_url": "https://123moviesfree9.cv"
+  },
+  {
+    "file": "Movierulzhd\\src\\main\\kotlin\\com\\phisher98\\MovierulzhdPlugin.kt",
+    "line": 48,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"hdmovie2\")",
+    "target": "hdmovie2",
+    "new_url": "https://hdmo2.com"
+  },
+  {
+    "file": "Movies4u\\src\\main\\kotlin\\com\\movies4u\\Extractor.kt",
+    "line": 105,
+    "type": "mainUrl",
+    "content": "override val mainUrl = \"https://hubcloud.foo\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "Movies4u\\src\\main\\kotlin\\com\\movies4u\\Movies4uProvider.kt",
+    "line": 38,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"movies4u\")",
+    "target": "movies4u",
+    "new_url": "https://new3.movies4u.finance"
+  },
+  {
+    "file": "MoviesDrive\\src\\main\\kotlin\\com\\megix\\Extractors.kt",
+    "line": 69,
+    "type": "mainUrl",
+    "content": "override val mainUrl: String = \"https://hubcloud.*\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "MoviesDrive\\src\\main\\kotlin\\com\\megix\\MoviesDriveProvider.kt",
+    "line": 18,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://moviesdrive.forum\"",
+    "target": "moviesdrive",
+    "new_url": "https://new4.moviesdrives.my"
+  },
+  {
+    "file": "Moviesmod\\src\\main\\kotlin\\com\\megix\\MoviesmodProvider.kt",
+    "line": 21,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://moviesmod.army\"",
+    "target": "moviesmod",
+    "new_url": "https://moviesmod.army"
+  },
+  {
+    "file": "Moviesmod\\src\\main\\kotlin\\com\\megix\\TopMoviesProvider.kt",
+    "line": 11,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://topmovies.pet\"",
+    "target": "topMovies",
+    "new_url": "https://moviesleech.bar"
+  },
+  {
+    "file": "MultiMoviesProvider\\src\\main\\kotlin\\com\\phisher98\\Extractor.kt",
+    "line": 49,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.cloud\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "MultiMoviesProvider\\src\\main\\kotlin\\com\\phisher98\\Extractor.kt",
+    "line": 246,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.streamcasthub.store\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "MultiMoviesProvider\\src\\main\\kotlin\\com\\phisher98\\MultiMoviesProviderPlugin.kt",
+    "line": 59,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"MultiMovies\")",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "Pinoymoviepedia\\src\\main\\kotlin\\com\\Pinoymoviepedia\\Pinoymoviepedia.kt",
+    "line": 16,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://ww105.pencurimoviesubmalay.guru\"",
+    "target": "pencurimoviesubmalay",
+    "new_url": "https://ww105.pencurimoviesubmalay.guru"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\Extractors.kt",
+    "line": 723,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.cloud\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\Extractors.kt",
+    "line": 728,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.website\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\Extractors.kt",
+    "line": 989,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://hubcloud.one\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\StreamPlayParser.kt",
+    "line": 449,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"HDHUB4u\")",
+    "target": "HDHUB4u",
+    "new_url": "https://new2.hdhub4u.cl"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\StreamPlayParser.kt",
+    "line": 451,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"4khdhub\")",
+    "target": "4khdhub",
+    "new_url": "https://4khdhub.one"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\StreamPlayParser.kt",
+    "line": 453,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"MultiMovies\")",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "StreamPlay\\src\\main\\kotlin\\com\\Phisher98\\StreamPlayParser.kt",
+    "line": 456,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"UHDMovies\")",
+    "target": "UHDMovies",
+    "new_url": "https://uhdmovies.food"
+  },
+  {
+    "file": "Tamilblasters\\src\\main\\kotlin\\tamilblasters\\TamilblastersPlugin.kt",
+    "line": 36,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"tamilblasters\")",
+    "target": "tamilblasters",
+    "new_url": "https://www.1tamilblasters.pro"
+  },
+  {
+    "file": "ToonHub\\src\\main\\kotlin\\com\\toonhub4u\\Extractor.kt",
+    "line": 35,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimovies.cloud\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "ToonHub\\src\\main\\kotlin\\com\\toonhub4u\\Extractor.kt",
+    "line": 59,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://multimoviesshg.com\"",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "Toonstream\\src\\main\\kotlin\\com\\Toonstream\\ToonstreamProvider.kt",
+    "line": 47,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"toonstream\")",
+    "target": "toonstream",
+    "new_url": "https://toonstream.vip"
+  },
+  {
+    "file": "UHDmoviesProvider\\src\\main\\kotlin\\com\\phisher98\\UHDmoviesProviderPlugin.kt",
+    "line": 38,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"UHDMovies\")",
+    "target": "UHDMovies",
+    "new_url": "https://uhdmovies.food"
+  },
+  {
+    "file": "Ultima\\src\\main\\kotlin\\com\\phisher98\\Utils\\UltimaUtils.kt",
+    "line": 167,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"HDHUB4u\")",
+    "target": "HDHUB4u",
+    "new_url": "https://new2.hdhub4u.cl"
+  },
+  {
+    "file": "Ultima\\src\\main\\kotlin\\com\\phisher98\\Utils\\UltimaUtils.kt",
+    "line": 169,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"4khdhub\")",
+    "target": "4khdhub",
+    "new_url": "https://4khdhub.one"
+  },
+  {
+    "file": "Ultima\\src\\main\\kotlin\\com\\phisher98\\Utils\\UltimaUtils.kt",
+    "line": 171,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"MultiMovies\")",
+    "target": "MultiMovies",
+    "new_url": "https://multimovies.makeup"
+  },
+  {
+    "file": "Ultima\\src\\main\\kotlin\\com\\phisher98\\Utils\\UltimaUtils.kt",
+    "line": 174,
+    "type": "JsonProperty",
+    "content": "@param:JsonProperty(\"UHDMovies\")",
+    "target": "UHDMovies",
+    "new_url": "https://uhdmovies.food"
+  },
+  {
+    "file": "VegaMovies\\src\\main\\kotlin\\com\\megix\\RogmoviesProvider.kt",
+    "line": 9,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://rogmovies.vip\"",
+    "target": "rogmovies",
+    "new_url": "https://rogmovies.cv"
+  },
+  {
+    "file": "VegaMovies\\src\\main\\kotlin\\com\\megix\\VegaMoviesProvider.kt",
+    "line": 16,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://vegamovies.vodka\"",
+    "target": "vegamovies",
+    "new_url": "https://vegamovies.navy"
+  },
+  {
+    "file": "Zinkmovies\\src\\main\\kotlin\\com\\zinkmovies\\Extractors.kt",
+    "line": 22,
+    "type": "mainUrl",
+    "content": "override var mainUrl = \"https://hubcloud.one\"",
+    "target": "hubcloud",
+    "new_url": "https://hubcloud.foo"
+  }
+]

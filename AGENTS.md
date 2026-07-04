@@ -32,3 +32,40 @@ for an ideal case like when domain.json is present and it also contains with the
 
 alll these domain.json idea is second layer to fix extensions dynamically first is pluginmanager or i can plugins-auto updates that happens when app opens and fetching link happens after update make sure that and it will be vaild to all extension like swaping main url to work 
 
+
+To rebuild any extension in the future without breaking its signature:
+
+### 1. Why you didn't see `build_stub_jar.py` run again for `MPlayer`
+`build_stub_jar.py` generates the `cloudstream.jar` file inside your Gradle cache. Once we ran the updated script at `18:12:57` and verified that the stub had the correct concrete signatures, it remained in the cache. 
+When you compiled `MPlayer` afterwards, it automatically compiled against that corrected stub.
+
+---
+
+### 2. How to Rebuild any Extension Safely
+
+Follow these steps when you want to make changes or rebuild:
+
+#### Step 1: Run the Stub Jar Builder (If Host App Changed)
+If you have made changes to the main application's codebase (specifically classes like `Episode` or `MainAPI` in package `com.seoulentertainment.app`), you should regenerate the stubs first:
+```bash
+python build_stub_jar.py
+```
+*Thanks to our new automated verification checks, if anything is wrong or mismatched, this script will immediately throw an error and delete the stub, preventing you from compile-linking any broken extensions.*
+
+#### Step 2: Compile with the `--no-daemon` and `clean` Flags
+To compile the extension, run:
+```bash
+gradlew.bat --no-daemon :[ExtensionName]:clean :[ExtensionName]:make
+```
+* **Why `clean`:** Forces Gradle to discard any previously compiled classes.
+* **Why `--no-daemon`:** Prevents Gradle from caching the old stub class declarations in its background process memory, ensuring the compiler reads the newly generated `cloudstream.jar`.
+
+**Examples:**
+* To rebuild `MovieBox`:
+  ```bash
+  gradlew.bat --no-daemon :MovieBoxProvider:clean :MovieBoxProvider:make
+  ```
+* To rebuild all extensions in one go:
+  ```bash
+  gradlew.bat --no-daemon clean make
+  ```

@@ -255,7 +255,7 @@ class StoryViewerActivity : AppCompatActivity() {
             handler.removeCallbacks(timerRunnable)
         }
 
-        AlertDialog.Builder(this)
+        AlertDialog.Builder(this, com.seoulentertainment.app.R.style.AlertDialogCustom)
             .setTitle("Delete Story")
             .setMessage("Are you sure you want to delete this story?")
             .setPositiveButton("Delete") { _, _ ->
@@ -422,7 +422,7 @@ class StoryViewerActivity : AppCompatActivity() {
     }
 
     private fun showCommentDeleteConfirmDialog(comment: InstaCommentItem, position: Int, adapter: StoryCommentsAdapter) {
-        AlertDialog.Builder(this)
+        AlertDialog.Builder(this, com.seoulentertainment.app.R.style.AlertDialogCustom)
             .setTitle("Delete Comment")
             .setMessage("Are you sure you want to delete this comment?")
             .setPositiveButton("Delete") { _, _ ->

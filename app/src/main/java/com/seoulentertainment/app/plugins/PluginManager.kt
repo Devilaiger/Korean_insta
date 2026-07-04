@@ -323,18 +323,19 @@ object PluginManager {
         // Iterates over all offline plugins, compares to remote repo and returns the plugins which are outdated
         val savedPlugins = activity.getKey<Array<PluginData>>(PLUGINS_KEY) ?: emptyArray()
         val excludedPlugins = setOf(
-            "CastleTvProvider", "CastleTv",
-            "MovieBoxProviderIN", "MovieBoxProviderIn", "MovieBoxIN", "MovieBoxIn",
-            "MovieBoxProvider", "MovieBox",
-            "TorraStream", "TorraStreamProvider",
-            "MPlayerProvider", "MPlayer",
-            "SomeTV", "SomeTVProvider",
-            "DramaFiles", "DramaFilesProvider"
+            "castletv", "castletvprovider", "casteltv", "casteltvprovider",
+            "movieboxproviderin", "movieboxprovider", "movieboxin", "moviebox",
+            "torrastream", "torrastreamprovider",
+            "mplayer", "mplayerprovider",
+            "sometv", "sometvprovider",
+            "dramafiles", "dramafilesprovider",
+            "pmsm", "pmsmprovider", "psms", "psmsprovider"
         )
         val outdatedPlugins = savedPlugins.filter {
-            val name = it.internalName
-            !excludedPlugins.contains(name) && 
-            !excludedPlugins.contains(name.replace("Provider", "", ignoreCase = true))
+            val nameLower = it.internalName.lowercase()
+            val nameWithoutProviderLower = nameLower.replace("provider", "")
+            !excludedPlugins.contains(nameLower) && 
+            !excludedPlugins.contains(nameWithoutProviderLower)
         }.map { savedData ->
             onlinePlugins
                 .filter { onlineData -> savedData.internalName == onlineData.second.internalName }

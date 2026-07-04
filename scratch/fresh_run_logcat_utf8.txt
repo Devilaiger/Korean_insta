@@ -1,0 +1,695 @@
+﻿--------- beginning of main
+07-02 19:23:26.955 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+--------- beginning of system
+07-02 19:23:27.023   777  1025 W ActivityTaskManager: callingPackage for (uid=2000, pid=17574) has no WPC
+07-02 19:23:27.024   777  1025 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@146703561 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 task null, skipping
+07-02 19:23:27.024   777  1025 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@146703561 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561
+07-02 19:23:27.027   777  1025 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@855f1e76 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+07-02 19:23:27.030   777  1025 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity display-area-from-current-params=null display-area-for-record=DefaultTaskDisplayArea@146703561 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 task null, skipping
+07-02 19:23:27.031   777  1025 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity t-1} display-area-from-current-params=null display-area-for-record=DefaultTaskDisplayArea@146703561 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561
+07-02 19:23:27.031   777  1025 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{cfa8993 #98 type=standard A=10231:com.seoulentertainment.app.prerelease.debug} activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 not entering desktop mode, skipping
+07-02 19:23:27.031   777  1025 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{cfa8993 #98 type=standard A=10231:com.seoulentertainment.app.prerelease.debug} activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@146703561 skip-bounds-fullscreen
+07-02 19:23:27.031   777  1025 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{cfa8993 #98 type=standard A=10231:com.seoulentertainment.app.prerelease.debug} activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 not entering desktop mode, skipping
+07-02 19:23:27.031   777  1025 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{cfa8993 #98 type=standard A=10231:com.seoulentertainment.app.prerelease.debug} activity=ActivityRecord{140170854 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@146703561 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@146703561 skip-bounds-fullscreen
+07-02 19:23:27.036   601   750 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+07-02 19:23:27.038   777  1025 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.ui.account.AccountSelectActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=3
+07-02 19:23:27.042  1044  1133 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity}, wasVisible=true, displayId=0, pipDisplayLayoutState#displayId=0
+07-02 19:23:27.045  1044 27008 D KeyguardService: setOccluded(false)
+07-02 19:23:27.048  1044 27008 D KeyguardViewMediator: setOccluded(false)
+07-02 19:23:27.049  1044  1044 D KeyguardViewMediator: handleSetOccluded(false)
+07-02 19:23:27.049  1044  1044 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/mal/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/mal/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/mal/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=auth_ids/mal/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/kitsu/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/kitsu/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/kitsu/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=auth_ids/kitsu/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/anilist/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/anilist/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.385 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/anilist/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=auth_ids/anilist/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/simkl/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/simkl/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/simkl/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=auth_ids/simkl/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/local/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/local/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/local/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: getKey: path=auth_ids/local/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.386 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/opensubtitles/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/opensubtitles/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/opensubtitles/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=auth_ids/opensubtitles/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/addic7ed/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/addic7ed/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/addic7ed/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: getKey: path=auth_ids/addic7ed/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.387 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/subdl/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/subdl/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/subdl/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=auth_ids/subdl/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/anime-skip/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=auth_tokens/anime-skip/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.388 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.389 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.389 17522 17522 D DataStoreDebug: Application.getKeyClass: path=auth_ids/anime-skip/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.389 17522 17522 D DataStoreDebug: getKey: path=auth_ids/anime-skip/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:27.389 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.394 17522 17522 V Configuration: Updating configuration, locales updated from [en_US] to [en]
+07-02 19:23:27.477 17522 17522 D FirebaseAuth: Notifying id token listeners about user ( NTD1Mao2b9ZEDDG6tejBASrhzDo1 ).
+07-02 19:23:27.530   777  1025 W DisplayManagerService: Permission Denial: getWifiDisplayStatus() from pid=17522, uid=10231 requires android.permission.ACCESS_FINE_LOCATION
+07-02 19:23:27.535 17522 17522 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+07-02 19:23:27.536 17522 17522 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+07-02 19:23:27.537   777  2011 W DisplayManagerService: Permission Denial: getWifiDisplayStatus() from pid=17522, uid=10231 requires android.permission.ACCESS_FINE_LOCATION
+07-02 19:23:27.545 17522 17522 I AxMediaRouter: Found default route: MediaRouter.RouteInfo{ uniqueId=DEFAULT_ROUTE, name=Phone, description=null, iconUri=null, enabled=true, isSystemRoute=true, connectionState=0, canDisconnect=false, playbackType=0, playbackStream=3, deviceType=0, volumeHandling=1, volume=15, volumeMax=15, presentationDisplayId=-1, extras=null, settingsIntent=null, providerPackageName=android }
+07-02 19:23:27.545 17522 17522 I AxMediaRouter: Unselecting the current route because it is no longer selectable: null
+07-02 19:23:27.559 17522 17522 I DynamiteModule: Considering local module com.google.android.gms.cast.framework.dynamite:0 and remote module com.google.android.gms.cast.framework.dynamite:262334000
+07-02 19:23:27.559 17522 17522 I DynamiteModule: Selected remote version of com.google.android.gms.cast.framework.dynamite, version >= 262334000
+07-02 19:23:27.559 17522 17522 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+07-02 19:23:27.562 17522 17522 W rerelease.debug: ClassLoaderContext classpath element checksum mismatch. expected=3231323527, found=3764998818 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk*3764998818]{PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]})
+07-02 19:23:27.586 17522 17522 I CastDynamiteModuleImpl: sk created by ClassLoader dalvik.system.DelegateLastClassLoader[DexPathList[[zip file "/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk"],nativeLibraryDirectories=[/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk!/lib/x86_64, /data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]].
+07-02 19:23:27.606   777   948 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+07-02 19:23:27.608 17522 17522 D DataStoreDebug: getKeyInline: path=VERSION_NAME, type=class java.lang.String, json="0.1(testers)-PRE"
+07-02 19:23:27.689 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.703 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.714 17522 17522 I HWUI    : Using FreeType backend (prop=Auto)
+07-02 19:23:27.738 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.748 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.748 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.749 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.753 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.753 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.754 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.758 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.758 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.759 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.761 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.762 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.762 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.768 17522 17522 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:27.775 17522 17522 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account, type=[Lcom.seoulentertainment.app.utils.DataStoreHelper$Account;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:27.775 17522 17522 D DataStoreDebug: getKey: path=data_store_helper/account, valueType=class [Lcom.seoulentertainment.app.utils.DataStoreHelper$Account;, json=null
+07-02 19:23:27.775 17522 17522 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:27.779   777  2011 W PackageConfigPersister: App-specific configuration not found for packageName: com.seoulentertainment.app.prerelease.debug and userId: 0
+07-02 19:23:27.780 17522 17522 D DataStoreDebug: getKeyInline: path=jsdelivr_proxy_key, type=class java.lang.Boolean, json=false
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: Failed to execute the transaction: tId:1546323673 ClientTransaction{
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673   transactionItems=[
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673     LaunchActivityItem{activityToken=android.os.BinderProxy@7944b2,intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 xflg=0x4 cmp=com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity },ident=35959114,info=ActivityInfo{cff5a7e com.seoulentertainment.app.MainActivity},curConfig={1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h952dp 480dpi nrml long compactNeeded port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 2856) mAppBounds=Rect(0, 0 - 1280, 2856) mMaxBounds=Rect(0, 0 - 1280, 2856) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.1658 fontWeightAdjustment=0},overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h952dp 480dpi nrml long compactNeeded port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 2856) mAppBounds=Rect(0, 0 - 1280, 2856) mMaxBounds=Rect(0, 0 - 1280, 2856) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0},deviceId=0,referrer=com.seoulentertainment.app.prerelease.debug,procState=2,state=null,persistentState=null,pendingResults=null,pendingNewIntents=null,sceneTransitionInfo=null,profilerInfo=null,assistToken=android.os.BinderProxy@79c5a83,shareableActivityToken=android.os.BinderProxy@578a400,activityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1280, 2856), taskFragmentBounds=Rect(0, 0 - 1280, 2856)},displayId=0}
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673     ResumeActivityItem{mActivityToken=android.os.BinderProxy@7944b2,procState=-1,isForward=true,shouldSendCompatFakeFocus=false}
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673     Target activity: com.seoulentertainment.app.MainActivity
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673   ]
+07-02 19:23:27.804 17522 17522 E TransactionExecutor: tId:1546323673 }
+07-02 19:23:27.804 17522 17522 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: FATAL EXCEPTION: main
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: Process: com.seoulentertainment.app.prerelease.debug, PID: 17522
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity}
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4496)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4699)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2961)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:132)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:333)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:263)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:367)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9287)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:566)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: Caused by: java.lang.IllegalStateException: You need to use a Theme.AppCompat theme (or descendant) with this activity.
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.createSubDecor(AppCompatDelegateImpl.java:902)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.ensureSubDecor(AppCompatDelegateImpl.java:865)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.setContentView(AppCompatDelegateImpl.java:748)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDialog.setContentView(AppCompatDialog.java:96)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AlertController.installContent(AlertController.java:232)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AlertDialog.onCreate(AlertDialog.java:278)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.Dialog.dispatchOnCreate(Dialog.java:436)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.Dialog.show(Dialog.java:325)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at androidx.appcompat.app.AlertDialog$Builder.show(AlertDialog.java:1008)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at com.seoulentertainment.app.MainActivity.onCreate(MainActivity.kt:1500)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9306)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9284)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1541)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4480)
+07-02 19:23:27.804 17522 17522 E AndroidRuntime: 	... 14 more
+07-02 19:23:27.809 17522 17522 I rerelease.debug: System.exit called, status: 1
+07-02 19:23:27.809 17522 17522 I AndroidRuntime: VM exiting with result code 1, cleanup skipped.
+07-02 19:23:27.828   777  1930 I ActivityManager: Process com.seoulentertainment.app.prerelease.debug (pid 17522) has died: fg  TOP 
+07-02 19:23:27.828   620   620 I adbd    : Remote process closed the socket (on MSG_PEEK)
+07-02 19:23:27.829   542   542 I Zygote  : Process 17522 exited cleanly (1)
+07-02 19:23:27.830   777   813 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10231/pid_17522
+07-02 19:23:27.833  1696  1696 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:27.839   777  1930 I ActivityManager: PendingStartActivityUids startActivity to updateOomAdj delay:1084ms, uid:10231
+07-02 19:23:27.840   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.840   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.840   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.841   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.841   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.841   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.841  1044  1133 V WindowManagerShell: Transition requested (#1619): android.os.BinderProxy@9e95bb8 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1619 }
+07-02 19:23:27.841  1044  1133 V ShellDesktopMode: DesktopTasksController: handleRequest request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1619 }
+07-02 19:23:27.841  1044  1133 V ShellDesktopMode: DesktopTasksController: skipping handleRequest reason=triggerTask is null
+07-02 19:23:27.845   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:27.849   777   804 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@855f1e76 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+07-02 19:23:27.853   601   750 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+07-02 19:23:27.860   542   542 D Zygote  : Forked child process 17586
+07-02 19:23:27.864   777   812 I ActivityManager: Start proc 17586:com.seoulentertainment.app.prerelease.debug/u0a231 for top-activity {com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity}
+07-02 19:23:27.872   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.874   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.877   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.878   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.880   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.880   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.880   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.880   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.882 17586 17586 I Zygote  : Process 17586 created for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:27.882 17586 17586 I rerelease.debug: Late-enabling -Xcheck:jni
+07-02 19:23:27.897 17586 17586 I rerelease.debug: Using CollectorTypeCMC GC.
+07-02 19:23:27.897 17586 17586 W rerelease.debug: Unexpected CPU variant for x86: x86_64.
+07-02 19:23:27.897 17586 17586 W rerelease.debug: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+07-02 19:23:27.903   620   650 I adbd    : jdwp connection from 17586
+07-02 19:23:27.915 17586 17586 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+07-02 19:23:27.930   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:27.938   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.939   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.943   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.943   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.943   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.954 17586 17586 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+07-02 19:23:27.954 17586 17586 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+07-02 19:23:27.966   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.966   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.966   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.966   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:27.966   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:28.105 17598 17598 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+07-02 19:23:28.197  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+07-02 19:23:28.199  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.202  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+07-02 19:23:28.204  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.206  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.208  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.210  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.212  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.213  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.215  2700  2711 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+07-02 19:23:28.217  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+07-02 19:23:28.219  2700  2711 W artd    : Could not get dex checksums for location /data/app/~~OVyimGy4G6VoXQIefuHXJw==/com.seoulentertainment.app.prerelease.debug-g-o8eSEM2kh6cI3NgDllgw==/base.apk, fd=-1
+07-02 19:23:28.222  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-MlkitBarcodeUi.optional_262334100800.apk has no usable artifacts
+07-02 19:23:28.223  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+07-02 19:23:28.224  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-Appsearch.optional_262334100800.apk has no usable artifacts
+07-02 19:23:28.225  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitOcrCommon.optional_262334100800.apk has no usable artifacts
+07-02 19:23:28.226  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+07-02 19:23:28.226  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+07-02 19:23:28.227  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+07-02 19:23:28.228  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+07-02 19:23:28.228  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-TfliteDynamiteDynamite.integ_260580502100800.apk has no usable artifacts
+07-02 19:23:28.230  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+07-02 19:23:28.232  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_262334100800.apk has no usable artifacts
+07-02 19:23:28.233  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-PlayCloudSearch.optional_262334100000.apk has no usable artifacts
+07-02 19:23:28.237  2700 13209 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/FEE57AEA14526BE59FD8AB1365237E7B7A5CE7CB/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+07-02 19:23:28.240  2700 13209 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3D2AD091D37F7A88AE2B230CE960DC92BD1E9E50/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+07-02 19:23:28.242  2700 13209 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-VisionOcr.optional_262334100000.apk has no usable artifacts
+07-02 19:23:28.243  2700  2711 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+07-02 19:23:28.245  2700 13209 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+07-02 19:23:28.293   777   792 I system_server: Background concurrent mark compact GC freed 21MB AllocSpace bytes, 8(156KB) LOS objects, 41% free, 34MB/58MB, paused 1.203ms,1.087ms total 103.979ms
+07-02 19:23:28.481 17586 17586 D nativeloader: Configuring clns-9 for other apk /data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/lib/x86_64:/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.seoulentertainment.app.prerelease.debug
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment: Currently set values for:
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment: com.seoulentertainment.app.prerelease.debug is not listed in per-application setting
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+07-02 19:23:28.498 17586 17586 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+07-02 19:23:28.594 17586 17586 D SessionsDependencies: Dependency to CRASHLYTICS added.
+07-02 19:23:28.613 17586 17586 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+07-02 19:23:28.655 17586 17603 W rerelease.debug: ClassLoaderContext classpath size mismatch. expected=1, found=0 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[])
+07-02 19:23:28.662 17586 17603 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:117 and remote module com.google.android.gms.measurement.dynamite:196
+07-02 19:23:28.662 17586 17603 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 196
+07-02 19:23:28.662 17586 17603 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+07-02 19:23:28.676 17586 17603 W System  : ClassLoader referenced unknown path: 
+07-02 19:23:28.676 17586 17603 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/lib/x86_64:/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+07-02 19:23:28.693 17586 17603 W rerelease.debug: ClassLoaderContext classpath element checksum mismatch. expected=3231323527, found=3764998818 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk*3764998818]{PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]})
+07-02 19:23:28.699 17586 17603 D DesktopExperienceFlags: Toggle override initialized to: false
+07-02 19:23:28.747  1363  2801 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:28.766 17586 17607 I rerelease.debug: hiddenapi: Accessing hidden method Ldalvik/system/VMStack;->getStackClass2()Ljava/lang/Class; (runtime_flags=0, domain=core-platform, api=unsupported) from Lm7/app; (domain=app, TargetSdkVersion=37) using reflection: allowed
+07-02 19:23:28.783 17586 17606 E rerelease.debug: No package ID 6a found for resource ID 0x6a0b0013.
+07-02 19:23:28.783 17586 17606 I FA      : App measurement initialized, version: 172000
+07-02 19:23:28.783 17586 17606 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+07-02 19:23:28.783 17586 17606 I FA      : To enable faster debug mode event logging run:
+07-02 19:23:28.783 17586 17606 I FA      :   adb shell setprop debug.firebase.analytics.app com.seoulentertainment.app.prerelease.debug
+07-02 19:23:28.811 17586 17586 D FirebaseSessions: Initializing Firebase Sessions SDK.
+07-02 19:23:28.829 17586 17586 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.0.2 for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:28.860 17586 17586 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+07-02 19:23:28.936 17586 17619 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+07-02 19:23:28.950   777  2021 D FileUtils: Rounded bytes from 4104826880 to 8000000000
+07-02 19:23:28.955 17586 17610 D LifecycleServiceBinder: Binding service to application.
+07-02 19:23:28.963 17586 17586 I FirebaseInitProvider: FirebaseApp initialization successful
+07-02 19:23:28.963   777  2021 D FileUtils: Rounded bytes from 4104826880 to 8000000000
+07-02 19:23:28.976   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:28.999   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:29.000   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:29.009  1696  1696 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:29.009  1696  1696 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:29.027   777   940 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+07-02 19:23:29.034 17586 17611 I FirebaseCrashlytics: No version control information found
+07-02 19:23:29.214 17586 17586 D nativeloader: Load /data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/lib/x86_64/libconscrypt_jni.so using class loader ns clns-9 (caller=/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk!classes24.dex): ok
+07-02 19:23:29.217 17586 17586 V NativeCrypto: Registering org/conscrypt/NativeCrypto's 288 native methods...
+07-02 19:23:29.268 17586 17586 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+07-02 19:23:29.326 17586 17586 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+07-02 19:23:29.326 17586 17586 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+07-02 19:23:29.337 17586 17626 D WM-ForceStopRunnable: The default process name was not specified.
+07-02 19:23:29.337 17586 17626 D WM-ForceStopRunnable: Performing cleanup operations.
+07-02 19:23:29.367 17586 17628 D SeoulAppInit: Successfully initialized on thread: Thread-6 with Locale: en_US
+07-02 19:23:29.377  1044 27008 V WindowManagerShell: onTransitionReady(transaction=3337189615962)
+07-02 19:23:29.378   777   801 V WindowManager: Sent Transition (#1619) createdAt=07-02 19:23:27.840 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1619 }
+07-02 19:23:29.378   777   801 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+07-02 19:23:29.378  1044  1133 V WindowManagerShell: onTransitionReady (#1619) android.os.BinderProxy@9e95bb8: {id=1619 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+07-02 19:23:29.378   777   801 V WindowManager:     info={id=1619 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+07-02 19:23:29.378  1044  1133 V WindowManagerShell: No transition roots in (#1619) android.os.BinderProxy@9e95bb8@0 so abort
+07-02 19:23:29.378 17586 17630 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+07-02 19:23:29.379  1044  1133 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#1619) android.os.BinderProxy@9e95bb8@0
+07-02 19:23:29.385   777   801 V WindowManager: Finish Transition (#1619): created at 07-02 19:23:27.840 collect-started=0.04ms request-sent=0.061ms started=2.113ms ready=1529.585ms sent=1536.264ms finished=1544.706ms
+07-02 19:23:29.387  1044  1133 V WindowManagerShell: Track 0 became idle
+07-02 19:23:29.387  1044  1133 V WindowManagerShell: All active transition animations finished
+07-02 19:23:29.387   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:29.388   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:29.399 17586 17627 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+07-02 19:23:29.421 17586 17630 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+07-02 19:23:29.423 17586 17630 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+07-02 19:23:29.468 17586 17630 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+07-02 19:23:29.468 17586 17630 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+07-02 19:23:29.523 17586 17586 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+07-02 19:23:29.567 17586 17586 I rerelease.debug: hiddenapi: Accessing hidden method Ljava/security/spec/ECParameterSpec;->getCurveName()Ljava/lang/String; (runtime_flags=0, domain=core-platform, api=unsupported) from Lorg/conscrypt/Platform; (domain=app, TargetSdkVersion=37) using reflection: allowed
+07-02 19:23:29.581 17586 17586 I WebViewFactory: Loading com.google.android.webview version 149.0.7827.164 (code 782716408)
+07-02 19:23:29.587 17586 17586 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=3c2797af mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v36 mCompatInfo={480dpi always-compat} mLoaders=[]}
+07-02 19:23:29.590 17586 17586 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+07-02 19:23:29.591 17586 17586 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+07-02 19:23:29.594 17586 17586 D nativeloader: Configuring clns-11 for other apk /data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/lib/x86_64:/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+07-02 19:23:29.625 17586 17586 I cr_WVCFactoryProvider: version=149.0.7827.164 (782716408) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+07-02 19:23:29.633 17586 17586 D nativeloader: Load /data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk!/lib/x86_64/libwebviewchromium.so using class loader ns clns-11 (caller=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk): ok
+07-02 19:23:29.639 17586 17586 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-11 (caller=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk): ok
+07-02 19:23:29.644 17586 17635 I chromium: [0702/192329.644395:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+07-02 19:23:29.646 17586 17635 I chromium: [0702/192329.646212:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+07-02 19:23:29.655 17586 17586 I cr_LibraryLoader: Successfully loaded native library
+07-02 19:23:29.658 17586 17586 I cr_CachingUmaRecorder: Flushed 41 samples from 19 histograms, 0 samples were dropped.
+07-02 19:23:29.717 17586 17586 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+07-02 19:23:29.802 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:29.871   777   804 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{35959114 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity t98}
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/mal/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/mal/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/mal/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=auth_ids/mal/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/kitsu/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/kitsu/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/kitsu/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: getKey: path=auth_ids/kitsu/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.189 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.190 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.190 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.190 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/anilist/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.190 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/anilist/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.190 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/anilist/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: getKey: path=auth_ids/anilist/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/simkl/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/simkl/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.191 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.192 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.192 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.192 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/simkl/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.192 17586 17586 D DataStoreDebug: getKey: path=auth_ids/simkl/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.192 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.193 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/local/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/local/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.194 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.195 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/local/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_ids/local/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/opensubtitles/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/opensubtitles/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/opensubtitles/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_ids/opensubtitles/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/addic7ed/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/addic7ed/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/addic7ed/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_ids/addic7ed/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/subdl/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/subdl/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/subdl/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=auth_ids/subdl/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.196 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_tokens/anime-skip/0, type=[Lcom.seoulentertainment.app.syncproviders.AuthData;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: getKey: path=auth_tokens/anime-skip/0, valueType=class [Lcom.seoulentertainment.app.syncproviders.AuthData;, json=null
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account_key_index, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: Application.getKeyClass: path=auth_ids/anime-skip/0, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: getKey: path=auth_ids/anime-skip/0, valueType=class java.lang.Integer, json=null
+07-02 19:23:30.197 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.201 17586 17586 V Configuration: Updating configuration, locales updated from [en_US] to [en]
+07-02 19:23:30.283 17586 17586 D FirebaseAuth: Notifying id token listeners about user ( NTD1Mao2b9ZEDDG6tejBASrhzDo1 ).
+07-02 19:23:30.342   777  2021 W DisplayManagerService: Permission Denial: getWifiDisplayStatus() from pid=17586, uid=10231 requires android.permission.ACCESS_FINE_LOCATION
+07-02 19:23:30.347 17586 17586 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+07-02 19:23:30.348 17586 17586 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+07-02 19:23:30.349   777  2021 W DisplayManagerService: Permission Denial: getWifiDisplayStatus() from pid=17586, uid=10231 requires android.permission.ACCESS_FINE_LOCATION
+07-02 19:23:30.359 17586 17586 I AxMediaRouter: Found default route: MediaRouter.RouteInfo{ uniqueId=DEFAULT_ROUTE, name=Phone, description=null, iconUri=null, enabled=true, isSystemRoute=true, connectionState=0, canDisconnect=false, playbackType=0, playbackStream=3, deviceType=0, volumeHandling=1, volume=15, volumeMax=15, presentationDisplayId=-1, extras=null, settingsIntent=null, providerPackageName=android }
+07-02 19:23:30.359 17586 17586 I AxMediaRouter: Unselecting the current route because it is no longer selectable: null
+07-02 19:23:30.373 17586 17586 I DynamiteModule: Considering local module com.google.android.gms.cast.framework.dynamite:0 and remote module com.google.android.gms.cast.framework.dynamite:262334000
+07-02 19:23:30.373 17586 17586 I DynamiteModule: Selected remote version of com.google.android.gms.cast.framework.dynamite, version >= 262334000
+07-02 19:23:30.373 17586 17586 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+07-02 19:23:30.379 17586 17586 W rerelease.debug: ClassLoaderContext classpath element checksum mismatch. expected=3231323527, found=3764998818 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk*3764998818]{PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]})
+07-02 19:23:30.394 17586 17586 I CastDynamiteModuleImpl: sk created by ClassLoader dalvik.system.DelegateLastClassLoader[DexPathList[[zip file "/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk"],nativeLibraryDirectories=[/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk!/lib/x86_64, /data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/split_DynamiteModulesC_installtime.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]].
+07-02 19:23:30.415   777   948 D ConnectivityService: NetReassign [no changes] [c 1] [a 0] [i 0]
+07-02 19:23:30.417 17586 17586 D DataStoreDebug: getKeyInline: path=VERSION_NAME, type=class java.lang.String, json="0.1(testers)-PRE"
+07-02 19:23:30.497 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.511 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.522 17586 17586 I HWUI    : Using FreeType backend (prop=Auto)
+07-02 19:23:30.546 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.559 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.559 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.564 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.568 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.569 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.574 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.579 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.579 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.583 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.588 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.591 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.594 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatTextView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.601 17586 17586 E ThemeUtils: View class androidx.appcompat.widget.AppCompatImageView is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+07-02 19:23:30.609 17586 17586 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account, type=[Lcom.seoulentertainment.app.utils.DataStoreHelper$Account;, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c
+07-02 19:23:30.609 17586 17586 D DataStoreDebug: getKey: path=data_store_helper/account, valueType=class [Lcom.seoulentertainment.app.utils.DataStoreHelper$Account;, json=null
+07-02 19:23:30.609 17586 17586 D DataStoreDebug: Application.getKeyClass: result=null
+07-02 19:23:30.613   777  2021 W PackageConfigPersister: App-specific configuration not found for packageName: com.seoulentertainment.app.prerelease.debug and userId: 0
+07-02 19:23:30.614 17586 17586 D DataStoreDebug: getKeyInline: path=jsdelivr_proxy_key, type=class java.lang.Boolean, json=false
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: Failed to execute the transaction: tId:-752167070 ClientTransaction{
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070   transactionItems=[
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070     LaunchActivityItem{activityToken=android.os.BinderProxy@a3cac03,intent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 xflg=0x4 cmp=com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity },ident=35959114,info=ActivityInfo{578a400 com.seoulentertainment.app.MainActivity},curConfig={1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h952dp 480dpi nrml long compactNeeded port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 2856) mAppBounds=Rect(0, 0 - 1280, 2856) mMaxBounds=Rect(0, 0 - 1280, 2856) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.1659 fontWeightAdjustment=0},overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h952dp 480dpi nrml long compactNeeded port finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 2856) mAppBounds=Rect(0, 0 - 1280, 2856) mMaxBounds=Rect(0, 0 - 1280, 2856) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0},deviceId=0,referrer=com.seoulentertainment.app.prerelease.debug,procState=2,state=null,persistentState=null,pendingResults=null,pendingNewIntents=null,sceneTransitionInfo=null,profilerInfo=null,assistToken=android.os.BinderProxy@3ac913d,shareableActivityToken=android.os.BinderProxy@6e89d32,activityWindowInfo=ActivityWindowInfo{isEmbedded=false, taskBounds=Rect(0, 0 - 1280, 2856), taskFragmentBounds=Rect(0, 0 - 1280, 2856)},displayId=0}
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070     ResumeActivityItem{mActivityToken=android.os.BinderProxy@a3cac03,procState=-1,isForward=true,shouldSendCompatFakeFocus=false}
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070     Target activity: com.seoulentertainment.app.MainActivity
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070   ]
+07-02 19:23:30.641 17586 17586 E TransactionExecutor: tId:-752167070 }
+07-02 19:23:30.641 17586 17586 D AndroidRuntime: Shutting down VM
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: FATAL EXCEPTION: main
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: Process: com.seoulentertainment.app.prerelease.debug, PID: 17586
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity}
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4496)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4699)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2961)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:132)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:333)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:263)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:367)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9287)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:566)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: Caused by: java.lang.IllegalStateException: You need to use a Theme.AppCompat theme (or descendant) with this activity.
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.createSubDecor(AppCompatDelegateImpl.java:902)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.ensureSubDecor(AppCompatDelegateImpl.java:865)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDelegateImpl.setContentView(AppCompatDelegateImpl.java:748)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AppCompatDialog.setContentView(AppCompatDialog.java:96)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AlertController.installContent(AlertController.java:232)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AlertDialog.onCreate(AlertDialog.java:278)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.Dialog.dispatchOnCreate(Dialog.java:436)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.Dialog.show(Dialog.java:325)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at androidx.appcompat.app.AlertDialog$Builder.show(AlertDialog.java:1008)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at com.seoulentertainment.app.MainActivity.onCreate(MainActivity.kt:1500)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9306)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9284)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1541)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4480)
+07-02 19:23:30.642 17586 17586 E AndroidRuntime: 	... 14 more
+07-02 19:23:30.650 17586 17586 I rerelease.debug: System.exit called, status: 1
+07-02 19:23:30.650 17586 17586 I AndroidRuntime: VM exiting with result code 1, cleanup skipped.
+07-02 19:23:30.665   777  2022 I ActivityManager: Process com.seoulentertainment.app.prerelease.debug (pid 17586) has died: fg  TOP 
+07-02 19:23:30.665   620   620 I adbd    : Remote process closed the socket (on MSG_PEEK)
+07-02 19:23:30.667   542   542 I Zygote  : Process 17586 exited cleanly (1)
+07-02 19:23:30.667  1696  1696 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:30.669   777   813 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10231/pid_17586
+07-02 19:23:30.675   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.677   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.677  1044  1133 V WindowManagerShell: Transition requested (#1620): android.os.BinderProxy@a9e4d91 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1620 }
+07-02 19:23:30.678  1044  1133 V ShellDesktopMode: DesktopTasksController: handleRequest request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1620 }
+07-02 19:23:30.678  1044  1133 V ShellDesktopMode: DesktopTasksController: skipping handleRequest reason=triggerTask is null
+07-02 19:23:30.679   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.682   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:30.683   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.685   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.685   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.685   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.689   601   750 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+07-02 19:23:30.693   777   804 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@855f1e76 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+07-02 19:23:30.700   542   542 D Zygote  : Forked child process 17647
+07-02 19:23:30.701   777   812 I ActivityManager: Start proc 17647:com.seoulentertainment.app.prerelease.debug/u0a231 for top-activity {com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity}
+07-02 19:23:30.711 17647 17647 I Zygote  : Process 17647 created for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:30.711 17647 17647 I rerelease.debug: Late-enabling -Xcheck:jni
+07-02 19:23:30.718   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.718   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.719   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.722   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.722   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.722   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.722   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.724 17647 17647 I rerelease.debug: Using CollectorTypeCMC GC.
+07-02 19:23:30.725 17647 17647 W rerelease.debug: Unexpected CPU variant for x86: x86_64.
+07-02 19:23:30.725 17647 17647 W rerelease.debug: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+07-02 19:23:30.730   620   650 I adbd    : jdwp connection from 17647
+07-02 19:23:30.740 17647 17647 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+07-02 19:23:30.752   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:30.757   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.759   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.759   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.759   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.759   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.767 17647 17647 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+07-02 19:23:30.768 17647 17647 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+07-02 19:23:30.780   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.781   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.782   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.782   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.784   777   873 W JobScheduler.JobStatus: Exempted app com.seoulentertainment.app.prerelease.debug considered buggy
+07-02 19:23:30.792  1363 16820 E libbinder.IPCThreadState: Binder transaction failure. id: 1620496, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+07-02 19:23:30.792  1363 16820 D ActivityThread: Too many transaction errors, throttling freezer binder callback.
+07-02 19:23:30.792  1363 16820 W GCM     : Failed sending response to request: 2
+07-02 19:23:31.191 17647 17647 D nativeloader: Configuring clns-9 for other apk /data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/lib/x86_64:/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.seoulentertainment.app.prerelease.debug
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment: Currently set values for:
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment: com.seoulentertainment.app.prerelease.debug is not listed in per-application setting
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+07-02 19:23:31.203 17647 17647 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+07-02 19:23:31.278 17647 17647 D SessionsDependencies: Dependency to CRASHLYTICS added.
+07-02 19:23:31.293 17647 17647 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+07-02 19:23:31.331 17647 17661 W rerelease.debug: ClassLoaderContext classpath size mismatch. expected=1, found=0 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[])
+07-02 19:23:31.337 17647 17661 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:117 and remote module com.google.android.gms.measurement.dynamite:196
+07-02 19:23:31.337 17647 17661 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 196
+07-02 19:23:31.337 17647 17661 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+07-02 19:23:31.349 17647 17661 W System  : ClassLoader referenced unknown path: 
+07-02 19:23:31.350 17647 17661 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/lib/x86_64:/data/app/~~IM5ASBttEouxFFmJSs8IGQ==/com.google.android.gms-8sjUIn6CJyEn_mK4loBEZQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+07-02 19:23:31.366 17647 17661 W rerelease.debug: ClassLoaderContext classpath element checksum mismatch. expected=3231323527, found=3764998818 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*3808638674]#PCL[/system/framework/com.android.location.provider.jar*1880069816]#PCL[/system/framework/com.android.media.remotedisplay.jar*1838754544]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*1527718805]#PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]} | DLC[];PCL[/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk*3764998818]{PCL[/system_ext/framework/androidx.window.extensions.jar*27366443]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3917221785]})
+07-02 19:23:31.372 17647 17661 D DesktopExperienceFlags: Toggle override initialized to: false
+07-02 19:23:31.409  1363  1725 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:31.422 17647 17665 I rerelease.debug: hiddenapi: Accessing hidden method Ldalvik/system/VMStack;->getStackClass2()Ljava/lang/Class; (runtime_flags=0, domain=core-platform, api=unsupported) from Lm7/app; (domain=app, TargetSdkVersion=37) using reflection: allowed
+07-02 19:23:31.436 17647 17664 E rerelease.debug: No package ID 6a found for resource ID 0x6a0b0013.
+07-02 19:23:31.441 17647 17664 I FA      : App measurement initialized, version: 172000
+07-02 19:23:31.441 17647 17664 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+07-02 19:23:31.444 17647 17664 I FA      : To enable faster debug mode event logging run:
+07-02 19:23:31.444 17647 17664 I FA      :   adb shell setprop debug.firebase.analytics.app com.seoulentertainment.app.prerelease.debug
+07-02 19:23:31.465 17647 17647 D FirebaseSessions: Initializing Firebase Sessions SDK.
+07-02 19:23:31.480 17647 17647 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.0.2 for com.seoulentertainment.app.prerelease.debug
+07-02 19:23:31.504 17647 17647 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+07-02 19:23:31.572 17647 17677 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+07-02 19:23:31.583   777  2022 D FileUtils: Rounded bytes from 4104826880 to 8000000000
+07-02 19:23:31.591 17647 17668 D LifecycleServiceBinder: Binding service to application.
+07-02 19:23:31.596 17647 17647 I FirebaseInitProvider: FirebaseApp initialization successful
+07-02 19:23:31.602   777  2022 D FileUtils: Rounded bytes from 4104826880 to 8000000000
+07-02 19:23:31.611   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:31.630   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:31.630   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:31.632  1696  1696 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:31.632  1696  1696 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+07-02 19:23:31.658 17647 17669 I FirebaseCrashlytics: No version control information found
+07-02 19:23:31.825 17647 17647 D nativeloader: Load /data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/lib/x86_64/libconscrypt_jni.so using class loader ns clns-9 (caller=/data/app/~~3rj7AdeH0DXpFmVtz-QzVA==/com.seoulentertainment.app.prerelease.debug-KtGZkfhendv8qRHE_6aGdA==/base.apk!classes24.dex): ok
+07-02 19:23:31.826 17647 17647 V NativeCrypto: Registering org/conscrypt/NativeCrypto's 288 native methods...
+07-02 19:23:31.869 17647 17647 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+07-02 19:23:31.929 17647 17647 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+07-02 19:23:31.929 17647 17647 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+07-02 19:23:31.940 17647 17684 D WM-ForceStopRunnable: The default process name was not specified.
+07-02 19:23:31.942 17647 17684 D WM-ForceStopRunnable: Performing cleanup operations.
+07-02 19:23:31.964 17647 17685 D SeoulAppInit: Successfully initialized on thread: Thread-6 with Locale: en_US
+07-02 19:23:31.967   777   801 V WindowManager: Sent Transition (#1620) createdAt=07-02 19:23:30.677 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 1620 }
+07-02 19:23:31.967   777   801 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+07-02 19:23:31.967   777   801 V WindowManager:     info={id=1620 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+07-02 19:23:31.968   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:31.970  1044 27008 V WindowManagerShell: onTransitionReady(transaction=3337189615977)
+07-02 19:23:31.970   777   994 D BackgroundInstallControlService: Package event received: 0
+07-02 19:23:31.971 17647 17686 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+07-02 19:23:31.971  1044  1133 V WindowManagerShell: onTransitionReady (#1620) android.os.BinderProxy@a9e4d91: {id=1620 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+07-02 19:23:31.974  1044  1133 V WindowManagerShell: No transition roots in (#1620) android.os.BinderProxy@a9e4d91@0 so abort
+07-02 19:23:31.975  1044  1133 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#1620) android.os.BinderProxy@a9e4d91@0
+07-02 19:23:31.978   777   801 V WindowManager: Finish Transition (#1620): created at 07-02 19:23:30.677 collect-started=0.124ms request-sent=0.14ms started=5.243ms ready=1286.575ms sent=1289.405ms finished=1300.686ms
+07-02 19:23:31.980  1044  1133 V WindowManagerShell: Track 0 became idle
+07-02 19:23:31.980  1044  1133 V WindowManagerShell: All active transition animations finished
+07-02 19:23:32.015 17647 17684 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+07-02 19:23:32.023 17647 17686 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+07-02 19:23:32.025 17647 17686 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+07-02 19:23:32.370   777   940 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+07-02 19:23:32.371 17647 17686 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+07-02 19:23:32.371 17647 17686 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+07-02 19:23:32.373 17647 17647 W rerelease.debug: Verification of void androidx.activity.ComponentActivity.<init>() took 345.677ms (786.86 bytecodes/s) (0B arena alloc)
+07-02 19:23:32.427  1185  1329 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+07-02 19:23:32.434  1185  1329 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+07-02 19:23:32.452 17647 17647 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+07-02 19:23:32.465   777   804 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{35959114 u0 com.seoulentertainment.app.prerelease.debug/com.seoulentertainment.app.MainActivity t98}
+07-02 19:23:32.562 17647 17647 I rerelease.debug: hiddenapi: Accessing hidden method Ljava/security/spec/ECParameterSpec;->getCurveName()Ljava/lang/String; (runtime_flags=0, domain=core-platform, api=unsupported) from Lorg/conscrypt/Platform; (domain=app, TargetSdkVersion=37) using reflection: allowed
+07-02 19:23:32.582 17647 17647 I WebViewFactory: Loading com.google.android.webview version 149.0.7827.164 (code 782716408)
+07-02 19:23:32.591 17647 17647 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=3c2797af mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v36 mCompatInfo={480dpi always-compat} mLoaders=[]}
+07-02 19:23:32.597 17647 17647 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+07-02 19:23:32.597 17647 17647 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+07-02 19:23:32.599 17647 17647 D nativeloader: Configuring clns-11 for other apk /data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/lib/x86_64:/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+07-02 19:23:32.640 17647 17647 I cr_WVCFactoryProvider: version=149.0.7827.164 (782716408) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+07-02 19:23:32.647 17647 17647 D nativeloader: Load /data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk!/lib/x86_64/libwebviewchromium.so using class loader ns clns-11 (caller=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk): ok
+07-02 19:23:32.650 17647 17647 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-11 (caller=/data/app/~~VYu6UCyRHpHDU7W0qu31mw==/com.google.android.webview-yai9G4tXykPIWBSgVNAWBw==/base.apk): ok
+07-02 19:23:32.657 17647 17692 I chromium: [0702/192332.656976:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+07-02 19:23:32.657 17647 17692 I chromium: [0702/192332.657330:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+07-02 19:23:32.664 17647 17647 I cr_LibraryLoader: Successfully loaded native library
+07-02 19:23:32.667 17647 17647 I cr_CachingUmaRecorder: Flushed 41 samples from 19 histograms, 0 samples were dropped.
+07-02 19:23:32.717 17647 17647 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+07-02 19:23:32.787 17647 17647 D DataStoreDebug: Application.getKeyClass: path=data_store_helper/account_key_index, type=java.lang.Integer, context=com.seoulentertainment.app.SeoulEntertainmentApplication@db5887c

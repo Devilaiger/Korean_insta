@@ -1,0 +1,55 @@
+﻿Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :library:androidPreBuild UP-TO-DATE
+> Task :app:prePrereleaseDebugBuild UP-TO-DATE
+> Task :library:kmpPartiallyResolvedDependenciesChecker
+> Task :library:generateBuildKonfig UP-TO-DATE
+> Task :app:injectCrashlyticsMappingFileIdPrereleaseDebug UP-TO-DATE
+> Task :app:processPrereleaseDebugGoogleServices UP-TO-DATE
+> Task :library:preAndroidMainBuild UP-TO-DATE
+> Task :library:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generatePrereleaseDebugBuildConfig UP-TO-DATE
+> Task :app:generatePrereleaseDebugResources UP-TO-DATE
+> Task :library:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :app:packagePrereleaseDebugResources UP-TO-DATE
+> Task :library:compileAndroidMain UP-TO-DATE
+> Task :app:mergePrereleaseDebugResources UP-TO-DATE
+> Task :app:processPrereleaseDebugNavigationResources UP-TO-DATE
+> Task :library:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :app:parsePrereleaseDebugLocalResources UP-TO-DATE
+> Task :app:generatePrereleaseDebugRFile UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsPrereleaseDebug UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesPrereleaseDebug UP-TO-DATE
+
+> Task :app:compilePrereleaseDebugKotlin
+.\gradlew.bat : e: file:///C:/Users/Anurag/Desktop/KoreanDrama/Korean_insta/app/src/main/java/com/lagradost/cloudstream
+3/utils/ExtractorApi.kt:29:64 Argument type mismatch: actual type is '(com.lagradost.cloudstream3.SubtitleFile) -> 
+Unit', but '(com.seoulentertainment.app.SubtitleFile) -> Unit' was expected.
+At line:1 char:1
++ .\gradlew.bat compilePrereleaseDebugKotlin > scratch/compile_errors.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///C:/U...' was expected.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: file:///C:/Users/Anurag/Desktop/KoreanDrama/Korean_insta/app/src/main/java/com/lagradost/cloudstream3/utils/Extracto
+rApi.kt:38:73 Argument type mismatch: actual type is '(com.lagradost.cloudstream3.SubtitleFile) -> Unit', but 
+'(com.seoulentertainment.app.SubtitleFile) -> Unit' was expected.
+
+> Task :app:compilePrereleaseDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compilePrereleaseDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 8s
+17 actionable tasks: 2 executed, 15 up-to-date
+Configuration cache entry reused.

@@ -2316,7 +2316,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
                         return
                     }
 
-                    val builder: AlertDialog.Builder = AlertDialog.Builder(context)
+                    val builder: AlertDialog.Builder = AlertDialog.Builder(context, com.seoulentertainment.app.R.style.AlertDialogCustom)
 
                     val dialogClickListener =
                         DialogInterface.OnClickListener { _, which ->

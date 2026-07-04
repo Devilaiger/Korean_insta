@@ -40,7 +40,7 @@ object BatteryOptimizationChecker {
     fun Context.showBatteryOptimizationDialog() {
         val settingsManager = PreferenceManager.getDefaultSharedPreferences(this)
         try {
-            AlertDialog.Builder(this)
+            AlertDialog.Builder(this, com.seoulentertainment.app.R.style.AlertDialogCustom)
                 .setTitle(R.string.battery_dialog_title)
                 .setIcon(R.drawable.ic_battery)
                 .setMessage(R.string.battery_dialog_message)
