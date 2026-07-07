@@ -320,6 +320,7 @@ class DynamicDomainRedirectInterceptor(private val context: Context) : Intercept
             lowerHost.contains("toonstream") -> "toonstream"
             lowerHost.contains("hindmoviez") || lowerHost.contains("gdshine") -> "hindmoviez"
             lowerHost.contains("tamilblasters") || lowerHost.contains("tryzendm") -> "tamilblasters"
+            lowerHost.contains("katmoviehd") || lowerHost.contains("katdrama") -> "katmoviehd"
             else -> null
         }
     }
