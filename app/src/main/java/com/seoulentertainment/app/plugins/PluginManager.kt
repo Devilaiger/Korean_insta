@@ -1033,11 +1033,7 @@ object PluginManager {
                 urlPlugins[data.url ?: filePath] = pluginInstance
             }
             if (pluginInstance is Plugin) {
-                // Wrap context to block ad popups (AlertDialog.show) and redirect intents
-                // from third-party plugins at the window-manager level. PluginWindowManager
-                // overrides addView with a no-op so no dialog surface is ever created.
-                val wrappedContext = PluginContextWrapper(context)
-                pluginInstance.load(wrappedContext)
+                pluginInstance.load(context)
             } else {
                 pluginInstance.load()
             }

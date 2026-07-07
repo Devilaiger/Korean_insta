@@ -954,18 +954,21 @@ class SeoulEntertainmentIPlayer : IPlayer {
             }
         }
 
-        private fun getMediaItemBuilder(mimeType: String):
+        private fun getMediaItemBuilder(mimeType: String?):
                 MediaItem.Builder {
-            return MediaItem.Builder()
+            val builder = MediaItem.Builder()
+            if (!mimeType.isNullOrBlank()) {
                 //Replace needed for android 6.0.0  https://github.com/google/ExoPlayer/issues/5983
-                .setMimeType(mimeType)
+                builder.setMimeType(mimeType)
+            }
+            return builder
         }
 
-        private fun getMediaItem(mimeType: String, uri: Uri): MediaItem {
+        private fun getMediaItem(mimeType: String?, uri: Uri): MediaItem {
             return getMediaItemBuilder(mimeType).setUri(uri).build()
         }
 
-        private fun getMediaItem(mimeType: String, url: String): MediaItem {
+        private fun getMediaItem(mimeType: String?, url: String): MediaItem {
             return getMediaItemBuilder(mimeType).setUri(url).build()
         }
 
@@ -2266,7 +2269,7 @@ class SeoulEntertainmentIPlayer : IPlayer {
             val mime = when (link.type) {
                 ExtractorLinkType.M3U8 -> MimeTypes.APPLICATION_M3U8
                 ExtractorLinkType.DASH -> MimeTypes.APPLICATION_MPD
-                ExtractorLinkType.VIDEO -> MimeTypes.VIDEO_MP4
+                ExtractorLinkType.VIDEO -> null
                 ExtractorLinkType.TORRENT, ExtractorLinkType.MAGNET -> {
                     // we check settings first, todo cleanup
                     val default = TvType.entries.toTypedArray()

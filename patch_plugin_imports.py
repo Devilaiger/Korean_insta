@@ -6,7 +6,7 @@ new_str = "com.seoulentertainment.app"
 
 count = 0
 for root, dirs, files in os.walk(plugins_dir):
-    if "SomeTVProvider" in root:
+    if "SomeTVProvider" in root or "KatMovieHDProvider" in root:
         continue
     for file in files:
         if file.endswith(".kt"):

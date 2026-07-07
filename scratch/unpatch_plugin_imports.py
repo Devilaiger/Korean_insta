@@ -6,7 +6,7 @@ new_str = "com.lagradost.cloudstream3"
 
 count = 0
 for root, dirs, files in os.walk(plugins_dir):
-    if "SomeTVProvider" in root:
+    if "SomeTVProvider" in root or "KatMovieHDProvider" in root:
         continue
     # Skip build directories to keep it fast
     if "build" in dirs:

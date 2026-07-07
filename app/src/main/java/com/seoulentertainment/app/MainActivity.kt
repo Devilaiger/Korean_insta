@@ -2191,6 +2191,23 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
         }
     }
 
+    class PluginWindowManager(private val base: WindowManager) : WindowManager by base {
+        override fun addView(view: View?, params: ViewGroup.LayoutParams?) {
+            Log.d("PluginWindowManager", "Blocked addView call from plugin window manager")
+        }
+    }
+
+    override fun getSystemService(name: String): Any? {
+        val service = super.getSystemService(name)
+        if (name == Context.WINDOW_SERVICE && service is WindowManager) {
+            if (isCalledFromPlugin()) {
+                Log.d("MainActivity", "Returning PluginWindowManager for plugin window service")
+                return PluginWindowManager(service)
+            }
+        }
+        return service
+    }
+
     override fun startActivity(intent: Intent?) {
         if (shouldBlockIntent(intent)) {
             Log.d("MainActivity", "Blocked startActivity URL: ${intent?.dataString}")

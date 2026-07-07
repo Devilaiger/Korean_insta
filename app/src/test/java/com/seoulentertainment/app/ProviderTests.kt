@@ -550,4 +550,72 @@ class ProviderTests {
             null
         }
     }
+
+    @Test
+    fun testRegex() {
+        val title1 = "Watch Human Vapor (2026) S01 Hindi Dubbed"
+        val title2 = "Watch Human Vapor (2026) S1 Hindi Dubbed"
+        val title3 = "Watch Human Vapor (2026) Ep 1 Hindi Dubbed"
+        val title4 = "Watch Human Vapor (2026) Movie"
+        
+        fun isTvSeries(title: String): Boolean {
+            return title.contains("Season", true) || 
+                   title.contains("S0", true) ||
+                   title.contains("Complete", true) || 
+                   title.contains("Episode", true) || 
+                   title.contains("Series", true) ||
+                   Regex("""(?i)\bs\d+\b""").containsMatchIn(title) ||
+                   Regex("""(?i)\bep\s*\d+\b""").containsMatchIn(title)
+        }
+        
+        assert(isTvSeries(title1))
+        assert(isTvSeries(title2))
+        assert(isTvSeries(title3))
+        assert(!isTvSeries(title4))
+        println("Regex tests passed successfully!")
+    }
+
+    @Test
+    fun testKatMovieHDSearch() {
+        val client = OkHttpClient.Builder()
+            .dns(object : okhttp3.Dns {
+                override fun lookup(hostname: String): List<java.net.InetAddress> {
+                    if (hostname.contains("katmoviehd")) {
+                        return listOf(
+                            java.net.InetAddress.getByName("104.21.46.195"),
+                            java.net.InetAddress.getByName("172.67.182.170")
+                        )
+                    }
+                    return okhttp3.Dns.SYSTEM.lookup(hostname)
+                }
+            })
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .build()
+        val url = "https://katmoviehd.to/?s=Human+Vapor"
+        val request = Request.Builder()
+            .url(url)
+            .addHeader("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+            .build()
+        try {
+            client.newCall(request).execute().use { response ->
+                println("Search Response Code: ${response.code}")
+                val html = response.body?.string() ?: ""
+                println("Search HTML Length: ${html.length}")
+                val doc = org.jsoup.Jsoup.parse(html, "https://katmoviehd.to/")
+                val items = doc.select("ul.recent-posts > li, li.post, article, div.post, div.post-cards > article, div.post-grid > article, div.movies-grid > a")
+                println("Found matching elements: ${items.size}")
+                items.forEach { item ->
+                    val aTag = item.selectFirst("a") ?: (if (item.tagName() == "a") item else null)
+                    val href = aTag?.attr("href")
+                    val title = item.selectFirst("h2.entry-title, h1.entry-title, h2, h3")?.text() 
+                        ?: item.selectFirst("img")?.attr("alt") 
+                        ?: item.text()
+                    println(" - Title: $title, URL: $href")
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
 }
