@@ -19,7 +19,7 @@ def main():
         # Using gradlew.bat from Server_for_Korean_insta folder
         gradlew_path = os.path.join(server_dir, "gradlew.bat")
         result = subprocess.run(
-            [gradlew_path, "make", "--parallel"],
+            [gradlew_path, "clean", "make", "--no-daemon", "--parallel"],
             cwd=server_dir,
             shell=True,
             check=True

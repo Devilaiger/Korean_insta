@@ -2227,6 +2227,17 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
 
     private fun shouldBlockIntent(intent: Intent?): Boolean {
         if (intent == null) return false
+
+        // Layer 1: Block ANY intent fired while loadLinks is on the call stack.
+        // loadLinks only needs to fire callbacks (subtitleCallback, callback) — it
+        // never has a legitimate reason to open an external browser or activity.
+        // This catches ad redirects (omg10.com etc.) regardless of their URL.
+        if (isCalledFromLoadLinks()) {
+            Log.d("MainActivity", "Blocked redirect attempt during loadLinks: ${intent.dataString}")
+            return true
+        }
+
+        // Layer 2: Block known ad/telegram URLs initiated from any plugin code.
         val action = intent.action
         if (action == Intent.ACTION_VIEW) {
             val url = intent.dataString
@@ -2300,6 +2311,23 @@ class MainActivity : AppCompatActivity(), ColorPickerDialogListener, BiometricCa
                 }
             }
             if (!isStandard) {
+                return true
+            }
+        }
+        return false
+    }
+
+    /**
+     * Returns true if 'loadLinks' appears anywhere in the current thread's call stack.
+     * Used by shouldBlockIntent to unconditionally block any external browser redirect
+     * that an extension fires as a side-effect during link resolution. Downloads and
+     * playback are unaffected — their callbacks (subtitleCallback, callback) do not
+     * go through startActivity.
+     */
+    private fun isCalledFromLoadLinks(): Boolean {
+        val stackTrace = Thread.currentThread().stackTrace
+        for (element in stackTrace) {
+            if (element.methodName == "loadLinks") {
                 return true
             }
         }

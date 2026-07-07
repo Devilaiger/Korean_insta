@@ -69,3 +69,41 @@ gradlew.bat --no-daemon :[ExtensionName]:clean :[ExtensionName]:make
   ```bash
   gradlew.bat --no-daemon clean make
   ```
+
+
+for the bash terminal
+Edited AGENTS.md
+Edited MoviesmodProvider.kt
+Ran command: `.\gradlew.bat --no-daemon :MovieLinkBDProvider:clean :MovieLinkBDProvider:make`
+Ran command: `gradlew.bat --no-daemon :MovieLinkBDProvider:clean :MovieLinkBDProvider:make`
+Viewed MovieLinkBDProvider.kt:84-105
+Listed directory Korean_insta
+Viewed settings.gradle.kts:1-26
+Viewed settings.gradle.kts:1-24
+Listed directory Server_for_Korean_insta
+
+The commands failed with `command not found` because of two syntax issues specific to **Git Bash (`MINGW64`)** and the project structure:
+
+### 1. Bash syntax (Forward slashes vs Backslashes)
+In Unix-like shells (including Git Bash), the backslash (`\`) is treated as an escape character rather than a directory separator. Therefore, typing `.\gradlew.bat` is parsed by bash as trying to find a file literally named `.gradlew.bat` (with a dot prefix).
+* To run files in Git Bash, you must always use a forward slash: **`./`**
+
+### 2. The extension project is separate
+The root folder is for building the main Android app. The extensions project is a completely separate Gradle project situated inside the **`Server_for_Korean_insta`** directory.
+
+---
+
+### How to run it:
+
+You can compile it from the root directory using forward slashes and pointing Gradle to the extension subfolder (`-p Server_for_Korean_insta`):
+
+```bash
+./Server_for_Korean_insta/gradlew -p Server_for_Korean_insta --no-daemon :MovieLinkBDProvider:clean :MovieLinkBDProvider:make
+```
+
+Or, you can change directory to `Server_for_Korean_insta` first and run the local wrapper:
+
+```bash
+cd Server_for_Korean_insta
+./gradlew --no-daemon :MovieLinkBDProvider:clean :MovieLinkBDProvider:make
+```
