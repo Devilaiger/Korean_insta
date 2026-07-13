@@ -49,7 +49,7 @@ object PremiumManager {
 
     val WORKER_BASE_URL: String
         get() {
-            if (BuildConfig.DEBUG && isEmulator()) {
+            if (BuildConfig.DEBUG) {
                 return "http://10.0.2.2:8787"
             }
             return dynamicallyFetchedUrl ?: "https://seoul-insta-premium.anuragchauhan00108.workers.dev"

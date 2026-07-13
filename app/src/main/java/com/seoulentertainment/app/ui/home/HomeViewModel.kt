@@ -490,7 +490,8 @@ class HomeViewModel : ViewModel() {
             com.seoulentertainment.app.Score.from(it, 10)
         }
 
-        return com.lagradost.cloudstream3.MovieSearchResponse(
+        @Suppress("DEPRECATION_ERROR")
+        return com.seoulentertainment.app.MovieSearchResponse(
             name = name,
             url = url,
             apiName = apiName,
@@ -632,7 +633,8 @@ class HomeViewModel : ViewModel() {
         val backgroundPosterUrl = if (dis.readBoolean()) dis.readUTF() else null
         val logoUrl = if (dis.readBoolean()) dis.readUTF() else null
         
-        return com.lagradost.cloudstream3.MovieLoadResponse(
+        @Suppress("DEPRECATION_ERROR")
+        return com.seoulentertainment.app.MovieLoadResponse(
             name = name,
             url = url,
             apiName = apiName,

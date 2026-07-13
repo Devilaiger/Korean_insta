@@ -15,10 +15,38 @@ import com.seoulentertainment.app.TvType as HostTvType
 import com.seoulentertainment.app.Score as HostScore
 import com.seoulentertainment.app.SearchQuality as HostSearchQuality
 import com.seoulentertainment.app.utils.AppUtils.toJson
-import com.seoulentertainment.app.fixUrl
 import com.seoulentertainment.app.fixUrlNull
 import com.lagradost.cloudstream3.SubtitleFile
 import com.lagradost.cloudstream3.utils.ExtractorLink
+import com.lagradost.cloudstream3.utils.toLagradostExtractorLink
+import com.lagradost.cloudstream3.syncproviders.toHostSyncIdName
+import com.lagradost.cloudstream3.syncproviders.toLagradostSyncIdName
+import com.seoulentertainment.app.addDub
+import com.seoulentertainment.app.addSub
+import com.lagradost.cloudstream3.toHostSearchResponse
+
+fun MainAPI.fixUrl(url: String): String {
+    if (url.startsWith("http://") || url.startsWith("https://")) {
+        return url
+    }
+    if (url.startsWith("//")) {
+        return "https:$url"
+    }
+    return if (mainUrl.endsWith("/")) {
+        mainUrl + url.removePrefix("/")
+    } else {
+        "$mainUrl/${url.removePrefix("/")}"
+    }
+}
+
+fun MainAPI.fixUrlNull(url: String?): String? {
+    if (url == null) return null
+    return fixUrl(url)
+}
+
+const val USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+
+fun fixTitle(str: String): String = com.seoulentertainment.app.fixTitle(str)
 
 data class MainPageData(
     val name: String,
@@ -44,58 +72,75 @@ data class HomePageList(
 )
 
 data class SearchResponseList(
-    val list: List<SearchResponse>,
-    override val hasNext: Boolean
-) : com.seoulentertainment.app.SearchResponseList(list, hasNext)
+    val items: List<SearchResponse>,
+    val hasNext: Boolean
+) {
+    val list: List<SearchResponse> get() = items
+}
 
-abstract class MainAPI : com.seoulentertainment.app.MainAPI() {
+abstract class MainAPI {
+    companion object {
+        var settingsForProvider: com.seoulentertainment.app.SettingsJson = com.seoulentertainment.app.SettingsJson()
+    }
 
-    open val mainPageCompat: List<MainPageData> = emptyList()
+    open var name = "NONE"
+    open var mainUrl = "NONE"
+    open var storedCredentials: String? = null
+    open var canBeOverridden: Boolean = true
+    open var sequentialMainPage: Boolean = false
+    open var sequentialMainPageDelay: Long = 0L
+    open var sequentialMainPageScrollDelay: Long = 0L
+    open var lang = "en"
+    open val instantLinkLoading = false
+    open val hasChromecastSupport = true
+    open val hasDownloadSupport = true
+    open val usesWebView = false
+    var sourcePlugin: String? = null
+    open val hasMainPage = false
+    open val hasQuickSearch = false
+    open val loadLinksTimeoutMs: Long? = null
+    open val getMainPageTimeoutMs: Long? = null
+    open val searchTimeoutMs: Long? = null
+    open val quickSearchTimeoutMs: Long? = null
+    open val loadTimeoutMs: Long? = null
 
-    override val mainPage: List<com.seoulentertainment.app.MainPageData>
-        get() = mainPageCompat.map {
-            com.seoulentertainment.app.MainPageData(it.name, it.data, it.horizontalImages)
-        }
+    open val supportedSyncNames = setOf<com.lagradost.cloudstream3.syncproviders.SyncIdName>()
+    open val supportedTypes = setOf(
+        TvType.Movie,
+        TvType.TvSeries,
+        TvType.Cartoon,
+        TvType.Anime,
+        TvType.OVA,
+    )
+    open val vpnStatus = VPNStatus.None
+    open val providerType = ProviderType.DirectProvider
+    open val mainPage = listOf(MainPageData("", "", false))
 
     open suspend fun getMainPage(
         page: Int,
-        request: MainPageRequest
+        request: MainPageRequest,
     ): HomePageResponse? {
         throw NotImplementedError()
     }
 
-    override suspend fun getMainPage(
-        page: Int,
-        request: HostMainPageRequest
-    ): HostHomePageResponse? {
-        val compatRequest = request as? MainPageRequest ?: MainPageRequest(request.name, request.data, request.horizontalImages)
-        val result = getMainPage(page, compatRequest) ?: return null
-        return HostHomePageResponse(
-            items = result.items.map { item ->
-                com.seoulentertainment.app.HomePageList(
-                    name = item.name,
-                    list = item.list,
-                    isHorizontalImages = item.isHorizontalImages
-                )
-            },
-            hasNext = result.hasNext
-        )
-    }
-
-    override suspend fun search(query: String): List<SearchResponse>? {
-        throw NotImplementedError()
-    }
-
-    override suspend fun search(query: String, page: Int): SearchResponseList? {
+    open suspend fun search(query: String, page: Int): SearchResponseList? {
         val searchResults = search(query) ?: return null
-        return SearchResponseList(searchResults, false)
+        return SearchResponseList(items = searchResults, hasNext = false)
     }
 
-    override suspend fun quickSearch(query: String): List<SearchResponse>? {
+    open suspend fun search(query: String): List<SearchResponse>? {
         throw NotImplementedError()
     }
 
-    override suspend fun load(url: String): LoadResponse? {
+    open suspend fun quickSearch(query: String): List<SearchResponse>? {
+        throw NotImplementedError()
+    }
+
+    open suspend fun load(url: String): LoadResponse? {
+        throw NotImplementedError()
+    }
+
+    open suspend fun extractorVerifierJob(extractorData: String?) {
         throw NotImplementedError()
     }
 
@@ -103,75 +148,168 @@ abstract class MainAPI : com.seoulentertainment.app.MainAPI() {
         data: String,
         isCasting: Boolean,
         subtitleCallback: (SubtitleFile) -> Unit,
-        callback: (ExtractorLink) -> Unit,
-        compatibilityDummy: Boolean
+        callback: (ExtractorLink) -> Unit
     ): Boolean {
-        return false
+        throw NotImplementedError()
+    }
+
+    open suspend fun getLoadUrl(name: com.lagradost.cloudstream3.syncproviders.SyncIdName, id: String): String? {
+        return null
+    }
+
+    open fun getVideoInterceptor(extractorLink: com.lagradost.cloudstream3.utils.ExtractorLink): okhttp3.Interceptor? {
+        return null
+    }
+}
+
+class MainAPIProxy(val compatApi: MainAPI) : com.seoulentertainment.app.MainAPI() {
+    override var name: String
+        get() = compatApi.name
+        set(value) { compatApi.name = value }
+
+    override var mainUrl: String
+        get() = compatApi.mainUrl
+        set(value) { compatApi.mainUrl = value }
+
+    override var storedCredentials: String?
+        get() = compatApi.storedCredentials
+        set(value) { compatApi.storedCredentials = value }
+
+    override var canBeOverridden: Boolean
+        get() = compatApi.canBeOverridden
+        set(value) { compatApi.canBeOverridden = value }
+
+    override var sequentialMainPage: Boolean
+        get() = compatApi.sequentialMainPage
+        set(value) { compatApi.sequentialMainPage = value }
+
+    override var sequentialMainPageDelay: Long
+        get() = compatApi.sequentialMainPageDelay
+        set(value) { compatApi.sequentialMainPageDelay = value }
+
+    override var sequentialMainPageScrollDelay: Long
+        get() = compatApi.sequentialMainPageScrollDelay
+        set(value) { compatApi.sequentialMainPageScrollDelay = value }
+
+    override var lang: String
+        get() = compatApi.lang
+        set(value) { compatApi.lang = value }
+
+    override val instantLinkLoading: Boolean
+        get() = compatApi.instantLinkLoading
+
+    override val hasChromecastSupport: Boolean
+        get() = compatApi.hasChromecastSupport
+
+    override val hasDownloadSupport: Boolean
+        get() = compatApi.hasDownloadSupport
+
+    override val usesWebView: Boolean
+        get() = compatApi.usesWebView
+
+    init {
+        this.sourcePlugin = compatApi.sourcePlugin
+    }
+
+    override val hasMainPage: Boolean
+        get() = compatApi.hasMainPage
+
+    override val hasQuickSearch: Boolean
+        get() = compatApi.hasQuickSearch
+
+    override val loadLinksTimeoutMs: Long?
+        get() = compatApi.loadLinksTimeoutMs
+
+    override val getMainPageTimeoutMs: Long?
+        get() = compatApi.getMainPageTimeoutMs
+
+    override val searchTimeoutMs: Long?
+        get() = compatApi.searchTimeoutMs
+
+    override val quickSearchTimeoutMs: Long?
+        get() = compatApi.quickSearchTimeoutMs
+
+    override val loadTimeoutMs: Long?
+        get() = compatApi.loadTimeoutMs
+
+    override val supportedSyncNames: Set<com.seoulentertainment.app.syncproviders.SyncIdName>
+        get() = compatApi.supportedSyncNames.map { it.toHostSyncIdName() }.toSet()
+
+    override val supportedTypes: Set<com.seoulentertainment.app.TvType>
+        get() = compatApi.supportedTypes.map { it.toHostTvType() }.toSet()
+
+    override val vpnStatus: com.seoulentertainment.app.VPNStatus
+        get() = compatApi.vpnStatus.toHostVPNStatus()
+
+    override val providerType: com.seoulentertainment.app.ProviderType
+        get() = compatApi.providerType.toHostProviderType()
+
+    override val mainPage: List<com.seoulentertainment.app.MainPageData>
+        get() = compatApi.mainPage.map {
+            com.seoulentertainment.app.MainPageData(it.name, it.data, it.horizontalImages)
+        }
+
+    override suspend fun getMainPage(
+        page: Int,
+        request: com.seoulentertainment.app.MainPageRequest,
+    ): com.seoulentertainment.app.HomePageResponse? {
+        val compatRequest = MainPageRequest(request.name, request.data, request.horizontalImages)
+        val result = compatApi.getMainPage(page, compatRequest) ?: return null
+        return com.seoulentertainment.app.HomePageResponse(
+            items = result.items.map { item ->
+                com.seoulentertainment.app.HomePageList(
+                    name = item.name,
+                    list = item.list.map { it.toHostSearchResponse() },
+                    isHorizontalImages = item.isHorizontalImages
+                )
+            },
+            hasNext = result.hasNext
+        )
+    }
+
+    override suspend fun search(query: String, page: Int): com.seoulentertainment.app.SearchResponseList? {
+        val result = compatApi.search(query, page) ?: return null
+        return com.seoulentertainment.app.SearchResponseList(
+            items = result.list.map { it.toHostSearchResponse() },
+            hasNext = result.hasNext
+        )
+    }
+
+    override suspend fun search(query: String): List<com.seoulentertainment.app.SearchResponse>? {
+        return compatApi.search(query)?.map { it.toHostSearchResponse() }
+    }
+
+    override suspend fun quickSearch(query: String): List<com.seoulentertainment.app.SearchResponse>? {
+        return compatApi.quickSearch(query)?.map { it.toHostSearchResponse() }
+    }
+
+    override suspend fun load(url: String): com.seoulentertainment.app.LoadResponse? {
+        return compatApi.load(url)?.toHostLoadResponse()
+    }
+
+    override suspend fun extractorVerifierJob(extractorData: String?) {
+        compatApi.extractorVerifierJob(extractorData)
     }
 
     override suspend fun loadLinks(
         data: String,
         isCasting: Boolean,
-        subtitleCallback: (HostSubtitleFile) -> Unit,
-        callback: (HostExtractorLink) -> Unit
-    ): Boolean = kotlin.coroutines.intrinsics.suspendCoroutineUninterceptedOrReturn { cont ->
-        val method = this.javaClass.methods.firstOrNull { m ->
-            m.name == "loadLinks" &&
-            m.parameterCount == 5 &&
-            m.parameterTypes[0] == String::class.java &&
-            m.parameterTypes[1] == java.lang.Boolean.TYPE &&
-            m.parameterTypes[2] == kotlin.jvm.functions.Function1::class.java &&
-            m.parameterTypes[3] == kotlin.jvm.functions.Function1::class.java &&
-            kotlin.coroutines.Continuation::class.java.isAssignableFrom(m.parameterTypes[4])
-        }
-
-        if (method != null) {
-            val wrappedSubtitleCallback = { subtitle: Any ->
-                subtitleCallback(subtitle as HostSubtitleFile)
-            }
-            val wrappedCallback = { link: Any ->
-                callback(link as HostExtractorLink)
-            }
-            try {
-                val res = method.invoke(this, data, isCasting, wrappedSubtitleCallback, wrappedCallback, cont)
-                if (res === kotlin.coroutines.intrinsics.COROUTINE_SUSPENDED) {
-                    kotlin.coroutines.intrinsics.COROUTINE_SUSPENDED
-                } else {
-                    res as Boolean
-                }
-            } catch (e: Exception) {
-                false
-            }
-        } else {
-            false
-        }
+        subtitleCallback: (com.seoulentertainment.app.SubtitleFile) -> Unit,
+        callback: (com.seoulentertainment.app.utils.ExtractorLink) -> Unit
+    ): Boolean {
+        return compatApi.loadLinks(data, isCasting, { sub ->
+            subtitleCallback(com.seoulentertainment.app.SubtitleFile(sub.lang, sub.url, sub.headers))
+        }, { link ->
+            callback(link.toHostExtractorLink())
+        })
     }
 
-    override val supportedTypes: Set<com.seoulentertainment.app.TvType>
-        get() {
-            val rawTypes = getRawSupportedTypes()
-            return rawTypes.mapNotNull {
-                val name = try {
-                    it?.javaClass?.getMethod("name")?.invoke(it) as? String
-                } catch (e: Exception) {
-                    null
-                }
-                if (name != null) {
-                    try {
-                        com.seoulentertainment.app.TvType.valueOf(name)
-                    } catch (e: Exception) {
-                        null
-                    }
-                } else null
-            }.toSet()
-        }
+    override suspend fun getLoadUrl(name: com.seoulentertainment.app.syncproviders.SyncIdName, id: String): String? {
+        return compatApi.getLoadUrl(name.toLagradostSyncIdName(), id)
+    }
 
-    private fun getRawSupportedTypes(): Set<*> {
-        return try {
-            this::class.java.getMethod("getSupportedTypes").invoke(this) as Set<*>
-        } catch (e: Exception) {
-            emptySet<Any>()
-        }
+    override fun getVideoInterceptor(extractorLink: com.seoulentertainment.app.utils.ExtractorLink): okhttp3.Interceptor? {
+        return compatApi.getVideoInterceptor(extractorLink.toLagradostExtractorLink())
     }
 }
 
@@ -188,7 +326,7 @@ fun MainAPI.newMovieSearchResponse(
         name = name,
         url = if (fix) fixUrl(url) else url,
         apiName = this.name,
-        type = type.toHostTvType()
+        type = type
     )
     builder.initializer()
     return builder
@@ -205,7 +343,7 @@ fun MainAPI.newTvSeriesSearchResponse(
         name = name,
         url = if (fix) fixUrl(url) else url,
         apiName = this.name,
-        type = type.toHostTvType()
+        type = type
     )
     builder.initializer()
     return builder
@@ -222,7 +360,7 @@ fun MainAPI.newAnimeSearchResponse(
         name = name,
         url = if (fix) fixUrl(url) else url,
         apiName = this.name,
-        type = type.toHostTvType()
+        type = type
     )
     builder.initializer()
     return builder
@@ -239,7 +377,7 @@ fun MainAPI.newTorrentSearchResponse(
         name = name,
         url = if (fix) fixUrl(url) else url,
         apiName = this.name,
-        type = type.toHostTvType()
+        type = type
     )
     builder.initializer()
     return builder
@@ -256,7 +394,7 @@ fun MainAPI.newLiveSearchResponse(
         name = name,
         url = if (fix) fixUrl(url) else url,
         apiName = this.name,
-        type = type.toHostTvType()
+        type = type
     )
     builder.initializer()
     return builder
@@ -274,7 +412,7 @@ suspend fun <T> MainAPI.newMovieLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.Movie,
+        type = type,
         dataUrl = dataUrl,
         comingSoon = dataUrl.isBlank()
     )
@@ -309,7 +447,7 @@ suspend fun MainAPI.newTvSeriesLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.TvSeries,
+        type = type,
         episodes = episodes,
         comingSoon = episodes.isEmpty()
     )
@@ -328,7 +466,7 @@ suspend fun MainAPI.newAnimeLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.Anime,
+        type = type,
         episodes = episodes.toMutableMap(),
         comingSoon = episodes.isEmpty()
     )
@@ -347,7 +485,7 @@ suspend fun MainAPI.newAnimeLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.Anime,
+        type = type,
         comingSoon = comingSoonIfNone
     )
     builder.initializer()
@@ -366,7 +504,7 @@ suspend fun MainAPI.newTorrentLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.Torrent,
+        type = type,
         magnet = magnet,
         torrent = torrent,
         comingSoon = magnet.isNullOrBlank() && torrent.isNullOrBlank()
@@ -378,7 +516,6 @@ suspend fun MainAPI.newTorrentLoadResponse(
 suspend fun MainAPI.newLiveStreamLoadResponse(
     name: String,
     url: String,
-    type: TvType,
     dataUrl: String,
     initializer: suspend LiveStreamLoadResponse.() -> Unit = { }
 ): LiveStreamLoadResponse {
@@ -386,7 +523,7 @@ suspend fun MainAPI.newLiveStreamLoadResponse(
         name = name,
         url = url,
         apiName = this.name,
-        type = type.toHostTvType() ?: HostTvType.Live,
+        type = TvType.Live,
         dataUrl = dataUrl,
         comingSoon = dataUrl.isBlank()
     )
@@ -467,7 +604,7 @@ fun newSearchResponseList(
     hasNext: Boolean? = null,
 ): SearchResponseList {
     return SearchResponseList(
-        list,
+        items = list,
         hasNext = hasNext ?: list.isNotEmpty()
     )
 }
@@ -546,4 +683,43 @@ fun Episode.addDate(date: java.util.Date?) {
     hostEp.addDate(date)
     this.date = hostEp.date
 }
+
+fun com.lagradost.cloudstream3.AnimeSearchResponse.addDub(episodes: Int?) {
+    if (episodes == null || episodes <= 0) return
+    val status = com.seoulentertainment.app.DubStatus.Dubbed
+    this.dubStatus = this.dubStatus?.also { it.add(status) } ?: java.util.EnumSet.of(status)
+    if (episodes > 0) {
+        this.episodes[status] = episodes
+    }
+}
+
+fun com.lagradost.cloudstream3.AnimeSearchResponse.addSub(episodes: Int?) {
+    if (episodes == null || episodes <= 0) return
+    val status = com.seoulentertainment.app.DubStatus.Subbed
+    this.dubStatus = this.dubStatus?.also { it.add(status) } ?: java.util.EnumSet.of(status)
+    if (episodes > 0) {
+        this.episodes[status] = episodes
+    }
+}
+
+fun AnimeLoadResponse.addEpisodes(status: DubStatus, episodes: List<Episode>?) {
+    if (episodes.isNullOrEmpty()) return
+    this.episodes[status] = (this.episodes[status] ?: emptyList()) + episodes
+}
+
+fun SearchResponse.addQuality(quality: String) {
+    this.quality = getQualityFromString(quality)
+}
+
+fun SearchResponse.addPoster(url: String?, headers: Map<String, String>? = null) {
+    this.posterUrl = url
+    this.posterHeaders = headers
+}
+
+fun LoadResponse.addPoster(url: String?, headers: Map<String, String>? = null) {
+    this.posterUrl = url
+    this.posterHeaders = headers
+}
+
+
 

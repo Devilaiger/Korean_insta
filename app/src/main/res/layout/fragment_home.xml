@@ -245,8 +245,7 @@
                         android:id="@+id/home_branding_logo"
                         android:layout_width="24dp"
                         android:layout_height="24dp"
-                        android:src="@drawable/ic_seoulentertainment_monochrome"
-                        app:tint="?attr/colorPrimary" />
+                        android:src="@drawable/ic_seoulentertainment_monochrome" />
 
                 </LinearLayout>
 

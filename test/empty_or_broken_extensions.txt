@@ -1,0 +1,31 @@
+The following files in the extensions workspace (Server_for_Korean_insta) are currently empty (0 bytes) and the model does not have their full source code stored in its in-memory knowledge:
+
+FullMatchShows:
+- FullMatchShows/src/main/kotlin/com/kraptor/FullMatchShows.kt
+- FullMatchShows/src/main/kotlin/com/kraptor/FullMatchShowsPlugin.kt
+- FullMatchShows/src/main/kotlin/com/kraptor/HgLinkExtractor.kt
+- FullMatchShows/src/main/kotlin/com/kraptor/MixDropExtractor.kt
+- FullMatchShows/src/main/kotlin/com/kraptor/StreamHgxtractor.kt
+
+KatMovieHDProvider:
+- KatMovieHDProvider/src/main/kotlin/com/seoulentertainment/katmoviehd/Helpers.kt
+
+Pelisplushd:
+- Pelisplushd/src/main/kotlin/com/pelisplushd/Extractor.kt
+- Pelisplushd/src/main/kotlin/com/pelisplushd/Pelisplushd.kt
+- Pelisplushd/src/main/kotlin/com/pelisplushd/PelisplushdParser.kt
+- Pelisplushd/src/main/kotlin/com/pelisplushd/PelisplushdProvider.kt
+
+ShowFlixProvider:
+- ShowFlixProvider/src/main/kotlin/com/phisher98/Extractor.kt
+- ShowFlixProvider/src/main/kotlin/com/phisher98/ShowFlixParser.kt
+- ShowFlixProvider/src/main/kotlin/com/phisher98/ShowFlixProvider.kt
+- ShowFlixProvider/src/main/kotlin/com/phisher98/ShowFlixProviderPlugin.kt
+
+TokusatsuUltimate/Subsplease:
+- TokusatsuUltimate/Subsplease/src/main/kotlin/com/byayzen/Subsplease.kt
+- TokusatsuUltimate/Subsplease/src/main/kotlin/com/byayzen/SubspleasePlugin.kt
+
+WebCric:
+- WebCric/src/main/kotlin/com/byayzen/WebCric.kt
+- WebCric/src/main/kotlin/com/byayzen/WebCricPlugin.kt

@@ -307,10 +307,10 @@ class DynamicDomainRedirectInterceptor(private val context: Context) : Intercept
             lowerHost.contains("tamilultra") -> "tamilultra"
             lowerHost.contains("moviesmod") -> "moviesmod"
             lowerHost.contains("vegamovies") || lowerHost.contains("vcloud") -> "vegamovies"
-            lowerHost.contains("uhdmovies") || lowerHost.contains("driveleech") -> "uhdmovies"
+            lowerHost.contains("uhdmovies") || lowerHost.contains("driveleech") -> "UHDMovies"
             lowerHost.contains("moviesdrive") -> "moviesdrive"
             lowerHost.contains("bollyflix") -> "bollyflix"
-            lowerHost.contains("multimovies") -> "multimovies"
+            lowerHost.contains("multimovies") -> "MultiMovies"
             lowerHost.contains("telugumv") -> "telugumv"
             lowerHost.contains("extramovies") -> "extramovies"
             lowerHost.contains("filmyfly") -> "filmyfly"
@@ -318,12 +318,19 @@ class DynamicDomainRedirectInterceptor(private val context: Context) : Intercept
             lowerHost.contains("tellyhd") -> "tellyhd"
             lowerHost.contains("banglaplex") -> "banglaplex"
             lowerHost.contains("toonstream") -> "toonstream"
+            lowerHost.contains("4khdhub") -> "4khdhub"
+            lowerHost.contains("watch32") -> "watch32"
+            lowerHost.contains("topmovies") -> "topMovies"
+            lowerHost.contains("hdmovie2") -> "hdmovie2"
+            lowerHost.contains("rogmovies") -> "rogmovies"
+            lowerHost.contains("luxmovies") -> "luxmovies"
             lowerHost.contains("hindmoviez") || lowerHost.contains("gdshine") -> "hindmoviez"
             lowerHost.contains("tamilblasters") || lowerHost.contains("tryzendm") -> "tamilblasters"
             lowerHost.contains("katmoviehd") || lowerHost.contains("katdrama") -> "katmoviehd"
             else -> null
         }
     }
+
 
     private fun rewriteUrl(originalUrl: okhttp3.HttpUrl, targetDomain: String): okhttp3.HttpUrl {
         val cleanDomain = targetDomain.trim()

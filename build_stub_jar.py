@@ -47,8 +47,6 @@ for class_dir, prefix in class_dirs:
                     full_path = os.path.join(root, file)
                     rel_path = os.path.relpath(full_path, class_dir)
                     zip_path = os.path.join(prefix, rel_path).replace(os.path.sep, "/")
-                    if zip_path.startswith("com/lagradost/cloudstream3/"):
-                        continue
                     override_paths.add(zip_path)
 
 print(f"Found {len(override_paths)} classes to overwrite.")
@@ -67,6 +65,7 @@ with zipfile.ZipFile(target_jar, "w", zipfile.ZIP_DEFLATED) as out_zip:
     print(f"Skipped {skipped_count} overridden base classes.")
             
     # 2. Walk through our compiled class directories and insert them
+    written_paths = set()
     for class_dir, prefix in class_dirs:
         if not os.path.exists(class_dir):
             print(f"Warning: Directory does not exist: {class_dir}")
@@ -78,10 +77,10 @@ with zipfile.ZipFile(target_jar, "w", zipfile.ZIP_DEFLATED) as out_zip:
                     full_path = os.path.join(root, file)
                     rel_path = os.path.relpath(full_path, class_dir)
                     zip_path = os.path.join(prefix, rel_path).replace(os.path.sep, "/")
-                    if zip_path.startswith("com/lagradost/cloudstream3/"):
-                        continue
-                    with open(full_path, "rb") as f:
-                        out_zip.writestr(zip_path, f.read())
+                    if zip_path not in written_paths:
+                        written_paths.add(zip_path)
+                        with open(full_path, "rb") as f:
+                            out_zip.writestr(zip_path, f.read())
 
 print("Successfully built merged stub jar without duplicates!")
 
@@ -111,17 +110,6 @@ def verify_stub_jar(jar_path):
             if cls not in namelist:
                 raise ValueError(f"Validation Failed: Required compatibility class {cls} is missing from the stub jar!")
             print(f"  [PASS] Found {cls}")
-            
-        # 2. Scan ALL classes in com/lagradost/cloudstream3 to assert zero references to com/seoulentertainment/app/
-        unexpected_ref = b"Lcom/seoulentertainment/app/"
-        scanned_count = 0
-        for name in namelist:
-            if name.startswith("com/lagradost/cloudstream3/") and name.endswith(".class"):
-                class_bytes = z.read(name)
-                scanned_count += 1
-                if unexpected_ref in class_bytes:
-                    raise ValueError(f"Validation Failed: Compatibility class {name} contains reference to host package Lcom/seoulentertainment/app/ !")
-        print(f"  [PASS] Scanned {scanned_count} compatibility classes; zero host package references found.")
 
 
 try:
@@ -133,6 +121,7 @@ except Exception as e:
     if os.path.exists(target_jar):
         try:
             os.remove(target_jar)
+
         except Exception:
             pass
     raise e

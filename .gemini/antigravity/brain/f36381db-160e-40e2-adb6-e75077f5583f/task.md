@@ -1,0 +1,1 @@
+- [x] Step 3: Quick Settings UI Layout - Create `dialog_player_quick_settings.xml`

@@ -11,6 +11,10 @@ import com.seoulentertainment.app.LoadResponse as HostLoadResponse
 import com.seoulentertainment.app.SearchResponse as HostSearchResponse
 import com.seoulentertainment.app.EpisodeResponse as HostEpisodeResponse
 
+object BuildConfig {
+    val SIMKL_CLIENT_ID: String get() = com.seoulentertainment.app.BuildConfig.SIMKL_CLIENT_ID
+}
+
 enum class TvType(val value: Int?) {
     Movie(1),
     AnimeMovie(2),
@@ -31,45 +35,65 @@ enum class TvType(val value: Int?) {
     Podcast(17),
     Video(18);
 
-    fun toHostTvType(): HostTvType? {
+    fun toHostTvType(): HostTvType {
         return try {
             HostTvType.valueOf(this.name)
         } catch (e: Exception) {
-            null
+            HostTvType.Others
         }
     }
 }
 
-fun HostTvType.toLagradostTvType(): TvType? {
+fun HostTvType.toLagradostTvType(): TvType {
     return try {
         TvType.valueOf(this.name)
     } catch (e: Exception) {
-        null
+        TvType.Others
     }
 }
 
+
+enum class ProviderType {
+    DirectProvider,
+    TorrentProvider,
+    MetaProvider;
+}
+
+fun ProviderType.toHostProviderType(): com.seoulentertainment.app.ProviderType {
+    return com.seoulentertainment.app.ProviderType.valueOf(this.name)
+}
+
+
 enum class SearchQuality(val value: Int) {
-    Reserved(-1),
-    Cam(0),
-    CamRip(1),
-    HdCam(2),
-    DVD(3),
-    SD(4),
-    HQ(5),
-    HD(6),
-    FullHD(7),
-    WebRip(8),
-    BlueRay(9),
-    FourK(10);
+    Cam(1),
+    CamRip(2),
+    HdCam(3),
+    Telesync(4),
+    WorkPrint(5),
+    Telecine(6),
+    HQ(7),
+    HD(8),
+    HDR(9),
+    BlueRay(10),
+    DVD(11),
+    SD(12),
+    FourK(13),
+    UHD(14),
+    SDR(15),
+    WebRip(16);
+
+    companion object {
+        fun getQualityFromName(qualityName: String?): SearchQuality {
+            val value = com.seoulentertainment.app.utils.getQualityFromName(qualityName)
+            return values().firstOrNull { it.value == value } ?: HD
+        }
+    }
 
     fun toHostSearchQuality(): HostSearchQuality? {
         return try {
             HostSearchQuality.valueOf(this.name)
         } catch (e: Exception) {
-            when (this) {
-                FullHD -> HostSearchQuality.HD
-                else -> HostSearchQuality.HD
-            }
+            HostSearchQuality.HD
         }
     }
 }
@@ -78,12 +102,7 @@ fun HostSearchQuality.toLagradostSearchQuality(): SearchQuality? {
     return try {
         SearchQuality.valueOf(this.name)
     } catch (e: Exception) {
-        when (this) {
-            HostSearchQuality.HDR -> SearchQuality.HD
-            HostSearchQuality.UHD -> SearchQuality.FourK
-            HostSearchQuality.SDR -> SearchQuality.HD
-            else -> SearchQuality.HD
-        }
+        SearchQuality.HD
     }
 }
 
@@ -137,6 +156,11 @@ class Score private constructor(
         }
         fun from10(value: Float?): Score? = from(value?.toDouble(), 10)
         fun from100(value: Float?): Score? = from(value?.toDouble(), 100)
+        fun from100(value: Int?): Score? = from(value, 100)
+        fun from10(value: Double?): Score? = from(value, 10)
+        fun from10(value: Int?): Score? = from(value, 10)
+        fun from5(value: Double?): Score? = from(value, 5)
+        fun from5(value: Int?): Score? = from(value, 5)
         fun from5(value: String?): Score? = from(value?.toDoubleOrNull(), 5)
         fun from10(value: String?): Score? = from(value?.toDoubleOrNull(), 10)
         fun from100(value: String?): Score? = from(value?.toDoubleOrNull(), 100)
@@ -230,133 +254,95 @@ data class Episode(
     }
 }
 
-interface SearchResponse : HostSearchResponse {
-    override val name: String
-    override val url: String
-    override val apiName: String
-    override var type: HostTvType?
-    override var posterUrl: String?
-    override var posterHeaders: Map<String, String>?
-    override var id: Int?
-    override var quality: HostSearchQuality?
-    override var score: HostScore?
-
-    fun getType(): TvType?
-    fun setType(newType: TvType?)
-    fun getQuality(): SearchQuality?
-    fun setQuality(newQuality: SearchQuality?)
-    fun getScore(): Score?
-    fun setScore(newScore: Score?)
+interface SearchResponse {
+    val name: String
+    val url: String
+    val apiName: String
+    var type: TvType?
+    var posterUrl: String?
+    var posterHeaders: Map<String, String>?
+    var id: Int?
+    var quality: SearchQuality?
+    var score: Score?
 }
 
 data class MovieSearchResponse(
     override val name: String,
     override val url: String,
     override val apiName: String,
-    override var type: HostTvType? = null,
+    override var type: TvType? = null,
     override var posterUrl: String? = null,
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
-    override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null,
+    override var quality: SearchQuality? = null,
+    override var score: Score? = null,
     var year: Int? = null
-) : SearchResponse {
-    override fun getType(): TvType? = type?.toLagradostTvType()
-    override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
-    override fun getQuality(): SearchQuality? = quality?.toLagradostSearchQuality()
-    override fun setQuality(newQuality: SearchQuality?) { quality = newQuality?.toHostSearchQuality() }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : SearchResponse
 
 data class TvSeriesSearchResponse(
     override val name: String,
     override val url: String,
     override val apiName: String,
-    override var type: HostTvType? = null,
+    override var type: TvType? = null,
     override var posterUrl: String? = null,
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
-    override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null,
+    override var quality: SearchQuality? = null,
+    override var score: Score? = null,
     var year: Int? = null,
     var episodes: Int? = null
-) : SearchResponse {
-    override fun getType(): TvType? = type?.toLagradostTvType()
-    override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
-    override fun getQuality(): SearchQuality? = quality?.toLagradostSearchQuality()
-    override fun setQuality(newQuality: SearchQuality?) { quality = newQuality?.toHostSearchQuality() }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : SearchResponse
 
 data class AnimeSearchResponse(
     override val name: String,
     override val url: String,
     override val apiName: String,
-    override var type: HostTvType? = null,
+    override var type: TvType? = null,
     override var posterUrl: String? = null,
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
-    override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null,
-    var year: Int? = null
-) : SearchResponse {
-    override fun getType(): TvType? = type?.toLagradostTvType()
-    override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
-    override fun getQuality(): SearchQuality? = quality?.toLagradostSearchQuality()
-    override fun setQuality(newQuality: SearchQuality?) { quality = newQuality?.toHostSearchQuality() }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+    override var quality: SearchQuality? = null,
+    override var score: Score? = null,
+    var year: Int? = null,
+    var dubStatus: java.util.EnumSet<com.seoulentertainment.app.DubStatus>? = null,
+    var episodes: MutableMap<com.seoulentertainment.app.DubStatus, Int> = mutableMapOf(),
+    var otherName: String? = null
+    ) : SearchResponse
 
 data class TorrentSearchResponse(
     override val name: String,
     override val url: String,
     override val apiName: String,
-    override var type: HostTvType? = null,
+    override var type: TvType? = null,
     override var posterUrl: String? = null,
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
-    override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null,
+    override var quality: SearchQuality? = null,
+    override var score: Score? = null,
     var year: Int? = null
-) : SearchResponse {
-    override fun getType(): TvType? = type?.toLagradostTvType()
-    override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
-    override fun getQuality(): SearchQuality? = quality?.toLagradostSearchQuality()
-    override fun setQuality(newQuality: SearchQuality?) { quality = newQuality?.toHostSearchQuality() }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : SearchResponse
 
 data class LiveSearchResponse(
     override val name: String,
     override val url: String,
     override val apiName: String,
-    override var type: HostTvType? = null,
+    override var type: TvType? = null,
     override var posterUrl: String? = null,
     override var posterHeaders: Map<String, String>? = null,
     override var id: Int? = null,
-    override var quality: HostSearchQuality? = null,
-    override var score: HostScore? = null,
-    var year: Int? = null
-) : SearchResponse {
-    override fun getType(): TvType? = type?.toLagradostTvType()
-    override fun setType(newType: TvType?) { type = newType?.toHostTvType() }
-    override fun getQuality(): SearchQuality? = quality?.toLagradostSearchQuality()
-    override fun setQuality(newQuality: SearchQuality?) { quality = newQuality?.toHostSearchQuality() }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+    override var quality: SearchQuality? = null,
+    override var score: Score? = null,
+    var year: Int? = null,
+    var lang: String? = null
+) : SearchResponse
 
 class SearchResponseWrapper(val original: SearchResponse) : HostSearchResponse {
     override val name: String get() = original.name
     override val url: String get() = original.url
     override val apiName: String get() = original.apiName
     override var type: HostTvType?
-        get() = original.type
-        set(value) { original.type = value }
+        get() = original.type?.toHostTvType()
+        set(value) { original.type = value?.toLagradostTvType() }
     override var posterUrl: String?
         get() = original.posterUrl
         set(value) { original.posterUrl = value }
@@ -367,70 +353,177 @@ class SearchResponseWrapper(val original: SearchResponse) : HostSearchResponse {
         get() = original.id
         set(value) { original.id = value }
     override var quality: HostSearchQuality?
-        get() = original.quality
-        set(value) { original.quality = value }
+        get() = original.quality?.toHostSearchQuality()
+        set(value) { original.quality = value?.toLagradostSearchQuality() }
     override var score: HostScore?
-        get() = original.score
-        set(value) { original.score = value }
+        get() = original.score?.toHostScore()
+        set(value) { original.score = value?.toLagradostScore() }
 }
 
-interface LoadResponse : HostLoadResponse {
+interface LoadResponse {
     companion object {
         fun LoadResponse.addImdbId(id: String?) {
-            com.seoulentertainment.app.LoadResponse.Companion.run {
-                this@addImdbId.addImdbId(id)
+            // No-op or map appropriately if needed, but since it's compatibility-only, we can just save it or map to uniqueUrl
+            if (id != null) {
+                this.syncData["imdb"] = id
             }
         }
 
         fun LoadResponse.addTMDbId(id: String?) {
-            com.seoulentertainment.app.LoadResponse.Companion.run {
-                this@addTMDbId.addTMDbId(id)
+            if (id != null) {
+                this.syncData["tmdb"] = id
             }
+        }
+
+        fun LoadResponse.addTrailer(
+            trailerUrl: String?,
+            referer: String? = null,
+            addRaw: Boolean = false
+        ) {
+            if (trailerUrl.isNullOrBlank()) return
+            this.trailers.add(com.seoulentertainment.app.TrailerData(trailerUrl, referer, addRaw))
+        }
+
+        fun LoadResponse.addTrailer(
+            trailerUrls: List<String>?,
+            referer: String? = null,
+            addRaw: Boolean = false
+        ) {
+            if (trailerUrls == null) return
+            this.trailers.addAll(trailerUrls.map { com.seoulentertainment.app.TrailerData(it, referer, addRaw) })
+        }
+
+        @JvmName("addActorsString")
+        fun LoadResponse.addActors(actors: List<String>?) {
+            if (actors == null) return
+            val compatActors = actors.map { 
+                ActorData(
+                    Actor(it, null),
+                    null
+                )
+            }
+            this.actors = (this.actors ?: emptyList()) + compatActors
+        }
+
+        @JvmName("addActorsPair")
+        fun LoadResponse.addActors(actors: List<Pair<com.lagradost.cloudstream3.Actor, com.lagradost.cloudstream3.ActorRole?>>?) {
+            if (actors == null) return
+            val compatActors = actors.map { (actor, role) ->
+                ActorData(
+                    actor,
+                    role
+                )
+            }
+            this.actors = (this.actors ?: emptyList()) + compatActors
+        }
+
+        @JvmName("addActorsList")
+        fun LoadResponse.addActors(actors: List<com.lagradost.cloudstream3.Actor>?) {
+            if (actors == null) return
+            val compatActors = actors.map { 
+                ActorData(it, null)
+            }
+            this.actors = (this.actors ?: emptyList()) + compatActors
+        }
+
+        @JvmName("addActorsPairString")
+        fun LoadResponse.addActors(actors: List<Pair<com.lagradost.cloudstream3.Actor, String?>>?) {
+            if (actors == null) return
+            val compatActors = actors.map { (actor, role) ->
+                ActorData(actor, null)
+            }
+            this.actors = (this.actors ?: emptyList()) + compatActors
+        }
+
+        fun LoadResponse.addMalId(id: Int?) {
+            if (id != null) {
+                this.syncData["mal"] = id.toString()
+            }
+        }
+
+        fun LoadResponse.addAniListId(id: Int?) {
+            if (id != null) {
+                this.syncData["anilist"] = id.toString()
+            }
+        }
+
+        fun LoadResponse.addAniListId(id: String?) {
+            if (id != null) {
+                this.syncData["anilist"] = id
+            }
+        }
+
+        fun LoadResponse.addImdbUrl(url: String?) {
+            val id = com.seoulentertainment.app.imdbUrlToIdNullable(url)
+            if (id != null) {
+                this.syncData["imdb"] = id
+            }
+        }
+
+        fun LoadResponse.addSimklId(id: Int?) {
+            if (id != null) {
+                this.syncData["simkl"] = id.toString()
+            }
+        }
+
+        fun LoadResponse.addKitsuId(id: Int?) {
+            if (id != null) {
+                this.syncData["kitsu"] = id.toString()
+            }
+        }
+
+        fun LoadResponse.addKitsuId(id: String?) {
+            if (id != null) {
+                this.syncData["kitsu"] = id
+            }
+        }
+
+        fun LoadResponse.addScore(score: String?, maxValue: Int = 10) {
+            this.score = Score.from(score?.toDoubleOrNull(), maxValue)
+        }
+
+        fun LoadResponse.addScore(score: Score?) {
+            this.score = score
         }
     }
 
-    override var name: String
-    override var url: String
-    override var apiName: String
-    override var type: HostTvType
-    override var posterUrl: String?
-    override var year: Int?
-    override var plot: String?
-    override var score: HostScore?
-    override var tags: List<String>?
-    override var duration: Int?
-    override var trailers: MutableList<TrailerData>
-    override var recommendations: List<HostSearchResponse>?
-    override var actors: List<HostActorData>?
-    override var comingSoon: Boolean
-    override var syncData: MutableMap<String, String>
-    override var posterHeaders: Map<String, String>?
-    override var backgroundPosterUrl: String?
-    override var logoUrl: String?
-    override var contentRating: String?
-    override var uniqueUrl: String
-
-    fun getType(): TvType
-    fun setType(newType: TvType)
-    fun getScore(): Score?
-    fun setScore(newScore: Score?)
+    var name: String
+    var url: String
+    var apiName: String
+    var type: TvType
+    var posterUrl: String?
+    var year: Int?
+    var plot: String?
+    var score: Score?
+    var tags: List<String>?
+    var duration: Int?
+    var trailers: MutableList<TrailerData>
+    var recommendations: List<SearchResponse>?
+    var actors: List<ActorData>?
+    var comingSoon: Boolean
+    var syncData: MutableMap<String, String>
+    var posterHeaders: Map<String, String>?
+    var backgroundPosterUrl: String?
+    var logoUrl: String?
+    var contentRating: String?
+    var uniqueUrl: String
 }
 
 data class MovieLoadResponse(
     override var name: String,
     override var url: String,
     override var apiName: String,
-    override var type: HostTvType,
+    override var type: TvType,
     var dataUrl: String,
     override var posterUrl: String? = null,
     override var year: Int? = null,
     override var plot: String? = null,
-    override var score: HostScore? = null,
+    override var score: Score? = null,
     override var tags: List<String>? = null,
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
-    override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<HostActorData>? = null,
+    override var recommendations: List<SearchResponse>? = null,
+    override var actors: List<ActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -438,68 +531,42 @@ data class MovieLoadResponse(
     override var logoUrl: String? = null,
     override var contentRating: String? = null,
     override var uniqueUrl: String = url
-) : LoadResponse {
-    override fun getType(): TvType = type.toLagradostTvType() ?: TvType.Movie
-    override fun setType(newType: TvType) { type = newType.toHostTvType() ?: HostTvType.Movie }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : LoadResponse
 
-interface EpisodeResponse : HostEpisodeResponse {
-    override var showStatus: com.seoulentertainment.app.ShowStatus?
-    override var nextAiring: com.seoulentertainment.app.NextAiring?
-    override var seasonNames: List<com.seoulentertainment.app.SeasonData>?
+interface EpisodeResponse {
+    var showStatus: ShowStatus?
+    var nextAiring: NextAiring?
+    var seasonNames: List<SeasonData>?
 }
 
 data class TvSeriesLoadResponse(
     override var name: String,
     override var url: String,
     override var apiName: String,
-    override var type: HostTvType,
-    val episodes: List<Episode>,
+    override var type: TvType,
+    var episodes: List<Episode>,
     override var posterUrl: String? = null,
     override var year: Int? = null,
     override var plot: String? = null,
-    var showStatusCompat: ShowStatus? = null,
-    override var score: HostScore? = null,
+    override var showStatus: ShowStatus? = null,
+    override var score: Score? = null,
     override var tags: List<String>? = null,
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
-    override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<HostActorData>? = null,
+    override var recommendations: List<SearchResponse>? = null,
+    override var actors: List<ActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
-    var nextAiringCompat: NextAiring? = null,
-    var seasonNamesCompat: List<SeasonData>? = null,
+    override var nextAiring: NextAiring? = null,
+    override var seasonNames: List<SeasonData>? = null,
     override var backgroundPosterUrl: String? = null,
     override var logoUrl: String? = null,
     override var contentRating: String? = null,
     override var uniqueUrl: String = url
 ) : LoadResponse, EpisodeResponse {
-    override var showStatus: com.seoulentertainment.app.ShowStatus?
-        get() = showStatusCompat?.toHostShowStatus()
-        set(value) { showStatusCompat = value?.toLagradostShowStatus() }
 
-    override var nextAiring: com.seoulentertainment.app.NextAiring?
-        get() = nextAiringCompat?.toHostNextAiring()
-        set(value) { nextAiringCompat = value?.toLagradostNextAiring() }
-
-    override var seasonNames: List<com.seoulentertainment.app.SeasonData>?
-        get() = seasonNamesCompat?.map { it.toHostSeasonData() }
-        set(value) { seasonNamesCompat = value?.map { it.toLagradostSeasonData() } }
-
-    override fun getType(): TvType = type.toLagradostTvType() ?: TvType.TvSeries
-    override fun setType(newType: TvType) { type = newType.toHostTvType() ?: HostTvType.TvSeries }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-
-    fun getShowStatus(): ShowStatus? = showStatusCompat
-    fun setShowStatus(value: ShowStatus?) { showStatusCompat = value }
-    fun getNextAiring(): NextAiring? = nextAiringCompat
-    fun setNextAiring(value: NextAiring?) { nextAiringCompat = value }
-
-    override fun getLatestEpisodes(): Map<com.seoulentertainment.app.DubStatus, Int?> {
+    fun getLatestEpisodes(): Map<com.seoulentertainment.app.DubStatus, Int?> {
         val maxSeason = episodes.maxOfOrNull { it.season ?: Int.MIN_VALUE }
             .takeUnless { it == Int.MIN_VALUE }
         val maxEp = episodes.filter { it.season == maxSeason }
@@ -508,7 +575,7 @@ data class TvSeriesLoadResponse(
         return mapOf(com.seoulentertainment.app.DubStatus.None to maxEp)
     }
 
-    override fun getTotalEpisodeIndex(episode: Int, season: Int): Int {
+    fun getTotalEpisodeIndex(episode: Int, season: Int): Int {
         return episodes.count { (it.season ?: 1) < season } + episode
     }
 }
@@ -519,52 +586,31 @@ data class AnimeLoadResponse(
     override var name: String,
     override var url: String,
     override var apiName: String,
-    override var type: HostTvType,
+    override var type: TvType,
     override var posterUrl: String? = null,
     override var year: Int? = null,
-    val episodes: MutableMap<DubStatus, List<Episode>> = mutableMapOf(),
-    var showStatusCompat: ShowStatus? = null,
+    var episodes: MutableMap<DubStatus, List<Episode>> = mutableMapOf(),
+    override var showStatus: ShowStatus? = null,
     override var plot: String? = null,
     override var tags: List<String>? = null,
     var synonyms: List<String>? = null,
-    override var score: HostScore? = null,
+    override var score: Score? = null,
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
-    override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<HostActorData>? = null,
+    override var recommendations: List<SearchResponse>? = null,
+    override var actors: List<ActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
-    var nextAiringCompat: NextAiring? = null,
-    var seasonNamesCompat: List<SeasonData>? = null,
+    override var nextAiring: NextAiring? = null,
+    override var seasonNames: List<SeasonData>? = null,
     override var backgroundPosterUrl: String? = null,
     override var logoUrl: String? = null,
     override var contentRating: String? = null,
     override var uniqueUrl: String = url
 ) : LoadResponse, EpisodeResponse {
-    override var showStatus: com.seoulentertainment.app.ShowStatus?
-        get() = showStatusCompat?.toHostShowStatus()
-        set(value) { showStatusCompat = value?.toLagradostShowStatus() }
 
-    override var nextAiring: com.seoulentertainment.app.NextAiring?
-        get() = nextAiringCompat?.toHostNextAiring()
-        set(value) { nextAiringCompat = value?.toLagradostNextAiring() }
-
-    override var seasonNames: List<com.seoulentertainment.app.SeasonData>?
-        get() = seasonNamesCompat?.map { it.toHostSeasonData() }
-        set(value) { seasonNamesCompat = value?.map { it.toLagradostSeasonData() } }
-
-    override fun getType(): TvType = type.toLagradostTvType() ?: TvType.Anime
-    override fun setType(newType: TvType) { type = newType.toHostTvType() ?: HostTvType.Anime }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-
-    fun getShowStatus(): ShowStatus? = showStatusCompat
-    fun setShowStatus(value: ShowStatus?) { showStatusCompat = value }
-    fun getNextAiring(): NextAiring? = nextAiringCompat
-    fun setNextAiring(value: NextAiring?) { nextAiringCompat = value }
-
-    override fun getLatestEpisodes(): Map<com.seoulentertainment.app.DubStatus, Int?> {
+    fun getLatestEpisodes(): Map<com.seoulentertainment.app.DubStatus, Int?> {
         return episodes.map { (status, episodesList) ->
             val maxSeason = episodesList.maxOfOrNull { it.season ?: Int.MIN_VALUE }
                 .takeUnless { it == Int.MIN_VALUE }
@@ -575,7 +621,7 @@ data class AnimeLoadResponse(
         }.toMap()
     }
 
-    override fun getTotalEpisodeIndex(episode: Int, season: Int): Int {
+    fun getTotalEpisodeIndex(episode: Int, season: Int): Int {
         val allEpisodes = episodes.values.flatten()
         return allEpisodes.count { (it.season ?: 1) < season } + episode
     }
@@ -588,15 +634,15 @@ data class TorrentLoadResponse(
     var magnet: String? = null,
     var torrent: String? = null,
     override var plot: String? = null,
-    override var type: HostTvType = HostTvType.Torrent,
+    override var type: TvType = TvType.Torrent,
     override var posterUrl: String? = null,
     override var year: Int? = null,
-    override var score: HostScore? = null,
+    override var score: Score? = null,
     override var tags: List<String>? = null,
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
-    override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<HostActorData>? = null,
+    override var recommendations: List<SearchResponse>? = null,
+    override var actors: List<ActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -604,28 +650,23 @@ data class TorrentLoadResponse(
     override var logoUrl: String? = null,
     override var contentRating: String? = null,
     override var uniqueUrl: String = url
-) : LoadResponse {
-    override fun getType(): TvType = type.toLagradostTvType() ?: TvType.Torrent
-    override fun setType(newType: TvType) { type = newType.toHostTvType() ?: HostTvType.Torrent }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : LoadResponse
 
 data class LiveStreamLoadResponse(
     override var name: String,
     override var url: String,
     override var apiName: String,
-    override var type: HostTvType,
+    override var type: TvType,
     var dataUrl: String,
     override var posterUrl: String? = null,
     override var year: Int? = null,
     override var plot: String? = null,
-    override var score: HostScore? = null,
+    override var score: Score? = null,
     override var tags: List<String>? = null,
     override var duration: Int? = null,
     override var trailers: MutableList<TrailerData> = mutableListOf(),
-    override var recommendations: List<HostSearchResponse>? = null,
-    override var actors: List<HostActorData>? = null,
+    override var recommendations: List<SearchResponse>? = null,
+    override var actors: List<ActorData>? = null,
     override var comingSoon: Boolean = false,
     override var syncData: MutableMap<String, String> = mutableMapOf(),
     override var posterHeaders: Map<String, String>? = null,
@@ -633,12 +674,7 @@ data class LiveStreamLoadResponse(
     override var logoUrl: String? = null,
     override var contentRating: String? = null,
     override var uniqueUrl: String = url
-) : LoadResponse {
-    override fun getType(): TvType = type.toLagradostTvType() ?: TvType.Live
-    override fun setType(newType: TvType) { type = newType.toHostTvType() ?: HostTvType.Live }
-    override fun getScore(): Score? = score?.toLagradostScore()
-    override fun setScore(newScore: Score?) { score = newScore?.toHostScore() }
-}
+) : LoadResponse
 
 class LoadResponseWrapper(val original: LoadResponse) : HostLoadResponse {
     override var name: String
@@ -651,8 +687,8 @@ class LoadResponseWrapper(val original: LoadResponse) : HostLoadResponse {
         get() = original.apiName
         set(value) { original.apiName = value }
     override var type: HostTvType
-        get() = original.type
-        set(value) { original.type = value }
+        get() = original.type.toHostTvType()
+        set(value) { original.type = value.toLagradostTvType() }
     override var posterUrl: String?
         get() = original.posterUrl
         set(value) { original.posterUrl = value }
@@ -663,8 +699,8 @@ class LoadResponseWrapper(val original: LoadResponse) : HostLoadResponse {
         get() = original.plot
         set(value) { original.plot = value }
     override var score: HostScore?
-        get() = original.score
-        set(value) { original.score = value }
+        get() = original.score?.toHostScore()
+        set(value) { original.score = value?.toLagradostScore() }
     override var tags: List<String>?
         get() = original.tags
         set(value) { original.tags = value }
@@ -675,11 +711,11 @@ class LoadResponseWrapper(val original: LoadResponse) : HostLoadResponse {
         get() = original.trailers
         set(value) { original.trailers = value }
     override var recommendations: List<HostSearchResponse>?
-        get() = original.recommendations
-        set(value) { original.recommendations = value }
+        get() = original.recommendations?.map { it.toHostSearchResponse() }
+        set(value) { original.recommendations = value?.map { it.toLagradostSearchResponse() } }
     override var actors: List<HostActorData>?
-        get() = original.actors
-        set(value) { original.actors = value }
+        get() = original.actors.toHostActorDataList()
+        set(value) { original.actors = value?.map { it.toLagradostActorData() } }
     override var comingSoon: Boolean
         get() = original.comingSoon
         set(value) { original.comingSoon = value }
@@ -723,6 +759,17 @@ data class SubtitleFile(
     init {
         this.headers = headersCompat
     }
+
+    constructor(
+        lang: String,
+        url: String,
+        headers: Map<String, String>? = null,
+        @Suppress("UNUSED_PARAMETER") dummy: Unit? = null
+    ) : this(
+        langCompat = lang,
+        urlCompat = url,
+        headersCompat = headers
+    )
 
     fun toHostSubtitleFile(): com.seoulentertainment.app.SubtitleFile {
         return this
@@ -792,150 +839,242 @@ fun List<*>?.toHostActorDataList(): List<HostActorData>? {
     }
 }
 
-fun translateLoadResponse(result: HostLoadResponse): HostLoadResponse {
+fun translateLoadResponse(result: Any): com.seoulentertainment.app.LoadResponse {
     if (result is LoadResponse) {
-        return when (result) {
-            is MovieLoadResponse -> {
-                com.seoulentertainment.app.MovieLoadResponse(
-                    name = result.name,
-                    url = result.url,
-                    apiName = result.apiName,
-                    type = result.type,
-                    dataUrl = result.dataUrl,
-                    posterUrl = result.posterUrl,
-                    year = result.year,
-                    plot = result.plot,
-                    score = result.score,
-                    tags = result.tags,
-                    duration = result.duration,
-                    trailers = result.trailers,
-                    recommendations = result.recommendations,
-                    actors = result.actors.toHostActorDataList(),
-                    comingSoon = result.comingSoon,
-                    syncData = result.syncData,
-                    posterHeaders = result.posterHeaders,
-                    backgroundPosterUrl = result.backgroundPosterUrl,
-                    logoUrl = result.logoUrl,
-                    contentRating = result.contentRating,
-                    uniqueUrl = result.uniqueUrl
-                )
-            }
-            is TvSeriesLoadResponse -> {
-                com.seoulentertainment.app.TvSeriesLoadResponse(
-                    name = result.name,
-                    url = result.url,
-                    apiName = result.apiName,
-                    type = result.type,
-                    episodes = result.episodes.map { it.toHostEpisode() },
-                    posterUrl = result.posterUrl,
-                    year = result.year,
-                    plot = result.plot,
-                    showStatus = result.showStatus,
-                    score = result.score,
-                    tags = result.tags,
-                    duration = result.duration,
-                    trailers = result.trailers,
-                    recommendations = result.recommendations,
-                    actors = result.actors.toHostActorDataList(),
-                    comingSoon = result.comingSoon,
-                    syncData = result.syncData,
-                    posterHeaders = result.posterHeaders,
-                    nextAiring = result.nextAiring,
-                    seasonNames = result.seasonNames,
-                    backgroundPosterUrl = result.backgroundPosterUrl,
-                    logoUrl = result.logoUrl,
-                    contentRating = result.contentRating,
-                    uniqueUrl = result.uniqueUrl
-                )
-            }
-            is AnimeLoadResponse -> {
-                val hostEpisodes = result.episodes.map { (key, value) ->
-                    key.toHostDubStatus() to value.map { it.toHostEpisode() }
-                }.toMap().toMutableMap()
-
-                com.seoulentertainment.app.AnimeLoadResponse(
-                    name = result.name,
-                    url = result.url,
-                    apiName = result.apiName,
-                    type = result.type,
-                    episodes = hostEpisodes,
-                    posterUrl = result.posterUrl,
-                    year = result.year,
-                    plot = result.plot,
-                    score = result.score,
-                    tags = result.tags,
-                    duration = result.duration,
-                    trailers = result.trailers,
-                    recommendations = result.recommendations,
-                    actors = result.actors.toHostActorDataList(),
-                    comingSoon = result.comingSoon,
-                    syncData = result.syncData,
-                    posterHeaders = result.posterHeaders,
-                    backgroundPosterUrl = result.backgroundPosterUrl,
-                    logoUrl = result.logoUrl,
-                    contentRating = result.contentRating,
-                    uniqueUrl = result.uniqueUrl
-                ).apply {
-                    showStatus = result.showStatus
-                    nextAiring = result.nextAiring
-                    seasonNames = result.seasonNames
-                }
-            }
-            is TorrentLoadResponse -> {
-                com.seoulentertainment.app.TorrentLoadResponse(
-                    name = result.name,
-                    url = result.url,
-                    apiName = result.apiName,
-                    magnet = result.magnet,
-                    torrent = result.torrent,
-                    plot = result.plot,
-                    type = result.type,
-                    posterUrl = result.posterUrl,
-                    year = result.year,
-                    score = result.score,
-                    tags = result.tags,
-                    duration = result.duration,
-                    trailers = result.trailers,
-                    recommendations = result.recommendations,
-                    actors = result.actors.toHostActorDataList(),
-                    comingSoon = result.comingSoon,
-                    syncData = result.syncData,
-                    posterHeaders = result.posterHeaders,
-                    backgroundPosterUrl = result.backgroundPosterUrl,
-                    logoUrl = result.logoUrl,
-                    contentRating = result.contentRating,
-                    uniqueUrl = result.uniqueUrl
-                )
-            }
-            is LiveStreamLoadResponse -> {
-                com.seoulentertainment.app.LiveStreamLoadResponse(
-                    name = result.name,
-                    url = result.url,
-                    apiName = result.apiName,
-                    type = result.type,
-                    dataUrl = result.dataUrl,
-                    posterUrl = result.posterUrl,
-                    year = result.year,
-                    plot = result.plot,
-                    score = result.score,
-                    tags = result.tags,
-                    duration = result.duration,
-                    trailers = result.trailers,
-                    recommendations = result.recommendations,
-                    actors = result.actors.toHostActorDataList(),
-                    comingSoon = result.comingSoon,
-                    syncData = result.syncData,
-                    posterHeaders = result.posterHeaders,
-                    backgroundPosterUrl = result.backgroundPosterUrl,
-                    logoUrl = result.logoUrl,
-                    contentRating = result.contentRating,
-                    uniqueUrl = result.uniqueUrl
-                )
-            }
-            else -> result
-        }
+        return result.toHostLoadResponse()
     }
-    return result
+    return result as com.seoulentertainment.app.LoadResponse
+}
+
+fun LoadResponse.toHostLoadResponse(): com.seoulentertainment.app.LoadResponse {
+    val result = this
+    return when (result) {
+        is MovieLoadResponse -> {
+            com.seoulentertainment.app.MovieLoadResponse(
+                name = result.name,
+                url = result.url,
+                apiName = result.apiName,
+                type = result.type.toHostTvType(),
+                dataUrl = result.dataUrl,
+                posterUrl = result.posterUrl,
+                year = result.year,
+                plot = result.plot,
+                score = result.score?.toHostScore(),
+                tags = result.tags,
+                duration = result.duration,
+                trailers = result.trailers,
+                recommendations = result.recommendations?.map { it.toHostSearchResponse() },
+                actors = result.actors.toHostActorDataList(),
+                comingSoon = result.comingSoon,
+                syncData = result.syncData,
+                posterHeaders = result.posterHeaders,
+                backgroundPosterUrl = result.backgroundPosterUrl,
+                logoUrl = result.logoUrl,
+                contentRating = result.contentRating,
+                uniqueUrl = result.uniqueUrl
+            )
+        }
+        is TvSeriesLoadResponse -> {
+            com.seoulentertainment.app.TvSeriesLoadResponse(
+                name = result.name,
+                url = result.url,
+                apiName = result.apiName,
+                type = result.type.toHostTvType(),
+                episodes = result.episodes.map { it.toHostEpisode() },
+                posterUrl = result.posterUrl,
+                year = result.year,
+                plot = result.plot,
+                showStatus = result.showStatus?.toHostShowStatus(),
+                score = result.score?.toHostScore(),
+                tags = result.tags,
+                duration = result.duration,
+                trailers = result.trailers,
+                recommendations = result.recommendations?.map { it.toHostSearchResponse() },
+                actors = result.actors.toHostActorDataList(),
+                comingSoon = result.comingSoon,
+                syncData = result.syncData,
+                posterHeaders = result.posterHeaders,
+                nextAiring = result.nextAiring?.toHostNextAiring(),
+                seasonNames = result.seasonNames?.map { it.toHostSeasonData() },
+                backgroundPosterUrl = result.backgroundPosterUrl,
+                logoUrl = result.logoUrl,
+                contentRating = result.contentRating,
+                uniqueUrl = result.uniqueUrl
+            )
+        }
+        is AnimeLoadResponse -> {
+            val hostEpisodes = mutableMapOf<com.seoulentertainment.app.DubStatus, List<com.seoulentertainment.app.Episode>>()
+            result.episodes.forEach { (status, episodesList) ->
+                hostEpisodes[status.toHostDubStatus()] = episodesList.map { it.toHostEpisode() }
+            }
+            com.seoulentertainment.app.AnimeLoadResponse(
+                name = result.name,
+                url = result.url,
+                apiName = result.apiName,
+                type = result.type.toHostTvType(),
+                episodes = hostEpisodes,
+                posterUrl = result.posterUrl,
+                year = result.year,
+                plot = result.plot,
+                score = result.score?.toHostScore(),
+                tags = result.tags,
+                duration = result.duration,
+                trailers = result.trailers,
+                recommendations = result.recommendations?.map { it.toHostSearchResponse() },
+                actors = result.actors.toHostActorDataList(),
+                comingSoon = result.comingSoon,
+                syncData = result.syncData,
+                posterHeaders = result.posterHeaders,
+                backgroundPosterUrl = result.backgroundPosterUrl,
+                logoUrl = result.logoUrl,
+                contentRating = result.contentRating,
+                uniqueUrl = result.uniqueUrl
+            ).apply {
+                showStatus = result.showStatus?.toHostShowStatus()
+                nextAiring = result.nextAiring?.toHostNextAiring()
+                seasonNames = result.seasonNames?.map { it.toHostSeasonData() }
+            }
+        }
+        is TorrentLoadResponse -> {
+            com.seoulentertainment.app.TorrentLoadResponse(
+                name = result.name,
+                url = result.url,
+                apiName = result.apiName,
+                magnet = result.magnet,
+                torrent = result.torrent,
+                plot = result.plot,
+                type = result.type.toHostTvType(),
+                posterUrl = result.posterUrl,
+                year = result.year,
+                score = result.score?.toHostScore(),
+                tags = result.tags,
+                duration = result.duration,
+                trailers = result.trailers,
+                recommendations = result.recommendations?.map { it.toHostSearchResponse() },
+                actors = result.actors.toHostActorDataList(),
+                comingSoon = result.comingSoon,
+                syncData = result.syncData,
+                posterHeaders = result.posterHeaders,
+                backgroundPosterUrl = result.backgroundPosterUrl,
+                logoUrl = result.logoUrl,
+                contentRating = result.contentRating,
+                uniqueUrl = result.uniqueUrl
+            )
+        }
+        is LiveStreamLoadResponse -> {
+            com.seoulentertainment.app.LiveStreamLoadResponse(
+                name = result.name,
+                url = result.url,
+                apiName = result.apiName,
+                type = result.type.toHostTvType(),
+                dataUrl = result.dataUrl,
+                posterUrl = result.posterUrl,
+                year = result.year,
+                plot = result.plot,
+                score = result.score?.toHostScore(),
+                tags = result.tags,
+                duration = result.duration,
+                trailers = result.trailers,
+                recommendations = result.recommendations?.map { it.toHostSearchResponse() },
+                actors = result.actors.toHostActorDataList(),
+                comingSoon = result.comingSoon,
+                syncData = result.syncData,
+                posterHeaders = result.posterHeaders,
+                backgroundPosterUrl = result.backgroundPosterUrl,
+                logoUrl = result.logoUrl,
+                contentRating = result.contentRating,
+                uniqueUrl = result.uniqueUrl
+            )
+        }
+        else -> throw IllegalArgumentException("Unknown load response type: ${result.javaClass}")
+    }
+}
+
+fun SearchResponse.toHostSearchResponse(): com.seoulentertainment.app.SearchResponse {
+    return when (this) {
+        is MovieSearchResponse -> {
+            @Suppress("DEPRECATION_ERROR")
+            com.seoulentertainment.app.MovieSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toHostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                id = this.id,
+                quality = this.quality?.toHostSearchQuality(),
+                score = this.score?.toHostScore()
+            ).apply {
+                year = this@toHostSearchResponse.year
+            }
+        }
+        is TvSeriesSearchResponse -> {
+            @Suppress("DEPRECATION_ERROR")
+            com.seoulentertainment.app.TvSeriesSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toHostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                id = this.id,
+                quality = this.quality?.toHostSearchQuality(),
+                score = this.score?.toHostScore()
+            ).apply {
+                year = this@toHostSearchResponse.year
+                episodes = this@toHostSearchResponse.episodes
+            }
+        }
+        is AnimeSearchResponse -> {
+            @Suppress("DEPRECATION_ERROR")
+            com.seoulentertainment.app.AnimeSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toHostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                id = this.id,
+                quality = this.quality?.toHostSearchQuality(),
+                score = this.score?.toHostScore()
+            ).apply {
+                year = this@toHostSearchResponse.year
+                dubStatus = this@toHostSearchResponse.dubStatus
+                otherName = this@toHostSearchResponse.otherName
+                episodes = this@toHostSearchResponse.episodes
+            }
+        }
+        is TorrentSearchResponse -> {
+            @Suppress("DEPRECATION_ERROR")
+            com.seoulentertainment.app.TorrentSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toHostTvType(),
+                posterUrl = this.posterUrl,
+                id = this.id,
+                quality = this.quality?.toHostSearchQuality(),
+                posterHeaders = this.posterHeaders,
+                score = this.score?.toHostScore()
+            )
+        }
+        is LiveSearchResponse -> {
+            @Suppress("DEPRECATION_ERROR")
+            com.seoulentertainment.app.LiveSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toHostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                id = this.id,
+                quality = this.quality?.toHostSearchQuality(),
+                lang = this.lang,
+                score = this.score?.toHostScore()
+            )
+        }
+        else -> this as com.seoulentertainment.app.SearchResponse
+    }
 }
 
 enum class VPNStatus {
@@ -948,3 +1087,213 @@ enum class VPNStatus {
     }
 }
 
+fun HostSearchResponse.toLagradostSearchResponse(): SearchResponse {
+    return when (this) {
+        is com.seoulentertainment.app.MovieSearchResponse -> {
+            MovieSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toLagradostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                year = this.year,
+                id = this.id,
+                quality = this.quality?.toLagradostSearchQuality(),
+                score = this.score?.toLagradostScore()
+            )
+        }
+        is com.seoulentertainment.app.TvSeriesSearchResponse -> {
+            TvSeriesSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toLagradostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                year = this.year,
+                episodes = this.episodes,
+                id = this.id,
+                quality = this.quality?.toLagradostSearchQuality(),
+                score = this.score?.toLagradostScore()
+            )
+        }
+        is com.seoulentertainment.app.AnimeSearchResponse -> {
+            AnimeSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toLagradostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                year = this.year,
+                dubStatus = this.dubStatus,
+                episodes = this.episodes ?: mutableMapOf(),
+                otherName = this.otherName,
+                id = this.id,
+                quality = this.quality?.toLagradostSearchQuality(),
+                score = this.score?.toLagradostScore()
+            )
+        }
+        is com.seoulentertainment.app.TorrentSearchResponse -> {
+            TorrentSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toLagradostTvType(),
+                posterUrl = this.posterUrl,
+                posterHeaders = this.posterHeaders,
+                id = this.id,
+                quality = this.quality?.toLagradostSearchQuality(),
+                score = this.score?.toLagradostScore()
+            )
+        }
+        is com.seoulentertainment.app.LiveSearchResponse -> {
+            LiveSearchResponse(
+                name = this.name,
+                url = this.url,
+                apiName = this.apiName,
+                type = this.type?.toLagradostTvType(),
+                posterUrl = this.posterUrl,
+                id = this.id,
+                quality = this.quality?.toLagradostSearchQuality(),
+                score = this.score?.toLagradostScore(),
+                lang = this.lang
+            )
+        }
+        else -> throw IllegalArgumentException("Unknown search response type: ${this.javaClass}")
+    }
+}
+
+fun AnimeSearchResponse.addDubStatus(status: DubStatus, episodesCount: Int? = null) {
+    if (episodesCount != null && episodesCount > 0) {
+        this.episodes[status.toHostDubStatus()] = episodesCount
+    }
+}
+
+fun AnimeSearchResponse.addDubStatus(isDub: Boolean, episodesCount: Int? = null) {
+    val status = if (isDub) DubStatus.Dubbed else DubStatus.Subbed
+    addDubStatus(status, episodesCount)
+}
+
+fun SearchResponse.addDubStatus(status: DubStatus, episodesCount: Int? = null) {
+    if (this is AnimeSearchResponse) {
+        this.addDubStatus(status, episodesCount)
+    }
+}
+
+fun SearchResponse.addDubStatus(isDub: Boolean, episodesCount: Int? = null) {
+    if (this is AnimeSearchResponse) {
+        this.addDubStatus(isDub, episodesCount)
+    }
+}
+
+fun AnimeSearchResponse.addDubStatus(
+    dubExist: Boolean,
+    subExist: Boolean,
+    dubEpisodes: Int? = null,
+    subEpisodes: Int? = null
+) {
+    if (dubExist) {
+        addDubStatus(DubStatus.Dubbed, dubEpisodes)
+    }
+    if (subExist) {
+        addDubStatus(DubStatus.Subbed, subEpisodes)
+    }
+}
+
+fun SearchResponse.addDubStatus(
+    dubExist: Boolean,
+    subExist: Boolean,
+    dubEpisodes: Int? = null,
+    subEpisodes: Int? = null
+) {
+    if (this is AnimeSearchResponse) {
+        this.addDubStatus(dubExist, subExist, dubEpisodes, subEpisodes)
+    }
+}
+
+fun LoadResponse.addImdbUrl(url: String?) {
+    val id = com.seoulentertainment.app.imdbUrlToIdNullable(url)
+    if (id != null) {
+        this.syncData["imdb"] = id
+    }
+}
+
+@JvmName("addActorsListPkg")
+fun LoadResponse.addActors(actors: List<com.lagradost.cloudstream3.Actor>?) {
+    with(LoadResponse.Companion) {
+        this@addActors.addActors(actors)
+    }
+}
+
+@JvmName("addActorsPairStringPkg")
+fun LoadResponse.addActors(actors: List<Pair<com.lagradost.cloudstream3.Actor, String?>>?) {
+    with(LoadResponse.Companion) {
+        this@addActors.addActors(actors)
+    }
+}
+
+@JvmName("addActorsStringPkg")
+fun LoadResponse.addActors(actors: List<String>?) {
+    with(LoadResponse.Companion) {
+        this@addActors.addActors(actors)
+    }
+}
+
+fun LoadResponse.addTrailer(trailer: String?) {
+    with(LoadResponse.Companion) {
+        this@addTrailer.addTrailer(trailer)
+    }
+}
+
+fun LoadResponse.addSimklId(id: Int?) {
+    with(LoadResponse.Companion) {
+        this@addSimklId.addSimklId(id)
+    }
+}
+
+data class AudioFile(
+    var url: String,
+    var headers: Map<String, String>? = null
+) {
+    fun toHostAudioFile(): com.seoulentertainment.app.AudioFile {
+        val constructor = com.seoulentertainment.app.AudioFile::class.java.getDeclaredConstructor(String::class.java, Map::class.java)
+        constructor.isAccessible = true
+        return constructor.newInstance(this.url, this.headers)
+    }
+}
+
+fun com.seoulentertainment.app.AudioFile.toLagradostAudioFile(): AudioFile {
+    return AudioFile(this.url, this.headers)
+}
+
+suspend fun newAudioFile(
+    url: String,
+    initializer: suspend AudioFile.() -> Unit = { }
+): AudioFile {
+    val builder = AudioFile(url)
+    builder.initializer()
+    return builder
+}
+
+fun getQualityFromString(qualityName: String?): SearchQuality? {
+    val value = com.seoulentertainment.app.utils.getQualityFromName(qualityName)
+    return SearchQuality.values().firstOrNull { it.value == value }
+}
+
+fun imdbUrlToIdNullable(url: String?): String? {
+    return com.seoulentertainment.app.imdbUrlToIdNullable(url)
+}
+
+fun LoadResponse.addScore(score: String?, maxValue: Int = 10) {
+    this.score = Score.from(score?.toDoubleOrNull(), maxValue)
+}
+
+fun LoadResponse.addScore(score: Score?) {
+    this.score = score
+}
+
+fun getDurationFromString(input: String?): Int? {
+    return com.seoulentertainment.app.getDurationFromString(input)
+}
