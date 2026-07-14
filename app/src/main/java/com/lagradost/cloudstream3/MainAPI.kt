@@ -26,7 +26,7 @@ import com.seoulentertainment.app.addSub
 import com.lagradost.cloudstream3.toHostSearchResponse
 
 fun MainAPI.fixUrl(url: String): String {
-    if (url.startsWith("http://") || url.startsWith("https://")) {
+    if (url.startsWith("http://") || url.startsWith("https://") || url.startsWith("{") || url.startsWith("[")) {
         return url
     }
     if (url.startsWith("//")) {
