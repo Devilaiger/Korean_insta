@@ -13,6 +13,8 @@ import com.seoulentertainment.app.EpisodeResponse as HostEpisodeResponse
 
 object BuildConfig {
     val SIMKL_CLIENT_ID: String get() = com.seoulentertainment.app.BuildConfig.SIMKL_CLIENT_ID
+    val SIMKL_CLIENT_SECRET: String get() = com.seoulentertainment.app.BuildConfig.SIMKL_CLIENT_SECRET
+    val TMDB_KEY: String get() = com.seoulentertainment.app.BuildConfig.TMDB_KEY
 }
 
 enum class TvType(val value: Int?) {
@@ -891,7 +893,7 @@ fun LoadResponse.toHostLoadResponse(): com.seoulentertainment.app.LoadResponse {
                 trailers = result.trailers,
                 recommendations = result.recommendations?.map { it.toHostSearchResponse() },
                 actors = result.actors.toHostActorDataList(),
-                comingSoon = result.comingSoon,
+                comingSoon = result.comingSoon && result.episodes.isEmpty(),
                 syncData = result.syncData,
                 posterHeaders = result.posterHeaders,
                 nextAiring = result.nextAiring?.toHostNextAiring(),
@@ -922,7 +924,7 @@ fun LoadResponse.toHostLoadResponse(): com.seoulentertainment.app.LoadResponse {
                 trailers = result.trailers,
                 recommendations = result.recommendations?.map { it.toHostSearchResponse() },
                 actors = result.actors.toHostActorDataList(),
-                comingSoon = result.comingSoon,
+                comingSoon = result.comingSoon && result.episodes.values.flatten().isEmpty(),
                 syncData = result.syncData,
                 posterHeaders = result.posterHeaders,
                 backgroundPosterUrl = result.backgroundPosterUrl,

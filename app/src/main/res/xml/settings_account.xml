@@ -5,6 +5,7 @@
     <PreferenceCategory
         android:title="@string/pref_category_accounts">
 
+        <!--
         <Preference
             android:icon="@drawable/mal_logo"
             android:key="@string/mal_key" />
@@ -31,6 +32,7 @@
         <Preference
             android:icon="@drawable/animeskip"
             android:key="@string/animeskip_key" />
+        -->
 
         <SwitchPreference
             android:defaultValue="false"

@@ -199,7 +199,8 @@ class HomeSyncWorker(
                lower.contains("vega") ||
                lower.contains("donghua") ||
                lower.contains("sometv") ||
-               lower.contains("some")
+               lower.contains("some") ||
+               lower.contains("tmdb")
     }
 
     private fun getDeduplicationKey(name: String): String {

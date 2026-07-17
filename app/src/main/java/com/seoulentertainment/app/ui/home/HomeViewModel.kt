@@ -142,7 +142,8 @@ class HomeViewModel : ViewModel() {
                 "stremiox" to listOf("korean"),
                 "4khdhub" to listOf("korean", "korean drama"),
                 "watch32" to listOf("korean", "korean drama"),
-                "zinkmovies" to listOf("korean", "korean drama", "kdrama")
+                "zinkmovies" to listOf("korean", "korean drama", "kdrama"),
+                "cinesimkl" to listOf("top rated korean shows", "trending korean shows", "treanding korean shows")
             ),
             1 to mapOf( // Asian
                 "moviebox" to listOf("c-drama", "chinese", "china", "thai", "thailand", "chinese immortal world", "most popular c-drama", "gril's love story", "girl's love story", "treanding thai drama", "trending thai drama", "bromance", "chinese mordern love", "chinese costume drama", "asian", "japanese 18+", "chinese 18+"),
@@ -163,11 +164,29 @@ class HomeViewModel : ViewModel() {
                 "donghuastream" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
                 "donghuaword" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
                 "donghuaworld" to listOf("donghua series", "recent updated", "popular completed", "popular complted", "recently updated", "completed"),
-                "allmovieland" to listOf("cartoons")
+                "allmovieland" to listOf("cartoons"),
+                "cinestream" to listOf("top airing anime", "top anime"),
+                "cinesimkl" to listOf("trending anime today", "airing anime today", "top rated anime")
             ),
             3 to mapOf( // Hollywood
                 "allmovieland" to listOf("movies", "hollywood movies", "tv shows"),
-                "kisskh" to listOf("popular movies")
+                "cinetmdb" to listOf(
+                    "trending",
+                    "popular movies",
+                    "popular tv shows",
+                    "netflix",
+                    "amazon",
+                    "disney+",
+                    "jiohotstar",
+                    "apple tv+",
+                    "hbo"
+                ),
+                "cinestream" to listOf(
+                    "Top horror movies",
+                    "top horror series",
+                    "top series",
+                    "top movies"
+                )
             ),
             4 to mapOf( // KTV
                 "sometv" to listOf("*")
@@ -413,7 +432,8 @@ class HomeViewModel : ViewModel() {
                lower.contains("vega") ||
                lower.contains("donghua") ||
                lower.contains("sometv") ||
-               lower.contains("some")
+               lower.contains("some") ||
+               lower.contains("tmdb")
     }
 
     val tabStates = Array(6) { index -> TabState(index) }
