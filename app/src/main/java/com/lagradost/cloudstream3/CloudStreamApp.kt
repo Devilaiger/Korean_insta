@@ -13,24 +13,45 @@ open class CloudStreamApp : Application() {
             }
 
         inline fun <reified T : Any> getKey(path: String): T? {
-            val ctx = context ?: return null
-            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(path) }
+            return getKeyHelper(path, T::class.java)
         }
 
         inline fun <reified T : Any> getKey(path: String, defVal: T?): T? {
-            val ctx = context ?: return defVal
-            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(path, defVal) }
+            return getKeyHelper(path, defVal, T::class.java)
         }
 
         inline fun <reified T : Any> getKey(folder: String, path: String): T? {
-            val ctx = context ?: return null
-            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(folder, path) }
+            return getKeyHelper(folder, path, T::class.java)
         }
 
         inline fun <reified T : Any> getKey(folder: String, path: String, defVal: T?): T? {
-            val ctx = context ?: return defVal
-            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(folder, path, defVal) }
+            return getKeyHelper(folder, path, defVal, T::class.java)
         }
+
+        @JvmStatic
+        fun <T : Any> getKeyHelper(path: String, clazz: Class<T>): T? {
+            val ctx = context ?: return null
+            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(path, clazz) }
+        }
+
+        @JvmStatic
+        fun <T : Any> getKeyHelper(path: String, defVal: T?, clazz: Class<T>): T? {
+            val ctx = context ?: return defVal
+            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(path, defVal, clazz) }
+        }
+
+        @JvmStatic
+        fun <T : Any> getKeyHelper(folder: String, path: String, clazz: Class<T>): T? {
+            val ctx = context ?: return null
+            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(folder, path, clazz) }
+        }
+
+        @JvmStatic
+        fun <T : Any> getKeyHelper(folder: String, path: String, defVal: T?, clazz: Class<T>): T? {
+            val ctx = context ?: return defVal
+            return com.seoulentertainment.app.utils.DataStore.run { ctx.getKey(folder, path, defVal, clazz) }
+        }
+
 
         fun <T> setKey(path: String, value: T) {
             val ctx = context ?: return

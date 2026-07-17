@@ -15,6 +15,9 @@ import okhttp3.OkHttpClient
 import org.conscrypt.Conscrypt
 import java.io.File
 import java.security.Security
+import okhttp3.ResponseBody.Companion.toResponseBody
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.delay
 
 import okhttp3.Interceptor
 import okhttp3.Request
@@ -197,7 +200,7 @@ class Embed69CookieSyncInterceptor : Interceptor {
 class WebViewCookieJar : okhttp3.CookieJar {
     override fun saveFromResponse(url: okhttp3.HttpUrl, cookies: List<okhttp3.Cookie>) {
         val host = url.host
-        if (!host.contains("embed69", ignoreCase = true)) return
+        if (!(host.contains("embed69", ignoreCase = true) || host.contains("rezka", ignoreCase = true) || host.contains("hdrezka", ignoreCase = true))) return
         val urlString = url.toString()
         val cookieManager = android.webkit.CookieManager.getInstance()
         for (cookie in cookies) {
@@ -212,7 +215,7 @@ class WebViewCookieJar : okhttp3.CookieJar {
 
     override fun loadForRequest(url: okhttp3.HttpUrl): List<okhttp3.Cookie> {
         val host = url.host
-        if (!host.contains("embed69", ignoreCase = true)) return emptyList()
+        if (!(host.contains("embed69", ignoreCase = true) || host.contains("rezka", ignoreCase = true) || host.contains("hdrezka", ignoreCase = true))) return emptyList()
         val urlString = url.toString()
         val cookieManager = android.webkit.CookieManager.getInstance()
         val cookieString = try {
@@ -232,12 +235,38 @@ class WebViewCookieJar : okhttp3.CookieJar {
 }
 
 class MirrorRedirectInterceptor : Interceptor {
+    private fun isRealHDrezkaResponse(bodyString: String): Boolean {
+        return bodyString.contains("b-content") || bodyString.contains("b-post") || bodyString.contains("b-container")
+    }
+
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         val originalUrl = request.url
         val host = originalUrl.host
 
         if (host.equals("rezka.ag", ignoreCase = true) || host.endsWith(".rezka.ag", ignoreCase = true)) {
+            try {
+                val response = chain.proceed(request)
+                if (response.isSuccessful) {
+                    val contentType = response.body?.contentType()
+                    if (contentType?.subtype == "html") {
+                        val bodyBytes = response.body?.bytes()
+                        if (bodyBytes != null) {
+                            val bodyString = String(bodyBytes, Charsets.UTF_8)
+                            if (isRealHDrezkaResponse(bodyString)) {
+                                val newBody = bodyBytes.toResponseBody(contentType)
+                                return response.newBuilder().body(newBody).build()
+                            }
+                        }
+                    } else {
+                        return response
+                    }
+                }
+                response.close()
+            } catch (e: Exception) {
+                // Ignore and fallback
+            }
+
             val newHost = if (host.equals("rezka.ag", ignoreCase = true)) {
                 "hdrezka.me"
             } else {
@@ -264,11 +293,63 @@ class MirrorRedirectInterceptor : Interceptor {
                 .headers(newHeaders.build())
                 .build()
 
-            android.util.Log.d("MirrorRedirect", "Redirecting request from $host to $newHost")
+            android.util.Log.d("MirrorRedirect", "Redirecting request from $host to $newHost due to failure/block")
             return chain.proceed(newRequest)
         }
 
         return chain.proceed(request)
+    }
+}
+
+class AnubisBypassInterceptor : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val host = request.url.host
+        if (!(host.contains("rezka", ignoreCase = true) || host.contains("hdrezka", ignoreCase = true))) {
+            return chain.proceed(request)
+        }
+
+        val response = chain.proceed(request)
+        if (response.code != 200) {
+            return response
+        }
+
+        val contentType = response.body?.contentType()
+        if (contentType?.subtype != "html") {
+            return response
+        }
+
+        val bodyBytes = response.body?.bytes() ?: return response
+        val bodyString = String(bodyBytes, Charsets.UTF_8)
+
+        if (bodyString.contains("Проверяем, что вы не бот!") || bodyString.contains("anubis") || bodyString.contains("loading-process") || bodyString.contains("consentmanager")) {
+            response.close()
+            android.util.Log.d("AnubisBypass", "Anubis challenge/consent page detected on $host for url: ${request.url}. Solving with WebView...")
+
+            runBlocking {
+                val targetUa = com.seoulentertainment.app.network.WebViewResolver.getWebViewUserAgent()
+                // Resolve using WebView with useOkhttp = false to execute JavaScript challenge
+                com.seoulentertainment.app.network.WebViewResolver(
+                    interceptUrl = Regex(".^"),
+                    additionalUrls = listOf(Regex(".")),
+                    userAgent = targetUa,
+                    useOkhttp = false,
+                    timeout = 10_000L
+                ).resolveUsingWebView(request.url.toString()) {
+                    false
+                }
+                // Wait for the JS challenge to execute and cookies to set
+                delay(7000)
+            }
+
+            android.util.Log.d("AnubisBypass", "WebView solving completed. Retrying OkHttp request...")
+            // Re-create the request so it picks up the new cookies from the CookieManager
+            return chain.proceed(request.newBuilder().build())
+        } else {
+            // Not a challenge page. Recreate the response body so caller can read it
+            val newBody = bodyBytes.toResponseBody(contentType)
+            return response.newBuilder().body(newBody).build()
+        }
     }
 }
 
@@ -499,6 +580,7 @@ fun buildDefaultClient(context: Context, ignoreSSL: Boolean = false): OkHttpClie
         .addInterceptor(dynamicRedirectInterceptor)
         .addInterceptor(embed69Interceptor)
         .addInterceptor(redirectInterceptor)
+        .addInterceptor(AnubisBypassInterceptor())
         .addInterceptor(http11Interceptor)
         .addInterceptor(fallbackInterceptor)
         .addNetworkInterceptor(Embed69CookieSyncInterceptor())

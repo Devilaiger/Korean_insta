@@ -71,8 +71,6 @@ val PREBUILT_PLUGIN_URLS = mapOf(
     "KisskhProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/KisskhProvider.cs3",
     "Krmzy" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/Krmzy.cs3",
     "Latanime" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/Latanime.cs3",
-    "LayarKaca" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/LayarKaca.cs3",
-    "LayarKacaProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/LayarKacaProvider.cs3",
     "LibriVoxAudiobook" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta3/builds/LibriVoxAudiobook.cs3",
     "MLSBDProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta3/builds/MLSBDProvider.cs3",
     "MPlayerProvider" to "https://raw.githubusercontent.com/Devilaiger/Server_for_Korean_insta1/builds/MPlayerProvider.cs3",

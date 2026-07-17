@@ -195,6 +195,18 @@ object DataStore {
         }
     }
 
+    fun <T : Any> Context.getKey(folder: String, path: String, valueType: Class<T>): T? {
+        return getKey(getFolderName(folder, path), valueType)
+    }
+
+    fun <T : Any> Context.getKey(path: String, defVal: T?, valueType: Class<T>): T? {
+        return getKey(path, valueType) ?: defVal
+    }
+
+    fun <T : Any> Context.getKey(folder: String, path: String, defVal: T?, valueType: Class<T>): T? {
+        return getKey(getFolderName(folder, path), valueType) ?: defVal
+    }
+
     fun <T> Context.setKey(folder: String, path: String, value: T) {
         setKey(getFolderName(folder, path), value)
     }
