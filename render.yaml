@@ -1,0 +1,31 @@
+# Render blueprint for the JOSEN content service.
+#
+# Render reads this file from the repository root, so it lives here rather than
+# inside render/. The service itself is the node app in render/ (rootDir below).
+#
+# Apply from the Render dashboard ("New -> Blueprint") and point it at the
+# repository: Render creates the web service and turns on auto-deploy for every
+# push to the selected branch.
+#
+# The service is intentionally tiny (no dependencies) so a cold start on the
+# free tier stays fast: it only crawls kisskh once every 24 hours and serves
+# the cached JSON afterwards.
+services:
+  - type: web
+    name: josen-content
+    runtime: node
+    plan: free
+    region: singapore
+    branch: render-service
+    rootDir: render
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22.16.0"
+      - key: CACHE_TTL_HOURS
+        value: "24"
+      - key: KISSKH_BASE
+        value: "https://kisskh.is"

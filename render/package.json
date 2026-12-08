@@ -1,0 +1,17 @@
+{
+  "name": "josen-content-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fresh kisskh catalogue feed for the JOSEN landing page. Deployed on Render; serves cached JSON that the Cloudflare Worker page reads.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check src/kisskh.js && node --check src/catalog.js && node --check src/store.js && node --check scripts/deploy.mjs",
+    "deploy": "node scripts/deploy.mjs"
+  }
+}

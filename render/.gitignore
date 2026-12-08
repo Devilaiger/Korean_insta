@@ -1,0 +1,5 @@
+# Local artefacts of the content service - never deployed.
+.cache/
+scratch/
+node_modules/
+.env

@@ -1,0 +1,32 @@
+name: Deploy content service to Render
+
+# The landing page catalogue is served by the Render service in render/.
+# Every push that changes it triggers a Render deploy through the public API
+# (same mechanism the Render CLI uses), so the fresh kisskh feed stays in sync
+# with the repository.
+#
+# Required repository secret: RENDER_API_KEY
+# Optional repository secret: RENDER_SERVICE_ID (otherwise the service is
+# looked up by name, RENDER_SERVICE_NAME, default "josen-content").
+
+on:
+  push:
+    paths:
+      - 'render/**'
+      - '.github/workflows/render-content.yml'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Queue Render deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Trigger Render deploy
+        env:
+          RENDER_API_KEY: ${{ secrets.RENDER_API_KEY }}
+          RENDER_SERVICE_ID: ${{ secrets.RENDER_SERVICE_ID }}
+          RENDER_SERVICE_NAME: josen-content
+        run: node render/scripts/deploy.mjs
