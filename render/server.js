@@ -77,10 +77,12 @@ async function handle(req, res) {
       send(res, 503, { error: 'catalogue not ready', ...store.status() });
       return;
     }
+    // The payload only carries the catalogue itself. Diagnostic values such as
+    // the snapshot age change on every request and would make the response
+    // look different to anyone caching it (/api/health is where they belong).
     send(res, 200, {
       ...payload,
-      ttlHours: TTL_HOURS,
-      status: store.status()
+      ttlHours: TTL_HOURS
     }, { 'Cache-Control': 'public, max-age=300, stale-while-revalidate=86400' });
     return;
   }
@@ -93,8 +95,7 @@ async function handle(req, res) {
     }
     send(res, 200, {
       updatedAt: payload.updatedAt,
-      items: payload.carousel.items,
-      status: store.status()
+      items: payload.carousel.items
     }, { 'Cache-Control': 'public, max-age=300, stale-while-revalidate=86400' });
     return;
   }
