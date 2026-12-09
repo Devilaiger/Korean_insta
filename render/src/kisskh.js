@@ -40,15 +40,81 @@ async function getJson(path) {
 }
 
 /**
- * The artwork that kisskh hands out is a TMDB landscape banner
- * (.../t/p/w1000_and_h563_face/<file>.jpg). The same file name also exists as
- * the original portrait poster, which is what the hero carousel shows.
+ * The artwork that kisskh hands out is not always a TMDB banner: some rows
+ * point at the plain image hosts (kissimge1.site, fragrancecdn1.site, the
+ * iqiyi CDN) and some are wrapped in an image proxy (serveproxy.com,
+ * wsrv.nl). The urls also come back as plain http about half the time, which
+ * a browser refuses to load on an https page.
+ *
+ * Every row therefore gets a short list of candidates, best first, and the
+ * first one that actually serves an image is published:
+ *
+ *   art     - the landscape banner the hero carousel shows
+ *   poster  - the card image for the catalogue rows
  */
-function portraitArt(thumbnail) {
-  if (!thumbnail) return '';
-  const file = String(thumbnail).split('/').pop();
-  if (!file) return '';
-  return `https://image.tmdb.org/t/p/w780/${file}`;
+const TMDB_HOSTS = new Set(['image.tmdb.org', 'media.themoviedb.org']);
+
+/**
+ * The TMDB file name, when the url points at TMDB. TMDB ids never contain a
+ * dash, the other hosts use uuid file names - so a dash means "not TMDB" and
+ * rebuilding the url on image.tmdb.org would only produce a 404.
+ */
+function tmdbFile(url) {
+  try {
+    const parsed = new URL(url);
+    if (!TMDB_HOSTS.has(parsed.hostname)) return '';
+    const file = parsed.pathname.split('/').pop() || '';
+    if (!/\.jpe?g$/i.test(file)) return '';
+    const id = file.replace(/\.jpe?g$/i, '');
+    if (!id || id.includes('-')) return '';
+    return file;
+  } catch {
+    return '';
+  }
+}
+
+/** The real image behind a "?url=" proxy wrapper, if there is one. */
+function proxyTarget(url) {
+  try {
+    const parsed = new URL(url);
+    const target = parsed.searchParams.get('url');
+    if (!target) return '';
+    return /^https?:\/\//i.test(target)
+      ? target.replace(/^http:\/\//i, 'https://')
+      : 'https://' + target.replace(/^\/+/, '');
+  } catch {
+    return '';
+  }
+}
+
+function imageCandidates(thumbnail, kind) {
+  const raw = String(thumbnail || '').trim();
+  if (!raw) return [];
+  const https = raw.replace(/^http:\/\//i, 'https://');
+  if (!/^https:\/\//i.test(https)) return [];
+
+  const list = [];
+  const add = (value) => {
+    if (!value || !/^https:\/\//i.test(value)) return;
+    if (!list.includes(value)) list.push(value);
+  };
+
+  const file = tmdbFile(https);
+  if (file) {
+    // The banner (1000x563) is what the hero shows; the narrower one is
+    // enough for a catalogue card and is a lot lighter to download.
+    if (kind === 'art') {
+      add(`https://image.tmdb.org/t/p/w1000_and_h563_face/${file}`);
+      add(`https://image.tmdb.org/t/p/w780/${file}`);
+    } else {
+      add(`https://image.tmdb.org/t/p/w500/${file}`);
+      add(`https://image.tmdb.org/t/p/w780/${file}`);
+    }
+  }
+
+  add(proxyTarget(https));
+  add(https);
+  return list;
 }
 
 function detailLink(title, id) {
@@ -72,8 +138,11 @@ function normalize(row) {
     title,
     episodes: Number(row.episodesCount) || 0,
     label,
-    poster: thumbnail,
-    art: portraitArt(thumbnail),
+    poster: '',
+    art: '',
+    // Filled in by the image resolver, then stripped from the payload.
+    posterCandidates: imageCandidates(thumbnail, 'poster'),
+    artCandidates: imageCandidates(thumbnail, 'art'),
     url: detailLink(title, row.id)
   };
 }

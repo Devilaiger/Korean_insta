@@ -13,6 +13,7 @@
  */
 
 import { fetchList } from './kisskh.js';
+import { resolveItems } from './images.js';
 
 export const SHELVES = [
   {
@@ -48,7 +49,7 @@ export const SHELVES = [
     label: 'Fresh on kisskh',
     query: 'type=0&sub=0&country=2&status=0&order=2',
     pages: 1,
-    limit: 8
+    limit: 10
   }
 ];
 
@@ -77,10 +78,13 @@ export async function buildCatalog() {
       if (rows.length === 0) break;
     }
     const items = dedupe(collected).slice(0, shelf.limit);
+    // Pick the artwork that really loads before anything is published: a dead
+    // url would leave the visitor with the fallback picture instead.
+    const resolved = await resolveItems(items);
     if (shelf.key === 'carousel') {
-      carousel.push(...items);
+      carousel.push(...resolved);
     } else {
-      shelves[shelf.key] = { key: shelf.key, label: shelf.label, items };
+      shelves[shelf.key] = { key: shelf.key, label: shelf.label, items: resolved };
     }
   }
 
